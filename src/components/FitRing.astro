@@ -1,0 +1,35 @@
+---
+/** Team strength as a ring with a number, matching the line-up builder. */
+import { fitLabel } from '../engine/score.ts';
+
+interface Props {
+  fit: number;
+  size?: 'sm' | 'md';
+  /** Show the verdict next to the ring. */
+  label?: boolean;
+  caption?: string;
+}
+const { fit, size = 'md', label = true, caption = 'Team strength' } = Astro.props;
+const tone = fit >= 90 ? 'var(--color-accent)' : fit >= 78 ? 'var(--color-good)' : fit >= 64 ? 'var(--color-info)' : fit >= 48 ? 'var(--color-warn)' : 'var(--color-faint)';
+const outer = size === 'md' ? 'h-14 w-14 text-xl' : 'h-9 w-9 text-sm';
+const inner = size === 'md' ? 'h-11 w-11' : 'h-7 w-7';
+---
+
+<span class="inline-flex items-center gap-2.5" title="Team strength from 0 to 100, compared with the best possible team for this mode">
+  <span
+    class:list={['flex flex-none items-center justify-center rounded-full font-extrabold tabular-nums', outer]}
+    style={`color:${tone};background:conic-gradient(${tone} ${fit * 3.6}deg, var(--color-panel-3) 0deg)`}
+  >
+    <span class:list={['flex items-center justify-center rounded-full bg-panel', inner]}>{fit}</span>
+  </span>
+  {
+    label && (
+      <span class="leading-tight">
+        <span class="block text-[0.92rem] font-bold" style={`color:${tone}`}>
+          {fitLabel(fit)}
+        </span>
+        <span class="block text-[0.7rem] text-faint">{caption}</span>
+      </span>
+    )
+  }
+</span>

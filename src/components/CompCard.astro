@@ -1,0 +1,90 @@
+---
+/** A curated comp as a card: who is in it, what it is for, how strong the engine rates it. */
+import { asset, href } from '../lib/url';
+import { awakenerBySlug } from '../lib/game';
+import { ARCHETYPE_LABEL } from '../lib/knowledge';
+import { DIFFICULTY_LABEL, type CompView } from '../lib/comp-data';
+import { MODES } from '../engine/score.ts';
+import type { ModeId } from '../engine/types.ts';
+import FitRing from './FitRing.astro';
+import Icon from './Icon.astro';
+
+interface Props {
+  view: CompView;
+  /** Show the auto-battle verdict for this mode instead of the manual one. */
+  autoMode?: ModeId;
+}
+const { view, autoMode } = Astro.props;
+const { comp } = view;
+const autoRating = autoMode ? view.auto.find((entry) => entry.mode === autoMode) : undefined;
+const shown = autoRating ?? view.ratings[0];
+const free = view.limited === 0;
+---
+
+<article
+  class="card flex flex-col gap-3 p-3.5 sm:p-4"
+  data-filter-item
+  data-name={`${comp.name} ${view.slugs.join(' ')}`.toLowerCase()}
+  data-mode={comp.modes.join(' ')}
+  data-auto={comp.auto ? 'yes' : 'no'}
+  data-free={free ? 'yes' : 'no'}
+>
+  <div class="flex items-start gap-3">
+    {shown && <FitRing fit={shown.result.fit} label={false} />}
+    <div class="min-w-0 flex-1">
+      <h3 class="text-[1.05rem] font-bold leading-tight">
+        <a class="hover:text-accent-strong" href={href(`/comps/${comp.id}/`)}>{comp.name}</a>
+      </h3>
+      <p class="mt-0.5 text-[0.86rem] text-muted">{comp.tagline}</p>
+    </div>
+  </div>
+
+  <ul class="grid grid-cols-4 gap-2">
+    {
+      comp.members.map((member, index) => {
+        const awakener = awakenerBySlug.get(member.slug);
+        if (!awakener) return null;
+        return (
+          <li class="flex flex-col items-center gap-1 text-center" data-realm={awakener.realm}>
+            <a class="portrait w-full max-w-[4.6rem]" href={href(`/awakeners/${awakener.slug}/`)} title={awakener.displayName}>
+              {awakener.images.portrait && <img src={asset(awakener.images.portrait)} alt="" width="74" height="74" loading="lazy" decoding="async" />}
+              {index === 0 && (
+                <span class="absolute left-0 top-0 rounded-br-md bg-accent px-1 text-[0.58rem] font-extrabold uppercase leading-4 tracking-wide text-accent-ink">DMG</span>
+              )}
+            </a>
+            <span class="w-full truncate text-[0.76rem] font-semibold leading-tight">{awakener.name}</span>
+            <span class="line-clamp-2 w-full text-[0.66rem] leading-tight text-faint">{member.job}</span>
+          </li>
+        );
+      })
+    }
+  </ul>
+
+  {
+    autoMode && comp.auto ? (
+      <p class="rounded-lg border border-line bg-panel-2 px-2.5 py-2 text-[0.8rem] text-muted">
+        <span class="font-semibold text-text">On auto:</span> {comp.auto.note}
+        {autoRating && <span class="block text-[0.72rem] text-faint">Auto estimate {autoRating.result.breakdown.auto.toFixed(1)} of 5</span>}
+      </p>
+    ) : null
+  }
+
+  <ul class="flex flex-wrap gap-1.5">
+    {comp.modes.map((mode) => <li class="chip">{MODES[mode].short}</li>)}
+    <li class="chip">{ARCHETYPE_LABEL[comp.archetype]}</li>
+    <li class="chip">{DIFFICULTY_LABEL[comp.difficulty]}</li>
+    <li class="chip">{free ? 'No limited Awakeners' : `${view.limited} limited`}</li>
+    {!autoMode && comp.auto && <li class="chip is-on">Auto-friendly</li>}
+  </ul>
+
+  <div class="mt-auto flex flex-wrap gap-2">
+    <a class="btn btn-primary btn-sm" href={href(`/comps/${comp.id}/`)}>
+      How to play it
+      <Icon name="arrow" size={14} />
+    </a>
+    <a class="btn btn-sm" href={href(view.builder)}>
+      <Icon name="builder" size={14} />
+      Open in builder
+    </a>
+  </div>
+</article>

@@ -1,0 +1,146 @@
+---
+/** Static gear table for a team: what each member wears, the posse and the Keyflare plan. Computed by the engine. */
+import { asset, href } from '../lib/url';
+import { awakenerBySlug, covenantById, posseById, wheelById } from '../lib/game';
+import { statLabel } from '../lib/labels';
+import WheelRow from './WheelRow.astro';
+import CovenantRow from './CovenantRow.astro';
+import PosseRow from './PosseRow.astro';
+import type { TeamGear } from '../engine/gear.ts';
+import type { TeamResult } from '../engine/types.ts';
+
+interface Props {
+  team: TeamResult;
+  gear: TeamGear;
+}
+const { team, gear } = Astro.props;
+const JOB: Record<string, string> = { carry: 'Main damage', keyflare: 'Keyflare support', support: 'Support' };
+const order = [team.carry, ...team.members.filter((slug) => slug !== team.carry)];
+const members = order.map((slug) => gear.members.find((member) => member.slug === slug)).filter((member) => member !== undefined);
+const posse = gear.posse ? posseById.get(gear.posse.id) : undefined;
+---
+
+<div class="grid gap-3">
+  <ul class="grid gap-3 md:grid-cols-2">
+    {
+      members.map((member) => {
+        const awakener = awakenerBySlug.get(member.slug);
+        if (!awakener) return null;
+        const covenant = member.covenant ? covenantById.get(member.covenant.id) : undefined;
+        const covenantAlt = member.covenantAlt ? covenantById.get(member.covenantAlt.id) : undefined;
+        return (
+          <li class="card p-3" data-realm={awakener.realm}>
+            <a class="group flex items-center gap-2.5" href={href(`/awakeners/${awakener.slug}/`)}>
+              <span class="portrait w-11">
+                {awakener.images.portrait && <img src={asset(awakener.images.portrait)} alt="" width="44" height="44" loading="lazy" />}
+              </span>
+              <span>
+                <span class="block text-[0.95rem] font-bold leading-tight group-hover:text-accent-strong">{awakener.displayName}</span>
+                <span class="block text-[0.74rem] text-accent-strong">{JOB[member.job]}</span>
+              </span>
+            </a>
+            <p class="eyebrow mt-3">Wheels</p>
+            <div class="mt-1.5 grid gap-1.5">
+              {member.wheels.map((pick) => {
+                const wheel = wheelById.get(pick.id);
+                return wheel ? <WheelRow wheel={wheel} note={pick.why} /> : null;
+              })}
+            </div>
+            {member.budget.length > 0 && (
+              <p class="mt-1.5 text-[0.76rem] text-muted">
+                <span class="font-semibold text-faint">Easier to get:</span>{' '}
+                {member.budget.map((pick, index) => {
+                  const wheel = wheelById.get(pick.id);
+                  return wheel ? (
+                    <>
+                      {index > 0 && ', '}
+                      <a class="link" href={href(`/wheels/${wheel.slug}/`)}>{wheel.name}</a>
+                    </>
+                  ) : null;
+                })}
+              </p>
+            )}
+            <p class="eyebrow mt-3">Covenant set</p>
+            <div class="mt-1.5 grid gap-1.5">
+              {covenant && <CovenantRow covenant={covenant} note={member.covenant?.why} />}
+              {covenantAlt && (
+                <p class="text-[0.76rem] text-muted">
+                  <span class="font-semibold text-faint">Or:</span> <a class="link" href={href(`/covenants/#${covenantAlt.slug}`)}>{covenantAlt.name}</a>
+                </p>
+              )}
+            </div>
+            {(member.mainstats.length > 0 || member.substats.length > 0) && (
+              <p class="mt-2.5 text-[0.76rem] leading-snug text-muted">
+                {member.mainstats.length > 0 && (
+                  <>
+                    <span class="font-semibold text-faint">Main stats:</span> {member.mainstats.map((id) => statLabel(id)).join(', ')}
+                  </>
+                )}
+                {member.substats.length > 0 && (
+                  <>
+                    <br />
+                    <span class="font-semibold text-faint">Substats:</span> {member.substats.map((group) => group.map((id) => statLabel(id)).join(' or ')).join(' > ')}
+                  </>
+                )}
+              </p>
+            )}
+            {member.notes.map((note) => (
+              <p class="mt-2 text-[0.76rem] leading-snug text-warn">{note}</p>
+            ))}
+          </li>
+        );
+      })
+    }
+  </ul>
+  <div class="grid gap-3 md:grid-cols-2">
+    <div class="card p-3">
+      <p class="eyebrow">Posse</p>
+      <div class="mt-1.5">{posse && <PosseRow posse={posse} note={gear.posse?.why} />}</div>
+      {
+        gear.posseAlts.length > 0 && (
+          <p class="mt-2 text-[0.76rem] text-muted">
+            <span class="font-semibold text-faint">Also good:</span>{' '}
+            {gear.posseAlts.map((pick, index) => {
+              const alt = posseById.get(pick.id);
+              return alt ? (
+                <>
+                  {index > 0 && ', '}
+                  <a class="link" href={href(`/posses/#${alt.slug}`)}>{alt.name}</a>
+                </>
+              ) : null;
+            })}
+          </p>
+        )
+      }
+    </div>
+    <div class="card p-3">
+      <p class="eyebrow">Keyflare plan</p>
+      <p class="mt-1.5 text-[0.88rem] leading-snug text-muted">{gear.keyflare.text}</p>
+    </div>
+  </div>
+  {
+    gear.exploration.length > 0 && (
+      <div class="card p-3">
+        <p class="eyebrow">For story exploration under Faded Legacy rules</p>
+        <p class="mt-1 text-[0.84rem] text-muted">
+          R wheels give run-long bonuses here. Put one or two of these on supports in place of their second wheel.
+        </p>
+        <div class="mt-2 grid gap-1.5 sm:grid-cols-2">
+          {gear.exploration.slice(0, 4).map((pick) => {
+            const wheel = wheelById.get(pick.id);
+            return wheel ? <WheelRow wheel={wheel} note={pick.why} /> : null;
+          })}
+        </div>
+      </div>
+    )
+  }
+  {
+    gear.notes.length > 0 && (
+      <ul class="callout grid gap-1" data-tone="accent">
+        {gear.notes.map((note) => (
+          <li>{note}</li>
+        ))}
+      </ul>
+    )
+  }
+</div>

@@ -1,0 +1,169 @@
+---
+/** Auto comps: teams that still work when the game plays the cards, for each of the four modes players automate. */
+import Base from '../../../layouts/Base.astro';
+import CompCard from '../../../components/CompCard.astro';
+import Icon from '../../../components/Icon.astro';
+import TeamRow from '../../../components/TeamRow.astro';
+import { compViews } from '../../../lib/comp-data';
+import { bestTeamPerLead } from '../../../lib/best-teams';
+import { MODES } from '../../../engine/score.ts';
+import type { ModeId, TeamResult } from '../../../engine/types.ts';
+import { href } from '../../../lib/url';
+
+const SECTIONS: { mode: ModeId; id: string; title: string; goal: string; advice: string }[] = [
+  {
+    mode: 'farm',
+    id: 'farming',
+    title: 'Daily farming and dungeons',
+    goal: 'Clear repeat stages fast with no input.',
+    advice: 'Speed matters more than safety here. Pick a damage dealer who hits every enemy and whose damage does not depend on card order.',
+  },
+  {
+    mode: 'story',
+    id: 'story',
+    title: 'Story and Investigation',
+    goal: 'Get through chapters and Investigation runs without watching every turn.',
+    advice: 'Fights are short to medium. A team with some shields or healing saves you from restarts when the AI plays a poor hand.',
+  },
+  {
+    mode: 'endgame',
+    id: 'd-tide',
+    title: 'D-Tide',
+    goal: 'Clear the lower Threat Levels of each Zone on auto and save your attention for the hard ones.',
+    advice: 'Long boss fights punish mistakes, so sustain and passive damage matter most. Expect to play the top Threat Levels by hand.',
+  },
+  {
+    mode: 'boss',
+    id: 'raids',
+    title: 'Events and raids',
+    goal: 'Farm event stages and take daily raid attempts with little effort.',
+    advice: 'One big target over many turns. Teams whose buffs and debuffs apply by themselves keep most of their damage on auto.',
+  },
+];
+
+/** Engine picks: the strongest auto teams with different damage dealers and at least a workable auto estimate. */
+function enginePicks(mode: ModeId, freeOnly: boolean, limit: number, skip: Set<string>): TeamResult[] {
+  return bestTeamPerLead(mode, { auto: true, freeOnly })
+    .filter((team) => team.breakdown.auto >= 3.2 && !skip.has(team.carry))
+    .slice(0, limit);
+}
+
+const sections = SECTIONS.map((section) => {
+  const curated = compViews
+    .filter((view) => view.comp.auto?.modes.includes(section.mode))
+    .map((view) => ({ view, rating: view.auto.find((entry) => entry.mode === section.mode) }))
+    .sort((a, b) => (b.rating?.result.score ?? 0) - (a.rating?.result.score ?? 0))
+    .map((row) => row.view);
+  const leads = new Set(curated.map((view) => view.lead));
+  return { ...section, curated, engine: enginePicks(section.mode, false, 6, leads), free: enginePicks(section.mode, true, 3, new Set()) };
+});
+const total = new Set(sections.flatMap((section) => section.curated.map((view) => view.comp.id))).size;
+---
+
+<Base
+  title="Best auto-battle comps"
+  description="Morimens teams that still work on auto-battle: the best auto comps for daily farming, story and Investigation, D-Tide, and events and raids, with gear and free-to-play options."
+>
+  <nav class="mb-4 text-sm text-faint" aria-label="Breadcrumb">
+    <a class="link" href={href('/comps/')}>Meta comps</a>
+    <span class="mx-1.5">/</span>
+    <span class="text-muted">Auto comps</span>
+  </nav>
+  <header class="mb-5">
+    <p class="eyebrow">Meta</p>
+    <h1 class="page-title mt-1">Best comps for auto-battle</h1>
+    <p class="prose-guide mt-2">
+      Teams that keep working when the game plays the cards for you. Pick the mode you want to automate, copy a team, and open it in
+      the builder for wheels and Covenants.
+    </p>
+  </header>
+
+  <div class="grid gap-3 md:grid-cols-3">
+    <div class="card p-3.5">
+      <p class="eyebrow">What makes a team auto-friendly</p>
+      <ul class="mt-2 grid gap-1.5 text-[0.86rem] text-muted">
+        <li class="flex gap-2"><Icon name="check" size={15} class="mt-0.5 flex-none text-good" />Damage from passives, summons and simple attack cards</li>
+        <li class="flex gap-2"><Icon name="check" size={15} class="mt-0.5 flex-none text-good" />Buffs and debuffs that apply by themselves</li>
+        <li class="flex gap-2"><Icon name="check" size={15} class="mt-0.5 flex-none text-good" />Enough shields or healing to forgive bad turns</li>
+      </ul>
+    </div>
+    <div class="card p-3.5">
+      <p class="eyebrow">What breaks on auto</p>
+      <ul class="mt-2 grid gap-1.5 text-[0.86rem] text-muted">
+        <li class="flex gap-2"><Icon name="warn" size={15} class="mt-0.5 flex-none text-warn" />Kits that need cards played in a set order</li>
+        <li class="flex gap-2"><Icon name="warn" size={15} class="mt-0.5 flex-none text-warn" />Saving Rouse, Exalt or a Posse for the right turn</li>
+        <li class="flex gap-2"><Icon name="warn" size={15} class="mt-0.5 flex-none text-warn" />Hand and discard management</li>
+      </ul>
+    </div>
+    <div class="callout" data-tone="accent">
+      <strong>These are estimates.</strong> We score how much of each kit still works without a player. Nobody has logged thousands of
+      auto runs for this game, us included. <a class="link" href={href('/guides/auto-battle/')}>How auto-battle works</a> ·
+      <a class="link" href={href('/about/#auto')}>How we score it</a>
+    </div>
+  </div>
+
+  <nav class="mt-4 flex flex-wrap gap-2" aria-label="Modes">
+    {sections.map((section) => <a class="chip" href={`#${section.id}`}>{section.title}</a>)}
+  </nav>
+
+  {
+    sections.map((section) => (
+      <section id={section.id} class="mt-7 scroll-mt-20">
+        <h2 class="section-title">{section.title}</h2>
+        <p class="mt-1 max-w-3xl text-[0.9rem] text-muted">
+          <span class="font-semibold text-text">{section.goal}</span> {section.advice}
+        </p>
+        {section.curated.length > 0 && (
+          <div class="mt-3 grid gap-3 md:grid-cols-2 xl:grid-cols-3">
+            {section.curated.map((view) => (
+              <CompCard view={view} autoMode={section.mode} />
+            ))}
+          </div>
+        )}
+        <div class="mt-3 grid gap-3 lg:grid-cols-2">
+          {section.engine.length > 0 && (
+            <div class="card p-3.5">
+              <h3 class="text-[0.95rem] font-bold">{section.curated.length > 0 ? 'More damage dealers that auto well' : 'Top auto teams'}</h3>
+              <p class="mb-2.5 mt-0.5 text-[0.78rem] text-faint">Best auto team our engine finds for each of them in {MODES[section.mode].label}.</p>
+              <div class="grid gap-2">
+                {section.engine.map((team) => (
+                  <TeamRow team={team} mode={section.mode} auto />
+                ))}
+              </div>
+            </div>
+          )}
+          {section.free.length > 0 && (
+            <div class="card p-3.5">
+              <h3 class="text-[0.95rem] font-bold">With free and permanent Awakeners only</h3>
+              <p class="mb-2.5 mt-0.5 text-[0.78rem] text-faint">No limited banner needed. Good for new accounts.</p>
+              <div class="grid gap-2">
+                {section.free.map((team) => (
+                  <TeamRow team={team} mode={section.mode} auto free />
+                ))}
+              </div>
+            </div>
+          )}
+        </div>
+      </section>
+    ))
+  }
+
+  <section class="card mt-7 p-4">
+    <h2 class="section-title mb-3">Make your own roster auto-friendly</h2>
+    <div class="grid gap-4 text-[0.9rem] text-muted md:grid-cols-3">
+      <p>
+        <span class="font-semibold text-text">Use the builder's auto switch.</span> Open the
+        <a class="link" href={href('/builder/?auto=1')}>line-up builder</a>, turn on Auto-battle, and it re-ranks every team for hands-off play.
+      </p>
+      <p>
+        <span class="font-semibold text-text">Check the auto tier list.</span> The <a class="link" href={href('/tier-list/#auto')}>Auto-battle tab</a>
+        rates every Awakener from 1 to 5 for how well their kit plays itself.
+      </p>
+      <p>
+        <span class="font-semibold text-text">Manual play still pays more.</span> The game gives three times the Affinity for manual clears, so
+        use auto for farming, not for the Awakeners you are bonding with.
+      </p>
+    </div>
+  </section>
+  <p class="mt-4 text-[0.78rem] text-faint">{total} curated auto comps. Engine picks are recalculated on every build.</p>
+</Base>

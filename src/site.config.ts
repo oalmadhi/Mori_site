@@ -52,7 +52,8 @@ export const NAV: NavGroup[] = [
     items: [
       { label: 'Game modes', path: '/modes/', icon: 'modes' },
       { label: 'Team building', path: '/guides/team-building/', icon: 'puzzle' },
-      { label: 'Realms', path: '/guides/realms/', icon: 'realm' },
+      { label: 'Realms and rules', path: '/guides/realms-and-rules/', icon: 'realm' },
+      { label: 'Auto-battle', path: '/guides/auto-battle/', icon: 'auto' },
       { label: 'Glossary', path: '/guides/glossary/', icon: 'glossary' },
     ],
   },

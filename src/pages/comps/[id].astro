@@ -1,0 +1,303 @@
+---
+/** One meta comp: who is in it, who can stand in, how to play it and what everyone wears. */
+import Base from '../../layouts/Base.astro';
+import CompCard from '../../components/CompCard.astro';
+import FitRing from '../../components/FitRing.astro';
+import Icon from '../../components/Icon.astro';
+import TeamGear from '../../components/TeamGear.astro';
+import TeamNeeds from '../../components/TeamNeeds.astro';
+import { awakenerBySlug, meta } from '../../lib/game';
+import { ARCHETYPE_HINT, ARCHETYPE_LABEL, AUTO_LABEL, INVEST_LABEL } from '../../lib/knowledge';
+import { DIFFICULTY_LABEL, GROUP_LABEL, compViews, type CompView } from '../../lib/comp-data';
+import { AVAILABILITY_LABEL, REALM_LABEL, formatDate } from '../../lib/labels';
+import { MODES, fitLabel } from '../../engine/score.ts';
+import { asset, href } from '../../lib/url';
+
+export function getStaticPaths() {
+  return compViews.map((view) => ({ params: { id: view.comp.id }, props: { view } }));
+}
+
+interface Props {
+  view: CompView;
+}
+const { view } = Astro.props;
+const { comp, primary } = view;
+const lead = awakenerBySlug.get(view.lead);
+const RULESET_LABEL = { faded: 'Faded Legacy rules', astral: 'Astral Reign rules', any: 'Any ruleset' } as const;
+const isFree = (slug: string) => {
+  const availability = awakenerBySlug.get(slug)?.availability;
+  return availability === 'PERMANENT' || availability === 'WELFARE';
+};
+const teamAuto = primary.result.breakdown.auto;
+const autoWord = AUTO_LABEL[Math.max(1, Math.min(5, Math.round(teamAuto)))];
+const related = compViews
+  .filter((other) => other.comp.id !== comp.id)
+  .map((other) => ({ other, shared: other.slugs.filter((slug) => view.slugs.includes(slug)).length, sameLead: other.lead === view.lead }))
+  .filter((row) => row.sameLead || row.shared >= 2)
+  .sort((a, b) => Number(b.sameLead) - Number(a.sameLead) || b.shared - a.shared || b.other.primary.result.fit - a.other.primary.result.fit)
+  .slice(0, 3)
+  .map((row) => row.other);
+const names = comp.members.map((member) => awakenerBySlug.get(member.slug)?.name ?? member.slug);
+const description = `${comp.name}: ${names.join(', ')}. ${comp.tagline} Wheels, Covenants, substitutes and how to play it in ${MODES[primary.mode].label}.`;
+const sections = [
+  { id: 'team', label: 'The team' },
+  { id: 'play', label: 'How to play' },
+  { id: 'gear', label: 'Gear' },
+  { id: 'check', label: 'Strength' },
+  ...(comp.tips?.length || comp.budget ? [{ id: 'tips', label: 'Tips and budget' }] : []),
+];
+---
+
+<Base title={`${comp.name} team comp`} description={description} image={lead?.images.portrait}>
+  <nav class="mb-4 text-sm text-faint" aria-label="Breadcrumb">
+    <a class="link" href={href('/comps/')}>Meta comps</a>
+    <span class="mx-1.5">/</span>
+    <span class="text-muted">{comp.name}</span>
+  </nav>
+
+  <header class="card grid gap-4 p-4 sm:p-6" data-realm={lead?.realm}>
+    <div class="flex flex-wrap items-start gap-x-6 gap-y-3">
+      <div class="min-w-0 flex-1 basis-[18rem]">
+        <p class="eyebrow">{GROUP_LABEL[view.group]} comp</p>
+        <h1 class="page-title mt-1">{comp.name}</h1>
+        <p class="mt-2 max-w-2xl text-[1rem] text-muted">{comp.tagline}</p>
+      </div>
+      <div class="flex flex-none flex-col gap-1">
+        <FitRing fit={primary.result.fit} caption={`Team strength in ${MODES[primary.mode].short}`} />
+      </div>
+    </div>
+    <ul class="flex flex-wrap gap-1.5">
+      {comp.modes.map((mode) => <li class="chip is-on">{MODES[mode].label}</li>)}
+      <li class="chip" title={ARCHETYPE_HINT[comp.archetype]}>{ARCHETYPE_LABEL[comp.archetype]}</li>
+      <li class="chip">{DIFFICULTY_LABEL[comp.difficulty]}</li>
+      <li class="chip">{RULESET_LABEL[comp.ruleset]}</li>
+      <li class="chip">{view.limited === 0 ? 'No limited Awakeners' : `${view.limited} limited ${view.limited === 1 ? 'Awakener' : 'Awakeners'}`}</li>
+      {comp.auto && <li class="chip">Auto-friendly</li>}
+    </ul>
+    <div class="flex flex-wrap gap-2">
+      <a class="btn btn-primary" href={href(view.builder)}>
+        <Icon name="builder" size={16} />
+        Open in the line-up builder
+      </a>
+      <a class="btn" href="#gear">Jump to gear</a>
+    </div>
+    <nav class="-mb-1 flex flex-wrap gap-x-4 gap-y-1 border-t border-line pt-3 text-sm" aria-label="On this page">
+      {sections.map((section) => <a class="link" href={`#${section.id}`}>{section.label}</a>)}
+    </nav>
+  </header>
+
+  <section id="team" class="mt-6 scroll-mt-20">
+    <h2 class="section-title">The team</h2>
+    <p class="mb-3 mt-1 text-[0.88rem] text-muted">Four Awakeners, damage dealer first. Under each support is who can take the slot if you do not own them.</p>
+    <ul class="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
+      {
+        comp.members.map((member, index) => {
+          const awakener = awakenerBySlug.get(member.slug);
+          if (!awakener) return null;
+          const subs = (member.subs ?? []).filter((sub) => awakenerBySlug.has(sub.slug));
+          return (
+            <li class="card flex flex-col gap-3 p-3.5" data-realm={awakener.realm}>
+              <a class="group flex items-center gap-3" href={href(`/awakeners/${awakener.slug}/`)}>
+                <span class="portrait w-16 flex-none">
+                  {awakener.images.portrait && <img src={asset(awakener.images.portrait)} alt="" width="64" height="64" loading="lazy" decoding="async" />}
+                  {index === 0 && (
+                    <span class="absolute left-0 top-0 rounded-br-md bg-accent px-1 text-[0.58rem] font-extrabold uppercase leading-4 tracking-wide text-accent-ink">DMG</span>
+                  )}
+                </span>
+                <span class="min-w-0">
+                  <span class="block text-[1rem] font-bold leading-tight group-hover:text-accent-strong">{awakener.displayName}</span>
+                  <span class="block text-[0.82rem] font-medium text-accent-strong">{member.job}</span>
+                </span>
+              </a>
+              <p class="flex flex-wrap gap-1.5">
+                <span class="chip"><span class="realm-dot" />{REALM_LABEL[awakener.realm]}</span>
+                <span class="chip">{AVAILABILITY_LABEL[awakener.availability]}</span>
+                {index === 0 && view.leadAt && view.leadAt !== 'E0' && (
+                  <span class="chip" title={`Our rating of ${awakener.name} assumes ${INVEST_LABEL[view.leadAt]}`}>Best at {view.leadAt}</span>
+                )}
+              </p>
+              {subs.length > 0 ? (
+                <div class="mt-auto border-t border-line pt-2.5">
+                  <p class="eyebrow mb-1.5">Can be replaced by</p>
+                  <ul class="grid gap-1.5">
+                    {subs.map((sub) => {
+                      const other = awakenerBySlug.get(sub.slug);
+                      if (!other) return null;
+                      return (
+                        <li class="flex items-start gap-2" data-realm={other.realm}>
+                          <a class="portrait w-9 flex-none" href={href(`/awakeners/${other.slug}/`)} title={other.displayName}>
+                            {other.images.portrait && <img src={asset(other.images.portrait)} alt="" width="36" height="36" loading="lazy" decoding="async" />}
+                          </a>
+                          <span class="min-w-0 text-[0.8rem] leading-snug">
+                            <a class="font-semibold hover:text-accent-strong" href={href(`/awakeners/${other.slug}/`)}>{other.name}</a>
+                            {isFree(other.slug) && <span class="ml-1 text-[0.68rem] font-semibold uppercase tracking-wide text-good">Free</span>}
+                            {sub.note && <span class="block text-[0.76rem] text-muted">{sub.note}</span>}
+                          </span>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </div>
+              ) : index === 0 ? (
+                <p class="mt-auto border-t border-line pt-2.5 text-[0.78rem] text-faint">The comp is built around this Awakener.</p>
+              ) : null}
+            </li>
+          );
+        })
+      }
+    </ul>
+    <div class="card mt-3 p-4">
+      <h3 class="text-[0.98rem] font-bold">Why it works</h3>
+      <ul class="mt-2 grid gap-2">
+        {
+          comp.why.map((line) => (
+            <li class="flex gap-2.5 text-[0.92rem] text-muted">
+              <Icon name="check" size={16} class="mt-0.5 flex-none text-good" />
+              <span>{line}</span>
+            </li>
+          ))
+        }
+      </ul>
+    </div>
+  </section>
+
+  <section id="play" class="mt-6 scroll-mt-20">
+    <h2 class="section-title">How to play it</h2>
+    <ol class="mt-3 grid gap-2.5">
+      {
+        comp.howTo.map((step, index) => (
+          <li class="card flex items-start gap-3 p-3.5">
+            <span class="flex h-7 w-7 flex-none items-center justify-center rounded-full bg-accent text-[0.9rem] font-extrabold text-accent-ink">{index + 1}</span>
+            <span class="pt-0.5 text-[0.95rem] leading-relaxed">{step}</span>
+          </li>
+        ))
+      }
+    </ol>
+    {
+      comp.auto ? (
+        <div class="callout mt-3" data-tone="accent">
+          <p>
+            <strong>On auto-battle:</strong> {comp.auto.note}
+          </p>
+          <p class="mt-1 text-[0.82rem] text-faint">
+            Recommended on auto for {comp.auto.modes.map((mode) => MODES[mode].short).join(', ')}. Auto estimate {teamAuto.toFixed(1)} of 5 ({autoWord}).{' '}
+            <a class="link" href={href('/comps/auto/')}>All auto comps</a>
+          </p>
+        </div>
+      ) : (
+        <p class="callout mt-3">
+          <strong>Play this one by hand.</strong> Our auto estimate for this team is {teamAuto.toFixed(1)} of 5 ({autoWord}). For teams
+          that play themselves, see the <a class="link" href={href('/comps/auto/')}>auto comps</a>.
+        </p>
+      )
+    }
+  </section>
+
+  <section id="gear" class="mt-6 scroll-mt-20">
+    <h2 class="section-title">Gear</h2>
+    <p class="mb-3 mt-1 text-[0.88rem] text-muted">
+      Two wheels and a Covenant set for each member, one Posse for the team. Picks are made for {MODES[primary.mode].label} so that no
+      wheel is used twice and the team has a Keyflare plan.
+    </p>
+    <TeamGear team={primary.result} gear={primary.gear} />
+  </section>
+
+  <section id="check" class="mt-6 scroll-mt-20">
+    <h2 class="section-title">Strength check</h2>
+    <p class="mb-3 mt-1 text-[0.88rem] text-muted">
+      What our engine says about these four together. 100 is the best team anyone can build for that mode.
+      <a class="link" href={href('/about/#builder')}>How the number is worked out</a>
+    </p>
+    <div class="grid gap-3 lg:grid-cols-[minmax(0,20rem)_1fr]">
+      <ul class="card grid content-start gap-2.5 p-3.5">
+        {
+          view.ratings.map((rating) => (
+            <li class="flex items-center gap-3">
+              <FitRing fit={rating.result.fit} size="sm" label={false} />
+              <span class="text-[0.86rem] leading-tight">
+                <span class="block font-semibold">{MODES[rating.mode].label}</span>
+                <span class="block text-[0.76rem] text-faint">{fitLabel(rating.result.fit)}</span>
+              </span>
+            </li>
+          ))
+        }
+        {
+          view.auto.map((rating) => (
+            <li class="flex items-center gap-3">
+              <FitRing fit={rating.result.fit} size="sm" label={false} />
+              <span class="text-[0.86rem] leading-tight">
+                <span class="block font-semibold">{MODES[rating.mode].short} on auto-battle</span>
+                <span class="block text-[0.76rem] text-faint">{fitLabel(rating.result.fit)} · auto {rating.result.breakdown.auto.toFixed(1)} of 5</span>
+              </span>
+            </li>
+          ))
+        }
+      </ul>
+      <div class="card grid content-start gap-3 p-3.5">
+        <TeamNeeds needs={primary.result.breakdown.needs} />
+        <ul class="grid gap-1 text-[0.84rem] text-muted">
+          <li class="flex gap-2">
+            <Icon name="realm" size={15} class="mt-0.5 flex-none text-accent" />
+            <span><span class="font-semibold text-text">{primary.result.breakdown.realm.label}.</span> {primary.result.breakdown.realm.notes.join(' ')}</span>
+          </li>
+          {
+            primary.result.breakdown.warnings.map((warning) => (
+              <li class="flex gap-2 text-warn">
+                <Icon name="warn" size={15} class="mt-0.5 flex-none" />
+                <span>{warning}</span>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  {
+    (comp.tips?.length || comp.budget) && (
+      <section id="tips" class="mt-6 scroll-mt-20">
+        <h2 class="section-title">Tips and budget version</h2>
+        <div class="mt-3 grid gap-3 md:grid-cols-2">
+          {comp.tips && comp.tips.length > 0 && (
+            <div class="card p-4">
+              <h3 class="text-[0.98rem] font-bold">Tips</h3>
+              <ul class="mt-2 grid gap-2 text-[0.92rem] text-muted">
+                {comp.tips.map((tip) => (
+                  <li class="flex gap-2.5">
+                    <Icon name="spark" size={16} class="mt-0.5 flex-none text-accent" />
+                    <span>{tip}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
+          {comp.budget && (
+            <div class="card p-4">
+              <h3 class="text-[0.98rem] font-bold">On a budget</h3>
+              <p class="mt-2 text-[0.92rem] text-muted">{comp.budget}</p>
+              <a class="link mt-2 inline-block text-sm" href={href(`${view.builder}&p=free`)}>See what the builder suggests with free and permanent Awakeners</a>
+            </div>
+          )}
+        </div>
+      </section>
+    )
+  }
+
+  {
+    related.length > 0 && (
+      <section class="mt-6">
+        <h2 class="section-title">Similar comps</h2>
+        <div class="mt-3 grid gap-3 md:grid-cols-2 xl:grid-cols-3">
+          {related.map((other) => (
+            <CompCard view={other} />
+          ))}
+        </div>
+      </section>
+    )
+  }
+
+  <p class="mt-6 text-[0.78rem] text-faint">
+    Write-up reviewed {formatDate(comp.updated)}. Gear and strength numbers are recalculated on every build from game data {meta.gameDataVersion}.
+    The write-up is our own analysis. <a class="link" href={href('/about/')}>Sources and method</a>
+  </p>
+</Base>

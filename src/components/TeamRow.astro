@@ -1,0 +1,53 @@
+---
+/** A compact engine team: four portraits, strength, auto estimate and a builder link. */
+import { awakenerBySlug } from '../lib/game';
+import { asset, href } from '../lib/url';
+import { builderLink } from '../lib/best-teams';
+import FitRing from './FitRing.astro';
+import type { ModeId, TeamResult } from '../engine/types.ts';
+
+interface Props {
+  team: TeamResult;
+  mode: ModeId;
+  auto?: boolean;
+  /** Heading above the portraits. Defaults to the damage dealer's name. */
+  title?: string;
+  /** Show the auto estimate chip. */
+  showAuto?: boolean;
+  free?: boolean;
+}
+const { team, mode, auto = false, title, showAuto = auto, free = false } = Astro.props;
+const order = [team.carry, ...team.members.filter((slug) => slug !== team.carry)];
+const lead = awakenerBySlug.get(team.carry);
+---
+
+<article class="flex flex-wrap items-center gap-x-3 gap-y-2 rounded-xl border border-line bg-panel-2 p-2.5">
+  <FitRing fit={team.fit} size="sm" label={false} />
+  <div class="min-w-0 flex-1 basis-[11rem]">
+    <p class="truncate text-[0.9rem] font-bold leading-tight">{title ?? lead?.displayName ?? team.carry}</p>
+    <p class="mt-0.5 flex flex-wrap gap-x-2 text-[0.72rem] text-faint">
+      <span>{team.breakdown.realm.label}</span>
+      {showAuto && <span>Auto {team.breakdown.auto.toFixed(1)} of 5</span>}
+      {free && <span class="font-semibold text-good">Free and permanent</span>}
+    </p>
+  </div>
+  <ul class="flex gap-1.5">
+    {
+      order.map((slug, index) => {
+        const awakener = awakenerBySlug.get(slug);
+        if (!awakener) return null;
+        return (
+          <li data-realm={awakener.realm}>
+            <a class="portrait block w-11" href={href(`/awakeners/${awakener.slug}/`)} title={`${awakener.displayName}${index === 0 ? ' (main damage)' : ''}`}>
+              {awakener.images.portrait && <img src={asset(awakener.images.portrait)} alt={awakener.displayName} width="44" height="44" loading="lazy" decoding="async" />}
+              {index === 0 && (
+                <span class="absolute left-0 top-0 rounded-br-md bg-accent px-1 text-[0.5rem] font-extrabold uppercase leading-[0.85rem] tracking-wide text-accent-ink">DMG</span>
+              )}
+            </a>
+          </li>
+        );
+      })
+    }
+  </ul>
+  <a class="btn btn-sm" href={href(builderLink(team, mode, auto))} aria-label={`Open ${lead?.name ?? 'this team'} team in the builder`}>Gear</a>
+</article>

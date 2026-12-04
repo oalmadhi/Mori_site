@@ -1,0 +1,83 @@
+---
+/** Meta comps: curated teams you can copy, checked by the engine at build time. */
+import Base from '../../layouts/Base.astro';
+import CompCard from '../../components/CompCard.astro';
+import Icon from '../../components/Icon.astro';
+import { GROUP_HINT, GROUP_LABEL, compViews, type CompView } from '../../lib/comp-data';
+import { MODE_LIST } from '../../engine/score.ts';
+import { href } from '../../lib/url';
+
+const groups = (['endgame', 'story', 'starter'] as CompView['group'][]).map((group) => ({
+  group,
+  views: compViews.filter((view) => view.group === group).sort((a, b) => b.primary.result.fit - a.primary.result.fit),
+}));
+---
+
+<Base
+  title="Meta comps"
+  description={`${compViews.length} Morimens team comps you can copy for story, farming, D-Tide and raids. Each one lists the four Awakeners, their wheels and Covenants, substitutes, and how to play it.`}
+>
+  <header class="mb-5">
+    <p class="eyebrow">Meta</p>
+    <h1 class="page-title mt-1">Meta comps</h1>
+    <p class="prose-guide mt-2">
+      Teams you can copy. Each comp names the four Awakeners, what every member wears, who can stand in, and how to play it in a few
+      steps. The number on each card is the team strength our engine gives it in its best mode.
+    </p>
+  </header>
+
+  <section data-filter-root class="grid gap-5">
+    <div class="card flex flex-wrap items-center gap-x-4 gap-y-2 p-3 sm:p-4">
+      <div class="flex flex-wrap items-center gap-1.5">
+        {
+          MODE_LIST.map((mode) => (
+            <button type="button" class="chip" data-filter-key="mode" data-filter-value={mode.id} aria-pressed="false">
+              {mode.short}
+            </button>
+          ))
+        }
+      </div>
+      <button type="button" class="chip" data-filter-key="auto" data-filter-value="yes" aria-pressed="false">Auto-friendly</button>
+      <button type="button" class="chip" data-filter-key="free" data-filter-value="yes" aria-pressed="false">No limited Awakeners</button>
+      <input type="search" class="input max-w-[13rem] !py-1" placeholder="Find an Awakener" data-filter-text aria-label="Find a comp by Awakener" />
+      <p class="ml-auto text-sm text-faint">
+        <span class="font-semibold text-text" data-filter-count>{compViews.length}</span> of {compViews.length} shown
+        <button type="button" class="link ml-2" data-filter-reset>Reset</button>
+      </p>
+    </div>
+
+    <a class="callout flex flex-wrap items-center gap-x-3 gap-y-1" data-tone="accent" href={href('/comps/auto/')}>
+      <Icon name="auto" size={18} />
+      <span><strong>Playing on auto-battle?</strong> See the comps that still work when the game plays the cards for you.</span>
+      <span class="link ml-auto">Auto comps</span>
+    </a>
+
+    {
+      groups.map(({ group, views }) =>
+        views.length > 0 ? (
+          <section data-filter-group aria-labelledby={`group-${group}`}>
+            <h2 id={`group-${group}`} class="section-title">{GROUP_LABEL[group]}</h2>
+            <p class="mb-3 mt-1 text-[0.88rem] text-muted">{GROUP_HINT[group]}</p>
+            <div class="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
+              {views.map((view) => (
+                <CompCard view={view} />
+              ))}
+            </div>
+          </section>
+        ) : null,
+      )
+    }
+    <p class="text-sm text-faint" data-filter-empty hidden>No comp matches these filters. <a class="link" href={href('/builder/')}>Build your own</a> instead.</p>
+
+    <section class="card p-4">
+      <h2 class="section-title mb-3">Do not own these Awakeners?</h2>
+      <p class="text-[0.92rem] text-muted">
+        Every comp page lists substitutes. Or open the <a class="link" href={href('/builder/')}>line-up builder</a>, switch the roster to
+        the Awakeners you own, and it will build the best team you can field today.
+      </p>
+    </section>
+  </section>
+  <script>
+    import '../../scripts/filter.ts';
+  </script>
+</Base>

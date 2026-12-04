@@ -1,0 +1,34 @@
+---
+/** Checklist of what a team covers (Vulnerable, Weakness, Keyflare, sustain, resources), as the engine sees it. */
+import Icon from './Icon.astro';
+import type { NeedStatus } from '../engine/types.ts';
+
+interface Props {
+  needs: NeedStatus[];
+}
+const { needs } = Astro.props;
+const tone = (need: NeedStatus) =>
+  need.level >= 0.99
+    ? { color: 'text-good', icon: 'check', word: 'covered' }
+    : need.level >= 0.5
+      ? { color: 'text-warn', icon: 'info', word: 'partly covered' }
+      : { color: 'text-bad', icon: 'warn', word: 'missing' };
+---
+
+<ul class="grid gap-1.5 sm:grid-cols-2 lg:grid-cols-3" aria-label="What this team covers">
+  {
+    needs.map((need) => {
+      const { color, icon, word } = tone(need);
+      const by = need.by.slice(0, 3);
+      return (
+        <li class="flex items-start gap-2 rounded-lg border border-line bg-panel-2 px-2.5 py-1.5">
+          <Icon name={icon} class={`mt-0.5 flex-none ${color}`} size={15} />
+          <span class="min-w-0 text-[0.82rem] leading-snug">
+            <span class="font-semibold">{need.label}</span> <span class={color}>{word}</span>
+            {(by.length > 0 || need.note) && <span class="block text-[0.74rem] text-faint">{by.length > 0 ? by.join(', ') : need.note}</span>}
+          </span>
+        </li>
+      );
+    })
+  }
+</ul>

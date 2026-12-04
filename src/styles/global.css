@@ -569,6 +569,91 @@
     display: block;
   }
 
+  /* Tabs */
+  .tab-btn {
+    flex: 1 1 auto;
+    padding: 0.45rem 0.9rem;
+    border-radius: 0.45rem;
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: var(--color-muted);
+    transition:
+      background-color 0.15s ease,
+      color 0.15s ease;
+  }
+  .tab-btn:hover {
+    color: var(--color-text);
+  }
+  .tab-btn[aria-selected='true'] {
+    background: var(--color-accent);
+    color: var(--color-accent-ink);
+  }
+
+  /* Tier list table: a letter column and three role columns. Stacks on phones. */
+  .tier-table {
+    display: grid;
+    gap: 0.5rem;
+  }
+  .tier-head {
+    display: none;
+  }
+  .tier-row {
+    display: grid;
+    gap: 0.6rem;
+    border: 1px solid var(--color-line);
+    border-radius: var(--radius-card);
+    background: var(--color-panel);
+    padding: 0.7rem;
+  }
+  .tier-letter {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-weight: 800;
+    color: var(--tier, var(--color-faint));
+  }
+  .tier-letter span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.2rem;
+    height: 2.2rem;
+    border-radius: 0.5rem;
+    font-size: 1.25rem;
+    color: #14161c;
+    background: var(--tier, var(--color-faint));
+  }
+  .tier-letter small {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--color-muted);
+  }
+  @media (min-width: 48rem) {
+    .tier-head,
+    .tier-row {
+      display: grid;
+      grid-template-columns: 5.5rem repeat(3, minmax(0, 1fr));
+      gap: 0.9rem;
+    }
+    .tier-head {
+      padding: 0 0.7rem;
+    }
+    .tier-letter {
+      flex-direction: column;
+      justify-content: center;
+      text-align: center;
+      gap: 0.35rem;
+    }
+    .tier-letter small {
+      font-size: 0.66rem;
+      line-height: 1.2;
+    }
+    .tier-cell + .tier-cell {
+      border-left: 1px solid var(--color-line);
+      padding-left: 0.9rem;
+    }
+  }
+
   .scroll-x {
     overflow-x: auto;
     scrollbar-width: thin;

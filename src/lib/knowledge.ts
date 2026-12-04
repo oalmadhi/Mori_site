@@ -87,11 +87,8 @@ export interface Comp {
   /** Modes we recommend it for, best first. */
   modes: ModeId[];
   ruleset: Ruleset | 'any';
-  /** Our rating in its best mode. */
-  tier: Tier;
   /** 1 = easy to pilot, 3 = needs practice. */
   difficulty: 1 | 2 | 3;
-  investment: 'low' | 'medium' | 'high';
   /** Present when we recommend the comp for auto-battle. */
   auto?: { modes: ModeId[]; note: string };
   /** Damage dealer first. */

@@ -288,3 +288,42 @@ document.addEventListener('click', async (event) => {
     label.textContent = original;
   }, 1600);
 });
+
+/* ---------- Tabs: <div data-tabs> <button data-tab="story"> ... <section data-tab-panel="story"> ---------- */
+function showTab(root: HTMLElement, id: string, updateHash: boolean) {
+  const buttons = Array.from(root.querySelectorAll<HTMLButtonElement>('button[data-tab]'));
+  if (!buttons.some((button) => button.dataset.tab === id)) return;
+  for (const button of buttons) {
+    const on = button.dataset.tab === id;
+    button.setAttribute('aria-selected', String(on));
+    button.tabIndex = on ? 0 : -1;
+  }
+  root.querySelectorAll<HTMLElement>('[data-tab-panel]').forEach((panel) => {
+    panel.hidden = panel.dataset.tabPanel !== id;
+  });
+  if (updateHash) window.history.replaceState(null, '', `#${id}`);
+}
+
+document.querySelectorAll<HTMLElement>('[data-tabs]').forEach((root) => {
+  const fromHash = window.location.hash.slice(1);
+  if (fromHash) showTab(root, fromHash, false);
+  root.addEventListener('click', (event) => {
+    const button = event.target instanceof Element ? event.target.closest<HTMLButtonElement>('button[data-tab]') : null;
+    if (button?.dataset.tab) showTab(root, button.dataset.tab, true);
+  });
+  root.addEventListener('keydown', (event) => {
+    if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft') return;
+    const buttons = Array.from(root.querySelectorAll<HTMLButtonElement>('button[data-tab]'));
+    const index = buttons.findIndex((button) => button.getAttribute('aria-selected') === 'true');
+    if (index < 0 || !(event.target instanceof Element) || !event.target.closest('button[data-tab]')) return;
+    const next = buttons[(index + (event.key === 'ArrowRight' ? 1 : buttons.length - 1)) % buttons.length];
+    if (next?.dataset.tab) {
+      showTab(root, next.dataset.tab, true);
+      next.focus();
+    }
+  });
+});
+window.addEventListener('hashchange', () => {
+  const id = window.location.hash.slice(1);
+  if (id) document.querySelectorAll<HTMLElement>('[data-tabs]').forEach((root) => showTab(root, id, false));
+});

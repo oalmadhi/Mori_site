@@ -1,0 +1,38 @@
+---
+/** Small portrait used in tier lists: name, optional corner tag (for example the dupe level a rating assumes). */
+import { asset, href } from '../lib/url';
+import type { AwakenerLite } from '../lib/types';
+
+interface Props {
+  awakener: AwakenerLite;
+  /** Short corner tag, for example "E2". */
+  tag?: string;
+  /** Tooltip. */
+  note?: string;
+  /** Marks ratings our sources disagree on. */
+  unsure?: boolean;
+}
+const { awakener, tag, note, unsure = false } = Astro.props;
+const free = awakener.availability === 'PERMANENT' || awakener.availability === 'WELFARE';
+---
+
+<a
+  href={href(`/awakeners/${awakener.slug}/`)}
+  class="group flex w-[4.4rem] flex-col items-center gap-1 text-center"
+  title={note ?? awakener.displayName}
+  data-filter-item
+  data-name={awakener.displayName.toLowerCase()}
+  data-realm={awakener.realm}
+  data-free={free ? 'yes' : 'no'}
+>
+  <span class="portrait w-14 transition-transform group-hover:-translate-y-0.5">
+    {awakener.images.portrait && <img src={asset(awakener.images.portrait)} alt="" width="56" height="56" loading="lazy" decoding="async" />}
+    {
+      tag && (
+        <span class="absolute bottom-0 right-0 rounded-tl-md bg-black/75 px-1 text-[0.6rem] font-bold leading-4 text-accent-strong">{tag}</span>
+      )
+    }
+    {unsure && <span class="absolute left-0 top-0 rounded-br-md bg-black/75 px-1 text-[0.6rem] font-bold leading-4 text-info">?</span>}
+  </span>
+  <span class="w-full truncate text-[0.68rem] font-medium leading-tight text-muted group-hover:text-accent-strong">{awakener.name}</span>
+</a>

@@ -1,0 +1,215 @@
+---
+/** Tier list: our blended ratings for story and D-Tide, plus the auto-battle estimate. */
+import Base from '../../layouts/Base.astro';
+import TierTile from '../../components/TierTile.astro';
+import { awakeners } from '../../lib/game';
+import { AUTO_LABEL, INVEST_LABEL, TIERS, profileBySlug, ratings } from '../../lib/knowledge';
+import { REALMS, REALM_LABEL } from '../../lib/labels';
+import { TIER_COLUMN_HINT, TIER_COLUMN_LABEL, TIER_HINT, TIER_MODE_LABEL, placements, type Placement, type TierColumn, type TierMode } from '../../lib/tiers';
+import { href } from '../../lib/url';
+import type { AwakenerLite } from '../../lib/types';
+
+const columns: TierColumn[] = ['damage', 'support', 'sustain'];
+const INVEST_ORDER = ['E0', 'E1', 'E2', 'E3', 'AA', 'OE'];
+const byInvestment = (a: Placement, b: Placement) =>
+  INVEST_ORDER.indexOf(a.cell.at ?? 'E0') - INVEST_ORDER.indexOf(b.cell.at ?? 'E0') || a.awakener.name.localeCompare(b.awakener.name);
+
+const modes: { mode: TierMode; blurb: string; items: Placement[] }[] = [
+  {
+    mode: 'story',
+    blurb: 'Main story, Investigation and daily stages. Fights are short, so early power and smooth card flow count most.',
+    items: placements('story'),
+  },
+  {
+    mode: 'endgame',
+    blurb: 'D-Tide (D-Effect Zone) and raid bosses under Astral Reign rules. Long fights reward lasting damage and real sustain.',
+    items: placements('endgame'),
+  },
+];
+
+const COLUMN_NOUN: Record<TierColumn, string> = { damage: 'main damage dealer', support: 'support', sustain: 'sustain pick' };
+function note(placement: Placement, mode: TierMode): string {
+  const confidence = ratings[placement.awakener.slug]?.confidence;
+  const agree = confidence === 'high' ? 'Our sources agree closely.' : confidence === 'medium' ? 'Our sources mostly agree.' : 'Our sources disagree, so treat this as a rough guide.';
+  const at = placement.cell.at ? `, assuming ${INVEST_LABEL[placement.cell.at]}` : '';
+  return `${placement.awakener.displayName}: ${placement.cell.tier} as ${COLUMN_NOUN[placement.column]} for ${TIER_MODE_LABEL[mode]}${at}. ${agree}`;
+}
+
+/** Auto-battle estimate, grouped the same way. */
+function autoColumn(awakener: AwakenerLite): TierColumn {
+  const roles = profileBySlug.get(awakener.slug)?.roles ?? [];
+  if (roles[0] === 'carry' || roles[0] === 'subdps') return 'damage';
+  if (awakener.type === 'WARDEN' || roles[0] === 'sustain') return 'sustain';
+  return 'support';
+}
+const autoRows = [5, 4, 3, 2, 1].map((score) => ({
+  score,
+  cells: columns.map((column) =>
+    awakeners
+      .filter((awakener) => profileBySlug.get(awakener.slug)?.auto.score === score && autoColumn(awakener) === column)
+      .sort((a, b) => a.name.localeCompare(b.name)),
+  ),
+}));
+const AUTO_TIER: Record<number, string> = { 5: 'S', 4: 'A', 3: 'B', 2: 'C', 1: 'D' };
+const rated = Object.keys(ratings).length;
+---
+
+<Base
+  title="Tier list"
+  description={`Morimens tier list for story and D-Tide: ${rated} Awakeners rated as main damage, support or sustain, plus an auto-battle estimate. Blended from community tier lists and our own kit review.`}
+>
+  <header class="mb-5">
+    <p class="eyebrow">Meta</p>
+    <h1 class="page-title mt-1">Tier list</h1>
+    <p class="prose-guide mt-2">
+      How strong each Awakener is in the job they do best. We blend the community's tier lists with our own reading of every kit, and
+      rate damage dealers, supports and sustain picks separately, because a great support is not a great carry.
+    </p>
+  </header>
+
+  <div data-tabs data-filter-root class="grid gap-4">
+    <div class="card grid gap-3 p-3 sm:p-4">
+      <div role="tablist" aria-label="Tier list" class="flex flex-wrap gap-1 rounded-lg border border-line bg-panel-2 p-1">
+        <button type="button" role="tab" data-tab="story" aria-selected="true" class="tab-btn">Story</button>
+        <button type="button" role="tab" data-tab="d-tide" aria-selected="false" class="tab-btn">D-Tide and raids</button>
+        <button type="button" role="tab" data-tab="auto" aria-selected="false" class="tab-btn">Auto-battle</button>
+      </div>
+      <div class="flex flex-wrap items-center gap-x-4 gap-y-2">
+        <div class="flex flex-wrap items-center gap-1.5">
+          {
+            REALMS.map((realm) => (
+              <button type="button" class="chip" data-realm={realm} data-filter-key="realm" data-filter-value={realm} aria-pressed="false">
+                <span class="realm-dot" />
+                {REALM_LABEL[realm]}
+              </button>
+            ))
+          }
+        </div>
+        <button type="button" class="chip" data-filter-key="free" data-filter-value="yes" aria-pressed="false">Free and permanent only</button>
+        <input type="search" class="input max-w-[12rem] !py-1" placeholder="Find a name" data-filter-text aria-label="Find a name" />
+        <button type="button" class="link text-sm" data-filter-reset>Reset</button>
+      </div>
+      <ul class="flex flex-wrap gap-x-5 gap-y-1 text-[0.78rem] text-faint">
+        <li><span class="rounded bg-black/60 px-1 font-bold text-accent-strong">E2</span> the rating assumes that dupe level</li>
+        <li><span class="rounded bg-black/60 px-1 font-bold text-info">?</span> our sources disagree</li>
+        <li>An Awakener can appear in two columns</li>
+        <li><a class="link" href={href('/about/#ratings')}>How we rate</a></li>
+      </ul>
+    </div>
+
+    {
+      modes.map(({ mode, blurb, items }, index) => (
+        <section data-tab-panel={mode === 'story' ? 'story' : 'd-tide'} hidden={index !== 0} aria-label={`${TIER_MODE_LABEL[mode]} tier list`}>
+          <p class="mb-3 text-[0.9rem] text-muted">{blurb}</p>
+          <div class="tier-table">
+            <div class="tier-head">
+              <span />
+              {columns.map((column) => (
+                <div>
+                  <p class="text-[0.9rem] font-bold">{TIER_COLUMN_LABEL[column]}</p>
+                  <p class="text-[0.72rem] text-faint">{TIER_COLUMN_HINT[column]}</p>
+                </div>
+              ))}
+            </div>
+            {TIERS.filter((tier) => items.some((item) => item.cell.tier === tier)).map((tier) => (
+              <div class="tier-row" data-filter-group>
+                <div class="tier-letter" data-tier={tier}>
+                  <span>{tier}</span>
+                  <small>{TIER_HINT[tier]}</small>
+                </div>
+                {columns.map((column) => {
+                  const cell = items.filter((item) => item.cell.tier === tier && item.column === column).sort(byInvestment);
+                  return (
+                    <div class="tier-cell">
+                      <p class="eyebrow mb-1.5 md:hidden">{TIER_COLUMN_LABEL[column]}</p>
+                      <div class="flex flex-wrap gap-x-1.5 gap-y-2.5">
+                        {cell.map((item) => (
+                          <TierTile
+                            awakener={item.awakener}
+                            tag={item.cell.at}
+                            unsure={ratings[item.awakener.slug]?.confidence === 'low'}
+                            note={note(item, mode)}
+                          />
+                        ))}
+                        {cell.length === 0 && <span class="text-[0.75rem] text-faint">None</span>}
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            ))}
+          </div>
+        </section>
+      ))
+    }
+
+    <section data-tab-panel="auto" hidden aria-label="Auto-battle estimate">
+      <div class="callout mb-3" data-tone="accent">
+        <strong>This tab is an estimate.</strong> We score how much of each kit still works when the game plays the cards for you:
+        passive effects and simple attacks score high, kits that need card ordering or hand management score low. It is not measured
+        from logged runs. <a class="link" href={href('/guides/auto-battle/')}>How auto-battle works</a> ·
+        <a class="link" href={href('/comps/auto/')}>Best auto comps</a>
+      </div>
+      <div class="tier-table">
+        <div class="tier-head">
+          <span />
+          {
+            columns.map((column) => (
+              <div>
+                <p class="text-[0.9rem] font-bold">{TIER_COLUMN_LABEL[column]}</p>
+                <p class="text-[0.72rem] text-faint">{TIER_COLUMN_HINT[column]}</p>
+              </div>
+            ))
+          }
+        </div>
+        {
+          autoRows.map((row) => (
+            <div class="tier-row" data-filter-group>
+              <div class="tier-letter" data-tier={AUTO_TIER[row.score]}>
+                <span>{row.score}</span>
+                <small>{AUTO_LABEL[row.score]}</small>
+              </div>
+              {row.cells.map((cell, index) => (
+                <div class="tier-cell">
+                  <p class="eyebrow mb-1.5 md:hidden">{TIER_COLUMN_LABEL[columns[index] as TierColumn]}</p>
+                  <div class="flex flex-wrap gap-x-1.5 gap-y-2.5">
+                    {cell.map((awakener) => (
+                      <TierTile
+                        awakener={awakener}
+                        note={`${awakener.displayName}: ${row.score}/5 on auto. ${(profileBySlug.get(awakener.slug)?.auto.reasons ?? []).join('. ')}.`}
+                      />
+                    ))}
+                    {cell.length === 0 && <span class="text-[0.75rem] text-faint">None</span>}
+                  </div>
+                </div>
+              ))}
+            </div>
+          ))
+        }
+      </div>
+    </section>
+
+    <p class="text-sm text-faint" data-filter-empty hidden>No Awakener matches these filters.</p>
+
+    <section class="card p-4">
+      <h2 class="section-title mb-3">What to do with this list</h2>
+      <div class="grid gap-4 text-[0.9rem] text-muted md:grid-cols-3">
+        <p>
+          <span class="font-semibold text-text">Pick a damage dealer you own</span> from the top rows, then open the
+          <a class="link" href={href('/builder/')}>line-up builder</a> to see who to pair them with.
+        </p>
+        <p>
+          <span class="font-semibold text-text">Mind the dupe tags.</span> A rating marked OE or AA describes a heavily invested unit. At
+          zero dupes, expect about one tier lower.
+        </p>
+        <p>
+          <span class="font-semibold text-text">Teams beat tiers.</span> A B-tier lead with the right three supports clears more than an
+          S-tier lead with the wrong ones. See the <a class="link" href={href('/comps/')}>meta comps</a>.
+        </p>
+      </div>
+    </section>
+  </div>
+  <script>
+    import '../../scripts/filter.ts';
+  </script>
+</Base>
