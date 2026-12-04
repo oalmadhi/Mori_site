@@ -1,0 +1,757 @@
+{
+  "id": "awakener-0060",
+  "slug": "caraboo",
+  "name": "Caraboo",
+  "displayName": "Caraboo",
+  "realm": "CARO",
+  "rarity": "SSR",
+  "type": "WARDEN",
+  "availability": "LIMITED_ASTRAL_REIGN",
+  "releaseDate": "2026-08-24",
+  "faction": "Hybrid",
+  "tags": [
+    "weakness",
+    "str-up",
+    "str-down",
+    "fixed-dmg",
+    "prepare",
+    "dispel",
+    "corrosion",
+    "divine-realm"
+  ],
+  "isDivine": true,
+  "lineupToken": "4",
+  "ingameId": "B11",
+  "images": {
+    "card": "assets/game/awakeners/caraboo-card.webp",
+    "portrait": "assets/game/awakeners/caraboo.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0175",
+    "wheel-0176"
+  ],
+  "posseIds": [
+    "posse-0062"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/caraboo",
+  "profile": {
+    "title": "Caraboo",
+    "gender": "Female",
+    "birthday": "27-Apr",
+    "voiceActor": "Kugimiya Rie"
+  },
+  "stats": {
+    "base": {
+      "CON": 21,
+      "ATK": 26,
+      "DEF": 35
+    },
+    "scaling": {
+      "CON": 1,
+      "ATK": 1.2,
+      "DEF": 1.65
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0.4,
+      "KeyflareRegen": 15,
+      "RealmMastery": 4,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 0,
+      "AliemusRegen": 0.4,
+      "KeyflareRegen": 0,
+      "RealmMastery": 4,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.caraboo.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Caraboo gains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.caraboo.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Caraboo gains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.caraboo.miracle-blessing",
+      "name": "Miracle Blessing",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. {Discover} {derived:Caraboo's Blessing} cards with [Arg2] different {Prices}, choose [Arg3] to place into your Draw Pile.\n{overlay:Offering}",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "35",
+              "42",
+              "49",
+              "56",
+              "63",
+              "70"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "2"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "1"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.caraboo.snowy-hex",
+      "name": "Snowy Hex",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "Deal [FixedDamage:Arg1] {Fixed DMG} to the highest-HP enemy. Inflict {Weakness} for [Arg2] {plural:[Arg2]|turn|turns}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "5000",
+              "6000",
+              "7000",
+              "8000",
+              "9000",
+              "10000"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "2"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.caraboo.tempting-honeyfruit",
+      "name": "Tempting Honeyfruit",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "1",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Caraboo gains [Arg2]% Base Aliemus. {Rouse}: After using {Crimson Furnace}, the next {Miracle Blessing} costs -3 Arithmetica, and each {Discover} option is upgraded to a set that contains 1 more {derived:Caraboo's Blessing} card. Choose 1 set to shuffle into your Draw Pile.",
+        "args": {
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ],
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.caraboo.ta-da-its-the-fairy",
+      "name": "Ta-da★It's the Fairy!",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "150",
+      "desc": {
+        "template": "[{Devour}: Gain 1 stack of {Satiety}. For each instance of DMG dealt by Exalt, inflicts [Corrosion:Arg10] {plural:[Corrosion:Arg10]|stack|stacks} of {Corrosion} equal to the DMG dealt after Exalt concludes.] Dispel {Burn} from all cards in hand. Gain [Block:Arg2] Shield. Deal [Damage:Arg1] DMG [Arg8] {plural:[Arg8]|time|times} to all enemies. Each stack of {Satiety} increases Exalt Base DMG and Shield Generation by [Arg6]%. Consume all {Offering} stacks; each stack increases Exalt hit count by 1 and converts into an equal number of stacks of {Satiety}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "90",
+              "108",
+              "126",
+              "144",
+              "162",
+              "180"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "45",
+              "54",
+              "63",
+              "72",
+              "81",
+              "90"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg6": {
+            "kind": "fixed",
+            "value": "2",
+            "suffix": "%"
+          },
+          "Arg8": {
+            "kind": "fixed",
+            "value": "3"
+          },
+          "Arg10": {
+            "kind": "scaling",
+            "values": [
+              "400",
+              "800",
+              "1200",
+              "1600",
+              "2000",
+              "2400"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.caraboo.flawless-fairy-tale",
+      "name": "Flawless Fairy Tale",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "{Discover} 2 sets of {derived:Caraboo's Blessing} cards with different {derived:Gifts} and {derived:Price}, each set contains 2 cards. Choose 1 set to add to hand. Permanently reduce all enemies' {STR} by 9% of Caraboo's DEF."
+      }
+    }
+  ],
+  "derivedSkills": [
+    {
+      "id": "derived.caraboo.blessing-gifts",
+      "name": "Gifts",
+      "fromSkillId": "skill.caraboo.miracle-blessing",
+      "desc": {
+        "template": "There are 7 types of effects, including: draw 8 cards, gain 6 Arithmetica, gain Keyflare, all Awakeners gain Fixed Aliemus, gain {STR}, temporarily reduce all enemies' {STR▼}, temporarily increase DMG Amplification."
+      }
+    },
+    {
+      "id": "derived.caraboo.blessing-prices",
+      "name": "Price",
+      "fromSkillId": "skill.caraboo.miracle-blessing",
+      "desc": {
+        "template": "{derived:Price} comes in 3 types:\n\n{derived:Missed Chance}: Delays the associated {derived:Gift} effect by 2 turns.\n{derived:Gilded Words}: Reduces the associated {derived:Gift} effect by 50%.\n{derived:Veiled Malice}: Inflicts 1 random negative effect on self:\n<Italic:2 turns of {Weakness}; 2 turns of {Fragile}, 2 turns of {Blighten}; {Poison} stacks equal to 1% of self's Max HP; 2 stacks of {Void}; 1 stack of {Stagnation} on 2 random cards in hand; or generates 2 Temporary Symptom Cards (which do not persist across battles) and places them on top of the Draw Pile.>"
+      }
+    },
+    {
+      "id": "derived.caraboo.blessing",
+      "name": "Blessing",
+      "fromSkillId": "skill.caraboo.miracle-blessing",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "{derived:Caraboo's Blessing} is a Buff Card with Arithmetica Cost 1 that has {Retain}, {Prepare}, and {Exhaust}.\nWhen played, gain a {Gift} with a {Price} and 1 stack of {Offering}. There are 3 types of {derived:Caraboo's Blessing}:\n\"Instant {derived:Caraboo's Blessing}\": Prevents {derived:Missed Chance}.\n\"Lavish {derived:Caraboo's Blessing}\": Prevents {derived:Gilded Words}.\n\"Tender {derived:Caraboo's Blessing}\": Prevents {derived:Veiled Malice}."
+      }
+    },
+    {
+      "id": "derived.caraboo.gift-aliemus",
+      "name": "Gift: Aliemus",
+      "fromSkillId": "skill.caraboo.miracle-blessing",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "1",
+      "keywords": [
+        "exhaust",
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "All Awakeners gain [Arg1] Fixed Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "17",
+              "19",
+              "21",
+              "23",
+              "25"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.caraboo.gift-arithmetica",
+      "name": "Gift: Arithmetica",
+      "fromSkillId": "skill.caraboo.miracle-blessing",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "1",
+      "keywords": [
+        "exhaust",
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Gain [Arg1] Arithmetica.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "6"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.caraboo.gift-dmg-amp",
+      "name": "Gift: DMG Amp.",
+      "fromSkillId": "skill.caraboo.miracle-blessing",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "1",
+      "keywords": [
+        "exhaust",
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Temporary DMG Amplification +[Arg1]%.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "100",
+              "120",
+              "140",
+              "160",
+              "180",
+              "200"
+            ],
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.caraboo.gift-drain",
+      "name": "Gift: STR Down",
+      "fromSkillId": "skill.caraboo.miracle-blessing",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "1",
+      "keywords": [
+        "exhaust",
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Temporarily reduce all enemies' {STR▼} by [Exhaustion:Arg1].",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "35",
+              "42",
+              "49",
+              "56",
+              "63",
+              "70"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.caraboo.gift-draw",
+      "name": "Gift: Draw",
+      "fromSkillId": "skill.caraboo.miracle-blessing",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "1",
+      "keywords": [
+        "exhaust",
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Draw [Arg1] {plural:[Arg1]|card|cards}.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "8"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.caraboo.gift-keyflare",
+      "name": "Gift: Keyflare",
+      "fromSkillId": "skill.caraboo.miracle-blessing",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "1",
+      "keywords": [
+        "exhaust",
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Gain [Arg1] Keyflare.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "1000",
+              "1200",
+              "1400",
+              "1600",
+              "1800",
+              "2000"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.caraboo.gift-str",
+      "name": "Gift: STR",
+      "fromSkillId": "skill.caraboo.miracle-blessing",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "1",
+      "keywords": [
+        "exhaust",
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Gain [Power:Arg1] {STR}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "60",
+              "72",
+              "84",
+              "96",
+              "108",
+              "120"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.caraboo.gilded-words",
+      "name": "Gilded Words",
+      "fromSkillId": "skill.caraboo.miracle-blessing",
+      "desc": {
+        "template": "Reduces the associated {derived:Gift} effect by 50%."
+      }
+    },
+    {
+      "id": "derived.caraboo.missed-chance",
+      "name": "Missed Chance",
+      "fromSkillId": "skill.caraboo.miracle-blessing",
+      "desc": {
+        "template": "Delays the associated {derived:Gift} effect by 2 turns."
+      }
+    },
+    {
+      "id": "derived.caraboo.veiled-malice",
+      "name": "Veiled Malice",
+      "fromSkillId": "skill.caraboo.miracle-blessing",
+      "desc": {
+        "template": "Inflicts 1 random negative effect on self:\n<Italic:2 turns of {Weakness}; 2 turns of {Fragile}, 2 turns of {Blighten}; {Poison} stacks equal to 1% of self's Max HP; 2 stacks of {Void}; 1 stack of {Stagnation} on 2 random cards in hand; or generates 2 Temporary Symptom Cards (which do not persist across battles) and places them on top of the Draw Pile.>"
+      }
+    }
+  ],
+  "talents": [
+    {
+      "id": "talent.caraboo.eden-of-propagation",
+      "name": "Eden of Propagation",
+      "family": "passive",
+      "desc": {
+        "template": "·When Caraboo is in the party, replace the {Caro} Realm with the {overlay:Propagation: Caro} Realm."
+      }
+    },
+    {
+      "id": "talent.caraboo.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.caraboo.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nCaraboo's Exalt Crit. Rate and Crit. DMG +[Arg3]%. The amount of Max HP bonus provided by {Satiety} stacks +[Arg5]%.\nIn the \"Icefields\" terrain: {Snowy Hex} Arithmetica Cost -1; DMG hit count +1; deal DMG to & inflict {Weakness} on all enemies.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          },
+          "Arg4": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          },
+          "Arg5": {
+            "kind": "linear",
+            "base": "10",
+            "gain": "10"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.caraboo.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "5",
+              "8",
+              "10",
+              "12"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "7",
+              "10",
+              "14",
+              "17"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.caraboo.secret-devotions",
+      "name": "Secret Devotions",
+      "slot": "E1",
+      "desc": {
+        "template": "{Snowy Hex} deal +30% {Fixed DMG} and grants 10 Aliemus.\nFor every 1 point of Realm Mastery provided by Caraboo and her equipped WoD & Covenant,{Snowy Hex} deals +0.15% {Fixed DMG} and grants +0.05 Aliemus."
+      }
+    },
+    {
+      "id": "enlighten.caraboo.sevenfold-rite",
+      "name": "Sevenfold Rite",
+      "slot": "E2",
+      "desc": {
+        "template": "Every {ordinal:7th} time Caraboo plays \"Strike\" or \"Defense\", gain 1 stack of {Offering} and {Discover} 2 {derived:Caraboo's Blessing} cards with different {derived:Price}. Choose 1 to add to your hand."
+      }
+    },
+    {
+      "id": "enlighten.caraboo.threefold-vow",
+      "name": "Threefold Vow",
+      "slot": "E3",
+      "desc": {
+        "template": "Caraboo's Exalt hit count +2. The bonuses to Max HP, Exalt Base DMG, and Exalt Shield Generation provided by each stack of {Satiety} are increased by 50%."
+      }
+    },
+    {
+      "id": "enlighten.caraboo.flawless-fairy-tale",
+      "name": "Flawless Fairy Tale",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "{Discover} 2 sets of {derived:Caraboo's Blessing} cards with different {derived:Gifts} and {derived:Price}, each set contains 2 cards. Choose 1 set to add to hand. Permanently reduce all enemies' {STR} by 9% of Caraboo's DEF."
+      }
+    },
+    {
+      "id": "enlighten.caraboo.new-moon-at-its-zenith",
+      "name": "New Moon at Its Zenith",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Tempting Honeyfruit} is enhanced.\nAfter using {Crimson Furnace}, the next {Miracle Blessing} Discovers 1 additional {derived:Caraboo's Blessing} card per set. After playing a {derived:Caraboo's Blessing} card, {Embryo Fusion} +10. This fusion effect increases based on your lost HP, up to +100%."
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "id": "overlay.caraboo.offering",
+      "name": "Offering",
+      "type": "mechanic",
+      "desc": {
+        "template": "<Italic:You're a part of the Blessing~!> Can be consumed by Caraboo's Exalt for a buff, stacks up to 5. Persists across battles."
+      }
+    },
+    {
+      "id": "overlay.caraboo.satiety",
+      "name": "Satiety",
+      "type": "mechanic",
+      "desc": {
+        "template": "Each stack increases Max HP by 10% of Caraboo's CON (Max 50 stacks). At max stacks, excess stacks instead heal for 3× this HP value. Up to 10 stacks of {Satiety} can be gained per non-Boss battle. {Satiety} Persists between battles."
+      }
+    }
+  ],
+  "builds": []
+}

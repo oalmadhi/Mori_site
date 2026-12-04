@@ -1,0 +1,1772 @@
+[
+  {
+    "id": "posse-0001",
+    "slug": "encounter-in-pure-white",
+    "name": "Encounter in Pure White",
+    "realm": "FADED_LEGACY",
+    "source": "Clear Operation: Faded Legacy - Ch. 3 - Beware of Hounds",
+    "lineupToken": "d",
+    "images": {
+      "icon": "assets/game/posses/posse-0001.webp"
+    },
+    "desc": {
+      "template": "Discard your hand, then draw that many cards plus 2."
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/encounter-in-pure-white"
+  },
+  {
+    "id": "posse-0002",
+    "slug": "voices-in-your-head",
+    "name": "Voices in Your Head",
+    "realm": "FADED_LEGACY",
+    "source": "Automatically Unlocked",
+    "lineupToken": "h",
+    "images": {
+      "icon": "assets/game/posses/posse-0002.webp"
+    },
+    "desc": {
+      "template": "Inflict 1 stack of {Weakness} and {Vulnerable} on each enemy, and {Steal} [Arg1] {STR} from them.",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "scaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.01
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/voices-in-your-head"
+  },
+  {
+    "id": "posse-0003",
+    "slug": "warded-injection",
+    "name": "Warded Injection",
+    "realm": "FADED_LEGACY",
+    "source": "Clear Operation: Faded Legacy - Ch. 4 - Where Silence Reigns",
+    "lineupToken": "b",
+    "images": {
+      "icon": "assets/game/posses/posse-0003.webp"
+    },
+    "desc": {
+      "template": "Gain [Block:Arg1] Shield. If current HP is below 25%, recover [Heal:Arg2] HP.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.1,
+          "bucket": "utility"
+        },
+        "Arg2": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.1,
+          "bucket": "utility"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/warded-injection"
+  },
+  {
+    "id": "posse-0004",
+    "slug": "a-mouses-wisdom",
+    "name": "A Mouse's Wisdom",
+    "realm": "FADED_LEGACY",
+    "source": "Clear Operation: Faded Legacy - Ch. 2 - Waxen Legacy",
+    "lineupToken": "c",
+    "images": {
+      "icon": "assets/game/posses/posse-0004.webp"
+    },
+    "desc": {
+      "template": "Gain 3 Arithmetica."
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/a-mouses-wisdom"
+  },
+  {
+    "id": "posse-0005",
+    "slug": "tiny-wish",
+    "name": "Tiny Wish",
+    "realm": "FADED_LEGACY",
+    "source": "Clear Operation: Faded Legacy - Ch. 1 - East District's Enigma",
+    "lineupToken": "i",
+    "images": {
+      "icon": "assets/game/posses/posse-0005.webp"
+    },
+    "desc": {
+      "template": "Grant a chosen Awakener [Arg1] Aliemus.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 35,
+          "bucket": "utility"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/tiny-wish"
+  },
+  {
+    "id": "posse-0006",
+    "slug": "obsession-eternal",
+    "name": "Obsession Eternal",
+    "realm": "FADED_LEGACY",
+    "source": "Clear Operation: Faded Legacy - Ch. 5 - Eye of the Storm",
+    "lineupToken": "g",
+    "images": {
+      "icon": "assets/game/posses/posse-0006.webp"
+    },
+    "desc": {
+      "template": "Gain [Arg1] {STR}, then gain Temporary {STR} equal to 25% of your Permanent {STR}.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.03,
+          "bucket": "offensive"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/obsession-eternal"
+  },
+  {
+    "id": "posse-0007",
+    "slug": "unequal-exchange",
+    "name": "Unequal Exchange",
+    "realm": "OTHER",
+    "source": "Sediment Exchange",
+    "lineupToken": "e",
+    "images": {
+      "icon": "assets/game/posses/posse-0007.webp"
+    },
+    "desc": {
+      "template": "Draw 4 cards."
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/unequal-exchange"
+  },
+  {
+    "id": "posse-0008",
+    "slug": "funus-aeternum",
+    "name": "Funus Aeternum",
+    "realm": "FADED_LEGACY",
+    "ownerAwakenerId": "awakener-0034",
+    "source": "Clear Operation: Faded Legacy - Ch. 6 - Twisted Stars",
+    "lineupToken": "f",
+    "images": {
+      "icon": "assets/game/posses/posse-0008.webp"
+    },
+    "desc": {
+      "template": "Grant all Awakeners [Arg1] Aliemus. Suffer a Delayed {Sacrifice} equal to 5% of your Max HP. Murphy: Draw 1 {Vortex Reversed}.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 15,
+          "bucket": "utility"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/funus-aeternum"
+  },
+  {
+    "id": "posse-0009",
+    "slug": "the-final-vow",
+    "name": "The Final Vow",
+    "realm": "CHAOS",
+    "ownerAwakenerId": "awakener-0038",
+    "source": "Clear Psyche Deepdive: A Knight's Wish",
+    "lineupToken": "l",
+    "images": {
+      "icon": "assets/game/posses/posse-0009.webp"
+    },
+    "desc": {
+      "template": "Gain +[Arg1] Temporary Crit. Rate and [Arg2] Temporary {STR}. If in a Boss Battle and no cards have been played this turn, attempt to trigger {Death Resistance} [Arg3] {plural:[Arg3]|time|times}. If successful, gain [Block:Arg4] Shield. This effect can only trigger [Arg5] {plural:[Arg5]|time|times} per battle. Ogier: His Command Cards generate [Arg6]% more Shield this turn.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 25,
+          "suffix": "%",
+          "bucket": "utility"
+        },
+        "Arg2": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.06,
+          "bucket": "offensive"
+        },
+        "Arg3": {
+          "kind": "fixed",
+          "value": "1"
+        },
+        "Arg4": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.8,
+          "bucket": "utility"
+        },
+        "Arg5": {
+          "kind": "fixed",
+          "value": "1"
+        },
+        "Arg6": {
+          "kind": "fixed",
+          "value": "50",
+          "suffix": "%"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/the-final-vow"
+  },
+  {
+    "id": "posse-0010",
+    "slug": "auritas-treasure",
+    "name": "Aurita's Treasure",
+    "realm": "AEQUOR",
+    "ownerAwakenerId": "awakener-0005",
+    "source": "Clear Psyche Deepdive: Eadem Omnia",
+    "lineupToken": "j",
+    "images": {
+      "icon": "assets/game/posses/posse-0010.webp"
+    },
+    "desc": {
+      "template": "Draw [Arg1] {plural:[Arg1]|card|cards} with the lowest Arithmetica Cost from the Draw Pile. If the Realm includes {Aequor}, gain [Arg2] {Tentacle DMG}. Aurita: The next {Gland Division} this turn activates 2 additional times.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "3"
+        },
+        "Arg2": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.01,
+          "bucket": "offensive"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/auritas-treasure"
+  },
+  {
+    "id": "posse-0011",
+    "slug": "roaring-blood-and-sand",
+    "name": "Roaring Blood and Sand",
+    "realm": "CARO",
+    "ownerAwakenerId": "awakener-0051",
+    "source": "Clear Psyche Deepdive: Blood and Sand",
+    "lineupToken": "k",
+    "images": {
+      "icon": "assets/game/posses/posse-0011.webp"
+    },
+    "desc": {
+      "template": "Grant a chosen Awakener [Arg2] Aliemus. Gain [Arg3] {STR}. If the Realm includes {Caro}, consume 10% of your HP to increase {Embryo Fusion} by +[Arg4]. Uvhash: Subsequent uses of {Hymn of Blood and Sand} this battle gain an additional 1× {STR} multiplier.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg2": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 20,
+          "bucket": "utility"
+        },
+        "Arg3": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.02,
+          "bucket": "offensive"
+        },
+        "Arg4": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 40,
+          "bucket": "utility"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/roaring-blood-and-sand"
+  },
+  {
+    "id": "posse-0012",
+    "slug": "ephemeral-eternity",
+    "name": "Ephemeral Eternity",
+    "realm": "ULTRA",
+    "ownerAwakenerId": "awakener-0015",
+    "source": "Clear Psyche Deepdive: Twisted Core",
+    "lineupToken": "m",
+    "images": {
+      "icon": "assets/game/posses/posse-0012.webp"
+    },
+    "desc": {
+      "template": "Gain [Arg4] Arithmetica. Choose an Awakener; create [Arg1] of their Basic Strike and [Arg1] of their Basic Defense. The copies have {Exhaust} and {Fleeting}. If the Realm includes {Ultra}, gain [Arg2] Temp. {STR} and [Arg3] Temp. {Alert}. Erica: Her next Strike and next Defense this turn each activate once more.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "1"
+        },
+        "Arg2": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.02,
+          "bucket": "offensive"
+        },
+        "Arg3": {
+          "kind": "computed",
+          "formula": "scaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.005
+        },
+        "Arg4": {
+          "kind": "fixed",
+          "value": "1"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/ephemeral-eternity"
+  },
+  {
+    "id": "posse-0013",
+    "slug": "feast-of-decay",
+    "name": "Feast of Decay",
+    "realm": "ULTRA",
+    "ownerAwakenerId": "awakener-0052",
+    "source": "Clear Psyche Deepdive: Feast of Flames",
+    "lineupToken": "q",
+    "images": {
+      "icon": "assets/game/posses/posse-0013.webp"
+    },
+    "desc": {
+      "template": "Gain [Arg1] {Counter} and temporarily inflict [Arg2] {STR▼} on all enemies. If in an {Ultra Round}, trigger 100% {Counter} against all enemies instead of inflicting {STR▼}. Wanda: Gain 2 stacks of {Dreamlure}.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "occultResearchDepth",
+          "multiplier": 0.06,
+          "bucket": "offensive"
+        },
+        "Arg2": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.03,
+          "bucket": "utility"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/feast-of-decay"
+  },
+  {
+    "id": "posse-0014",
+    "slug": "bone-chilling-embrace",
+    "name": "Bone-Chilling Embrace",
+    "realm": "AEQUOR",
+    "ownerAwakenerId": "awakener-0045",
+    "source": "Clear Psyche Deepdive: Sculpted Like a Song",
+    "lineupToken": "n",
+    "images": {
+      "icon": "assets/game/posses/posse-0014.webp"
+    },
+    "desc": {
+      "template": "Gain [Arg1] Arithmetica. At the start of your next turn, gain [Block:Arg2] Shield. If your current Realm is {Aequor} and you are in the {Surging Tides} stance, you no longer gain Shield; instead, generate [Arg3] {plural:[Arg3]|Tentacle|Tentacles}. \"Sanga\": Before the next time you play a Command Card for Sanga from your hand, it gains {Prepare} and {Retain}.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "1"
+        },
+        "Arg2": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.1,
+          "bucket": "utility"
+        },
+        "Arg3": {
+          "kind": "fixed",
+          "value": "1"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/bone-chilling-embrace"
+  },
+  {
+    "id": "posse-0015",
+    "slug": "lakeside-glimpse",
+    "name": "Lakeside Glimpse",
+    "realm": "CARO",
+    "ownerAwakenerId": "awakener-0002",
+    "source": "Clear Psyche Deepdive: Pale Descendant",
+    "lineupToken": "o",
+    "images": {
+      "icon": "assets/game/posses/posse-0015.webp"
+    },
+    "desc": {
+      "template": "Inflict [Arg2] {Poison} on the enemy with the highest HP and gain [Block:Arg1] Shield. If {Devour} has triggered this turn, also trigger 50% of that enemy's {Poison}. Agrippa: The next time {Reluctant Alms} activates this turn, it grants Shield 2 additional times.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.06,
+          "bucket": "utility"
+        },
+        "Arg2": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "occultResearchDepth",
+          "multiplier": 0.14,
+          "bucket": "offensive"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/lakeside-glimpse"
+  },
+  {
+    "id": "posse-0016",
+    "slug": "gateway-of-retrospection",
+    "name": "Gateway of Retrospection",
+    "realm": "CHAOS",
+    "ownerAwakenerId": "awakener-0020",
+    "source": "Clear Psyche Deepdive: One Step Away",
+    "lineupToken": "p",
+    "images": {
+      "icon": "assets/game/posses/posse-0016.webp"
+    },
+    "desc": {
+      "template": "Search your Draw Pile for [Arg1] {plural:[Arg1]|card|cards} to put into hand, and reduce their Arithmetica Cost by [Arg2]. Ramona: Timeworn: Gain 1 stack of {Negentropy}.",
+      "args": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "1"
+        },
+        "Arg2": {
+          "kind": "fixed",
+          "value": "1"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/gateway-of-retrospection"
+  },
+  {
+    "id": "posse-0017",
+    "slug": "truth-behind-grey-mist",
+    "name": "Truth Behind Grey Mist",
+    "realm": "ULTRA",
+    "ownerAwakenerId": "awakener-0012",
+    "source": "Clear Special Ops: Phantom of the Rainy Town",
+    "lineupToken": "v",
+    "images": {
+      "icon": "assets/game/posses/posse-0017.webp"
+    },
+    "desc": {
+      "template": "Gain [Arg1] {STR} and add [Arg2] {derived:Insight} to your hand. During an {Ultra Round}, add [Arg3] {derived:Insight} to your hand instead. Daffodil: The next time {Skull Reaver} activates this turn, it deals [Arg4]% more Final DMG.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.015,
+          "bucket": "offensive"
+        },
+        "Arg2": {
+          "kind": "fixed",
+          "value": "1"
+        },
+        "Arg3": {
+          "kind": "fixed",
+          "value": "2"
+        },
+        "Arg4": {
+          "kind": "fixed",
+          "value": "100",
+          "suffix": "%"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/truth-behind-grey-mist"
+  },
+  {
+    "id": "posse-0018",
+    "slug": "midsummer-vision",
+    "name": "Midsummer Vision",
+    "realm": "CHAOS",
+    "ownerAwakenerId": "awakener-0029",
+    "source": "Clear Special Ops: The Magic of Stories",
+    "lineupToken": "w",
+    "images": {
+      "icon": "assets/game/posses/posse-0018.webp"
+    },
+    "desc": {
+      "template": "Draw 1 card; if the drawn card is a Command or {Rouse} Card, reduce its Arithmetica Cost to 0 and grant its Awakener [Arg1] Aliemus. Otherwise, discard that card and repeat this process. Lily: Gain {Endure} equal to 20% of Max HP.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 20,
+          "bucket": "utility"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/midsummer-vision"
+  },
+  {
+    "id": "posse-0019",
+    "slug": "victory-of-roses",
+    "name": "Victory of Roses",
+    "realm": "CARO",
+    "ownerAwakenerId": "awakener-0046",
+    "source": "Clear Special Ops: Tribute to the Rose",
+    "lineupToken": "u",
+    "images": {
+      "icon": "assets/game/posses/posse-0019.webp"
+    },
+    "desc": {
+      "template": "Gain [Arg1] Temp. {STR} and draw 2 cards. If the current Realm is {Caro}, lose 10% of your current HP and gain an additional [Arg2] Temp. {STR}, plus another [Arg2] Temp. {STR} for each {Embryo} in your hand. Sorel: The next time {Elegance of Rose} activates this turn, it hits 4 additional times.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.05,
+          "bucket": "offensive"
+        },
+        "Arg2": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.025,
+          "bucket": "offensive"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/victory-of-roses"
+  },
+  {
+    "id": "posse-0020",
+    "slug": "miracles-dawn",
+    "name": "Miracle's Dawn",
+    "realm": "CARO",
+    "ownerAwakenerId": "awakener-0044",
+    "source": "Clear Special Ops: The Color of Blood",
+    "lineupToken": "r",
+    "images": {
+      "icon": "assets/game/posses/posse-0020.webp"
+    },
+    "desc": {
+      "template": "Gain [Arg1] {STR}. Until your next turn, whenever you take Active DMG, gain Delayed Shield equal to [Arg2]% of that DMG. If the Realms includes {Caro}, instead accumulate {Crimson Furnace} equal to 10% of that DMG. Salvador: The next {End of Suffering} this turn activates once more.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.02,
+          "bucket": "offensive"
+        },
+        "Arg2": {
+          "kind": "fixed",
+          "value": "10",
+          "suffix": "%"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/miracles-dawn"
+  },
+  {
+    "id": "posse-0021",
+    "slug": "giants-reign",
+    "name": "Giant's Reign",
+    "realm": "AEQUOR",
+    "ownerAwakenerId": "awakener-0021",
+    "source": "Clear Psyche Deepdive: The Fall of A Giant",
+    "lineupToken": "s",
+    "images": {
+      "icon": "assets/game/posses/posse-0021.webp"
+    },
+    "desc": {
+      "template": "Gain 1 Arithmetica and [Arg1] {STR}, then grant a chosen Awakener [Energy:Arg2] Aliemus. If the Realm is {Aequor} and your Tentacle Stance is {Raging Waves}, instead gain +[Arg3] Temporary Crit. Rate & Crit. DMG. Goliath: His Active DMG this turn also inflicts 30% {Bleed}.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.015,
+          "bucket": "offensive"
+        },
+        "Arg2": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 15,
+          "bucket": "utility"
+        },
+        "Arg3": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 30,
+          "suffix": "%",
+          "bucket": "utility"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/giants-reign"
+  },
+  {
+    "id": "posse-0022",
+    "slug": "all-of-her",
+    "name": "All of Her",
+    "realm": "CHAOS",
+    "ownerAwakenerId": "awakener-0001",
+    "source": "Clear Special Ops: Serene Fission",
+    "lineupToken": "t",
+    "images": {
+      "icon": "assets/game/posses/posse-0022.webp"
+    },
+    "desc": {
+      "template": "Increase Realm Mastery by [Arg1]. Grant a chosen Awakener [Energy:Arg2] Aliemus. 24: Draw 2 of 24's Command Cards.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 24,
+          "bucket": "utility"
+        },
+        "Arg2": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 24,
+          "bucket": "utility"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/all-of-her"
+  },
+  {
+    "id": "posse-0023",
+    "slug": "the-lone-seed",
+    "name": "The Lone Seed",
+    "realm": "CARO",
+    "ownerAwakenerId": "awakener-0048",
+    "source": "Clear Operation: Faded Legacy - Ch. 7 - Desire's Flow",
+    "lineupToken": "G",
+    "images": {
+      "icon": "assets/game/posses/posse-0023.webp"
+    },
+    "desc": {
+      "template": "Choose a non-Derived Command Card in hand and create a Basic Copy of it. The copy has {Exhaust}. Grant its Awakener [Arg1] Aliemus. Thais: Gain [Arg2] {plural:[Arg2]|stack|stacks} of {Crimson Frenzy}.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 15,
+          "bucket": "utility"
+        },
+        "Arg2": {
+          "kind": "fixed",
+          "value": "30"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/the-lone-seed"
+  },
+  {
+    "id": "posse-0024",
+    "slug": "the-mountains-resolve",
+    "name": "The Mountains' Resolve",
+    "realm": "CARO",
+    "ownerAwakenerId": "awakener-0019",
+    "source": "Clear Special Ops: Elworth's Returnee",
+    "lineupToken": "E",
+    "images": {
+      "icon": "assets/game/posses/posse-0024.webp"
+    },
+    "desc": {
+      "template": "Choose an Awakener; draw 2 of their Command Cards. Helot and Helot: Catena: Grant [Arg1] {plural:[Arg1]|stack|stacks} of {Temporary Enhance} to one {derived:Bloodthirsty Flail} and one {Shattering Strike} in hand.",
+      "args": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "35"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/the-mountains-resolve"
+  },
+  {
+    "id": "posse-0025",
+    "slug": "festival-of-tides",
+    "name": "Festival of Tides",
+    "realm": "AEQUOR",
+    "ownerAwakenerId": "awakener-0032",
+    "source": "Clear Dreamscape: Desecrate",
+    "lineupToken": "C",
+    "images": {
+      "icon": "assets/game/posses/posse-0025.webp"
+    },
+    "desc": {
+      "template": "Draw 2 cards. Gain 2 Arithmetica. All Awakeners lose 5 Aliemus. If your Tentacle Stance is {Tranquil Sea}, inflict [Arg1] {Poison} on all enemies. Inflict 3× that much {Poison} instead in Boss Battles. Miryam: Add 1 {Obsession} to your hand.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "occultResearchDepth",
+          "multiplier": 0.08,
+          "bucket": "offensive"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/festival-of-tides"
+  },
+  {
+    "id": "posse-0026",
+    "slug": "springs-verse",
+    "name": "Spring's Verse",
+    "realm": "ULTRA",
+    "ownerAwakenerId": "awakener-0024",
+    "source": "Clear Special Ops: Rose's Abode",
+    "lineupToken": "A",
+    "images": {
+      "icon": "assets/game/posses/posse-0026.webp"
+    },
+    "desc": {
+      "template": "Choose one of four {Poetry Pages} that haven't been chosen; reset after all {Poetry Pages} have been chosen. Horla: Trigger one additional page based on her {Emotion}: Moon's Anthem for {Anger}, Rain's Dirge for Sorrow, Floral Hymn for Joy, or Wind's Psalm for {Fear}."
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/springs-verse"
+  },
+  {
+    "id": "posse-0027",
+    "slug": "a-guns-cry",
+    "name": "A Gun's Cry",
+    "realm": "CHAOS",
+    "ownerAwakenerId": "awakener-0043",
+    "source": "Clear Special Ops: Happy Hunting!",
+    "lineupToken": "D",
+    "images": {
+      "icon": "assets/game/posses/posse-0027.webp"
+    },
+    "desc": {
+      "template": "Create 1 {derived:Shining Octahedron Dice} and gain [Arg1] Temporary Crit. Rate. Ryker: The next {All-in!} gains +1 to its die roll and DMG count, stacking up to 3 times.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 25,
+          "suffix": "%",
+          "bucket": "utility"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/a-guns-cry"
+  },
+  {
+    "id": "posse-0028",
+    "slug": "symphony-fourth",
+    "name": "Symphony Fourth",
+    "realm": "CHAOS",
+    "ownerAwakenerId": "awakener-0022",
+    "source": "Clear Operation: Faded Legacy - Ch. 8 - Last Symphony",
+    "lineupToken": "I",
+    "images": {
+      "icon": "assets/game/posses/posse-0028.webp"
+    },
+    "desc": {
+      "template": "If the Arithmetica Cost of the next card you play this turn is 3 or more, gain 2 Arithmetica. Otherwise, draw 2 cards. If this is the {ordinal:4th} time this Posse was unleashed this battle, instead create 4 {derived:Insight}. Hameln: Trigger {derived:Symphony of Harmony} once."
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/symphony-fourth"
+  },
+  {
+    "id": "posse-0029",
+    "slug": "answer-of-the-gate",
+    "name": "The Gated Answer",
+    "realm": "CHAOS",
+    "ownerAwakenerId": "awakener-0047",
+    "source": "Clear Operation: Faded Legacy - Ch. 9 - A Long Dream's End",
+    "lineupToken": "H",
+    "images": {
+      "icon": "assets/game/posses/posse-0029.webp"
+    },
+    "desc": {
+      "template": "{Discover} 1 out of 3 random Posses, choose 1 and trigger its effect, and gain [Arg1] Keyflare. Tawil: The next {Omnifex Convergence} {Discovers} 5 additional Skills, stacking up to 3 times.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 200,
+          "bucket": "utility"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/answer-of-the-gate"
+  },
+  {
+    "id": "posse-0030",
+    "slug": "plague-of-illusions",
+    "name": "Plague of Illusions",
+    "realm": "CHAOS",
+    "ownerAwakenerId": "awakener-0018",
+    "source": "Clear Operation: Astral Reign - Ch. 1 - Return to the Big Smoke",
+    "lineupToken": "J",
+    "images": {
+      "icon": "assets/game/posses/posse-0030.webp"
+    },
+    "desc": {
+      "template": "Grant a chosen Awakener [Energy:Arg1] Aliemus, and inflict [Arg2] {Poison} on each enemy. For each 1% of HP each enemy is missing, trigger 1% of their {Poison}, up to 50%. Doll: Inferno: The next {Terminal of Truth and Abyss} grants +[Arg3] Temporary DMG Amplification, stacking up to 3 times.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 20,
+          "bucket": "utility"
+        },
+        "Arg2": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "occultResearchDepth",
+          "multiplier": 0.045,
+          "bucket": "offensive"
+        },
+        "Arg3": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 50,
+          "suffix": "%",
+          "bucket": "utility"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/plague-of-illusions"
+  },
+  {
+    "id": "posse-0031",
+    "slug": "blessing-of-the-stars",
+    "name": "Blessing of the Stars",
+    "realm": "AEQUOR",
+    "ownerAwakenerId": "awakener-0050",
+    "source": "Clear Psyche Deepdive: Coronation Day",
+    "lineupToken": "K",
+    "images": {
+      "icon": "assets/game/posses/posse-0031.webp"
+    },
+    "desc": {
+      "template": "Choose {Slumber} or {Arouse}. Tulu: When you choose {Arouse}, each stack of {Stellar Protection} consumed increases the Tentacle Command multiplier of the next {Abyss Order} activation this turn by 50%. This bonus stacks up to 5 times."
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/blessing-of-the-stars"
+  },
+  {
+    "id": "posse-0032",
+    "slug": "black-swans-dance",
+    "name": "Black Swan's Dance",
+    "realm": "ULTRA",
+    "ownerAwakenerId": "awakener-0030",
+    "source": "Clear Psyche Deepdive: Passion to Dust",
+    "lineupToken": "B",
+    "images": {
+      "icon": "assets/game/posses/posse-0032.webp"
+    },
+    "desc": {
+      "template": "Grant a chosen Awakener [Energy:Arg2] Aliemus. The Crit. Rate & Crit. DMG of their Command Cards +[Arg1] this turn. Liz: create 1 {derived:Corrupted Flames} with {Exhaust}.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 25,
+          "suffix": "%",
+          "bucket": "utility"
+        },
+        "Arg2": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 15,
+          "bucket": "utility"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/black-swans-dance"
+  },
+  {
+    "id": "posse-0033",
+    "slug": "taverns-opening",
+    "name": "Tavern's Opening",
+    "realm": "OTHER",
+    "source": "Clear Multiverse Link: My Turn!",
+    "lineupToken": "L",
+    "images": {
+      "icon": "assets/game/posses/posse-0033.webp"
+    },
+    "desc": {
+      "template": "Create 1 {Leah's Coin} and put it into the Discard Pile."
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/taverns-opening"
+  },
+  {
+    "id": "posse-0034",
+    "slug": "sacred-mending",
+    "name": "Sacred Mending",
+    "realm": "ULTRA",
+    "ownerAwakenerId": "awakener-0010",
+    "source": "Clear Operation: Astral Reign - Ch. 2 - Metamorphosis",
+    "lineupToken": "M",
+    "images": {
+      "icon": "assets/game/posses/posse-0034.webp"
+    },
+    "desc": {
+      "template": "Recover [Heal:Arg1] HP and gain [Arg2] {STR}. Clementine: add 2 additional instances of the following effects to her next Command Card this turn: DMG, Shield, HP Recovery, Aliemus, and Keyflare.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.07,
+          "bucket": "utility"
+        },
+        "Arg2": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.02,
+          "bucket": "offensive"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/sacred-mending"
+  },
+  {
+    "id": "posse-0035",
+    "slug": "undying-thunder",
+    "name": "Undying Thunder",
+    "realm": "AEQUOR",
+    "ownerAwakenerId": "awakener-0011",
+    "source": "Clear Psyche Deepdive: Final Steersmanship",
+    "lineupToken": "N",
+    "images": {
+      "icon": "assets/game/posses/posse-0035.webp"
+    },
+    "desc": {
+      "template": "Gain [Block:Arg1] Shield. Draw [Arg2] {plural:[Arg2]|card|cards}. Corposant: place 1 {derived:Pilot} into hand.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.06,
+          "bucket": "utility"
+        },
+        "Arg2": {
+          "kind": "fixed",
+          "value": "2"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/undying-thunder"
+  },
+  {
+    "id": "posse-0036",
+    "slug": "derision-of-destiny",
+    "name": "Derision of Destiny",
+    "realm": "ULTRA",
+    "ownerAwakenerId": "awakener-0008",
+    "source": "Clear Dreamscape: Beyond the Skies: Part I",
+    "lineupToken": "O",
+    "images": {
+      "icon": "assets/game/posses/posse-0036.webp"
+    },
+    "desc": {
+      "template": "Grant a chosen Awakener [Energy:Arg3] Aliemus. Draw [Arg2] {plural:[Arg2]|card|cards} with the lowest Arithmetica Cost from the Draw Pile. Castor: increase his Temp. DMG Amplification by [Arg1]. His next {derived:Onyx Plume} can trigger the {Cleansing Feathers} Talent.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 30,
+          "suffix": "%",
+          "bucket": "utility"
+        },
+        "Arg2": {
+          "kind": "fixed",
+          "value": "2"
+        },
+        "Arg3": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 15,
+          "bucket": "utility"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/derision-of-destiny"
+  },
+  {
+    "id": "posse-0037",
+    "slug": "cruel-homage",
+    "name": "Cruel Homage",
+    "realm": "CARO",
+    "ownerAwakenerId": "awakener-0014",
+    "source": "Clear Operation: Astral Reign - Ch. 3 - Ossuary Gala",
+    "lineupToken": "S",
+    "images": {
+      "icon": "assets/game/posses/posse-0037.webp"
+    },
+    "desc": {
+      "template": "{Steal} [Arg1] {STR} from all enemies. Doresain: he gains 1 {Corpse}.",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "scaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.04
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/cruel-homage"
+  },
+  {
+    "id": "posse-0038",
+    "slug": "undying-sun",
+    "name": "Undying Sun",
+    "realm": "CHAOS",
+    "ownerAwakenerId": "awakener-0027",
+    "source": "Clear Psyche Deepdive: Everburning Vex",
+    "lineupToken": "R",
+    "images": {
+      "icon": "assets/game/posses/posse-0038.webp"
+    },
+    "desc": {
+      "template": "Gain 1 Arithmetica and [Arg1] Temp. DMG Amplification. Kathigu-Ra: draw 1 of her Command Cards and apply 1 stack of {Fiamma} to it.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 30,
+          "suffix": "%",
+          "bucket": "utility"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/undying-sun"
+  },
+  {
+    "id": "posse-0039",
+    "slug": "sacred-bleeding-heart",
+    "name": "Sacred Bleeding Heart",
+    "realm": "ULTRA",
+    "ownerAwakenerId": "awakener-0041",
+    "source": "Clear Dreamscape: Beyond the Skies: Part II",
+    "lineupToken": "V",
+    "images": {
+      "icon": "assets/game/posses/posse-0039.webp"
+    },
+    "desc": {
+      "template": "Draw 1 card and reduce its Arithmetica Cost by 1. If a Command Card is drawn, its Awakener gains +[Arg1] Temporary Crit. DMG. Pollux: gain [Arg2] {plural:[Arg2]|stack|stacks} of {Sin Mark}.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 25,
+          "suffix": "%",
+          "bucket": "utility"
+        },
+        "Arg2": {
+          "kind": "fixed",
+          "value": "5"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/sacred-bleeding-heart"
+  },
+  {
+    "id": "posse-0040",
+    "slug": "voracious-resolve",
+    "name": "Voracious Resolve",
+    "realm": "CARO",
+    "source": "Clear Dreamscape: Culinary Dominion",
+    "lineupToken": "Q",
+    "images": {
+      "icon": "assets/game/posses/posse-0040.webp"
+    },
+    "desc": {
+      "template": "{Discover} 1 of 3 basic Skill Commands from the Awakeners in the team, choose 1 and place its temporary copy in hand, and reduce its Arithmetica Cost by 1. If the Realm includes {Caro}, you may choose {Gobble Up!}"
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/voracious-resolve"
+  },
+  {
+    "id": "posse-0041",
+    "slug": "beachside-memento",
+    "name": "Beachside Memento",
+    "realm": "OTHER",
+    "source": "Clear Dreamscape: See You in Neverland",
+    "lineupToken": "T",
+    "images": {
+      "icon": "assets/game/posses/posse-0041.webp"
+    },
+    "desc": {
+      "template": "Choose an Awakener; place 1 of their temporary basic \"Strike\" s with 0 cost into hand. Every {ordinal:3rd} time this is unleashed, instead place 1 {derived:Fleeting Beauty} into hand and gain +[Arg1] Temp. Crit. Rate.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 50,
+          "suffix": "%",
+          "bucket": "utility"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/beachside-memento"
+  },
+  {
+    "id": "posse-0042",
+    "slug": "void-hues",
+    "name": "Void Hues",
+    "realm": "CARO",
+    "ownerAwakenerId": "awakener-0040",
+    "source": "Clear Psyche Deepdive: Ghastly Canvas",
+    "lineupToken": "U",
+    "images": {
+      "icon": "assets/game/posses/posse-0042.webp"
+    },
+    "desc": {
+      "template": "Grant a chosen Awakener [Energy:Arg1] Aliemus, and shuffle 1 {derived:Insight} into the Draw Pile. Pickman: {Discover} 1 {overlay:Constructed Imagery} and shuffle it into the Draw Pile.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 20,
+          "bucket": "utility"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/void-hues"
+  },
+  {
+    "id": "posse-0043",
+    "slug": "a-fleeting-dream",
+    "name": "A Fleeting Dream",
+    "realm": "OTHER",
+    "source": "Clear Dreamscape: See You, Neverland",
+    "lineupToken": "W",
+    "images": {
+      "icon": "assets/game/posses/posse-0043.webp"
+    },
+    "desc": {
+      "template": "Gain [Block:Arg1] Shield and Temporary {STR} equal to 10% of your current Shield.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.15,
+          "bucket": "utility"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/a-fleeting-dream"
+  },
+  {
+    "id": "posse-0044",
+    "slug": "wayward-ship",
+    "name": "Wayward Ship",
+    "realm": "AEQUOR",
+    "ownerAwakenerId": "awakener-0035",
+    "source": "Clear Operation: Astral Reign - Ch. 4 - Paradise",
+    "lineupToken": "X",
+    "images": {
+      "icon": "assets/game/posses/posse-0044.webp"
+    },
+    "desc": {
+      "template": "Gain 1 Arithmetica, and inflict 5 stacks of {Birth Ritual} on all enemies. Murphy: Fauxborn: draw 1 {Waltz of Lemuria}."
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/wayward-ship"
+  },
+  {
+    "id": "posse-0045",
+    "slug": "reunion-wish",
+    "name": "Reunion's Wish",
+    "realm": "OTHER",
+    "ownerAwakenerId": "awakener-0042",
+    "source": "Clear Special Ops: Celestial Aria",
+    "lineupToken": "Y",
+    "images": {
+      "icon": "assets/game/posses/posse-0045.webp"
+    },
+    "desc": {
+      "template": "Return 1 Command Card from the Discard Pile to your hand and grant it [Arg2] {plural:[Arg2]|stack|stacks} of {Temporary Enhance}. The next Ramona Command Card played this turn takes effect [Arg1] {plural:[Arg1]|time|times}.",
+      "args": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "2"
+        },
+        "Arg2": {
+          "kind": "fixed",
+          "value": "10"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/reunion-wish"
+  },
+  {
+    "id": "posse-0046",
+    "slug": "from-the-mist-realm",
+    "name": "From the Mist Realm",
+    "realm": "CHAOS",
+    "ownerAwakenerId": "awakener-0033",
+    "source": "Clear Multiverse Link: Baptism of Silver and Blood",
+    "lineupToken": "Z",
+    "images": {
+      "icon": "assets/game/posses/posse-0046.webp"
+    },
+    "desc": {
+      "template": "Draw 2 \"Strike\" s. Mouchette: reduce their Arithmetica Cost by 1."
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/from-the-mist-realm"
+  },
+  {
+    "id": "posse-0047",
+    "slug": "manor-echoes",
+    "name": "Manor Echoes",
+    "realm": "CARO",
+    "ownerAwakenerId": "awakener-0054",
+    "source": "Clear Psyche Deepdive: Whispers Behind the Fan",
+    "lineupToken": "2",
+    "images": {
+      "icon": "assets/game/posses/posse-0047.webp"
+    },
+    "desc": {
+      "template": "Gain 1 Arithmetica and inflict [Exhaustion:Arg1] Temp. {STR▼} on all enemies. Xu: also inflict 1 stack of {Spellbound} on all enemies.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.041,
+          "bucket": "utility"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/manor-echoes"
+  },
+  {
+    "id": "posse-0048",
+    "slug": "year-end-sparks",
+    "name": "Year-End Sparks",
+    "realm": "OTHER",
+    "source": "Clear Special Ops: Spring Festival Express",
+    "lineupToken": "3",
+    "images": {
+      "icon": "assets/game/posses/posse-0048.webp"
+    },
+    "desc": {
+      "template": "Gain [Arg2] Arithmetica and +[Arg1] Temporary Crit. Rate. The first time this is unleashed each battle, inflict [Arg3] {Ancient Embers} on all enemies.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 15,
+          "suffix": "%",
+          "bucket": "utility"
+        },
+        "Arg2": {
+          "kind": "fixed",
+          "value": "2"
+        },
+        "Arg3": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "occultResearchDepth",
+          "multiplier": 0.3,
+          "bucket": "offensive"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/year-end-sparks"
+  },
+  {
+    "id": "posse-0049",
+    "slug": "drowned-innocence",
+    "name": "Drowned Innocence",
+    "realm": "AEQUOR",
+    "ownerAwakenerId": "awakener-0055",
+    "source": "Clear Psyche Deepdive: No More the Shore",
+    "lineupToken": "5",
+    "images": {
+      "icon": "assets/game/posses/posse-0049.webp"
+    },
+    "desc": {
+      "template": "Grant a chosen Awakener [Energy:Arg1] Aliemus, and all other Awakeners [Energy:Arg2] Aliemus. Vortice: she performs her {Pursuit}: {derived:Vortex! Shell!}\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 15,
+          "bucket": "utility"
+        },
+        "Arg2": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 5,
+          "bucket": "utility"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/drowned-innocence"
+  },
+  {
+    "id": "posse-0050",
+    "slug": "orbis-fatum",
+    "name": "Orbis Fatum",
+    "realm": "ULTRA",
+    "ownerAwakenerId": "awakener-0056",
+    "source": "Clear Operation: Astral Reign - Ch. 5 - Fated Theater",
+    "lineupToken": "1",
+    "images": {
+      "icon": "assets/game/posses/posse-0050.webp"
+    },
+    "desc": {
+      "template": "Gain [Block:Arg1] Shield and +[Arg2] Temporary DMG Amplification. Arachne: draw 1 {skill:skill.arachne.eternal-weave|Eternal Weave} and reduce its Arithmetica Cost by 1.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.08,
+          "bucket": "utility"
+        },
+        "Arg2": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 50,
+          "suffix": "%",
+          "bucket": "utility"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/orbis-fatum"
+  },
+  {
+    "id": "posse-0051",
+    "slug": "for-the-new-world",
+    "name": "For the New World",
+    "realm": "CARO",
+    "ownerAwakenerId": "awakener-0057",
+    "source": "Clear Multiverse Link: Forgotten Seed of Love",
+    "lineupToken": "4",
+    "images": {
+      "icon": "assets/game/posses/posse-0051.webp"
+    },
+    "desc": {
+      "template": "Gain [Block:Arg1] Shield. Draw 2 \"Skill\" cards and grant them {Perception Warp}. Saya: gain 1 stack of {Gynoecium}.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.06,
+          "bucket": "utility"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/for-the-new-world"
+  },
+  {
+    "id": "posse-0052",
+    "slug": "the-hollow-one",
+    "name": "The Hollow One",
+    "realm": "AEQUOR",
+    "ownerAwakenerId": "awakener-0058",
+    "source": "Clear Psyche Deepdive: Ebwynnos Evermore",
+    "lineupToken": "6",
+    "images": {
+      "icon": "assets/game/posses/posse-0052.webp"
+    },
+    "desc": {
+      "template": "Temporary Crit. DMG +[Arg1], temporarily reduce all enemies' {STR▼} by [Arg2]. Pontos: gain 1 stack of {Pack Hunt}.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 30,
+          "suffix": "%",
+          "bucket": "utility"
+        },
+        "Arg2": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.045,
+          "bucket": "utility"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/the-hollow-one"
+  },
+  {
+    "id": "posse-0053",
+    "slug": "cetus-devouring-storm",
+    "name": "Cetus-Devouring Storm",
+    "realm": "CHAOS",
+    "ownerAwakenerId": "awakener-0059",
+    "source": "Clear Psyche Deepdive: Till the Cetus Falls",
+    "lineupToken": "7",
+    "images": {
+      "icon": "assets/game/posses/posse-0053.webp"
+    },
+    "desc": {
+      "template": "Gain [Arg2] {STR}. Choose 1 Awakener to Steal up to [Arg1] Aliemus from other Awakeners. Lotan: Cetarchon: the next \"Strike\" of Lotan: Cetarchon takes effect 1 additional time.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "10"
+        },
+        "Arg2": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.03,
+          "bucket": "offensive"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/cetus-devouring-storm"
+  },
+  {
+    "id": "posse-0054",
+    "slug": "primordial-memory-drain",
+    "name": "Primordial Memory: Drain",
+    "realm": "OTHER",
+    "equippable": false,
+    "images": {
+      "icon": "assets/game/posses/posse-0054.webp"
+    },
+    "desc": {
+      "template": "Temporarily reduce all enemies' {STR▼} by [Arg1].\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.04,
+          "bucket": "utility"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/primordial-memory-drain"
+  },
+  {
+    "id": "posse-0055",
+    "slug": "primordial-memory-catalysis",
+    "name": "Primordial Memory: Catalysis",
+    "realm": "OTHER",
+    "equippable": false,
+    "images": {
+      "icon": "assets/game/posses/posse-0055.webp"
+    },
+    "desc": {
+      "template": "All Awakeners gain [Arg1] Aliemus.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 5,
+          "bucket": "utility"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/primordial-memory-catalysis"
+  },
+  {
+    "id": "posse-0056",
+    "slug": "primordial-memory-healing",
+    "name": "Primordial Memory: Healing",
+    "realm": "OTHER",
+    "equippable": false,
+    "images": {
+      "icon": "assets/game/posses/posse-0056.webp"
+    },
+    "desc": {
+      "template": "Restore [Heal:Arg1] HP\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.08,
+          "bucket": "utility"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/primordial-memory-healing"
+  },
+  {
+    "id": "posse-0057",
+    "slug": "primordial-memory-toxin",
+    "name": "Primordial Memory: Toxin",
+    "realm": "OTHER",
+    "equippable": false,
+    "images": {
+      "icon": "assets/game/posses/posse-0057.webp"
+    },
+    "desc": {
+      "template": "Inflict [Arg1] {plural:[Arg1]|stack|stacks} of {Poison} on all enemies.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "occultResearchDepth",
+          "multiplier": 0.3,
+          "bucket": "offensive"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/primordial-memory-toxin"
+  },
+  {
+    "id": "posse-0058",
+    "slug": "primordial-memory-spike",
+    "name": "Primordial Memory: Spike",
+    "realm": "OTHER",
+    "equippable": false,
+    "images": {
+      "icon": "assets/game/posses/posse-0058.webp"
+    },
+    "desc": {
+      "template": "Gain [Arg1] {plural:[Arg1]|stack|stacks} of {Temporary Counter}.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "occultResearchDepth",
+          "multiplier": 0.6,
+          "bucket": "offensive"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/primordial-memory-spike"
+  },
+  {
+    "id": "posse-0059",
+    "slug": "primordial-memory-might",
+    "name": "Primordial Memory: Might",
+    "realm": "OTHER",
+    "equippable": false,
+    "images": {
+      "icon": "assets/game/posses/posse-0059.webp"
+    },
+    "desc": {
+      "template": "Gain [Arg1] {STR}.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.03,
+          "bucket": "offensive"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/primordial-memory-might"
+  },
+  {
+    "id": "posse-0060",
+    "slug": "primordial-memory-bastion",
+    "name": "Primordial Memory: Bastion",
+    "realm": "OTHER",
+    "equippable": false,
+    "images": {
+      "icon": "assets/game/posses/posse-0060.webp"
+    },
+    "desc": {
+      "template": "Gain [Block:Arg1] Shield.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.1,
+          "bucket": "utility"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/primordial-memory-bastion"
+  },
+  {
+    "id": "posse-0061",
+    "slug": "primordial-memory-fury",
+    "name": "Primordial Memory: Fury",
+    "realm": "OTHER",
+    "equippable": false,
+    "images": {
+      "icon": "assets/game/posses/posse-0061.webp"
+    },
+    "desc": {
+      "template": "Gain [Arg1] Temporary DMG Amplification.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 50,
+          "suffix": "%",
+          "bucket": "utility"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/primordial-memory-fury"
+  },
+  {
+    "id": "posse-0062",
+    "slug": "that-which-is-no-lie",
+    "name": "That Which is No Lie",
+    "realm": "CARO",
+    "ownerAwakenerId": "awakener-0060",
+    "source": "Clear Operation: Astral Reign - Ch. 6 - When the Mountain Feasts",
+    "lineupToken": "8",
+    "images": {
+      "icon": "assets/game/posses/posse-0062.webp"
+    },
+    "desc": {
+      "template": "Gain [Block:Arg1] Shield, increase Realm Mastery by [Arg2]. If Caraboo is in the team, the next Caraboo's {derived:Caraboo's Blessing} will not come with a {Price}.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.104,
+          "bucket": "utility"
+        },
+        "Arg2": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 20,
+          "bucket": "utility"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/that-which-is-no-lie"
+  },
+  {
+    "id": "posse-0063",
+    "slug": "pages-ever-new",
+    "name": "Pages Ever New",
+    "realm": "CHAOS",
+    "ownerAwakenerId": "awakener-0061",
+    "source": "Clear Psyche Deepdive: The Pentameron",
+    "lineupToken": "0",
+    "images": {
+      "icon": "assets/game/posses/posse-0063.webp"
+    },
+    "desc": {
+      "template": "Gain [Block:Arg1] Shield, gain [Arg2] {STR}. Ogier: Oathbound: Ogier: Oathbound gains [Energy:Arg3] Aliemus and gains 1 stack of {Undertow}.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.085,
+          "bucket": "utility"
+        },
+        "Arg2": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.02,
+          "bucket": "offensive"
+        },
+        "Arg3": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 20,
+          "bucket": "utility"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/pages-ever-new"
+  },
+  {
+    "id": "posse-0064",
+    "slug": "nightborn-evil",
+    "name": "Nightborn Evil",
+    "realm": "CHAOS",
+    "ownerAwakenerId": "awakener-0062",
+    "source": "Clear Psyche Deepdive: The Diaries of a Princess",
+    "lineupToken": "xb",
+    "images": {
+      "icon": "assets/game/posses/posse-0064.webp"
+    },
+    "desc": {
+      "template": "Recover [Heal:Arg1] HP. Choose 1 Awakener to gain [Energy:Arg2] Aliemus. Vivian: the {derived:derived.vivian.cauldron|Cauldron} countdown -1.\nScaling guide: {Primordia Mastery Scaling}",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "scaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.06
+        },
+        "Arg2": {
+          "kind": "computed",
+          "formula": "primordiaPosseScaled",
+          "base": "fixed",
+          "baseValue": 20,
+          "bucket": "utility"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/nightborn-evil"
+  },
+  {
+    "id": "posse-0065",
+    "slug": "the-unfallen-throne",
+    "name": "The Unfallen Throne",
+    "realm": "AEQUOR",
+    "ownerAwakenerId": "awakener-0063",
+    "source": "Clear Operation: Astral Reign - Ch. 7 - Advent of the Divine Realm",
+    "lineupToken": "xc",
+    "images": {
+      "icon": "assets/game/posses/posse-0065.webp"
+    },
+    "desc": {
+      "template": "Choose 1 Non-Derived Command Card in your hand. Its Arithmetica Cost is reduced by [Arg1], and it gains {Retain} and {Prepare 1} until played. \"Tulu: Godking\": While on the field: \"Tulu: Godking\" gains [Arg4] Aliemus, and the next [Arg2] {Resonance} effects of Tulu: Godking this turn are doubled. When leaving the field: The next {Stars Surge} deals +3 hits.",
+      "args": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "1"
+        },
+        "Arg2": {
+          "kind": "fixed",
+          "value": "1"
+        },
+        "Arg4": {
+          "kind": "fixed",
+          "value": "15"
+        }
+      }
+    },
+    "skeydbUrl": "https://skeydb.com/database/posses/the-unfallen-throne"
+  }
+]

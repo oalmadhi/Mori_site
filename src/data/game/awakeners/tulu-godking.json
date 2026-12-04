@@ -1,0 +1,565 @@
+{
+  "id": "awakener-0063",
+  "slug": "tulu-godking",
+  "name": "Tulu: Godking",
+  "displayName": "Tulu: Godking",
+  "realm": "AEQUOR",
+  "rarity": "Genesis",
+  "type": "ASSAULT",
+  "availability": "LIMITED_ASTRAL_REIGN",
+  "releaseDate": "2026-11-30",
+  "faction": "Out of the Aeon",
+  "tags": [
+    "weakness",
+    "vulnerable",
+    "str-down",
+    "tentacle-dmg",
+    "stun",
+    "fixed-dmg",
+    "prepare",
+    "divine-realm",
+    "self-harm",
+    "lemurian",
+    "tentacles"
+  ],
+  "isDivine": true,
+  "lineupToken": "xt",
+  "ingameId": "O01EX01",
+  "images": {
+    "card": "assets/game/awakeners/tulu-godking-card.webp",
+    "portrait": "assets/game/awakeners/tulu-godking.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0185",
+    "wheel-0186"
+  ],
+  "posseIds": [
+    "posse-0065"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/tulu-godking",
+  "profile": {
+    "title": "Tulu: Godking",
+    "gender": "Male",
+    "birthday": "20-Aug",
+    "voiceActor": "Seki Tomokazu & Miyazono Miumi"
+  },
+  "stats": {
+    "base": {
+      "CON": 39,
+      "ATK": 46,
+      "DEF": 26
+    },
+    "scaling": {
+      "CON": 1.85,
+      "ATK": 2.15,
+      "DEF": 1.2
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0.8,
+      "KeyflareRegen": 15,
+      "RealmMastery": 0,
+      "SigilYield": 0.6,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 0,
+      "AliemusRegen": 0.8,
+      "KeyflareRegen": 0,
+      "RealmMastery": 0,
+      "SigilYield": 0.6,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.tulu-godking.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Tulu: Godking gains [Energy:Arg2] Aliemus.\n{Resonance 3}: Inflict [Arg3] {plural:[Arg3]|turn|turns} of {Vulnerable} on all enemies.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "1"
+          },
+          "Arg5": {
+            "kind": "fixed",
+            "value": "3"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.tulu-godking.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Tulu: Godking gains [Energy:Arg2] Aliemus.\n{Resonance 3}: Inflict [Arg3] {plural:[Arg3]|turn|turns} of {Weakness} on all enemies.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "1"
+          },
+          "Arg5": {
+            "kind": "fixed",
+            "value": "3"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.tulu-godking.undying-epitaph",
+      "name": "Undying Epitaph",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield and [Arg2] Keyflare.\n{Resonance 3}: Gain [Arg5] Keyflare.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "40",
+              "48",
+              "56",
+              "64",
+              "72",
+              "80"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "100",
+              "120",
+              "140",
+              "160",
+              "180",
+              "200"
+            ]
+          },
+          "Arg4": {
+            "kind": "fixed",
+            "value": "3"
+          },
+          "Arg5": {
+            "kind": "scaling",
+            "values": [
+              "100",
+              "120",
+              "140",
+              "160",
+              "180",
+              "200"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.tulu-godking.great-old-decree",
+      "name": "Great Old Decree",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "5",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Command all Tentacles to attack all enemies [Arg1] {plural:[Arg1]|time|times}, dealing [Arg6]% DMG. Other Awakeners gain [Energy:Arg8] Aliemus.\n{Resonance 3}: Other Awakeners gain [Energy:Arg3] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "1"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "5"
+          },
+          "Arg5": {
+            "kind": "fixed",
+            "value": "3"
+          },
+          "Arg6": {
+            "kind": "scaling",
+            "values": [
+              "75",
+              "90",
+              "105",
+              "120",
+              "135",
+              "150"
+            ],
+            "suffix": "%"
+          },
+          "Arg8": {
+            "kind": "fixed",
+            "value": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.tulu-godking.axis-mundi",
+      "name": "Axis Mundis",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "5",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Tulu: Godking gains [Arg2]% Base Aliemus. {Gnosis Rouse}: Increase the Tentacle Limit and Tentacle count by [Arg3]. Gain [Arg5] {Etched Memory} the first time each other Awakener uses Exalt this battle.",
+        "args": {
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ],
+            "suffix": "%"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "3"
+          },
+          "Arg5": {
+            "kind": "fixed",
+            "value": "1"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.tulu-godking.world-drowning-tide",
+      "name": "World-Drowning Tide",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "150",
+      "desc": {
+        "template": "Temporary Crit. Rate and Crit. DMG +[Arg4]%. Deal DMG equal to [Arg2]% {Tentacle DMG} bonus to the Highest HP Enemy 3 times. The {ordinal:3rd} hit deals [Arg6]× DMG.",
+        "args": {
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "300",
+              "360",
+              "420",
+              "480",
+              "540",
+              "600"
+            ],
+            "suffix": "%"
+          },
+          "Arg4": {
+            "kind": "fixed",
+            "value": "25",
+            "suffix": "%"
+          },
+          "Arg6": {
+            "kind": "fixed",
+            "value": "2"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.tulu-godking.lex-divina",
+      "name": "Lex Divina",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Triple Temporary Crit. Rate and Crit. DMG gained. Also gain +25% Crit. Rate and Crit. DMG."
+      }
+    }
+  ],
+  "derivedSkills": [],
+  "talents": [
+    {
+      "id": "talent.tulu-godking.dei-gratia",
+      "name": "Dei Gratia",
+      "family": "passive",
+      "desc": {
+        "template": "In boss battles only:\nGodking gains 1 {Erosion} at the start of each turn. At the end of your turn, the team takes damage equal to 10% of its Max HP per stack.\nWhen an Awakener plays {Gnosis Rouse}, Godking gains 3 {Etched Memory}.\nWhen your team is about to be defeated or after six turns elapse, Godking spends all Awakeners' Aliemus, loses all {Erosion} and Godking Authority, and becomes {Tulu: Theophany}."
+      }
+    },
+    {
+      "id": "talent.tulu-godking.lightless-bottom",
+      "name": "Lightless Bottom",
+      "family": "passive",
+      "desc": {
+        "template": "When Tulu: Godking is on the team, the {Aequor Realm} transforms into {overlay:Benthos: Aequor} Realm."
+      }
+    },
+    {
+      "id": "talent.tulu-godking.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Obtain [Arg1] Aliemus after the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.tulu-godking.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nIncrease the amplification provided by Etched Memory by [Arg3]% and the DMG multiplier of Tentacle auto-attacks by [Arg5]%.\nWhen Tulu: Godking triggers {Resonance}, increase the Final DMG of the next {World-Drowning Tide} by [Arg4]%, stacking up to 5 times.\nWith 1/2/3 other {Lemurian} Awakeners on the team, all Awakeners gain 6/15/30 Aliemus at battle start and again each time {Stars Surge} activates after {Tulu: Theophany} leaves the field.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "linear",
+            "base": "10",
+            "gain": "10"
+          },
+          "Arg4": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg5": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          },
+          "Arg6": {
+            "kind": "fixed",
+            "value": "6"
+          },
+          "Arg7": {
+            "kind": "fixed",
+            "value": "15"
+          },
+          "Arg8": {
+            "kind": "fixed",
+            "value": "30"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.tulu-godking.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "8",
+              "12",
+              "15",
+              "19"
+            ]
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "9",
+              "13",
+              "18",
+              "22"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "5",
+              "8",
+              "10",
+              "12"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.tulu-godking.by-this-flesh-i-endure",
+      "name": "By This Flesh, I Endure",
+      "slot": "E1",
+      "desc": {
+        "template": "{Turn Unique}: Tulu: Godking gains 5 Aliemus when he triggers {Resonance}. For each Aliemus Regen Lv. from himself, his Wheel of Destiny, and his Covenant, gain 0.5 additional Aliemus.\nTulu: Theophany's {Fixed DMG} multiplier increases by 30%, plus 2% per Aliemus Regen Lv. from those same sources."
+      }
+    },
+    {
+      "id": "enlighten.tulu-godking.by-these-stars-i-kindle",
+      "name": "By These Stars, I Kindle",
+      "slot": "E2",
+      "desc": {
+        "template": "When Tulu: Godking triggers {Resonance}, the Command multiplier of the next {Great Old Decree} +15%, stacking up to 5 times.\n{Turn Unique}: After playing 2 {Asterisms}, the next Rune played this turn costs -2 Etched Memory stacks."
+      }
+    },
+    {
+      "id": "enlighten.tulu-godking.by-this-stele-i-ordain",
+      "name": "By This Stele, I Ordain",
+      "slot": "E3",
+      "desc": {
+        "template": "The third hit of {World-Drowning Tide} deals triple DMG and triggers {Prepare} on every card in hand.\n{Morimens} deals triple DMG and inflicts {Fainted} on all enemies."
+      }
+    },
+    {
+      "id": "enlighten.tulu-godking.lex-divina",
+      "name": "Lex Divina",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Triple Temporary Crit. Rate and Crit. DMG gained. Also gain +25% Crit. Rate and Crit. DMG."
+      }
+    },
+    {
+      "id": "enlighten.tulu-godking.all-ye-stars-bow-down",
+      "name": "All Ye Stars, Bow Down",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Axis Mundis} is enhanced:\nTulu: Godking gains an additional 50% of his Base Aliemus.\n{Turn Unique}: When Tulu: Godking triggers {Resonance}, gain 1 stack of Etched Memory."
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "id": "overlay.tulu-godking.erosion",
+      "name": "Erosion",
+      "type": "mechanic",
+      "desc": {
+        "template": "In boss battles, Godking gains 1 stack at the start of each turn. At the end of your turn, the team takes damage equal to 10% of its Max HP per stack. Each stack removed at rebirth increases Theophany's Max HP by 80%."
+      }
+    },
+    {
+      "id": "overlay.tulu-godking.etched-memory",
+      "name": "Etched Memory",
+      "type": "mechanic",
+      "desc": {
+        "template": "Godking's resource. Normally caps at 50 and carries between battles in the same stage. Theophany's bonuses are set at rebirth and don't fall when Runes spend stacks."
+      }
+    }
+  ],
+  "builds": []
+}

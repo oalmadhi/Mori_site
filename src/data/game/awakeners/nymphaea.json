@@ -1,0 +1,537 @@
+{
+  "id": "awakener-0037",
+  "slug": "nymphaea",
+  "name": "Nymphaea",
+  "displayName": "Nymphaea",
+  "realm": "CHAOS",
+  "rarity": "SSR",
+  "type": "ASSAULT",
+  "availability": "PERMANENT",
+  "releaseDate": "2023-11-29",
+  "faction": "Outlanders",
+  "tags": [
+    "weakness",
+    "vulnerable",
+    "poison",
+    "str-up"
+  ],
+  "lineupToken": "u",
+  "ingameId": "C08",
+  "images": {
+    "card": "assets/game/awakeners/nymphaea-card.webp",
+    "portrait": "assets/game/awakeners/nymphaea.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0022"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/nymphaea",
+  "profile": {
+    "title": "Nymphaea",
+    "gender": "Female",
+    "birthday": "7-Dec",
+    "voiceActor": "Shoji Ayu"
+  },
+  "stats": {
+    "base": {
+      "CON": 20,
+      "ATK": 32,
+      "DEF": 21
+    },
+    "scaling": {
+      "CON": 0.95,
+      "ATK": 1.5,
+      "DEF": 1
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 16.2,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 1.6,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 0,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 1.2,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 1.6,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.nymphaea.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Nymphaea obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.nymphaea.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Nymphaea obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.nymphaea.midnight-tide",
+      "name": "Midnight Tide",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG to the enemy with the highest HP and apply an equal amount of {Poison}, which enjoys a 2× {STR} bonus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "22.5",
+              "27",
+              "31.5",
+              "36",
+              "40.5",
+              "45"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.nymphaea.knell-of-death",
+      "name": "Knell of Death",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "desc": {
+        "template": "Inflict [{Poison}:Arg1] {plural:[{Poison}:Arg1]|stack|stacks} of {Poison} on all enemies for [Arg2] {plural:[Arg2]|turn|turns}, applying {Weakness} and {Vulnerable}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "24",
+              "28",
+              "32",
+              "36",
+              "40"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "1"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.nymphaea.drowning-in-sorrow",
+      "name": "Drowning in Sorrow",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "1",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Nymphaea gains [Energy:Arg1] Aliemus. {Rouse}: After Nymphaea plays a card, she gains [Energy:Arg2] Aliemus. At turn end, increase the amount of {Poison} Nymphaea inflicts by [Arg3]%.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "7",
+              "9",
+              "11",
+              "13",
+              "15"
+            ],
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.nymphaea.passage-of-the-ego",
+      "name": "Passage of the Ego",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Inflict [{Poison}:Arg1] {plural:[{Poison}:Arg1]|stack|stacks} of {Poison} on all enemies and trigger [Arg3]% of {Poison}. Obtain [Power:Arg2] {STR}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "45",
+              "54",
+              "63",
+              "72",
+              "81",
+              "90"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "4.5",
+              "5.4",
+              "6.3",
+              "7.2",
+              "8.1",
+              "9"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "120",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.nymphaea.abyssal-funeral-rites",
+      "name": "Abyssal Funeral Rites",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Increases the {Poison} effect caused by Nymphaea by 50% for 3 turns."
+      }
+    }
+  ],
+  "derivedSkills": [],
+  "talents": [
+    {
+      "id": "talent.nymphaea.immerse",
+      "name": "Immerse",
+      "family": "passive",
+      "desc": {
+        "template": "For every 1% DMG Amplification attribute Nymphaea has, the Base {Poison} effect caused by {Knell of Death} and {Passage of the Ego} +0.5%."
+      }
+    },
+    {
+      "id": "talent.nymphaea.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.nymphaea.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nNymphaea's {Poison} trigger effect +[Arg3]%. All Awakeners inflict +10% {Poison}.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "17",
+              "19",
+              "21",
+              "23",
+              "25",
+              "27",
+              "29",
+              "31",
+              "35"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.nymphaea.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.nymphaea.oceans-vessel",
+      "name": "Ocean's Vessel",
+      "slot": "E1",
+      "desc": {
+        "template": "{Knell of Death} {Poison} dealt +100% and grants Shield equal to [Arg1]% of DEF (effect scales with {Knell of Death} skill level).",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "22.5",
+              "27",
+              "31.5",
+              "36",
+              "40.5",
+              "45"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "enlighten.nymphaea.silent-permeation",
+      "name": "Silent Permeation",
+      "slot": "E2",
+      "desc": {
+        "template": "{Midnight Tide} DMG +50%. The first 3 Symptom Cards played each turn increase {Midnight Tide} DMG by 20% of ATK for the rest of the battle."
+      }
+    },
+    {
+      "id": "enlighten.nymphaea.frostbloom-tide",
+      "name": "Frostbloom Tide",
+      "slot": "E3",
+      "desc": {
+        "template": "After releasing {Passage of the Ego}, in this battle, the number of {Poison} stacks applied by {Passage of the Ego} +[Arg1]% of ATK (the effect scales with the level of {Passage of the Ego}).",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "90",
+              "108",
+              "126",
+              "144",
+              "162",
+              "180"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "enlighten.nymphaea.abyssal-funeral-rites",
+      "name": "Abyssal Funeral Rites",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Increases the {Poison} effect caused by Nymphaea by 50% for 3 turns."
+      }
+    },
+    {
+      "id": "enlighten.nymphaea.sentiment-oc-anique",
+      "name": "Sentiment Océanique",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Drowning in Sorrow} is enhanced: At turn end, {Poison} inflicted by Nymphaea additionally +20%."
+      }
+    }
+  ],
+  "overlays": [],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0020",
+        "covenant-0013",
+        "covenant-0002"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0016"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0022"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0078"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0104"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "KEYFLARE_REGEN"
+        ],
+        [
+          "DMG_AMP"
+        ],
+        [
+          "ALIEMUS_REGEN"
+        ]
+      ],
+      "wheelMainstats": [
+        "KEYFLARE_REGEN",
+        "DMG_AMP"
+      ]
+    }
+  ]
+}

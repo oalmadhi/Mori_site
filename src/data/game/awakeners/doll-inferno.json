@@ -1,0 +1,685 @@
+{
+  "id": "awakener-0018",
+  "slug": "doll-inferno",
+  "name": "Doll: Inferno",
+  "displayName": "Doll: Inferno",
+  "realm": "CHAOS",
+  "rarity": "Genesis",
+  "type": "CHORUS",
+  "availability": "LIMITED_ASTRAL_REIGN",
+  "releaseDate": "2025-02-10",
+  "faction": "Among the Stars",
+  "tags": [
+    "weakness",
+    "vulnerable",
+    "poison",
+    "arithmetica",
+    "draw",
+    "heal",
+    "max-hp-dmg",
+    "self-harm"
+  ],
+  "lineupToken": "T",
+  "ingameId": "C02EX",
+  "images": {
+    "card": "assets/game/awakeners/doll-inferno-card.webp",
+    "portrait": "assets/game/awakeners/doll-inferno.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0016",
+    "wheel-0106"
+  ],
+  "posseIds": [
+    "posse-0030"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/doll-inferno",
+  "profile": {
+    "title": "Doll: Inferno",
+    "gender": "Female",
+    "birthday": "11-Jan",
+    "voiceActor": "Uotani Kayo"
+  },
+  "stats": {
+    "base": {
+      "CON": 24,
+      "ATK": 19,
+      "DEF": 26
+    },
+    "scaling": {
+      "CON": 1.1,
+      "ATK": 0.9,
+      "DEF": 1.2
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0.8,
+      "KeyflareRegen": 16.2,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 0,
+      "AliemusRegen": 0.8,
+      "KeyflareRegen": 1.2,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.doll-inferno.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. \"Doll: Inferno\" obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.doll-inferno.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. \"Doll: Inferno\" obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.doll-inferno.self-destruct",
+      "name": "Self-Destruct",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "Choose {derived:Elation} or {derived:Curse}.\n{Self-Destruct: Finale}"
+      }
+    },
+    {
+      "id": "skill.doll-inferno.fates-descent",
+      "name": "Fate's Descent",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "desc": {
+        "template": "Obtain [Energy:Arg1] Aliemus. Recover [Heal:Arg2] HP, and recover an additional time for every 50 Aliemus currently possessed.\n{Fate's Descent: Finale}",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "35",
+              "38",
+              "41",
+              "44",
+              "47",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "18",
+              "21",
+              "24",
+              "27",
+              "30"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.doll-inferno.soulblight",
+      "name": "Soulblight",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Doll: Inferno gains [Energy:Arg1] Aliemus. {Rouse}: At turn end, recover [Heal:Arg2] HP and gain Aliemus equal to its own Aliemus Regen. {Finale Form}: No longer recover HP; instead, trigger [Arg3]% {Poison} on all enemies.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "35",
+              "38",
+              "41",
+              "44",
+              "47",
+              "50"
+            ],
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.doll-inferno.terminal-of-truth-and-abyss",
+      "name": "Terminal of Truth and Abyss",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Other Awakeners gain [Energy:Arg1] Aliemus, inflict [{Poison}:Arg2] {plural:[{Poison}:Arg2]|stack|stacks} of {Poison} on all enemies, and Temporary DMG Amplification +[Arg3]%. {Finale Form}: Draw 3 additional cards, obtain 3 Arithmetica, trigger 50% of {Poison} on all enemies, and increase \"Doll: Inferno\"'s Base Aliemus by 50, up to 3 times.\n{overlay:Illusion's End}",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15"
+            ]
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "100",
+              "120",
+              "140",
+              "160",
+              "180",
+              "200"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "35",
+              "38",
+              "41",
+              "44",
+              "47",
+              "50"
+            ],
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.doll-inferno.madness-infection",
+      "name": "Madness Infection",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "This Exalt provides 2× Aliemus, and all Awakeners' {Poison}, {Counter}, and Base DMG +10%. In Boss Battles, obtain an additional stack of {Finale}. {Finale Form}: For every 10 Aliemus consumed, trigger an additional 3% {Poison} on all enemies."
+      }
+    }
+  ],
+  "derivedSkills": [
+    {
+      "id": "derived.doll-inferno.curse",
+      "name": "Curse",
+      "fromSkillId": "skill.doll-inferno.self-destruct",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "desc": {
+        "template": "Temporarily reduce all enemies' {STR▼} by [Exhaustion:Arg2].",
+        "args": {
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "24",
+              "28",
+              "32",
+              "36",
+              "40"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.doll-inferno.elation",
+      "name": "Elation",
+      "fromSkillId": "skill.doll-inferno.self-destruct",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "desc": {
+        "template": "Gain 1 turn of {derived:Elation} state: Team DMG Amplification +[Arg2]%.",
+        "args": {
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "35",
+              "38",
+              "41",
+              "44",
+              "47",
+              "50"
+            ],
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.doll-inferno.fates-descent-finale",
+      "name": "Fate's Descent: Finale",
+      "fromSkillId": "skill.doll-inferno.fates-descent",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "desc": {
+        "template": "Gain [Energy:Arg1] Aliemus. Inflict [{Poison}:Arg2] {plural:[{Poison}:Arg2]|stack|stacks} of {Poison} on all enemies. For every 50 Aliemus currently possessed, inflict {Poison} +1 time.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "35",
+              "38",
+              "41",
+              "44",
+              "47",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "30",
+              "36",
+              "42",
+              "48",
+              "54",
+              "60"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.doll-inferno.illusions-end",
+      "name": "Illusion's End",
+      "fromSkillId": "talent.doll-inferno.path-of-annihilation",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "0",
+      "keywords": [
+        "exhaust",
+        "retain"
+      ],
+      "desc": {
+        "template": "Deal {Pure DMG} equal to 25% of each enemy's Max HP to all enemies, with a minimum DMG equal to [Arg1]% of your Max HP. After use, \"Doll: Inferno\"'s specific skills switch to {Finale Form}. The effect of {Illusion's End} activates only once.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "500",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.doll-inferno.self-destruct-finale",
+      "name": "Self-Destruct: Finale",
+      "fromSkillId": "skill.doll-inferno.self-destruct",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "Max HP reduced by 10%. Trigger the {derived:Elation} and {derived:Curse} effects."
+      }
+    }
+  ],
+  "talents": [
+    {
+      "id": "talent.doll-inferno.path-of-annihilation",
+      "name": "Path of Annihilation",
+      "family": "passive",
+      "desc": {
+        "template": "In Boss Battles, at turn start and after \"Doll: Inferno\" releases Exalt, obtain 1 stack of {Finale}. {Finale} can have a maximum of 10 stacks, and when it reaches 10 stacks, place 1 {derived:Illusion's End} into hand."
+      }
+    },
+    {
+      "id": "talent.doll-inferno.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.doll-inferno.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nAfter Exploration begins, all Awakeners' {Poison}, {Counter}, and Base DMG +[Arg3]%.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12",
+              "13",
+              "15"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.doll-inferno.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "2",
+              "4",
+              "6",
+              "8",
+              "9"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "5",
+              "8",
+              "10",
+              "12"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.doll-inferno.borealis-visitor",
+      "name": "Borealis Visitor",
+      "slot": "E1",
+      "desc": {
+        "template": "{Self-Destruct} Transformation applies 1 turn of {Vulnerable} to all enemies when {derived:Elation} is chosen, and applies 1 turn of {Weakness} to all enemies when {derived:Curse} is chosen."
+      }
+    },
+    {
+      "id": "enlighten.doll-inferno.resonant-mycelium",
+      "name": "Resonant Mycelium",
+      "slot": "E2",
+      "desc": {
+        "template": "{Terminal of Truth and Abyss} and {Fate's Descent} increase the Base {Poison} amount by 50%, with an additional 15% increase for each stack of {Finale}. The stacking cap for {Finale} stacks has been removed."
+      }
+    },
+    {
+      "id": "enlighten.doll-inferno.envoy-of-extinction",
+      "name": "Envoy of Extinction",
+      "slot": "E3",
+      "desc": {
+        "template": "\"Strike\" and \"Defense\" additionally generate Aliemus equal to 5% of Doll: Inferno's Base Aliemus. The {Pure DMG} of {derived:Illusion's End} is increased from 25% to 30%, and additionally heals 30% lost HP."
+      }
+    },
+    {
+      "id": "enlighten.doll-inferno.madness-infection",
+      "name": "Madness Infection",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "This Exalt provides 2× Aliemus, and all Awakeners' {Poison}, {Counter}, and Base DMG +10%. In Boss Battles, obtain an additional stack of {Finale}. {Finale Form}: For every 10 Aliemus consumed, trigger an additional 3% {Poison} on all enemies."
+      }
+    },
+    {
+      "id": "enlighten.doll-inferno.every-world-drowned",
+      "name": "Every World, Drowned",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Soulblight} is enhanced: Each stack of {Finale} increases team DMG Amplification by 8%, and {derived:Illusion's End} grants all Awakeners 30% Base Aliemus."
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "id": "overlay.doll-inferno.finale-form",
+      "name": "Finale Form",
+      "type": "mechanic",
+      "desc": {
+        "template": "Changes \"Doll: Inferno\"'s specific skills to their {Finale Form} effects."
+      }
+    },
+    {
+      "id": "overlay.doll-inferno.finale",
+      "name": "Finale",
+      "type": "mechanic",
+      "desc": {
+        "template": "When you have 10 stacks of {Finale}, place 1 {derived:Illusion's End} into hand."
+      }
+    },
+    {
+      "id": "overlay.doll-inferno.illusions-end",
+      "name": "Illusion's End",
+      "type": "mechanic",
+      "desc": {
+        "template": "Deal [StateArg1]% of all enemies' max HP as {Pure DMG}. This DMG cannot be lower than 500% of self's Max HP. After use, \"Doll: Inferno\"'s specific skill changes to {Finale}.",
+        "args": {
+          "StateArg1": {
+            "kind": "fixed",
+            "value": "25",
+            "suffix": "%"
+          }
+        }
+      }
+    }
+  ],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0002",
+        "covenant-0017"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0016"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0034"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0078"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0077"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "ALIEMUS_REGEN"
+        ],
+        [
+          "KEYFLARE_REGEN"
+        ],
+        [
+          "DMG_AMP"
+        ]
+      ],
+      "wheelMainstats": [
+        "ALIEMUS_REGEN",
+        "KEYFLARE_REGEN"
+      ]
+    }
+  ]
+}

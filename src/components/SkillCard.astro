@@ -1,0 +1,55 @@
+---
+/** One card of an awakener's kit: a command card, Rouse, Exalt or a generated card. */
+import Desc from './Desc.astro';
+import type { Desc as DescType } from '../lib/types';
+
+interface Props {
+  label: string;
+  name: string;
+  cost?: number | string;
+  costUnit?: string;
+  keywords?: string[];
+  desc?: DescType;
+  tone?: 'default' | 'exalt' | 'rouse' | 'generated';
+  maxLevel?: number;
+}
+const { label, name, cost, costUnit = 'Arithmetica', keywords = [], desc, tone = 'default', maxLevel } = Astro.props;
+const toneClass = {
+  default: 'text-muted',
+  exalt: 'text-accent-strong',
+  rouse: 'text-ultra',
+  generated: 'text-info',
+}[tone];
+const pretty = (keyword: string) => keyword.replace(/_/g, ' ').replace(/\b\w/g, (letter) => letter.toUpperCase());
+---
+
+<article class="card flex flex-col gap-2 p-3.5 sm:p-4">
+  <header class="flex items-start gap-3">
+    <div class="min-w-0 flex-1">
+      <p class:list={['eyebrow', toneClass]}>{label}</p>
+      <h3 class="mt-0.5 text-[1.02rem] font-semibold leading-snug">{name}</h3>
+    </div>
+    {
+      cost !== undefined && cost !== '' && (
+        <span class="flex-none rounded-lg border border-line-strong bg-panel-2 px-2 py-1 text-center leading-none" title={`${cost} ${costUnit}`}>
+          <span class="block text-base font-bold tabular-nums text-text">{cost}</span>
+          <span class="block text-[0.58rem] font-semibold uppercase tracking-wider text-faint">{costUnit}</span>
+        </span>
+      )
+    }
+  </header>
+  {
+    keywords.length > 0 && (
+      <ul class="flex flex-wrap gap-1.5">
+        {keywords.map((keyword) => (
+          <li class="chip">
+            <span class="kw desc !border-0" data-kw={keyword} tabindex="0">
+              {pretty(keyword)}
+            </span>
+          </li>
+        ))}
+      </ul>
+    )
+  }
+  <Desc desc={desc} maxLevel={maxLevel} />
+</article>

@@ -1,0 +1,31 @@
+---
+/** Compact wheel reference: mini art, name, rarity and main stat, linking to the wheel page. */
+import { asset, href } from '../lib/url';
+import { MAINSTAT_LABEL } from '../lib/labels';
+import type { Wheel } from '../lib/types';
+
+interface Props {
+  wheel: Wheel;
+  note?: string;
+}
+const { wheel, note } = Astro.props;
+---
+
+<a
+  href={href(`/wheels/${wheel.slug}/`)}
+  class="group flex items-center gap-2.5 rounded-lg border border-line bg-panel-2 p-1.5 pr-3 transition-colors hover:border-line-strong hover:bg-panel-3"
+  data-rarity={wheel.rarity}
+  data-realm={wheel.realm}
+>
+  {
+    wheel.images.mini && (
+      <img src={asset(wheel.images.mini)} alt="" width="40" height="40" loading="lazy" class="h-10 w-10 flex-none rounded-md object-cover" />
+    )
+  }
+  <span class="min-w-0">
+    <span class="block truncate text-[0.86rem] font-semibold leading-tight group-hover:text-accent-strong">{wheel.name}</span>
+    <span class="block truncate text-[0.7rem] text-faint">
+      <span class="rarity-text">{wheel.rarity}</span> · {MAINSTAT_LABEL[wheel.mainstat]}{note ? ` · ${note}` : ''}
+    </span>
+  </span>
+</a>

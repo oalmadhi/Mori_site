@@ -1,0 +1,359 @@
+[
+  {
+    "id": "weakness",
+    "label": "Weakness",
+    "section": "affix",
+    "aliases": [
+      "weak"
+    ],
+    "order": 100
+  },
+  {
+    "id": "vulnerable",
+    "label": "Vulnerable",
+    "section": "affix",
+    "aliases": [
+      "vulnerability",
+      "vuln"
+    ],
+    "order": 110
+  },
+  {
+    "id": "poison",
+    "label": "Poison",
+    "section": "affix",
+    "order": 120
+  },
+  {
+    "id": "bleed",
+    "label": "Bleed",
+    "section": "affix",
+    "order": 130
+  },
+  {
+    "id": "barrier",
+    "label": "Barrier",
+    "section": "affix",
+    "order": 180
+  },
+  {
+    "id": "counter",
+    "label": "Counter",
+    "section": "affix",
+    "order": 190
+  },
+  {
+    "id": "final-verdict",
+    "label": "Final Verdict",
+    "section": "affix",
+    "aliases": [
+      "verdict"
+    ],
+    "order": 200
+  },
+  {
+    "id": "alert",
+    "label": "Alert",
+    "section": "affix",
+    "aliases": [
+      "alert buff"
+    ],
+    "order": 205
+  },
+  {
+    "id": "str-up",
+    "label": "STR Up",
+    "section": "affix",
+    "aliases": [
+      "strength up"
+    ],
+    "order": 210
+  },
+  {
+    "id": "str-down",
+    "label": "STR Down",
+    "section": "affix",
+    "aliases": [
+      "strength down",
+      "str down"
+    ],
+    "order": 220
+  },
+  {
+    "id": "tentacle-dmg",
+    "label": "Tentacle DMG",
+    "section": "archetype",
+    "aliases": [
+      "tentacle damage"
+    ],
+    "order": 225
+  },
+  {
+    "id": "stun",
+    "label": "Stun",
+    "section": "affix",
+    "aliases": [
+      "petrify",
+      "petrified",
+      "fainted"
+    ],
+    "order": 230
+  },
+  {
+    "id": "pursuit",
+    "label": "Pursuit",
+    "section": "mechanic",
+    "order": 240
+  },
+  {
+    "id": "steal-str",
+    "label": "Steal STR",
+    "section": "mechanic",
+    "aliases": [
+      "steal",
+      "str steal",
+      "strength steal"
+    ],
+    "order": 245
+  },
+  {
+    "id": "pierce-dmg",
+    "label": "Pierce DMG",
+    "section": "mechanic",
+    "aliases": [
+      "pierce damage"
+    ],
+    "order": 250
+  },
+  {
+    "id": "fixed-dmg",
+    "label": "Fixed DMG",
+    "section": "mechanic",
+    "aliases": [
+      "fixed damage"
+    ],
+    "order": 255
+  },
+  {
+    "id": "aftershock",
+    "label": "Aftershock",
+    "section": "mechanic",
+    "order": 260
+  },
+  {
+    "id": "prepare",
+    "label": "Prepare",
+    "section": "mechanic",
+    "order": 262
+  },
+  {
+    "id": "discover",
+    "label": "Discover",
+    "section": "mechanic",
+    "order": 265
+  },
+  {
+    "id": "dispel",
+    "label": "Dispel",
+    "section": "mechanic",
+    "aliases": [
+      "cleanse",
+      "clear",
+      "remove"
+    ],
+    "order": 300
+  },
+  {
+    "id": "arithmetica",
+    "label": "Arithmetica",
+    "section": "archetype",
+    "order": 900
+  },
+  {
+    "id": "death-resistance",
+    "label": "Death Resistance",
+    "section": "archetype",
+    "aliases": [
+      "resistance"
+    ],
+    "order": 910
+  },
+  {
+    "id": "discard",
+    "label": "Discard",
+    "section": "archetype",
+    "order": 920
+  },
+  {
+    "id": "corrosion",
+    "label": "Corrosion",
+    "section": "affix",
+    "order": 925
+  },
+  {
+    "id": "divine-realm",
+    "label": "Divine Realm",
+    "section": "archetype",
+    "aliases": [
+      "alt realm"
+    ],
+    "order": 930
+  },
+  {
+    "id": "draw",
+    "label": "Draw",
+    "section": "archetype",
+    "order": 940
+  },
+  {
+    "id": "shield",
+    "label": "Shield",
+    "section": "archetype",
+    "aliases": [
+      "shield generation"
+    ],
+    "order": 945
+  },
+  {
+    "id": "hand-limit",
+    "label": "Hand Limit",
+    "section": "archetype",
+    "order": 950
+  },
+  {
+    "id": "heal",
+    "label": "Heal",
+    "section": "archetype",
+    "aliases": [
+      "healing",
+      "hp recovery"
+    ],
+    "order": 960
+  },
+  {
+    "id": "keyflare",
+    "label": "Keyflare",
+    "section": "archetype",
+    "order": 970
+  },
+  {
+    "id": "aliemus",
+    "label": "Aliemus",
+    "section": "archetype",
+    "aliases": [
+      "aliemus generation"
+    ],
+    "order": 975
+  },
+  {
+    "id": "max-hp-dmg",
+    "label": "Max HP DMG",
+    "section": "archetype",
+    "order": 980
+  },
+  {
+    "id": "self-harm",
+    "label": "Self-Damage",
+    "section": "archetype",
+    "order": 990
+  },
+  {
+    "id": "lemurian",
+    "label": "Lemurian",
+    "section": "archetype",
+    "aliases": [
+      "lemuria"
+    ],
+    "order": 995
+  },
+  {
+    "id": "spider",
+    "label": "Spider",
+    "section": "archetype",
+    "order": 1000
+  },
+  {
+    "id": "strike",
+    "label": "Strike",
+    "section": "archetype",
+    "order": 1010
+  },
+  {
+    "id": "defense",
+    "label": "Defense",
+    "section": "archetype",
+    "aliases": [
+      "defence",
+      "defend"
+    ],
+    "order": 1015
+  },
+  {
+    "id": "tentacles",
+    "label": "Tentacle Generation",
+    "section": "archetype",
+    "aliases": [
+      "tentacles",
+      "tentacle gen",
+      "tentacle limit"
+    ],
+    "order": 1020
+  },
+  {
+    "id": "sacrifice",
+    "label": "Sacrifice",
+    "section": "mechanic",
+    "order": 1030
+  },
+  {
+    "id": "crit-rate",
+    "label": "Crit Rate",
+    "section": "archetype",
+    "aliases": [
+      "crit. rate",
+      "critical rate"
+    ],
+    "order": 1040
+  },
+  {
+    "id": "crit-dmg",
+    "label": "Crit DMG",
+    "section": "archetype",
+    "aliases": [
+      "crit. dmg",
+      "crit damage",
+      "critical damage"
+    ],
+    "order": 1050
+  },
+  {
+    "id": "temporary-realm-mastery",
+    "label": "Temporary Realm Mastery",
+    "section": "archetype",
+    "aliases": [
+      "temp realm mastery"
+    ],
+    "order": 1060
+  },
+  {
+    "id": "embryo-fusion",
+    "label": "Embryo Fusion",
+    "section": "archetype",
+    "order": 1070
+  },
+  {
+    "id": "sigil-gain",
+    "label": "Sigil Gain",
+    "section": "archetype",
+    "aliases": [
+      "sigil generation"
+    ],
+    "order": 1080
+  },
+  {
+    "id": "sigil-yield",
+    "label": "Sigil Yield",
+    "section": "archetype",
+    "order": 1090
+  }
+]

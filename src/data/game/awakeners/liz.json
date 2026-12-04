@@ -1,0 +1,588 @@
+{
+  "id": "awakener-0030",
+  "slug": "liz",
+  "name": "Liz",
+  "displayName": "Liz",
+  "realm": "ULTRA",
+  "rarity": "SSR",
+  "type": "ASSAULT",
+  "availability": "PERMANENT",
+  "releaseDate": "2023-11-29",
+  "faction": "The Fools",
+  "tags": [
+    "poison",
+    "str-up",
+    "pierce-dmg",
+    "discard",
+    "draw"
+  ],
+  "lineupToken": "c",
+  "ingameId": "D01",
+  "images": {
+    "card": "assets/game/awakeners/liz-card.webp",
+    "portrait": "assets/game/awakeners/liz.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0030"
+  ],
+  "posseIds": [
+    "posse-0032"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/liz",
+  "profile": {
+    "title": "Liz",
+    "gender": "Female",
+    "birthday": "31-Jan",
+    "voiceActor": "Aoike Yuka"
+  },
+  "stats": {
+    "base": {
+      "CON": 29,
+      "ATK": 39,
+      "DEF": 31
+    },
+    "scaling": {
+      "CON": 1.35,
+      "ATK": 1.85,
+      "DEF": 1.45
+    },
+    "substats": {
+      "CritRate": 6.6,
+      "CritDamage": 51.2,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 15,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 1.6,
+      "CritDamage": 1.2,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 0,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.liz.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Liz obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.liz.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Liz obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.liz.moth-trapping-fire",
+      "name": "Moth-Trapping Fire",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain"
+      ],
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield, put 1 {Exhaust} {Green Flames} into hand. {Leap}: Before the start of next turn, upon being attacked, put 1 {Exhaust} {Green Flames} into hand.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "24",
+              "28",
+              "32",
+              "36",
+              "40"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.liz.green-flames",
+      "name": "Green Flames",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain"
+      ],
+      "desc": {
+        "template": "Deal [Damage:Arg2] {Pierce DMG} [Arg1] {plural:[Arg1]|time|times}. Inflict {Poison} equal to [Arg3]% of the damage. At turn end, if in hand or {overlay:Ultra Space}, upgrade to {derived:Corrupted Flames}. May be played with insufficient Arithmetica. In that case, gain [Energy:Arg4] Aliemus and {Exhaust} this card instead.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "1"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "18",
+              "21",
+              "24",
+              "27",
+              "30"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "50",
+            "suffix": "%"
+          },
+          "Arg4": {
+            "kind": "fixed",
+            "value": "3"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.liz.emerald-reflection",
+      "name": "Emerald Reflection",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "1",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Liz gains [Energy:Arg1] Aliemus. {Rouse}: Every [Arg2] {plural:[Arg2]|time|times} Liz deals damage, put 1 {Green Flames} with {Exhaust} into your hand.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "3"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.liz.dance-to-destruction",
+      "name": "Dance to Destruction",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Obtain [Power:Arg1] Temporary {STR}. Discard all Liz cards from your hand and trigger their effects.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "24",
+              "28",
+              "32",
+              "36",
+              "40"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.liz.omens-descent",
+      "name": "Omen's Descent",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Upgrade all {Green Flames} and {derived:Corrupted Flames} in your hand to {derived:Deadly Flames}. For the next 3 turns, at turn start, this effect will repeat once."
+      }
+    }
+  ],
+  "derivedSkills": [
+    {
+      "id": "derived.liz.corrupted-flames",
+      "name": "Corrupted Flames",
+      "fromSkillId": "skill.liz.green-flames",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain"
+      ],
+      "desc": {
+        "template": "Deal [Damage:Arg2] {Pierce DMG} [Arg1] {plural:[Arg1]|time|times} to a random enemy, and inflict [Arg3]% DMG {Poison}. At turn end, if in hand or {overlay:Ultra Space}, upgrade to {derived:Deadly Flames}. Can be played with insufficient Arithmetica, changing its effect to Gain [Energy:Arg4] Aliemus and {Exhaust}.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "2"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "18",
+              "21",
+              "24",
+              "27",
+              "30"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "50",
+            "suffix": "%"
+          },
+          "Arg4": {
+            "kind": "fixed",
+            "value": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.liz.deadly-flames",
+      "name": "Deadly Flames",
+      "fromSkillId": "skill.liz.omens-descent",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain"
+      ],
+      "desc": {
+        "template": "Deal [Damage:Arg2] {Pierce DMG} to a random enemy [Arg1] {plural:[Arg1]|time|times}. Inflict {Poison} equal to [Arg3]% of the damage. May be played with insufficient Arithmetica. In that case, gain [Energy:Arg4] Aliemus and {Exhaust} this card instead.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "3"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "18",
+              "21",
+              "24",
+              "27",
+              "30"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "50",
+            "suffix": "%"
+          },
+          "Arg4": {
+            "kind": "fixed",
+            "value": "7"
+          }
+        }
+      }
+    }
+  ],
+  "talents": [
+    {
+      "id": "talent.liz.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.liz.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nAt the start of a battle, place a {derived:Corrupted Flames} with {Exhaust} into hand, and increase the Base DMG of {Green Flames} and its related Derived Cards by [Arg3]%.\nThe {Leap} effect of {Moth-Trapping Fire} also inflicts [Arg4]% {Poison} on attackers when you are attacked this turn.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "23",
+              "26",
+              "29",
+              "32",
+              "35",
+              "38",
+              "41",
+              "44",
+              "50"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.liz.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "6",
+              "9",
+              "11",
+              "14"
+            ]
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "8",
+              "12",
+              "15",
+              "19"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.liz.verdant-spark",
+      "name": "Verdant Spark",
+      "slot": "E1",
+      "desc": {
+        "template": "{Turn Unique}: playing {Green Flames} or a related Derived Card doubles its DMG instances and makes it hit all enemies."
+      }
+    },
+    {
+      "id": "enlighten.liz.eternal-flames",
+      "name": "Eternal Flames",
+      "slot": "E2",
+      "desc": {
+        "template": "\"Basic Strike\" applies 50% DMG as {Poison}; \"Basic Defense\" triggers 25% {Poison} on all enemies."
+      }
+    },
+    {
+      "id": "enlighten.liz.last-dawnlight",
+      "name": "Last Dawnlight",
+      "slot": "E3",
+      "desc": {
+        "template": "{Dance to Destruction}: Draw 1 card for every 2 cards discarded."
+      }
+    },
+    {
+      "id": "enlighten.liz.omens-descent",
+      "name": "Omen's Descent",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Upgrade all {Green Flames} and {derived:Corrupted Flames} in your hand to {derived:Deadly Flames}. For the next 3 turns, at turn start, this effect will repeat once."
+      }
+    },
+    {
+      "id": "enlighten.liz.burning-tribute",
+      "name": "Burning Tribute",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Emerald Reflection} is enhanced: For every 3 instances of DMG dealt by Liz, her DMG in this battle is permanently increased by 15% of her ATK."
+      }
+    }
+  ],
+  "overlays": [],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0020",
+        "covenant-0014"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0121"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0030"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0083"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0110",
+            "wheel-0039",
+            "wheel-0005",
+            "wheel-0022",
+            "wheel-0087"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "CRIT_RATE"
+        ],
+        [
+          "CRIT_DMG"
+        ],
+        [
+          "KEYFLARE_REGEN"
+        ]
+      ],
+      "wheelMainstats": [
+        "CRIT_RATE",
+        "CRIT_DMG"
+      ]
+    }
+  ]
+}

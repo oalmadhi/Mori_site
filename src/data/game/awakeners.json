@@ -1,0 +1,2012 @@
+[
+  {
+    "id": "awakener-0001",
+    "slug": "24",
+    "name": "24",
+    "displayName": "\"24\"",
+    "realm": "CHAOS",
+    "rarity": "SSR",
+    "type": "ASSAULT",
+    "availability": "LIMITED_FADED_LEGACY",
+    "releaseDate": "2024-04-27",
+    "faction": "Hybrid",
+    "tags": [
+      "weakness",
+      "vulnerable",
+      "poison",
+      "bleed",
+      "counter",
+      "str-up",
+      "str-down",
+      "tentacle-dmg",
+      "pierce-dmg",
+      "arithmetica",
+      "hand-limit",
+      "keyflare"
+    ],
+    "lineupToken": "S",
+    "ingameId": "C06",
+    "images": {
+      "card": "assets/game/awakeners/24-card.webp",
+      "portrait": "assets/game/awakeners/24.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0020",
+      "wheel-0096"
+    ],
+    "posseIds": [
+      "posse-0022"
+    ]
+  },
+  {
+    "id": "awakener-0002",
+    "slug": "agrippa",
+    "name": "Agrippa",
+    "displayName": "Agrippa",
+    "realm": "CARO",
+    "rarity": "SSR",
+    "type": "WARDEN",
+    "availability": "PERMANENT",
+    "releaseDate": "2023-11-29",
+    "faction": "Outlanders",
+    "tags": [
+      "poison",
+      "alert",
+      "str-up",
+      "draw",
+      "spider"
+    ],
+    "lineupToken": "R",
+    "ingameId": "B06",
+    "images": {
+      "card": "assets/game/awakeners/agrippa-card.webp",
+      "portrait": "assets/game/awakeners/agrippa.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0007"
+    ],
+    "posseIds": [
+      "posse-0015"
+    ]
+  },
+  {
+    "id": "awakener-0003",
+    "slug": "aigis",
+    "name": "Aigis",
+    "displayName": "Aigis",
+    "realm": "CARO",
+    "rarity": "SSR",
+    "type": "CHORUS",
+    "availability": "WELFARE",
+    "releaseDate": "2023-11-29",
+    "faction": "Hybrid",
+    "tags": [
+      "vulnerable",
+      "stun",
+      "draw",
+      "keyflare"
+    ],
+    "lineupToken": "I",
+    "ingameId": "B03",
+    "images": {
+      "card": "assets/game/awakeners/aigis-card.webp",
+      "portrait": "assets/game/awakeners/aigis.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0003"
+    ]
+  },
+  {
+    "id": "awakener-0004",
+    "slug": "alva",
+    "name": "Alva",
+    "displayName": "Alva",
+    "realm": "CHAOS",
+    "rarity": "SSR",
+    "type": "WARDEN",
+    "availability": "PERMANENT",
+    "releaseDate": "2023-11-29",
+    "faction": "Outlanders",
+    "tags": [
+      "vulnerable",
+      "alert",
+      "dispel",
+      "death-resistance",
+      "discard",
+      "draw",
+      "strike"
+    ],
+    "lineupToken": "F",
+    "ingameId": "C11",
+    "images": {
+      "card": "assets/game/awakeners/alva-card.webp",
+      "portrait": "assets/game/awakeners/alva.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0025"
+    ]
+  },
+  {
+    "id": "awakener-0005",
+    "slug": "aurita",
+    "name": "Aurita",
+    "displayName": "Aurita",
+    "realm": "AEQUOR",
+    "rarity": "SSR",
+    "type": "ASSAULT",
+    "availability": "WELFARE",
+    "releaseDate": "2023-11-29",
+    "faction": "The Fools",
+    "tags": [
+      "str-up",
+      "tentacle-dmg",
+      "pierce-dmg",
+      "aftershock",
+      "discard",
+      "draw",
+      "tentacles"
+    ],
+    "lineupToken": "n",
+    "ingameId": "O05",
+    "images": {
+      "card": "assets/game/awakeners/aurita-card.webp",
+      "portrait": "assets/game/awakeners/aurita.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0054"
+    ],
+    "posseIds": [
+      "posse-0010"
+    ]
+  },
+  {
+    "id": "awakener-0006",
+    "slug": "caecus",
+    "name": "Caecus",
+    "displayName": "Caecus",
+    "realm": "AEQUOR",
+    "rarity": "SSR",
+    "type": "WARDEN",
+    "availability": "PERMANENT",
+    "releaseDate": "2023-11-29",
+    "faction": "Hybrid",
+    "tags": [
+      "vulnerable",
+      "counter",
+      "str-up",
+      "tentacle-dmg",
+      "dispel",
+      "heal",
+      "tentacles"
+    ],
+    "lineupToken": "L",
+    "ingameId": "O04",
+    "images": {
+      "card": "assets/game/awakeners/caecus-card.webp",
+      "portrait": "assets/game/awakeners/caecus.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0053"
+    ]
+  },
+  {
+    "id": "awakener-0007",
+    "slug": "casiah",
+    "name": "Casiah",
+    "displayName": "Casiah",
+    "realm": "ULTRA",
+    "rarity": "SSR",
+    "type": "CHORUS",
+    "availability": "PERMANENT",
+    "releaseDate": "2023-11-29",
+    "faction": "The Unknowable",
+    "tags": [
+      "str-up",
+      "aftershock",
+      "arithmetica",
+      "discard",
+      "draw"
+    ],
+    "lineupToken": "m",
+    "ingameId": "D09",
+    "images": {
+      "card": "assets/game/awakeners/casiah-card.webp",
+      "portrait": "assets/game/awakeners/casiah.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0038"
+    ]
+  },
+  {
+    "id": "awakener-0008",
+    "slug": "castor",
+    "name": "Castor",
+    "displayName": "Castor",
+    "realm": "ULTRA",
+    "rarity": "SSR",
+    "type": "WARDEN",
+    "availability": "LIMITED_ASTRAL_REIGN",
+    "releaseDate": "2025-06-02",
+    "faction": "The Fools",
+    "tags": [
+      "weakness",
+      "corrosion",
+      "draw"
+    ],
+    "lineupToken": "6",
+    "ingameId": "D11",
+    "images": {
+      "card": "assets/game/awakeners/castor-card.webp",
+      "portrait": "assets/game/awakeners/castor.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0039",
+      "wheel-0112"
+    ],
+    "posseIds": [
+      "posse-0036"
+    ]
+  },
+  {
+    "id": "awakener-0009",
+    "slug": "celeste",
+    "name": "Celeste",
+    "displayName": "Celeste",
+    "realm": "AEQUOR",
+    "rarity": "SSR",
+    "type": "CHORUS",
+    "availability": "PERMANENT",
+    "releaseDate": "2023-11-29",
+    "faction": "Outlanders",
+    "tags": [
+      "weakness",
+      "tentacle-dmg",
+      "dispel",
+      "arithmetica",
+      "heal",
+      "tentacles"
+    ],
+    "lineupToken": "g",
+    "ingameId": "O09",
+    "images": {
+      "card": "assets/game/awakeners/celeste-card.webp",
+      "portrait": "assets/game/awakeners/celeste.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0058"
+    ]
+  },
+  {
+    "id": "awakener-0010",
+    "slug": "clementine",
+    "name": "Clementine",
+    "displayName": "Clementine",
+    "realm": "ULTRA",
+    "rarity": "SSR",
+    "type": "CHORUS",
+    "availability": "LIMITED_ASTRAL_REIGN",
+    "releaseDate": "2025-04-07",
+    "faction": "The Unknowable",
+    "tags": [
+      "bleed",
+      "str-up",
+      "str-down",
+      "prepare",
+      "dispel",
+      "keyflare"
+    ],
+    "lineupToken": "8",
+    "ingameId": "D13",
+    "images": {
+      "card": "assets/game/awakeners/clementine-card.webp",
+      "portrait": "assets/game/awakeners/clementine.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0041",
+      "wheel-0137"
+    ],
+    "posseIds": [
+      "posse-0034"
+    ]
+  },
+  {
+    "id": "awakener-0011",
+    "slug": "corposant",
+    "name": "Corposant",
+    "displayName": "Corposant",
+    "realm": "AEQUOR",
+    "rarity": "SSR",
+    "type": "WARDEN",
+    "availability": "LIMITED_ASTRAL_REIGN",
+    "releaseDate": "2025-05-05",
+    "faction": "The Fools",
+    "tags": [
+      "weakness",
+      "vulnerable",
+      "str-up",
+      "tentacle-dmg",
+      "aftershock",
+      "prepare",
+      "death-resistance",
+      "discard",
+      "draw",
+      "tentacles"
+    ],
+    "lineupToken": "5",
+    "ingameId": "O10",
+    "images": {
+      "card": "assets/game/awakeners/corposant-card.webp",
+      "portrait": "assets/game/awakeners/corposant.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0059",
+      "wheel-0114"
+    ],
+    "posseIds": [
+      "posse-0035"
+    ]
+  },
+  {
+    "id": "awakener-0012",
+    "slug": "daffodil",
+    "name": "Daffodil",
+    "displayName": "Daffodil",
+    "realm": "ULTRA",
+    "rarity": "SSR",
+    "type": "ASSAULT",
+    "availability": "LIMITED_FADED_LEGACY",
+    "releaseDate": "2023-12-20",
+    "faction": "The Unknowable",
+    "tags": [
+      "weakness",
+      "vulnerable",
+      "poison",
+      "counter",
+      "str-up",
+      "pierce-dmg",
+      "arithmetica",
+      "draw",
+      "keyflare"
+    ],
+    "lineupToken": "H",
+    "ingameId": "D02",
+    "images": {
+      "card": "assets/game/awakeners/daffodil-card.webp",
+      "portrait": "assets/game/awakeners/daffodil.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0031",
+      "wheel-0110"
+    ],
+    "posseIds": [
+      "posse-0017"
+    ]
+  },
+  {
+    "id": "awakener-0013",
+    "slug": "doll",
+    "name": "Doll",
+    "displayName": "Doll",
+    "realm": "CHAOS",
+    "rarity": "SR",
+    "type": "CHORUS",
+    "availability": "WELFARE",
+    "releaseDate": "2023-11-29",
+    "faction": "Among the Stars",
+    "tags": [
+      "weakness",
+      "dispel",
+      "discard",
+      "heal"
+    ],
+    "lineupToken": "k",
+    "ingameId": "C02",
+    "images": {
+      "card": "assets/game/awakeners/doll-card.webp",
+      "portrait": "assets/game/awakeners/doll.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0015"
+    ]
+  },
+  {
+    "id": "awakener-0014",
+    "slug": "doresain",
+    "name": "Doresain",
+    "displayName": "Doresain",
+    "realm": "CARO",
+    "rarity": "SSR",
+    "type": "ASSAULT",
+    "availability": "LIMITED_ASTRAL_REIGN",
+    "releaseDate": "2025-07-21",
+    "faction": "Out of the Aeon",
+    "tags": [
+      "vulnerable",
+      "str-up",
+      "pierce-dmg",
+      "self-harm"
+    ],
+    "lineupToken": "xf",
+    "ingameId": "B10",
+    "images": {
+      "card": "assets/game/awakeners/doresain-card.webp",
+      "portrait": "assets/game/awakeners/doresain.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0011",
+      "wheel-0109"
+    ],
+    "posseIds": [
+      "posse-0037"
+    ]
+  },
+  {
+    "id": "awakener-0015",
+    "slug": "erica",
+    "name": "Erica",
+    "displayName": "Erica",
+    "realm": "ULTRA",
+    "rarity": "SSR",
+    "type": "WARDEN",
+    "availability": "WELFARE",
+    "releaseDate": "2023-11-29",
+    "faction": "Hybrid",
+    "tags": [
+      "weakness",
+      "vulnerable",
+      "alert",
+      "str-up",
+      "dispel",
+      "keyflare"
+    ],
+    "lineupToken": "U",
+    "ingameId": "D08",
+    "images": {
+      "card": "assets/game/awakeners/erica-card.webp",
+      "portrait": "assets/game/awakeners/erica.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0037"
+    ],
+    "posseIds": [
+      "posse-0012"
+    ]
+  },
+  {
+    "id": "awakener-0016",
+    "slug": "faint",
+    "name": "Faint",
+    "displayName": "Faint",
+    "realm": "CARO",
+    "rarity": "SSR",
+    "type": "WARDEN",
+    "availability": "PERMANENT",
+    "releaseDate": "2023-11-29",
+    "faction": "Among the Stars",
+    "tags": [
+      "weakness",
+      "counter",
+      "str-up",
+      "str-down",
+      "steal-str",
+      "dispel",
+      "death-resistance",
+      "heal"
+    ],
+    "lineupToken": "r",
+    "ingameId": "B09",
+    "images": {
+      "card": "assets/game/awakeners/faint-card.webp",
+      "portrait": "assets/game/awakeners/faint.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0010"
+    ]
+  },
+  {
+    "id": "awakener-0017",
+    "slug": "faros",
+    "name": "Faros",
+    "displayName": "Faros",
+    "realm": "AEQUOR",
+    "rarity": "SSR",
+    "type": "CHORUS",
+    "availability": "PERMANENT",
+    "releaseDate": "2023-11-29",
+    "faction": "The Fools",
+    "tags": [
+      "poison",
+      "tentacle-dmg",
+      "dispel",
+      "arithmetica",
+      "draw",
+      "hand-limit",
+      "lemurian",
+      "tentacles"
+    ],
+    "lineupToken": "p",
+    "ingameId": "O03",
+    "images": {
+      "card": "assets/game/awakeners/faros-card.webp",
+      "portrait": "assets/game/awakeners/faros.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0052"
+    ]
+  },
+  {
+    "id": "awakener-0018",
+    "slug": "doll-inferno",
+    "name": "Doll: Inferno",
+    "displayName": "Doll: Inferno",
+    "realm": "CHAOS",
+    "rarity": "Genesis",
+    "type": "CHORUS",
+    "availability": "LIMITED_ASTRAL_REIGN",
+    "releaseDate": "2025-02-10",
+    "faction": "Among the Stars",
+    "tags": [
+      "weakness",
+      "vulnerable",
+      "poison",
+      "arithmetica",
+      "draw",
+      "heal",
+      "max-hp-dmg",
+      "self-harm"
+    ],
+    "lineupToken": "T",
+    "ingameId": "C02EX",
+    "images": {
+      "card": "assets/game/awakeners/doll-inferno-card.webp",
+      "portrait": "assets/game/awakeners/doll-inferno.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0016",
+      "wheel-0106"
+    ],
+    "posseIds": [
+      "posse-0030"
+    ]
+  },
+  {
+    "id": "awakener-0019",
+    "slug": "helot-catena",
+    "name": "Helot: Catena",
+    "displayName": "Helot: Catena",
+    "realm": "CARO",
+    "rarity": "Genesis",
+    "type": "ASSAULT",
+    "availability": "LIMITED_FADED_LEGACY",
+    "releaseDate": "2024-10-07",
+    "faction": "The Fools",
+    "tags": [
+      "bleed",
+      "str-up",
+      "prepare",
+      "draw",
+      "hand-limit",
+      "heal",
+      "self-harm",
+      "strike"
+    ],
+    "lineupToken": "h",
+    "ingameId": "B05EX",
+    "images": {
+      "card": "assets/game/awakeners/helot-catena-card.webp",
+      "portrait": "assets/game/awakeners/helot-catena.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0006",
+      "wheel-0097"
+    ],
+    "posseIds": [
+      "posse-0024"
+    ]
+  },
+  {
+    "id": "awakener-0020",
+    "slug": "ramona-timeworn",
+    "name": "Ramona: Timeworn",
+    "displayName": "Ramona: Timeworn",
+    "realm": "CHAOS",
+    "rarity": "Genesis",
+    "type": "CHORUS",
+    "availability": "WELFARE",
+    "releaseDate": "2023-11-29",
+    "faction": "The Unknowable",
+    "tags": [
+      "str-up",
+      "str-down",
+      "arithmetica",
+      "draw",
+      "keyflare"
+    ],
+    "lineupToken": "i",
+    "ingameId": "C01EX",
+    "images": {
+      "card": "assets/game/awakeners/ramona-timeworn-card.webp",
+      "portrait": "assets/game/awakeners/ramona-timeworn.webp"
+    },
+    "posseIds": [
+      "posse-0016"
+    ]
+  },
+  {
+    "id": "awakener-0021",
+    "slug": "goliath",
+    "name": "Goliath",
+    "displayName": "Goliath",
+    "realm": "AEQUOR",
+    "rarity": "SSR",
+    "type": "ASSAULT",
+    "availability": "PERMANENT",
+    "releaseDate": "2023-11-29",
+    "faction": "The Fools",
+    "tags": [
+      "str-up",
+      "tentacle-dmg",
+      "prepare",
+      "lemurian",
+      "tentacles"
+    ],
+    "lineupToken": "e",
+    "ingameId": "O06",
+    "images": {
+      "card": "assets/game/awakeners/goliath-card.webp",
+      "portrait": "assets/game/awakeners/goliath.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0055"
+    ],
+    "posseIds": [
+      "posse-0021"
+    ]
+  },
+  {
+    "id": "awakener-0022",
+    "slug": "hameln",
+    "name": "Hameln",
+    "displayName": "Hameln",
+    "realm": "CHAOS",
+    "rarity": "SSR",
+    "type": "CHORUS",
+    "availability": "LIMITED_FADED_LEGACY",
+    "releaseDate": "2024-09-09",
+    "faction": "The Unknowable",
+    "tags": [
+      "weakness",
+      "vulnerable",
+      "poison",
+      "bleed",
+      "str-up",
+      "str-down",
+      "steal-str",
+      "pierce-dmg",
+      "prepare",
+      "arithmetica"
+    ],
+    "lineupToken": "X",
+    "ingameId": "D12",
+    "images": {
+      "card": "assets/game/awakeners/hameln-card.webp",
+      "portrait": "assets/game/awakeners/hameln.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0040",
+      "wheel-0105"
+    ],
+    "posseIds": [
+      "posse-0028"
+    ]
+  },
+  {
+    "id": "awakener-0023",
+    "slug": "helot",
+    "name": "Helot",
+    "displayName": "Helot",
+    "realm": "CARO",
+    "rarity": "SSR",
+    "type": "ASSAULT",
+    "availability": "PERMANENT",
+    "releaseDate": "2023-11-29",
+    "faction": "The Fools",
+    "tags": [
+      "dispel",
+      "discard",
+      "draw",
+      "hand-limit",
+      "self-harm",
+      "strike"
+    ],
+    "lineupToken": "E",
+    "ingameId": "B05",
+    "images": {
+      "card": "assets/game/awakeners/helot-card.webp",
+      "portrait": "assets/game/awakeners/helot.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0005"
+    ]
+  },
+  {
+    "id": "awakener-0024",
+    "slug": "horla",
+    "name": "Horla",
+    "displayName": "Horla",
+    "realm": "ULTRA",
+    "rarity": "SSR",
+    "type": "CHORUS",
+    "availability": "LIMITED_FADED_LEGACY",
+    "releaseDate": "2024-07-15",
+    "faction": "Outlanders",
+    "tags": [
+      "weakness",
+      "vulnerable",
+      "counter",
+      "str-up",
+      "str-down",
+      "death-resistance",
+      "heal"
+    ],
+    "lineupToken": "A",
+    "ingameId": "D06",
+    "images": {
+      "card": "assets/game/awakeners/horla-card.webp",
+      "portrait": "assets/game/awakeners/horla.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0035",
+      "wheel-0100"
+    ],
+    "posseIds": [
+      "posse-0026"
+    ]
+  },
+  {
+    "id": "awakener-0025",
+    "slug": "jenkin",
+    "name": "Jenkin",
+    "displayName": "Jenkin",
+    "realm": "ULTRA",
+    "rarity": "SSR",
+    "type": "ASSAULT",
+    "availability": "PERMANENT",
+    "releaseDate": "2023-11-29",
+    "faction": "The Fools",
+    "tags": [
+      "draw"
+    ],
+    "lineupToken": "K",
+    "ingameId": "D07",
+    "images": {
+      "card": "assets/game/awakeners/jenkin-card.webp",
+      "portrait": "assets/game/awakeners/jenkin.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0036"
+    ]
+  },
+  {
+    "id": "awakener-0026",
+    "slug": "karen",
+    "name": "Karen",
+    "displayName": "Karen",
+    "realm": "CHAOS",
+    "rarity": "SSR",
+    "type": "CHORUS",
+    "availability": "PERMANENT",
+    "releaseDate": "2023-11-29",
+    "faction": "Outlanders",
+    "tags": [
+      "weakness",
+      "vulnerable",
+      "poison",
+      "prepare",
+      "dispel",
+      "arithmetica",
+      "draw",
+      "heal",
+      "keyflare"
+    ],
+    "lineupToken": "l",
+    "ingameId": "C12",
+    "images": {
+      "card": "assets/game/awakeners/karen-card.webp",
+      "portrait": "assets/game/awakeners/karen.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0026"
+    ]
+  },
+  {
+    "id": "awakener-0027",
+    "slug": "kathigu-ra",
+    "name": "Kathigu-Ra",
+    "displayName": "Kathigu-Ra",
+    "realm": "CHAOS",
+    "rarity": "SSR",
+    "type": "ASSAULT",
+    "availability": "LIMITED_ASTRAL_REIGN",
+    "releaseDate": "2025-08-18",
+    "faction": "Among the Stars",
+    "tags": [
+      "str-up",
+      "pierce-dmg",
+      "dispel",
+      "discard",
+      "draw"
+    ],
+    "lineupToken": "Z",
+    "ingameId": "C16",
+    "images": {
+      "card": "assets/game/awakeners/kathigu-ra-card.webp",
+      "portrait": "assets/game/awakeners/kathigu-ra.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0028",
+      "wheel-0116"
+    ],
+    "posseIds": [
+      "posse-0038"
+    ]
+  },
+  {
+    "id": "awakener-0028",
+    "slug": "leigh",
+    "name": "Leigh",
+    "displayName": "Leigh",
+    "realm": "CARO",
+    "rarity": "SSR",
+    "type": "CHORUS",
+    "availability": "PERMANENT",
+    "releaseDate": "2023-11-29",
+    "faction": "Hybrid",
+    "tags": [
+      "str-up",
+      "pierce-dmg",
+      "dispel",
+      "heal",
+      "self-harm"
+    ],
+    "lineupToken": "O",
+    "ingameId": "B08",
+    "images": {
+      "card": "assets/game/awakeners/leigh-card.webp",
+      "portrait": "assets/game/awakeners/leigh.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0009"
+    ]
+  },
+  {
+    "id": "awakener-0029",
+    "slug": "lily",
+    "name": "Lily",
+    "displayName": "Lily",
+    "realm": "CHAOS",
+    "rarity": "SSR",
+    "type": "WARDEN",
+    "availability": "LIMITED_FADED_LEGACY",
+    "releaseDate": "2024-01-31",
+    "faction": "Hybrid",
+    "tags": [
+      "poison",
+      "prepare",
+      "death-resistance",
+      "heal",
+      "strike"
+    ],
+    "lineupToken": "v",
+    "ingameId": "C10",
+    "images": {
+      "card": "assets/game/awakeners/lily-card.webp",
+      "portrait": "assets/game/awakeners/lily.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0024",
+      "wheel-0093",
+      "wheel-0170"
+    ],
+    "posseIds": [
+      "posse-0018"
+    ]
+  },
+  {
+    "id": "awakener-0030",
+    "slug": "liz",
+    "name": "Liz",
+    "displayName": "Liz",
+    "realm": "ULTRA",
+    "rarity": "SSR",
+    "type": "ASSAULT",
+    "availability": "PERMANENT",
+    "releaseDate": "2023-11-29",
+    "faction": "The Fools",
+    "tags": [
+      "poison",
+      "str-up",
+      "pierce-dmg",
+      "discard",
+      "draw"
+    ],
+    "lineupToken": "c",
+    "ingameId": "D01",
+    "images": {
+      "card": "assets/game/awakeners/liz-card.webp",
+      "portrait": "assets/game/awakeners/liz.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0030"
+    ],
+    "posseIds": [
+      "posse-0032"
+    ]
+  },
+  {
+    "id": "awakener-0031",
+    "slug": "lotan",
+    "name": "Lotan",
+    "displayName": "Lotan",
+    "realm": "CHAOS",
+    "rarity": "SR",
+    "type": "ASSAULT",
+    "availability": "WELFARE",
+    "releaseDate": "2023-11-29",
+    "faction": "Out of the Aeon",
+    "tags": [
+      "str-up",
+      "dispel",
+      "max-hp-dmg",
+      "strike"
+    ],
+    "lineupToken": "j",
+    "ingameId": "C04",
+    "images": {
+      "card": "assets/game/awakeners/lotan-card.webp",
+      "portrait": "assets/game/awakeners/lotan.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0018"
+    ]
+  },
+  {
+    "id": "awakener-0032",
+    "slug": "miryam",
+    "name": "Miryam",
+    "displayName": "Miryam",
+    "realm": "AEQUOR",
+    "rarity": "SSR",
+    "type": "CHORUS",
+    "availability": "LIMITED_FADED_LEGACY",
+    "releaseDate": "2024-06-17",
+    "faction": "Out of the Aeon",
+    "tags": [
+      "weakness",
+      "vulnerable",
+      "poison",
+      "str-up",
+      "str-down",
+      "tentacle-dmg",
+      "pierce-dmg",
+      "prepare",
+      "arithmetica",
+      "draw",
+      "heal",
+      "lemurian",
+      "tentacles"
+    ],
+    "lineupToken": "w",
+    "ingameId": "O07",
+    "images": {
+      "card": "assets/game/awakeners/miryam-card.webp",
+      "portrait": "assets/game/awakeners/miryam.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0056",
+      "wheel-0098"
+    ],
+    "posseIds": [
+      "posse-0025"
+    ]
+  },
+  {
+    "id": "awakener-0033",
+    "slug": "mouchette",
+    "name": "Mouchette",
+    "displayName": "Mouchette",
+    "realm": "CHAOS",
+    "rarity": "SSR",
+    "type": "ASSAULT",
+    "availability": "LIMITED_ASTRAL_REIGN",
+    "releaseDate": "2025-12-29",
+    "faction": "Outlanders",
+    "tags": [
+      "stun",
+      "pursuit",
+      "death-resistance",
+      "strike"
+    ],
+    "lineupToken": "xe",
+    "ingameId": "C17",
+    "images": {
+      "card": "assets/game/awakeners/mouchette-card.webp",
+      "portrait": "assets/game/awakeners/mouchette.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0029",
+      "wheel-0117"
+    ],
+    "posseIds": [
+      "posse-0046"
+    ]
+  },
+  {
+    "id": "awakener-0034",
+    "slug": "murphy",
+    "name": "Murphy",
+    "displayName": "Murphy",
+    "realm": "AEQUOR",
+    "rarity": "SSR",
+    "type": "WARDEN",
+    "availability": "LIMITED_FADED_LEGACY",
+    "releaseDate": "2024-02-21",
+    "faction": "Hybrid",
+    "tags": [
+      "weakness",
+      "vulnerable",
+      "tentacle-dmg",
+      "aftershock",
+      "dispel",
+      "arithmetica",
+      "keyflare",
+      "tentacles",
+      "sacrifice"
+    ],
+    "lineupToken": "q",
+    "ingameId": "O02",
+    "images": {
+      "card": "assets/game/awakeners/murphy-card.webp",
+      "portrait": "assets/game/awakeners/murphy.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0051",
+      "wheel-0102"
+    ],
+    "posseIds": [
+      "posse-0008"
+    ]
+  },
+  {
+    "id": "awakener-0035",
+    "slug": "murphy-fauxborn",
+    "name": "Murphy: Fauxborn",
+    "displayName": "Murphy: Fauxborn",
+    "realm": "AEQUOR",
+    "rarity": "Genesis",
+    "type": "CHORUS",
+    "availability": "LIMITED_ASTRAL_REIGN",
+    "releaseDate": "2025-11-24",
+    "faction": "Out of the Aeon",
+    "tags": [
+      "tentacle-dmg",
+      "aftershock",
+      "prepare",
+      "dispel",
+      "arithmetica",
+      "divine-realm",
+      "draw",
+      "keyflare",
+      "lemurian",
+      "tentacles",
+      "sacrifice"
+    ],
+    "isDivine": true,
+    "lineupToken": "G",
+    "ingameId": "O02EX",
+    "images": {
+      "card": "assets/game/awakeners/murphy-fauxborn-card.webp",
+      "portrait": "assets/game/awakeners/murphy-fauxborn.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0111",
+      "wheel-0131"
+    ],
+    "posseIds": [
+      "posse-0044"
+    ]
+  },
+  {
+    "id": "awakener-0036",
+    "slug": "nautila",
+    "name": "Nautila",
+    "displayName": "Nautila",
+    "realm": "CHAOS",
+    "rarity": "SSR",
+    "type": "WARDEN",
+    "availability": "PERMANENT",
+    "releaseDate": "2023-11-29",
+    "faction": "The Fools",
+    "tags": [
+      "counter",
+      "prepare"
+    ],
+    "lineupToken": "f",
+    "ingameId": "C07",
+    "images": {
+      "card": "assets/game/awakeners/nautila-card.webp",
+      "portrait": "assets/game/awakeners/nautila.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0021"
+    ]
+  },
+  {
+    "id": "awakener-0037",
+    "slug": "nymphaea",
+    "name": "Nymphaea",
+    "displayName": "Nymphaea",
+    "realm": "CHAOS",
+    "rarity": "SSR",
+    "type": "ASSAULT",
+    "availability": "PERMANENT",
+    "releaseDate": "2023-11-29",
+    "faction": "Outlanders",
+    "tags": [
+      "weakness",
+      "vulnerable",
+      "poison",
+      "str-up"
+    ],
+    "lineupToken": "u",
+    "ingameId": "C08",
+    "images": {
+      "card": "assets/game/awakeners/nymphaea-card.webp",
+      "portrait": "assets/game/awakeners/nymphaea.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0022"
+    ]
+  },
+  {
+    "id": "awakener-0038",
+    "slug": "ogier",
+    "name": "Ogier",
+    "displayName": "Ogier",
+    "realm": "CHAOS",
+    "rarity": "SR",
+    "type": "WARDEN",
+    "availability": "WELFARE",
+    "releaseDate": "2023-11-29",
+    "faction": "The Fools",
+    "tags": [
+      "vulnerable",
+      "str-up",
+      "pierce-dmg",
+      "dispel"
+    ],
+    "lineupToken": "C",
+    "ingameId": "C03",
+    "images": {
+      "card": "assets/game/awakeners/ogier-card.webp",
+      "portrait": "assets/game/awakeners/ogier.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0017"
+    ],
+    "posseIds": [
+      "posse-0009"
+    ]
+  },
+  {
+    "id": "awakener-0039",
+    "slug": "pandia",
+    "name": "Pandia",
+    "displayName": "Pandia",
+    "realm": "CHAOS",
+    "rarity": "SSR",
+    "type": "ASSAULT",
+    "availability": "PERMANENT",
+    "releaseDate": "2023-11-29",
+    "faction": "Outlanders",
+    "tags": [
+      "vulnerable",
+      "counter",
+      "str-up",
+      "steal-str",
+      "prepare"
+    ],
+    "lineupToken": "b",
+    "ingameId": "C09",
+    "images": {
+      "card": "assets/game/awakeners/pandia-card.webp",
+      "portrait": "assets/game/awakeners/pandia.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0023"
+    ]
+  },
+  {
+    "id": "awakener-0040",
+    "slug": "pickman",
+    "name": "Pickman",
+    "displayName": "Pickman",
+    "realm": "CARO",
+    "rarity": "SSR",
+    "type": "CHORUS",
+    "availability": "LIMITED_ASTRAL_REIGN",
+    "releaseDate": "2025-09-08",
+    "faction": "The Fools",
+    "tags": [
+      "weakness",
+      "vulnerable",
+      "str-up",
+      "steal-str",
+      "discover",
+      "arithmetica",
+      "draw"
+    ],
+    "lineupToken": "9",
+    "ingameId": "B12",
+    "images": {
+      "card": "assets/game/awakeners/pickman-card.webp",
+      "portrait": "assets/game/awakeners/pickman.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0012",
+      "wheel-0115"
+    ],
+    "posseIds": [
+      "posse-0042"
+    ]
+  },
+  {
+    "id": "awakener-0041",
+    "slug": "pollux",
+    "name": "Pollux",
+    "displayName": "Pollux",
+    "realm": "ULTRA",
+    "rarity": "SSR",
+    "type": "ASSAULT",
+    "availability": "LIMITED_ASTRAL_REIGN",
+    "releaseDate": "2025-10-20",
+    "faction": "Hybrid",
+    "tags": [
+      "bleed",
+      "prepare",
+      "discard",
+      "draw"
+    ],
+    "lineupToken": "2",
+    "ingameId": "D14",
+    "images": {
+      "card": "assets/game/awakeners/pollux-card.webp",
+      "portrait": "assets/game/awakeners/pollux.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0042",
+      "wheel-0113"
+    ],
+    "posseIds": [
+      "posse-0039"
+    ]
+  },
+  {
+    "id": "awakener-0042",
+    "slug": "ramona",
+    "name": "Ramona",
+    "displayName": "Ramona",
+    "realm": "CHAOS",
+    "rarity": "SR",
+    "type": "CHORUS",
+    "availability": "WELFARE",
+    "releaseDate": "2023-11-29",
+    "faction": "The Unknowable",
+    "tags": [
+      "weakness",
+      "vulnerable",
+      "str-up",
+      "str-down",
+      "arithmetica",
+      "discard",
+      "draw",
+      "keyflare"
+    ],
+    "lineupToken": "M",
+    "ingameId": "C01",
+    "images": {
+      "card": "assets/game/awakeners/ramona-card.webp",
+      "portrait": "assets/game/awakeners/ramona.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0014"
+    ],
+    "posseIds": [
+      "posse-0045"
+    ]
+  },
+  {
+    "id": "awakener-0043",
+    "slug": "ryker",
+    "name": "Ryker",
+    "displayName": "Ryker",
+    "realm": "CHAOS",
+    "rarity": "SSR",
+    "type": "CHORUS",
+    "availability": "LIMITED_FADED_LEGACY",
+    "releaseDate": "2024-08-12",
+    "faction": "The Fools",
+    "tags": [
+      "weakness",
+      "vulnerable",
+      "str-up",
+      "arithmetica",
+      "draw",
+      "keyflare"
+    ],
+    "lineupToken": "V",
+    "ingameId": "C05",
+    "images": {
+      "card": "assets/game/awakeners/ryker-card.webp",
+      "portrait": "assets/game/awakeners/ryker.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0019",
+      "wheel-0103"
+    ],
+    "posseIds": [
+      "posse-0027"
+    ]
+  },
+  {
+    "id": "awakener-0044",
+    "slug": "salvador",
+    "name": "Salvador",
+    "displayName": "Salvador",
+    "realm": "CARO",
+    "rarity": "SSR",
+    "type": "WARDEN",
+    "availability": "LIMITED_FADED_LEGACY",
+    "releaseDate": "2024-04-04",
+    "faction": "Out of the Aeon",
+    "tags": [
+      "weakness",
+      "vulnerable",
+      "barrier",
+      "str-up",
+      "prepare",
+      "heal",
+      "self-harm"
+    ],
+    "lineupToken": "Q",
+    "ingameId": "B02",
+    "images": {
+      "card": "assets/game/awakeners/salvador-card.webp",
+      "portrait": "assets/game/awakeners/salvador.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0002",
+      "wheel-0095"
+    ],
+    "posseIds": [
+      "posse-0020"
+    ]
+  },
+  {
+    "id": "awakener-0045",
+    "slug": "sanga",
+    "name": "Sanga",
+    "displayName": "Sanga",
+    "realm": "AEQUOR",
+    "rarity": "SSR",
+    "type": "WARDEN",
+    "availability": "PERMANENT",
+    "releaseDate": "2023-11-29",
+    "faction": "Outlanders",
+    "tags": [
+      "tentacle-dmg",
+      "aftershock",
+      "dispel",
+      "death-resistance",
+      "tentacles"
+    ],
+    "lineupToken": "J",
+    "ingameId": "O08",
+    "images": {
+      "card": "assets/game/awakeners/sanga-card.webp",
+      "portrait": "assets/game/awakeners/sanga.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0057"
+    ],
+    "posseIds": [
+      "posse-0014"
+    ]
+  },
+  {
+    "id": "awakener-0046",
+    "slug": "sorel",
+    "name": "Sorel",
+    "displayName": "Sorel",
+    "realm": "CARO",
+    "rarity": "SSR",
+    "type": "ASSAULT",
+    "availability": "LIMITED_FADED_LEGACY",
+    "releaseDate": "2024-01-10",
+    "faction": "Outlanders",
+    "tags": [
+      "str-up",
+      "death-resistance",
+      "heal",
+      "self-harm"
+    ],
+    "lineupToken": "B",
+    "ingameId": "B04",
+    "images": {
+      "card": "assets/game/awakeners/sorel-card.webp",
+      "portrait": "assets/game/awakeners/sorel.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0004",
+      "wheel-0101"
+    ],
+    "posseIds": [
+      "posse-0019"
+    ]
+  },
+  {
+    "id": "awakener-0047",
+    "slug": "tawil",
+    "name": "Tawil",
+    "displayName": "Tawil",
+    "realm": "CHAOS",
+    "rarity": "SSR",
+    "type": "CHORUS",
+    "availability": "LIMITED_FADED_LEGACY",
+    "releaseDate": "2024-11-18",
+    "faction": "Gateway",
+    "tags": [
+      "barrier",
+      "str-up",
+      "pierce-dmg",
+      "prepare",
+      "arithmetica",
+      "discard",
+      "draw",
+      "keyflare",
+      "max-hp-dmg"
+    ],
+    "lineupToken": "W",
+    "ingameId": "C15",
+    "images": {
+      "card": "assets/game/awakeners/tawil-card.webp",
+      "portrait": "assets/game/awakeners/tawil.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0027",
+      "wheel-0104"
+    ],
+    "posseIds": [
+      "posse-0029"
+    ]
+  },
+  {
+    "id": "awakener-0048",
+    "slug": "thais",
+    "name": "Thais",
+    "displayName": "Thais",
+    "realm": "CARO",
+    "rarity": "SSR",
+    "type": "CHORUS",
+    "availability": "LIMITED_FADED_LEGACY",
+    "releaseDate": "2024-05-18",
+    "faction": "Out of the Aeon",
+    "tags": [
+      "weakness",
+      "vulnerable",
+      "poison",
+      "bleed",
+      "counter",
+      "str-up",
+      "arithmetica",
+      "keyflare"
+    ],
+    "lineupToken": "N",
+    "ingameId": "B01",
+    "images": {
+      "card": "assets/game/awakeners/thais-card.webp",
+      "portrait": "assets/game/awakeners/thais.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0001",
+      "wheel-0099"
+    ],
+    "posseIds": [
+      "posse-0023"
+    ]
+  },
+  {
+    "id": "awakener-0049",
+    "slug": "tinct",
+    "name": "Tinct",
+    "displayName": "Tinct",
+    "realm": "ULTRA",
+    "rarity": "SSR",
+    "type": "CHORUS",
+    "availability": "PERMANENT",
+    "releaseDate": "2023-11-29",
+    "faction": "Among the Stars",
+    "tags": [
+      "str-up",
+      "steal-str",
+      "dispel",
+      "arithmetica",
+      "draw",
+      "strike"
+    ],
+    "lineupToken": "o",
+    "ingameId": "D03",
+    "images": {
+      "card": "assets/game/awakeners/tinct-card.webp",
+      "portrait": "assets/game/awakeners/tinct.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0032"
+    ]
+  },
+  {
+    "id": "awakener-0050",
+    "slug": "tulu",
+    "name": "Tulu",
+    "displayName": "Tulu",
+    "realm": "AEQUOR",
+    "rarity": "SSR",
+    "type": "ASSAULT",
+    "availability": "LIMITED_FADED_LEGACY",
+    "releaseDate": "2023-11-29",
+    "faction": "Out of the Aeon",
+    "tags": [
+      "str-up",
+      "str-down",
+      "tentacle-dmg",
+      "pierce-dmg",
+      "aftershock",
+      "dispel",
+      "lemurian",
+      "tentacles"
+    ],
+    "lineupToken": "d",
+    "ingameId": "O01",
+    "images": {
+      "card": "assets/game/awakeners/tulu-card.webp",
+      "portrait": "assets/game/awakeners/tulu.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0050",
+      "wheel-0107"
+    ],
+    "posseIds": [
+      "posse-0031"
+    ]
+  },
+  {
+    "id": "awakener-0051",
+    "slug": "uvhash",
+    "name": "Uvhash",
+    "displayName": "Uvhash",
+    "realm": "CARO",
+    "rarity": "SSR",
+    "type": "ASSAULT",
+    "availability": "PERMANENT",
+    "releaseDate": "2023-11-29",
+    "faction": "Outlanders",
+    "tags": [
+      "str-up",
+      "self-harm"
+    ],
+    "lineupToken": "P",
+    "ingameId": "B07",
+    "images": {
+      "card": "assets/game/awakeners/uvhash-card.webp",
+      "portrait": "assets/game/awakeners/uvhash.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0008"
+    ],
+    "posseIds": [
+      "posse-0011"
+    ]
+  },
+  {
+    "id": "awakener-0052",
+    "slug": "wanda",
+    "name": "Wanda",
+    "displayName": "Wanda",
+    "realm": "ULTRA",
+    "rarity": "SSR",
+    "type": "WARDEN",
+    "availability": "LIMITED_FADED_LEGACY",
+    "releaseDate": "2024-03-14",
+    "faction": "Among the Stars",
+    "tags": [
+      "counter",
+      "str-down"
+    ],
+    "lineupToken": "D",
+    "ingameId": "D04",
+    "images": {
+      "card": "assets/game/awakeners/wanda-card.webp",
+      "portrait": "assets/game/awakeners/wanda.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0033",
+      "wheel-0094"
+    ],
+    "posseIds": [
+      "posse-0013"
+    ]
+  },
+  {
+    "id": "awakener-0053",
+    "slug": "winkle",
+    "name": "Winkle",
+    "displayName": "Winkle",
+    "realm": "ULTRA",
+    "rarity": "SSR",
+    "type": "WARDEN",
+    "availability": "PERMANENT",
+    "releaseDate": "2023-11-29",
+    "faction": "Among the Stars",
+    "tags": [
+      "counter",
+      "dispel",
+      "discard",
+      "draw",
+      "keyflare"
+    ],
+    "lineupToken": "t",
+    "ingameId": "D05",
+    "images": {
+      "card": "assets/game/awakeners/winkle-card.webp",
+      "portrait": "assets/game/awakeners/winkle.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0034"
+    ]
+  },
+  {
+    "id": "awakener-0054",
+    "slug": "xu",
+    "name": "Xu",
+    "displayName": "Xu",
+    "realm": "CARO",
+    "rarity": "SSR",
+    "type": "CHORUS",
+    "availability": "LIMITED_ASTRAL_REIGN",
+    "releaseDate": "2026-01-26",
+    "faction": "The Unknowable",
+    "tags": [
+      "poison",
+      "str-down",
+      "arithmetica",
+      "max-hp-dmg"
+    ],
+    "lineupToken": "xg",
+    "ingameId": "B14",
+    "images": {
+      "card": "assets/game/awakeners/xu-card.webp",
+      "portrait": "assets/game/awakeners/xu.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0013",
+      "wheel-0118"
+    ],
+    "posseIds": [
+      "posse-0047"
+    ]
+  },
+  {
+    "id": "awakener-0055",
+    "slug": "vortice",
+    "name": "Vortice",
+    "displayName": "Vortice",
+    "realm": "AEQUOR",
+    "rarity": "SSR",
+    "type": "ASSAULT",
+    "availability": "LIMITED_ASTRAL_REIGN",
+    "releaseDate": "2026-03-09",
+    "faction": "The Fools",
+    "tags": [
+      "tentacle-dmg",
+      "pursuit",
+      "fixed-dmg",
+      "aftershock",
+      "dispel",
+      "divine-realm"
+    ],
+    "isDivine": true,
+    "lineupToken": "xi",
+    "ingameId": "O11",
+    "images": {
+      "card": "assets/game/awakeners/vortice-card.webp",
+      "portrait": "assets/game/awakeners/vortice.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0060",
+      "wheel-0119"
+    ],
+    "posseIds": [
+      "posse-0049"
+    ]
+  },
+  {
+    "id": "awakener-0056",
+    "slug": "arachne",
+    "name": "Arachne",
+    "displayName": "Arachne",
+    "realm": "ULTRA",
+    "rarity": "SSR",
+    "type": "CHORUS",
+    "availability": "LIMITED_ASTRAL_REIGN",
+    "releaseDate": "2026-04-20",
+    "faction": "The Unknowable",
+    "tags": [
+      "final-verdict",
+      "pursuit",
+      "prepare",
+      "dispel",
+      "divine-realm",
+      "self-harm",
+      "spider"
+    ],
+    "isDivine": true,
+    "lineupToken": "3",
+    "ingameId": "D10",
+    "images": {
+      "card": "assets/game/awakeners/arachne-card.webp",
+      "portrait": "assets/game/awakeners/arachne.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0128",
+      "wheel-0132"
+    ],
+    "posseIds": [
+      "posse-0050"
+    ]
+  },
+  {
+    "id": "awakener-0057",
+    "slug": "saya",
+    "name": "Saya",
+    "displayName": "Saya",
+    "realm": "CARO",
+    "rarity": "SSR",
+    "type": "CHORUS",
+    "availability": "LIMITED_ASTRAL_REIGN",
+    "releaseDate": "2026-05-30",
+    "faction": "Among the Stars",
+    "tags": [
+      "discard",
+      "corrosion",
+      "divine-realm",
+      "self-harm"
+    ],
+    "isDivine": true,
+    "lineupToken": "xh",
+    "ingameId": "B15",
+    "images": {
+      "card": "assets/game/awakeners/saya-card.webp",
+      "portrait": "assets/game/awakeners/saya.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0167",
+      "wheel-0168"
+    ],
+    "posseIds": [
+      "posse-0051"
+    ]
+  },
+  {
+    "id": "awakener-0058",
+    "slug": "pontos",
+    "name": "Pontos",
+    "displayName": "Pontos",
+    "realm": "AEQUOR",
+    "rarity": "SSR",
+    "type": "WARDEN",
+    "availability": "LIMITED_ASTRAL_REIGN",
+    "releaseDate": "2026-06-29",
+    "faction": "Out of the Aeon",
+    "tags": [
+      "str-down",
+      "tentacle-dmg",
+      "fixed-dmg",
+      "prepare",
+      "dispel",
+      "divine-realm"
+    ],
+    "isDivine": true,
+    "lineupToken": "xn",
+    "ingameId": "O13",
+    "images": {
+      "card": "assets/game/awakeners/pontos-card.webp",
+      "portrait": "assets/game/awakeners/pontos.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0169",
+      "wheel-0171"
+    ],
+    "posseIds": [
+      "posse-0052"
+    ]
+  },
+  {
+    "id": "awakener-0059",
+    "slug": "lotan-cetarchon",
+    "name": "Lotan: Cetarchon",
+    "displayName": "Lotan: Cetarchon",
+    "realm": "CHAOS",
+    "rarity": "Genesis",
+    "type": "ASSAULT",
+    "availability": "LIMITED_ASTRAL_REIGN",
+    "releaseDate": "2026-07-27",
+    "faction": "Out of the Aeon",
+    "tags": [
+      "str-up",
+      "pursuit",
+      "divine-realm"
+    ],
+    "isDivine": true,
+    "lineupToken": "xp",
+    "ingameId": "C04EX",
+    "images": {
+      "card": "assets/game/awakeners/lotan-cetarchon-card.webp",
+      "portrait": "assets/game/awakeners/lotan-cetarchon.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0172",
+      "wheel-0173"
+    ],
+    "posseIds": [
+      "posse-0053"
+    ]
+  },
+  {
+    "id": "awakener-0060",
+    "slug": "caraboo",
+    "name": "Caraboo",
+    "displayName": "Caraboo",
+    "realm": "CARO",
+    "rarity": "SSR",
+    "type": "WARDEN",
+    "availability": "LIMITED_ASTRAL_REIGN",
+    "releaseDate": "2026-08-24",
+    "faction": "Hybrid",
+    "tags": [
+      "weakness",
+      "str-up",
+      "str-down",
+      "fixed-dmg",
+      "prepare",
+      "dispel",
+      "corrosion",
+      "divine-realm"
+    ],
+    "isDivine": true,
+    "lineupToken": "4",
+    "ingameId": "B11",
+    "images": {
+      "card": "assets/game/awakeners/caraboo-card.webp",
+      "portrait": "assets/game/awakeners/caraboo.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0175",
+      "wheel-0176"
+    ],
+    "posseIds": [
+      "posse-0062"
+    ]
+  },
+  {
+    "id": "awakener-0061",
+    "slug": "ogier-oathbound",
+    "name": "Ogier: Oathbound",
+    "displayName": "Ogier: Oathbound",
+    "realm": "CHAOS",
+    "rarity": "Genesis",
+    "type": "WARDEN",
+    "availability": "LIMITED_ASTRAL_REIGN",
+    "releaseDate": "2026-09-21",
+    "faction": "The Fools",
+    "tags": [
+      "str-up",
+      "str-down",
+      "corrosion",
+      "divine-realm"
+    ],
+    "isDivine": true,
+    "lineupToken": "xr",
+    "ingameId": "C03EX",
+    "images": {
+      "card": "assets/game/awakeners/ogier-oathbound-card.webp",
+      "portrait": "assets/game/awakeners/ogier-oathbound.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0178",
+      "wheel-0179"
+    ],
+    "posseIds": [
+      "posse-0063"
+    ]
+  },
+  {
+    "id": "awakener-0062",
+    "slug": "vivian",
+    "name": "Vivian",
+    "displayName": "Vivian",
+    "realm": "CHAOS",
+    "rarity": "SSR",
+    "type": "CHORUS",
+    "availability": "LIMITED_ASTRAL_REIGN",
+    "releaseDate": "2026-10-19",
+    "faction": "The Fools",
+    "tags": [
+      "str-up",
+      "corrosion",
+      "divine-realm"
+    ],
+    "isDivine": true,
+    "lineupToken": "xs",
+    "ingameId": "C20",
+    "images": {
+      "card": "assets/game/awakeners/vivian-card.webp",
+      "portrait": "assets/game/awakeners/vivian.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0181",
+      "wheel-0182"
+    ],
+    "posseIds": [
+      "posse-0064"
+    ]
+  },
+  {
+    "id": "awakener-0063",
+    "slug": "tulu-godking",
+    "name": "Tulu: Godking",
+    "displayName": "Tulu: Godking",
+    "realm": "AEQUOR",
+    "rarity": "Genesis",
+    "type": "ASSAULT",
+    "availability": "LIMITED_ASTRAL_REIGN",
+    "releaseDate": "2026-11-30",
+    "faction": "Out of the Aeon",
+    "tags": [
+      "weakness",
+      "vulnerable",
+      "str-down",
+      "tentacle-dmg",
+      "stun",
+      "fixed-dmg",
+      "prepare",
+      "divine-realm",
+      "self-harm",
+      "lemurian",
+      "tentacles"
+    ],
+    "isDivine": true,
+    "lineupToken": "xt",
+    "ingameId": "O01EX01",
+    "images": {
+      "card": "assets/game/awakeners/tulu-godking-card.webp",
+      "portrait": "assets/game/awakeners/tulu-godking.webp"
+    },
+    "signatureWheelIds": [
+      "wheel-0185",
+      "wheel-0186"
+    ],
+    "posseIds": [
+      "posse-0065"
+    ]
+  }
+]

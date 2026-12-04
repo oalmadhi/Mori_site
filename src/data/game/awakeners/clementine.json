@@ -1,0 +1,649 @@
+{
+  "id": "awakener-0010",
+  "slug": "clementine",
+  "name": "Clementine",
+  "displayName": "Clementine",
+  "realm": "ULTRA",
+  "rarity": "SSR",
+  "type": "CHORUS",
+  "availability": "LIMITED_ASTRAL_REIGN",
+  "releaseDate": "2025-04-07",
+  "faction": "The Unknowable",
+  "tags": [
+    "bleed",
+    "str-up",
+    "str-down",
+    "prepare",
+    "dispel",
+    "keyflare"
+  ],
+  "lineupToken": "8",
+  "ingameId": "D13",
+  "images": {
+    "card": "assets/game/awakeners/clementine-card.webp",
+    "portrait": "assets/game/awakeners/clementine.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0041",
+    "wheel-0137"
+  ],
+  "posseIds": [
+    "posse-0034"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/clementine",
+  "profile": {
+    "title": "Clementine",
+    "gender": "Female",
+    "birthday": "16-Aug",
+    "voiceActor": "Kunimi Kuruko"
+  },
+  "stats": {
+    "base": {
+      "CON": 30,
+      "ATK": 35,
+      "DEF": 29
+    },
+    "scaling": {
+      "CON": 1.4,
+      "ATK": 1.65,
+      "DEF": 1.35
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 17.4,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0.8,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 0,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 2.4,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0.8,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.clementine.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG, Clementine obtains [Energy:Arg3] Aliemus. {Quasar}: Obtain [Power:Arg4] {STR}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "7.5",
+              "9",
+              "10.5",
+              "12",
+              "13.5",
+              "15"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.clementine.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield, Clementine obtains [Energy:Arg3] Aliemus. {Quasar}: Obtain [Power:Arg4] {STR}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "7.5",
+              "9",
+              "10.5",
+              "12",
+              "13.5",
+              "15"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.clementine.pain-extraction",
+      "name": "Pain Extraction",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "keywords": [
+        "prepare",
+        "retain"
+      ],
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG [AttackTimes:Arg2] {plural:[AttackTimes:Arg2]|time|times}. Gain [Arg3]% of Clementine's Keyflare Regen as Keyflare. {Quasar}: Obtain [Power:Arg5] {STR}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "24",
+              "28",
+              "32",
+              "36",
+              "40"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "3"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "150",
+            "suffix": "%"
+          },
+          "Arg5": {
+            "kind": "scaling",
+            "values": [
+              "7.5",
+              "9",
+              "10.5",
+              "12",
+              "13.5",
+              "15"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.clementine.soulsalve",
+      "name": "Soulsalve",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "Restore [Heal:Arg1] HP, temporarily remove {Madness} from all enemies and temporarily reduce their {STR▼} by [Exhaustion:Arg3]. {Quasar}: Gain [Power:Arg4] {STR}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "22.5",
+              "27",
+              "31.5",
+              "36",
+              "40.5",
+              "45"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "7.5",
+              "9",
+              "10.5",
+              "12",
+              "13.5",
+              "15"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.clementine.call-of-shaggai",
+      "name": "Call of Shaggai",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Clementine gains [Energy:Arg1] Aliemus. {Rouse}: Clementine's first Command Card played each turn triggers its DMG, Shield, HP Recovery, Aliemus, and Keyflare effects +[Arg2] {plural:[Arg2]|time|times}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "2"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.clementine.lifeform-reconstruction",
+      "name": "Lifeform Reconstruction",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Remove all your {Symbiosis}, then transform into either {Psychic Trauma} or {Phobic Fixation} on all enemies. Deal [Damage:Arg1] DMG to all enemies. Gain Keyflare equal to [Arg2]% of Clementine's Keyflare Regen.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "150",
+              "180",
+              "210",
+              "240",
+              "270",
+              "300"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "150",
+              "180",
+              "210",
+              "240",
+              "270",
+              "300"
+            ],
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.clementine.subconscious-corrosion",
+      "name": "Subconscious Corrosion",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Gain {STR} equal to 50% of Clementine's ATK and Keyflare equivalent to 300% of Clementine's Keyflare Regen. Removing {Symbiosis} simultaneously triggers the effects of {Psychic Trauma} and {Phobic Fixation}."
+      }
+    }
+  ],
+  "derivedSkills": [
+    {
+      "id": "derived.clementine.phobic-fixation",
+      "name": "Conversion: Phobic Fixation",
+      "fromSkillId": "skill.clementine.lifeform-reconstruction",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "desc": {
+        "template": "For every 1 stack of {Symbiosis} removed, apply 1 stack of {Phobic Fixation} to all enemies. Each stack of {Phobic Fixation} reduces DMG dealt by 3%."
+      }
+    },
+    {
+      "id": "derived.clementine.psychic-trauma",
+      "name": "Conversion: Psychic Trauma",
+      "fromSkillId": "skill.clementine.lifeform-reconstruction",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "desc": {
+        "template": "For every 1 stack of {Symbiosis} removed, inflict 1 stack of {Psychic Trauma} on all enemies. Each stack of {Psychic Trauma} increases DMG taken by 3%."
+      }
+    }
+  ],
+  "talents": [
+    {
+      "id": "talent.clementine.hive-resonance",
+      "name": "Hive Resonance",
+      "family": "passive",
+      "desc": {
+        "template": "Clementine's Command Card gains 1 stack of {Symbiosis} after dealing DMG.\nEach 1 Keyflare Regen attribute provided by Clementine and her equipped Wheel of Destiny & Covenant increases Crit. Rate and Crit. DMG by 0.35%.\nAt the start of the {Ultra Round}, remove all enemies' {Psychic Trauma} and {Phobic Fixation}. For each stack of {Psychic Trauma} removed from all enemies, gain 50 Keyflare; for each stack of {Phobic Fixation} removed from all enemies, other Awakeners gain 2 Aliemus."
+      }
+    },
+    {
+      "id": "talent.clementine.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.clementine.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "·This talent only takes effect in {Astral Reign} stages.\nThis Awaker's CON, ATK, and DEF are increased by [Arg1]%, and this Awaker gains [Arg2] Aliemus after first {Rouse}.\nStrength gained by all Awakers is increased by [Arg3]%.\nWhen Clementine deals DMG to \"Insectoid\" enemies, inflicts {Bleed} equal to [Arg4]% of the DMG dealt. The first time each turn Clementine grants a shield or restores HP, \"Insectoid\" enemies temporarily lose Strength equal to [Arg5]% of Clementine's DEF.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12",
+              "13",
+              "15"
+            ]
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "50",
+              "55",
+              "60",
+              "65",
+              "70",
+              "75",
+              "80",
+              "85",
+              "90",
+              "100"
+            ]
+          },
+          "Arg5": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "21",
+              "22",
+              "23",
+              "24",
+              "25",
+              "26",
+              "27",
+              "28",
+              "30"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.clementine.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "6",
+              "9",
+              "12",
+              "14"
+            ]
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "7",
+              "10",
+              "14",
+              "17"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "6",
+              "9",
+              "11",
+              "14"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.clementine.knocking-on-minds-portal",
+      "name": "Knocking on Mind's Portal",
+      "slot": "E1",
+      "desc": {
+        "template": "Obtain 5 stacks of {Symbiosis} when the battle begins. Base DMG of {Lifeform Reconstruction} +20%."
+      }
+    },
+    {
+      "id": "enlighten.clementine.soul-healing-journey",
+      "name": "Soul Healing Journey",
+      "slot": "E2",
+      "desc": {
+        "template": "{Lifeform Reconstruction} additionally gains 200% of Clementine's Keyflare Regen as Keyflare. For each stack of {Symbiosis} removed, Clementine's Base DMG +3%. At the end of each battle, Clementine's Base DMG +25%."
+      }
+    },
+    {
+      "id": "enlighten.clementine.you-will-recover",
+      "name": "You Will Recover",
+      "slot": "E3",
+      "desc": {
+        "template": "At turn end, obtain 2 stacks of {Symbiosis}. The stacking limit for {Symbiosis}, {Psychic Trauma}, and {Phobic Fixation} is increased to 15."
+      }
+    },
+    {
+      "id": "enlighten.clementine.subconscious-corrosion",
+      "name": "Subconscious Corrosion",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Gain {STR} equal to 50% of Clementine's ATK and Keyflare equivalent to 300% of Clementine's Keyflare Regen. Removing {Symbiosis} simultaneously triggers the effects of {Psychic Trauma} and {Phobic Fixation}."
+      }
+    },
+    {
+      "id": "enlighten.clementine.collective-unconscious",
+      "name": "Collective Unconscious",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Call of Shaggai} is enhanced: DMG instances dealt by Clementine +1, and the {Symbiosis} cap increases to 20."
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "id": "overlay.clementine.phobic-fixation",
+      "name": "Phobic Fixation",
+      "type": "mechanic",
+      "desc": {
+        "template": "<Italic:Under the erosion of the Hive, your fears are laid bare.> For each stack, enemies' Active and {Tentacle DMG} dealt this turn -3%, stacking up to 10 stacks."
+      }
+    },
+    {
+      "id": "overlay.clementine.psychic-trauma",
+      "name": "Psychic Trauma",
+      "type": "mechanic",
+      "desc": {
+        "template": "<Italic:Under the erosion of the Hive, your fears are laid bare.> For each stack, enemies' Active and {Tentacle DMG} taken this turn +3%, stacking up to 10 stacks."
+      }
+    },
+    {
+      "id": "overlay.clementine.symbiosis",
+      "name": "Symbiosis",
+      "type": "mechanic",
+      "desc": {
+        "template": "Her emotions, cognition, and everything else are eternally linked to the Hive Will. {Symbiosis} can be transformed into debuff effects by Clementine's Exalt {Lifeform Reconstruction}, stacking up to 10 stacks."
+      }
+    }
+  ],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0013",
+        "covenant-0005"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0041"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0052"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0078"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0104"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "KEYFLARE_REGEN"
+        ]
+      ],
+      "wheelMainstats": [
+        "KEYFLARE_REGEN"
+      ]
+    }
+  ]
+}

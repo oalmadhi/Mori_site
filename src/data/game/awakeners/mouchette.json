@@ -1,0 +1,573 @@
+{
+  "id": "awakener-0033",
+  "slug": "mouchette",
+  "name": "Mouchette",
+  "displayName": "Mouchette",
+  "realm": "CHAOS",
+  "rarity": "SSR",
+  "type": "ASSAULT",
+  "availability": "LIMITED_ASTRAL_REIGN",
+  "releaseDate": "2025-12-29",
+  "faction": "Outlanders",
+  "tags": [
+    "stun",
+    "pursuit",
+    "death-resistance",
+    "strike"
+  ],
+  "lineupToken": "xe",
+  "ingameId": "C17",
+  "images": {
+    "card": "assets/game/awakeners/mouchette-card.webp",
+    "portrait": "assets/game/awakeners/mouchette.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0029",
+    "wheel-0117"
+  ],
+  "posseIds": [
+    "posse-0046"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/mouchette",
+  "profile": {
+    "title": "Mouchette",
+    "gender": "Female",
+    "birthday": "28-Nov",
+    "voiceActor": "Hasegawa Ikumi"
+  },
+  "stats": {
+    "base": {
+      "CON": 30,
+      "ATK": 35,
+      "DEF": 30
+    },
+    "scaling": {
+      "CON": 1.4,
+      "ATK": 1.65,
+      "DEF": 1.4
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0.4,
+      "KeyflareRegen": 15,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 5.6
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 0,
+      "AliemusRegen": 0.4,
+      "KeyflareRegen": 0,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 5.6
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.mouchette.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Mouchette obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.mouchette.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Mouchette obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.mouchette.mortal-blast",
+      "name": "Mortal Blast",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "1",
+      "keywords": [
+        "retain"
+      ],
+      "desc": {
+        "template": "Counts as a \"Strike\". Deal [Damage:Arg1] DMG to all enemies [Arg2] {plural:[Arg2]|time|times},",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "18",
+              "21",
+              "24",
+              "27",
+              "30"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "2"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.mouchette.shining-crush",
+      "name": "Shining☆Crush",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "desc": {
+        "template": "Counts as a \"Strike\". Deal [Damage:Arg1] DMG to a random enemy [Arg2] {plural:[Arg2]|time|times}, gain [Energy:Arg3] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "30",
+              "36",
+              "42",
+              "48",
+              "54",
+              "60"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "5"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "22",
+              "24",
+              "26",
+              "28",
+              "30"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.mouchette.mist-realm-vestige",
+      "name": "Mist Realm Vestige",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Mouchette gains [Energy:Arg1] Aliemus. {Rouse}: {derived:Dramatic Encounter} DMG instances +2. Each time {derived:Dramatic Encounter} is triggered, Mouchette's \"Strike\" Temporary Final DMG +25%. Immediately generate 1 Temporary {Mortal Blast}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.mouchette.shining-tornado",
+      "name": "Shining☆Tornado",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG to all enemies. This turn, all Awakeners' \"Strike\" DMG +[Arg3].",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "250",
+              "300",
+              "350",
+              "400",
+              "450",
+              "500"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "125",
+              "150",
+              "175",
+              "200",
+              "225",
+              "250"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.mouchette.tornado-of-annihilation",
+      "name": "Tornado of Annihilation☆!",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Hits count +1; for each {Death Resistance} triggered this battle, +1 additional hit.\nSet the Base Arithmetica Cost of the next {Shining☆Crush} to 0. First release each battle additionally inflicts {Fainted} on all enemies."
+      }
+    }
+  ],
+  "derivedSkills": [
+    {
+      "id": "derived.mouchette.dramatic-encounter",
+      "name": "Dramatic Encounter",
+      "fromSkillId": "skill.mouchette.mist-realm-vestige",
+      "family": "command",
+      "types": [
+        "pursuit"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG to a random enemy [Arg2] {plural:[Arg2]|time|times}.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "30",
+            "suffix": "%"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "1"
+          }
+        }
+      }
+    }
+  ],
+  "talents": [
+    {
+      "id": "talent.mouchette.dramatic-encounter",
+      "name": "Dramatic Encounter",
+      "family": "passive",
+      "desc": {
+        "template": "For every 2 \"Strike\" cards played, Mouchette performs a {Pursuit}, randomly dealing 1 instance of DMG equal to 30% of Mouchette's ATK (Counts as a \"Strike\"). This effect can trigger up to 4 times per turn."
+      }
+    },
+    {
+      "id": "talent.mouchette.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Obtain [Arg1] Aliemus after the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.mouchette.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nMouchette's Final DMG against \"Dominator\" enemies +[Arg5]%. All Awakeners' \"Strike\" Base DMG +[Arg3]%. After triggering {Death Resistance}, Mouchette gains [Arg4] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "17",
+              "19",
+              "21",
+              "23",
+              "25",
+              "27",
+              "29",
+              "31",
+              "35"
+            ]
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "23",
+              "26",
+              "29",
+              "32",
+              "35",
+              "38",
+              "41",
+              "44",
+              "50"
+            ]
+          },
+          "Arg5": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "23",
+              "26",
+              "29",
+              "32",
+              "35",
+              "38",
+              "41",
+              "44",
+              "50"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.mouchette.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "6",
+              "9",
+              "12",
+              "14"
+            ]
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "7",
+              "10",
+              "14",
+              "17"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "6",
+              "9",
+              "12",
+              "14"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.mouchette.mist-realm-traveler",
+      "name": "Mist Realm Traveler",
+      "slot": "E1",
+      "desc": {
+        "template": "For every 1% {Death Resistance} Mouchette and her equipped WoD & Covenant have, her Crit. Rate and Crit. DMG +0.15%. Each time {Death Resistance} is triggered, the Crit. DMG provided by {Mist Realm Traveler} +100% for this battle."
+      }
+    },
+    {
+      "id": "enlighten.mouchette.irretrievable-past",
+      "name": "Irretrievable Past",
+      "slot": "E2",
+      "desc": {
+        "template": "{Mortal Blast} generates 1 temporary copy of the last played other \"Strike\" and makes its Arithmetica Cost -1."
+      }
+    },
+    {
+      "id": "enlighten.mouchette.cleave-out-a-future",
+      "name": "Cleave Out a Future",
+      "slot": "E3",
+      "desc": {
+        "template": "{Shining☆Tornado} grants Mouchette +1 hit count this turn."
+      }
+    },
+    {
+      "id": "enlighten.mouchette.tornado-of-annihilation",
+      "name": "Tornado of Annihilation☆!",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Hits count +1; for each {Death Resistance} triggered this battle, +1 additional hit.\nSet the Base Arithmetica Cost of the next {Shining☆Crush} to 0. First release each battle additionally inflicts {Fainted} on all enemies."
+      }
+    },
+    {
+      "id": "enlighten.mouchette.ego-beyond-the-fog",
+      "name": "Ego Beyond the Fog",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Mist Realm Vestige} is enhanced: When played, generate 1 Temporary {Mortal Blast} and reduce the Arithmetica Cost of these 2 {Mortal Blast} to 0. Mouchette's Talent {derived:Dramatic Encounter} trigger limit per turn increases to 5."
+      }
+    }
+  ],
+  "overlays": [],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0014",
+        "covenant-0017",
+        "covenant-0004"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0024"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0055"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0083"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0018",
+            "wheel-0029",
+            "wheel-0093"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "CRIT_RATE"
+        ],
+        [
+          "DEATH_RESISTANCE"
+        ],
+        [
+          "CRIT_DMG"
+        ]
+      ],
+      "wheelMainstats": [
+        "CRIT_RATE",
+        "DEATH_RESISTANCE"
+      ]
+    }
+  ]
+}

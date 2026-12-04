@@ -1,0 +1,669 @@
+{
+  "id": "awakener-0014",
+  "slug": "doresain",
+  "name": "Doresain",
+  "displayName": "Doresain",
+  "realm": "CARO",
+  "rarity": "SSR",
+  "type": "ASSAULT",
+  "availability": "LIMITED_ASTRAL_REIGN",
+  "releaseDate": "2025-07-21",
+  "faction": "Out of the Aeon",
+  "tags": [
+    "vulnerable",
+    "str-up",
+    "pierce-dmg",
+    "self-harm"
+  ],
+  "lineupToken": "xf",
+  "ingameId": "B10",
+  "images": {
+    "card": "assets/game/awakeners/doresain-card.webp",
+    "portrait": "assets/game/awakeners/doresain.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0011",
+    "wheel-0109"
+  ],
+  "posseIds": [
+    "posse-0037"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/doresain",
+  "profile": {
+    "title": "Doresain",
+    "gender": "Male",
+    "birthday": "20-Nov",
+    "voiceActor": "Koyasu Takehito"
+  },
+  "stats": {
+    "base": {
+      "CON": 35,
+      "ATK": 37,
+      "DEF": 31
+    },
+    "scaling": {
+      "CON": 1.65,
+      "ATK": 1.75,
+      "DEF": 1.45
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 52.4,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 15,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0.8,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 2.4,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 0,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0.8,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.doresain.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Doresain obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.doresain.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Doresain obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.doresain.dirge-of-the-fallen",
+      "name": "Dirge of the Fallen",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG to the enemy with lowest HP. This DMG enjoys [Arg2]% {STR} bonus. Gain [Power:Arg3] {STR}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "80",
+              "96",
+              "112",
+              "128",
+              "144",
+              "160"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "300",
+            "suffix": "%"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.doresain.netherward-path",
+      "name": "Netherward Path",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Lose 10% Current HP, deal [Damage:Arg1] DMG to all enemies and inflict 1 turn of {Vulnerable}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "80",
+              "96",
+              "112",
+              "128",
+              "144",
+              "160"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.doresain.crimson-invite",
+      "name": "Crimson Invite",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "3",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Doresain gains [Energy:Arg1] Aliemus. {Rouse}: Gain [Power:Arg2] {STR}. DMG dealt by Doresain gains an extra [Arg3]% {STR} Bonus. After Doresain's first kill each turn, deal {Pure DMG} equal to 50% of the overflow DMG to other enemies.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "24",
+              "28",
+              "32",
+              "36",
+              "40"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "200",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.doresain.necrotic-gala",
+      "name": "Necrotic Gala",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "[{Devour} :This Exalt gains [Arg2]% Crit. Rate and [Power:Arg1] {STR}.] Deal [Damage:Arg3] DMG to the enemy with the lowest HP, benefiting from [Arg4]% {STR} Bonus. For every 1% HP the target has lost, this Exalt's Final DMG is independently increased by 3%. If you currently have 3 {Corpse}, consume them to restore [Heal:Arg5] HP and double the Crit. DMG Bonus this Exalt benefits from.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "12.5",
+              "15",
+              "17.5",
+              "20",
+              "22.5",
+              "25"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "15",
+            "suffix": "%"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "120",
+              "144",
+              "168",
+              "192",
+              "216",
+              "240"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg4": {
+            "kind": "fixed",
+            "value": "500",
+            "suffix": "%"
+          },
+          "Arg5": {
+            "kind": "scaling",
+            "values": [
+              "100",
+              "120",
+              "140",
+              "160",
+              "180",
+              "200"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.doresain.pandemonium-glut",
+      "name": "Pandemonium Glut",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "In this Exalt: Crit. Rate +25%, Base DMG +50%, Final DMG +100%."
+      }
+    }
+  ],
+  "derivedSkills": [
+    {
+      "id": "derived.doresain.evernights-revel",
+      "name": "Evernight's Revel",
+      "fromSkillId": "talent.doresain.festering-grace",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "keywords": [
+        "exhaust",
+        "retain"
+      ],
+      "desc": {
+        "template": "Deal [Damage:Arg1] {Pierce DMG} to all enemies.\nCan carry a {overlay:Devoured Memories} bonus from Soulforge Aptitude.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "40",
+            "suffix": "%"
+          }
+        }
+      }
+    }
+  ],
+  "talents": [
+    {
+      "id": "talent.doresain.casket-harvest",
+      "name": "Casket Harvest",
+      "family": "passive",
+      "desc": {
+        "template": "Doresain gathers 1 {Corpse} after killing an enemy or dealing Exalt DMG to a Boss.\nHe can keep up to 3 stacks of {Corpse}, which is {Retained} throughout the exploration."
+      }
+    },
+    {
+      "id": "talent.doresain.festering-grace",
+      "name": "Festering Grace",
+      "family": "passive",
+      "desc": {
+        "template": "After Doresain gains a {Corpse}, put 1 {derived:Evernight's Revel} into hand."
+      }
+    },
+    {
+      "id": "talent.doresain.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.doresain.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nAll teammates' {STR} Generation effect +[Arg3]%.\nWhen Doresain kills \"Departed\" enemies, he obtains [Arg4] Aliemus.\nWhen you gain a {Corpse}, the {derived:Evernight's Revel} you gain gets {overlay:Devoured Memories}.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12",
+              "13",
+              "15"
+            ]
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "30",
+              "32",
+              "34",
+              "36",
+              "38",
+              "40",
+              "42",
+              "44",
+              "46",
+              "50"
+            ]
+          },
+          "Arg5": {
+            "kind": "linear",
+            "base": "1",
+            "gain": "1"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.doresain.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "7",
+              "10",
+              "14",
+              "17"
+            ]
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "7",
+              "11",
+              "14",
+              "18"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.doresain.feasts-overture",
+      "name": "Feast's Overture",
+      "slot": "E1",
+      "desc": {
+        "template": "For every 1% Crit. DMG Doresain and his equipped WoD & Covenant have, increase his Crit. Rate by 0.1%."
+      }
+    },
+    {
+      "id": "enlighten.doresain.hollow-whispers",
+      "name": "Hollow Whispers",
+      "slot": "E2",
+      "desc": {
+        "template": "For every 1% HP missing, Doresain's Command Cards' Base DMG, Shield, and Aliemus +1%."
+      }
+    },
+    {
+      "id": "enlighten.doresain.evernights-revel",
+      "name": "Evernight's Revel",
+      "slot": "E3",
+      "desc": {
+        "template": "{derived:Evernight's Revel} Base DMG further +300%. Each time played, this turn's subsequent {derived:Evernight's Revel} enjoy an additional 100% {STR} bonus."
+      }
+    },
+    {
+      "id": "enlighten.doresain.pandemonium-glut",
+      "name": "Pandemonium Glut",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "In this Exalt: Crit. Rate +25%, Base DMG +50%, Final DMG +100%."
+      }
+    },
+    {
+      "id": "enlighten.doresain.styx-uncrossed",
+      "name": "Styx Uncrossed",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Crimson Invite} is enhanced: When played, immediately deal {Pure DMG} equal to 20% of current HP to all enemies. After Doresain's first kill each turn, deal {Pure DMG} to other enemies that equals 100% of overflow DMG."
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "id": "overlay.doresain.corpse",
+      "name": "Corpse",
+      "type": "mechanic",
+      "desc": {
+        "template": "Up to 3 Corpses can be stored. When all 3 are present, the next {Necrotic Gala} consumes them for an enhanced effect. Corpses persist between battles."
+      }
+    },
+    {
+      "id": "overlay.doresain.devoured-memories",
+      "name": "Devoured Memories",
+      "type": "mechanic",
+      "desc": {
+        "template": "Each copy of {derived:Evernight's Revel} can carry one bonus. For a {Corpse} taken from an enemy, the source's trait determines which bonus can be added. {Cruel Homage} rolls one random bonus instead.\nHumanoid: Gain temporary {STR} equal to [Arg1] of Doresain's ATK.\nAequor: Add [Arg2] of Doresain's Max HP to {Crimson Furnace}.\nBeast: Doresain gains [Arg3] fixed Aliemus.\nAwakener: Gain [Arg4] Keyflare.\nUnknown: Gain 1 Arithmetica.\nCaro: Gain [Arg5] {Embryo Fusion}.\nMutant: Apply {Corrosion} equal to the damage dealt.\nSculptors: Gain [Arg6] temporary DMG Amp.\nUltra: Draw 2 cards.\nLightbearer Followers: This card takes effect one additional time.\nSnowfield: Gain [Arg7] temporary Realm Mastery.\nDeparted: Gain [Arg8] percentage points of {Death Resistance}, before the usual reduction from previous triggers.\nPlant: Apply {Poison} equal to the damage dealt.\nMystia Committee: Temporarily apply {STR▼} to all enemies equal to [Arg9] of Doresain's DEF.\nKindreds of Rapture: Gain temporary {Counter} equal to the damage dealt.\nInsectoid: Each other Awakener gains 10 fixed Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "33",
+            "gain": "3",
+            "suffix": "%"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "22",
+            "gain": "2",
+            "suffix": "%"
+          },
+          "Arg3": {
+            "kind": "linear",
+            "base": "16",
+            "gain": "1"
+          },
+          "Arg4": {
+            "kind": "linear",
+            "base": "170",
+            "gain": "20"
+          },
+          "Arg5": {
+            "kind": "linear",
+            "base": "23",
+            "gain": "3"
+          },
+          "Arg6": {
+            "kind": "linear",
+            "base": "23",
+            "gain": "3",
+            "suffix": "%"
+          },
+          "Arg7": {
+            "kind": "linear",
+            "base": "55",
+            "gain": "5"
+          },
+          "Arg8": {
+            "kind": "linear",
+            "base": "17",
+            "gain": "2"
+          },
+          "Arg9": {
+            "kind": "linear",
+            "base": "16",
+            "gain": "1",
+            "suffix": "%"
+          }
+        }
+      }
+    }
+  ],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0014",
+        "covenant-0004"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0011"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0008"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0083"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0028",
+            "wheel-0137"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "CRIT_RATE"
+        ],
+        [
+          "CRIT_DMG"
+        ],
+        [
+          "KEYFLARE_REGEN"
+        ]
+      ],
+      "wheelMainstats": [
+        "CRIT_RATE",
+        "CRIT_DMG"
+      ]
+    }
+  ]
+}

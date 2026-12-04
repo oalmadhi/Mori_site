@@ -1,0 +1,701 @@
+{
+  "id": "awakener-0008",
+  "slug": "castor",
+  "name": "Castor",
+  "displayName": "Castor",
+  "realm": "ULTRA",
+  "rarity": "SSR",
+  "type": "WARDEN",
+  "availability": "LIMITED_ASTRAL_REIGN",
+  "releaseDate": "2025-06-02",
+  "faction": "The Fools",
+  "tags": [
+    "weakness",
+    "corrosion",
+    "draw"
+  ],
+  "lineupToken": "6",
+  "ingameId": "D11",
+  "images": {
+    "card": "assets/game/awakeners/castor-card.webp",
+    "portrait": "assets/game/awakeners/castor.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0039",
+    "wheel-0112"
+  ],
+  "posseIds": [
+    "posse-0036"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/castor",
+  "profile": {
+    "title": "Castor",
+    "gender": "Male",
+    "birthday": "20-Jun",
+    "voiceActor": "Kato Shinya"
+  },
+  "stats": {
+    "base": {
+      "CON": 35,
+      "ATK": 32,
+      "DEF": 37
+    },
+    "scaling": {
+      "CON": 1.65,
+      "ATK": 1.5,
+      "DEF": 1.75
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 51.2,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 15,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 1.6,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 1.2,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 0,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 1.6,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.castor.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Castor obtains [Energy:Arg2] Aliemus. {Quasar}: Shuffle 1 {derived:Onyx Plume} into the Draw Pile and gain [Block:Arg3] Shield.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "18",
+              "21",
+              "24",
+              "27",
+              "30"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.castor.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Castor obtains [Energy:Arg2] Aliemus. {Quasar}: Shuffle 1 {derived:Onyx Plume} into the Draw Pile, gain [Block:Arg3] Shield.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "18",
+              "21",
+              "24",
+              "27",
+              "30"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.castor.umbral-flight",
+      "name": "Umbral Flight",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG [Arg2] {plural:[Arg2]|time|times}, increase other allies' Temporary Crit. DMG by [Arg3]%. {Quasar}: Shuffle 1 {derived:Onyx Plume} into the Draw Pile and gain [Block:Arg4] Shield.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "35",
+              "42",
+              "49",
+              "56",
+              "63",
+              "70"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "3"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "27",
+              "29",
+              "31",
+              "33",
+              "35"
+            ],
+            "suffix": "%"
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "18",
+              "21",
+              "24",
+              "27",
+              "30"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.castor.stygian-wings",
+      "name": "Stygian Wings",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield, inflict {Weakness} on all enemies for 1 turn. {Quasar}: Shuffle 1 {derived:Onyx Plume} into the Draw Pile, Gain [Block:Arg3] Shield.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "18",
+              "21",
+              "24",
+              "27",
+              "30"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.castor.skybound-oath",
+      "name": "Skybound Oath",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Castor gains [Energy:Arg1] Aliemus. {Rouse}: Castor's DMG always critically hits; after playing {derived:Onyx Plume}, inflict [Corrosion:Arg2] {plural:[Corrosion:Arg2]|stack|stacks} of {Corrosion} on the target. Gain +50% Shield from keeping {derived:Onyx Plume} cards in hand at turn ends.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "160",
+              "192",
+              "224",
+              "256",
+              "288",
+              "320"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.castor.dirge-of-the-unbroken",
+      "name": "Dirge of the Unbroken",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield and shuffle [Arg2] {derived:Onyx Plume} into the Draw Pile.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "45",
+              "54",
+              "63",
+              "72",
+              "81",
+              "90"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "3"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.castor.over-the-sea-of-thorns",
+      "name": "Over the Sea of Thorns",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Add 3 additional {derived:Onyx Plume} to your hand. This turn, increase the amount of Shield {Retained} by {derived:Onyx Plume} by 10% of Castor's DEF, and each time you play an {derived:Onyx Plume} card, additionally inflict Castor's ATK*160% stacks of {Corrosion}."
+      }
+    }
+  ],
+  "derivedSkills": [
+    {
+      "id": "derived.castor.onyx-plume",
+      "name": "Onyx Plume",
+      "fromSkillId": "skill.castor.skybound-oath",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "keywords": [
+        "retain",
+        "exhaust"
+      ],
+      "desc": {
+        "template": "Deal [Damage:Arg2] DMG and draw [Arg1] {plural:[Arg1]|card|cards}. {Retain}: Gain [Block:Arg3] Shield.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "1"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "70",
+            "suffix": "%"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "10",
+            "suffix": "%"
+          }
+        }
+      }
+    }
+  ],
+  "talents": [
+    {
+      "id": "talent.castor.cleansing-feathers",
+      "name": "Cleansing Feathers",
+      "family": "passive",
+      "desc": {
+        "template": "Playing {derived:Onyx Plume} for the first time each turn inflicts 840% of Castor's ATK as {Corrosion} on all enemies and grants 10 Aliemus.\nFor every 1% DMG Amplification that Castor has, the Base amount of {Corrosion} inflicted +1%.\nAfter the battle,{Corrosion} inflicted by Castor permanently +20% during this Exploration.\n{Corrosion} inflicted in Boss Battles doubles.\nAfter inflicting {Corrosion}, Castor's DMG output +5% of the amount inflicted this turn.\nDMG dealt by Castor does not remove {Corrosion}."
+      }
+    },
+    {
+      "id": "talent.castor.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.castor.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nPlaying {derived:Onyx Plume} will not add {Arithmetica Harmony}. {Corrosion} inflicted with {Cleansing Feathers} +[Arg3]% of Castor's ATK. {Corrosion} inflicted to enemies of the \"Church of the Lightbearer\" +[Arg4]%.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "200",
+              "220",
+              "240",
+              "260",
+              "280",
+              "300",
+              "320",
+              "340",
+              "360",
+              "400"
+            ]
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "23",
+              "26",
+              "29",
+              "32",
+              "35",
+              "38",
+              "41",
+              "44",
+              "50"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.castor.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "7",
+              "10",
+              "14",
+              "17"
+            ]
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "7",
+              "11",
+              "14",
+              "18"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.castor.caged-underground",
+      "name": "Caged Underground",
+      "slot": "E1",
+      "desc": {
+        "template": "At battle start, place 1 {derived:Onyx Plume} into hand."
+      }
+    },
+    {
+      "id": "enlighten.castor.unyielding-will",
+      "name": "Unyielding Will",
+      "slot": "E2",
+      "desc": {
+        "template": "For every {derived:Onyx Plume} in hand, playing {Stygian Wings} grants 5 Aliemus. For every {derived:Onyx Plume} you play, the Arithmetica Cost of {Umbral Flight} -1 this turn."
+      }
+    },
+    {
+      "id": "enlighten.castor.sky-eclipsing-wings",
+      "name": "Sky-Eclipsing Wings",
+      "slot": "E3",
+      "desc": {
+        "template": "For every 3 {derived:Onyx Plume} you play, obtain 1 Arithmetica and increase Castor's Final DMG by 10% in this battle."
+      }
+    },
+    {
+      "id": "enlighten.castor.over-the-sea-of-thorns",
+      "name": "Over the Sea of Thorns",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Add 3 additional {derived:Onyx Plume} to your hand. This turn, increase the amount of Shield {Retained} by {derived:Onyx Plume} by 10% of Castor's DEF, and each time you play an {derived:Onyx Plume} card, additionally inflict Castor's ATK*160% stacks of {Corrosion}."
+      }
+    },
+    {
+      "id": "enlighten.castor.nox-diouskouron",
+      "name": "Nox Diouskouron",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Skybound Oath} is enhanced: Castor's first {derived:Onyx Plume} each turn inflicts {Cleansing Feathers} {Corrosion} on the front-row enemy. {Corrosion} removal DMG: 300% → 500%."
+      }
+    }
+  ],
+  "overlays": [],
+  "builds": [
+    {
+      "id": "general-dps",
+      "label": "General/DPS",
+      "covenantIds": [
+        "covenant-0017",
+        "covenant-0005",
+        "covenant-0020"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0121"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0005"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0080"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0094",
+            "wheel-0006",
+            "wheel-0112"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "DMG_AMP"
+        ],
+        [
+          "CRIT_DMG"
+        ]
+      ],
+      "wheelMainstats": [
+        "DMG_AMP",
+        "CRIT_DMG"
+      ]
+    },
+    {
+      "id": "tank-focus",
+      "label": "Tank Focus",
+      "covenantIds": [
+        "covenant-0008",
+        "covenant-0018"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0039"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0052"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0091"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0094",
+            "wheel-0021"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "DMG_AMP"
+        ],
+        [
+          "DEATH_RESISTANCE"
+        ]
+      ],
+      "wheelMainstats": [
+        "DMG_AMP",
+        "DEATH_RESISTANCE"
+      ]
+    },
+    {
+      "id": "support",
+      "label": "Support",
+      "covenantIds": [
+        "covenant-0005",
+        "covenant-0010"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0039"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0052"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0080"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0094"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "DMG_AMP"
+        ],
+        [
+          "DEATH_RESISTANCE"
+        ]
+      ],
+      "wheelMainstats": [
+        "DMG_AMP",
+        "DEATH_RESISTANCE"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2172 @@
+{
+  "awakener-0001": {
+    "type": "awakener",
+    "name": "24",
+    "hash": "d9796d1c1685"
+  },
+  "awakener-0002": {
+    "type": "awakener",
+    "name": "Agrippa",
+    "hash": "2cf794e04245"
+  },
+  "awakener-0003": {
+    "type": "awakener",
+    "name": "Aigis",
+    "hash": "bdd10d321a36"
+  },
+  "awakener-0004": {
+    "type": "awakener",
+    "name": "Alva",
+    "hash": "7ce710ff88a2"
+  },
+  "awakener-0005": {
+    "type": "awakener",
+    "name": "Aurita",
+    "hash": "6c6955ed4fed"
+  },
+  "awakener-0006": {
+    "type": "awakener",
+    "name": "Caecus",
+    "hash": "6dd5dc4412d4"
+  },
+  "awakener-0007": {
+    "type": "awakener",
+    "name": "Casiah",
+    "hash": "f60873ee7d0a"
+  },
+  "awakener-0008": {
+    "type": "awakener",
+    "name": "Castor",
+    "hash": "e7064e1e5ff2"
+  },
+  "awakener-0009": {
+    "type": "awakener",
+    "name": "Celeste",
+    "hash": "5cbdb6860bdf"
+  },
+  "awakener-0010": {
+    "type": "awakener",
+    "name": "Clementine",
+    "hash": "13a809aee466"
+  },
+  "awakener-0011": {
+    "type": "awakener",
+    "name": "Corposant",
+    "hash": "4012df921e7c"
+  },
+  "awakener-0012": {
+    "type": "awakener",
+    "name": "Daffodil",
+    "hash": "f2b199b2bb47"
+  },
+  "awakener-0013": {
+    "type": "awakener",
+    "name": "Doll",
+    "hash": "f2bec739bfba"
+  },
+  "awakener-0014": {
+    "type": "awakener",
+    "name": "Doresain",
+    "hash": "55d3221904d2"
+  },
+  "awakener-0015": {
+    "type": "awakener",
+    "name": "Erica",
+    "hash": "8f6602275b0a"
+  },
+  "awakener-0016": {
+    "type": "awakener",
+    "name": "Faint",
+    "hash": "f2bda0d45ed1"
+  },
+  "awakener-0017": {
+    "type": "awakener",
+    "name": "Faros",
+    "hash": "9c5432a2b898"
+  },
+  "awakener-0018": {
+    "type": "awakener",
+    "name": "Doll: Inferno",
+    "hash": "dc691476f80a"
+  },
+  "awakener-0019": {
+    "type": "awakener",
+    "name": "Helot: Catena",
+    "hash": "2a82ab5ae5bf"
+  },
+  "awakener-0020": {
+    "type": "awakener",
+    "name": "Ramona: Timeworn",
+    "hash": "a1ccc81a2b12"
+  },
+  "awakener-0021": {
+    "type": "awakener",
+    "name": "Goliath",
+    "hash": "5fbd29c370dc"
+  },
+  "awakener-0022": {
+    "type": "awakener",
+    "name": "Hameln",
+    "hash": "09a2f9c6539b"
+  },
+  "awakener-0023": {
+    "type": "awakener",
+    "name": "Helot",
+    "hash": "ac9da3c28656"
+  },
+  "awakener-0024": {
+    "type": "awakener",
+    "name": "Horla",
+    "hash": "ac58073d896c"
+  },
+  "awakener-0025": {
+    "type": "awakener",
+    "name": "Jenkin",
+    "hash": "aa92bc594323"
+  },
+  "awakener-0026": {
+    "type": "awakener",
+    "name": "Karen",
+    "hash": "9efeb76828df"
+  },
+  "awakener-0027": {
+    "type": "awakener",
+    "name": "Kathigu-Ra",
+    "hash": "4447f0dc3fea"
+  },
+  "awakener-0028": {
+    "type": "awakener",
+    "name": "Leigh",
+    "hash": "a2a1eff24ac2"
+  },
+  "awakener-0029": {
+    "type": "awakener",
+    "name": "Lily",
+    "hash": "56d9425e4b18"
+  },
+  "awakener-0030": {
+    "type": "awakener",
+    "name": "Liz",
+    "hash": "c73cf1c123b3"
+  },
+  "awakener-0031": {
+    "type": "awakener",
+    "name": "Lotan",
+    "hash": "342dca9af9c2"
+  },
+  "awakener-0032": {
+    "type": "awakener",
+    "name": "Miryam",
+    "hash": "f03a14413865"
+  },
+  "awakener-0033": {
+    "type": "awakener",
+    "name": "Mouchette",
+    "hash": "bca800a3d3ef"
+  },
+  "awakener-0034": {
+    "type": "awakener",
+    "name": "Murphy",
+    "hash": "aaa90797450a"
+  },
+  "awakener-0035": {
+    "type": "awakener",
+    "name": "Murphy: Fauxborn",
+    "hash": "d765355aefad"
+  },
+  "awakener-0036": {
+    "type": "awakener",
+    "name": "Nautila",
+    "hash": "e10d248378a0"
+  },
+  "awakener-0037": {
+    "type": "awakener",
+    "name": "Nymphaea",
+    "hash": "1cc56ba3440d"
+  },
+  "awakener-0038": {
+    "type": "awakener",
+    "name": "Ogier",
+    "hash": "305f2079f56b"
+  },
+  "awakener-0039": {
+    "type": "awakener",
+    "name": "Pandia",
+    "hash": "3ab9fd894707"
+  },
+  "awakener-0040": {
+    "type": "awakener",
+    "name": "Pickman",
+    "hash": "f48665343b0d"
+  },
+  "awakener-0041": {
+    "type": "awakener",
+    "name": "Pollux",
+    "hash": "e2839334ce03"
+  },
+  "awakener-0042": {
+    "type": "awakener",
+    "name": "Ramona",
+    "hash": "ef7000121497"
+  },
+  "awakener-0043": {
+    "type": "awakener",
+    "name": "Ryker",
+    "hash": "29abb080285e"
+  },
+  "awakener-0044": {
+    "type": "awakener",
+    "name": "Salvador",
+    "hash": "a354829ed473"
+  },
+  "awakener-0045": {
+    "type": "awakener",
+    "name": "Sanga",
+    "hash": "35ee31068454"
+  },
+  "awakener-0046": {
+    "type": "awakener",
+    "name": "Sorel",
+    "hash": "a71c09c1ee2d"
+  },
+  "awakener-0047": {
+    "type": "awakener",
+    "name": "Tawil",
+    "hash": "e3999862d180"
+  },
+  "awakener-0048": {
+    "type": "awakener",
+    "name": "Thais",
+    "hash": "42d83bfbf014"
+  },
+  "awakener-0049": {
+    "type": "awakener",
+    "name": "Tinct",
+    "hash": "1444d03169f0"
+  },
+  "awakener-0050": {
+    "type": "awakener",
+    "name": "Tulu",
+    "hash": "48f3c0c501ae"
+  },
+  "awakener-0051": {
+    "type": "awakener",
+    "name": "Uvhash",
+    "hash": "a4656a03831e"
+  },
+  "awakener-0052": {
+    "type": "awakener",
+    "name": "Wanda",
+    "hash": "8034534c3619"
+  },
+  "awakener-0053": {
+    "type": "awakener",
+    "name": "Winkle",
+    "hash": "b6b99583bc30"
+  },
+  "awakener-0054": {
+    "type": "awakener",
+    "name": "Xu",
+    "hash": "27cfdd289266"
+  },
+  "awakener-0055": {
+    "type": "awakener",
+    "name": "Vortice",
+    "hash": "d93910acb8d0"
+  },
+  "awakener-0056": {
+    "type": "awakener",
+    "name": "Arachne",
+    "hash": "784d7c0d70b6"
+  },
+  "awakener-0057": {
+    "type": "awakener",
+    "name": "Saya",
+    "hash": "5e9100bf19a6"
+  },
+  "awakener-0058": {
+    "type": "awakener",
+    "name": "Pontos",
+    "hash": "562191539d23"
+  },
+  "awakener-0059": {
+    "type": "awakener",
+    "name": "Lotan: Cetarchon",
+    "hash": "e34faa996dba"
+  },
+  "awakener-0060": {
+    "type": "awakener",
+    "name": "Caraboo",
+    "hash": "da6a905433e2"
+  },
+  "awakener-0061": {
+    "type": "awakener",
+    "name": "Ogier: Oathbound",
+    "hash": "1fabeec70f5a"
+  },
+  "awakener-0062": {
+    "type": "awakener",
+    "name": "Vivian",
+    "hash": "3db884b8733d"
+  },
+  "awakener-0063": {
+    "type": "awakener",
+    "name": "Tulu: Godking",
+    "hash": "91b4d0125b6e"
+  },
+  "wheel-0001": {
+    "type": "wheel",
+    "name": "Merciful Nurturing",
+    "hash": "2fbf257104d6"
+  },
+  "wheel-0002": {
+    "type": "wheel",
+    "name": "Tablet of Scriptures",
+    "hash": "fe613ee688cc"
+  },
+  "wheel-0003": {
+    "type": "wheel",
+    "name": "Winter's Requiem",
+    "hash": "ee48b900806d"
+  },
+  "wheel-0004": {
+    "type": "wheel",
+    "name": "By Rose Alone",
+    "hash": "131ab421101c"
+  },
+  "wheel-0005": {
+    "type": "wheel",
+    "name": "Chains Unbound",
+    "hash": "59eda3327e78"
+  },
+  "wheel-0006": {
+    "type": "wheel",
+    "name": "Drowning in Crimson",
+    "hash": "6213bb873e29"
+  },
+  "wheel-0007": {
+    "type": "wheel",
+    "name": "Pale Descendant",
+    "hash": "b374f1d7bd00"
+  },
+  "wheel-0008": {
+    "type": "wheel",
+    "name": "Bloody Feast",
+    "hash": "4f30f4d00593"
+  },
+  "wheel-0009": {
+    "type": "wheel",
+    "name": "The Glutton's Tale",
+    "hash": "6f4fcf2930a7"
+  },
+  "wheel-0010": {
+    "type": "wheel",
+    "name": "Lullaby Devoured",
+    "hash": "4e6c14e8ae97"
+  },
+  "wheel-0011": {
+    "type": "wheel",
+    "name": "Kiss of Repose",
+    "hash": "6e777154513c"
+  },
+  "wheel-0012": {
+    "type": "wheel",
+    "name": "Paradoxical Realism",
+    "hash": "f6455c3a9284"
+  },
+  "wheel-0013": {
+    "type": "wheel",
+    "name": "Vain Regrets",
+    "hash": "6c49ee220af2"
+  },
+  "wheel-0014": {
+    "type": "wheel",
+    "name": "Rewinding Time",
+    "hash": "1ab02657ba55"
+  },
+  "wheel-0015": {
+    "type": "wheel",
+    "name": "Deathless Ascent",
+    "hash": "6ddec70c754c"
+  },
+  "wheel-0016": {
+    "type": "wheel",
+    "name": "Manikin of Oblivion",
+    "hash": "1bf2ac981037"
+  },
+  "wheel-0017": {
+    "type": "wheel",
+    "name": "A Knight's Vow",
+    "hash": "c8f73e8e8072"
+  },
+  "wheel-0018": {
+    "type": "wheel",
+    "name": "Celestial Beast",
+    "hash": "7db1003e14e4"
+  },
+  "wheel-0019": {
+    "type": "wheel",
+    "name": "Hour of Fortune",
+    "hash": "a2067f425430"
+  },
+  "wheel-0020": {
+    "type": "wheel",
+    "name": "Aberrant Devour",
+    "hash": "fabd15a54d97"
+  },
+  "wheel-0021": {
+    "type": "wheel",
+    "name": "Memory Spiral",
+    "hash": "d438d82a10fa"
+  },
+  "wheel-0022": {
+    "type": "wheel",
+    "name": "Gift of Decay",
+    "hash": "e41646006131"
+  },
+  "wheel-0023": {
+    "type": "wheel",
+    "name": "Drifting in Desire",
+    "hash": "49e5060b4d1e"
+  },
+  "wheel-0024": {
+    "type": "wheel",
+    "name": "Grace Through Pain",
+    "hash": "f931bfd8bdef"
+  },
+  "wheel-0025": {
+    "type": "wheel",
+    "name": "Will Unyielding",
+    "hash": "62297c4716e1"
+  },
+  "wheel-0026": {
+    "type": "wheel",
+    "name": "Silent Banquet",
+    "hash": "171f8e3057dc"
+  },
+  "wheel-0027": {
+    "type": "wheel",
+    "name": "Wheel Unseen",
+    "hash": "d429fd249279"
+  },
+  "wheel-0028": {
+    "type": "wheel",
+    "name": "Amber-Tinted Death",
+    "hash": "2ff08bc8e202"
+  },
+  "wheel-0029": {
+    "type": "wheel",
+    "name": "Doomsday Rampage",
+    "hash": "e793a80492df"
+  },
+  "wheel-0030": {
+    "type": "wheel",
+    "name": "Fouetté",
+    "hash": "6052a8a9f5c0"
+  },
+  "wheel-0031": {
+    "type": "wheel",
+    "name": "Treasured Rarity",
+    "hash": "d4c5cd6cd78d"
+  },
+  "wheel-0032": {
+    "type": "wheel",
+    "name": "Song of the Bound",
+    "hash": "1ee724b2b031"
+  },
+  "wheel-0033": {
+    "type": "wheel",
+    "name": "Queen's Edict",
+    "hash": "027665932d37"
+  },
+  "wheel-0034": {
+    "type": "wheel",
+    "name": "Incalculable Factor",
+    "hash": "515612559785"
+  },
+  "wheel-0035": {
+    "type": "wheel",
+    "name": "The Last Verse",
+    "hash": "34bf2a1a8227"
+  },
+  "wheel-0036": {
+    "type": "wheel",
+    "name": "Path Forsaken",
+    "hash": "716b04a6aede"
+  },
+  "wheel-0037": {
+    "type": "wheel",
+    "name": "Core Meltdown",
+    "hash": "052c8e6c1c11"
+  },
+  "wheel-0038": {
+    "type": "wheel",
+    "name": "Happy Magic Show",
+    "hash": "380282b78ebc"
+  },
+  "wheel-0039": {
+    "type": "wheel",
+    "name": "Unbearable Freedom",
+    "hash": "e6668d8cece1"
+  },
+  "wheel-0040": {
+    "type": "wheel",
+    "name": "Eternal Requiem",
+    "hash": "bb91d4c23607"
+  },
+  "wheel-0041": {
+    "type": "wheel",
+    "name": "Veiled Anguish",
+    "hash": "767226034169"
+  },
+  "wheel-0042": {
+    "type": "wheel",
+    "name": "Twisted Knight Ballad",
+    "hash": "c3309fe1c7af"
+  },
+  "wheel-0043": {
+    "type": "wheel",
+    "name": "Special Training",
+    "hash": "64f8f52f5b08"
+  },
+  "wheel-0044": {
+    "type": "wheel",
+    "name": "School Day",
+    "hash": "0a2be839be7e"
+  },
+  "wheel-0045": {
+    "type": "wheel",
+    "name": "Dear Papa Noel",
+    "hash": "5bcbad5690b5"
+  },
+  "wheel-0046": {
+    "type": "wheel",
+    "name": "Countdown Moment",
+    "hash": "3b49bdd25960"
+  },
+  "wheel-0047": {
+    "type": "wheel",
+    "name": "Stakes of Wisdom",
+    "hash": "895c123794d5"
+  },
+  "wheel-0048": {
+    "type": "wheel",
+    "name": "Unsent Flowers",
+    "hash": "59c02c1fde53"
+  },
+  "wheel-0049": {
+    "type": "wheel",
+    "name": "Roses in Mud",
+    "hash": "43606ba13dcb"
+  },
+  "wheel-0050": {
+    "type": "wheel",
+    "name": "Hymn of the Sovereign",
+    "hash": "2edbd7f4044e"
+  },
+  "wheel-0051": {
+    "type": "wheel",
+    "name": "Shrouded Birth",
+    "hash": "ea978b4cd791"
+  },
+  "wheel-0052": {
+    "type": "wheel",
+    "name": "Amidst the Downpour",
+    "hash": "ebdb01fe1331"
+  },
+  "wheel-0053": {
+    "type": "wheel",
+    "name": "Fin of Sorrow",
+    "hash": "00b2a1791228"
+  },
+  "wheel-0054": {
+    "type": "wheel",
+    "name": "Dream of the Sea",
+    "hash": "900639f15f14"
+  },
+  "wheel-0055": {
+    "type": "wheel",
+    "name": "Blade of the Titan",
+    "hash": "3b1a082cd294"
+  },
+  "wheel-0056": {
+    "type": "wheel",
+    "name": "Power of the Pious",
+    "hash": "97b54610090e"
+  },
+  "wheel-0057": {
+    "type": "wheel",
+    "name": "Death of Ms. Coral",
+    "hash": "7612c1e51b89"
+  },
+  "wheel-0058": {
+    "type": "wheel",
+    "name": "Sail of Providence",
+    "hash": "63d7423df368"
+  },
+  "wheel-0059": {
+    "type": "wheel",
+    "name": "Flamebound Navigator",
+    "hash": "9c739e932d71"
+  },
+  "wheel-0060": {
+    "type": "wheel",
+    "name": "The Faraway Eden",
+    "hash": "24d9fd3e758d"
+  },
+  "wheel-0061": {
+    "type": "wheel",
+    "name": "Gluttony",
+    "hash": "31064909825a"
+  },
+  "wheel-0062": {
+    "type": "wheel",
+    "name": "Frenzy",
+    "hash": "c37ffeef591e"
+  },
+  "wheel-0063": {
+    "type": "wheel",
+    "name": "Favor",
+    "hash": "af37cb5e739e"
+  },
+  "wheel-0064": {
+    "type": "wheel",
+    "name": "Emerge",
+    "hash": "99d5ae38b060"
+  },
+  "wheel-0065": {
+    "type": "wheel",
+    "name": "Delirium",
+    "hash": "6938b27eabcb"
+  },
+  "wheel-0066": {
+    "type": "wheel",
+    "name": "Whisper",
+    "hash": "0babe971de61"
+  },
+  "wheel-0067": {
+    "type": "wheel",
+    "name": "Hope",
+    "hash": "af9d8f2d92fe"
+  },
+  "wheel-0068": {
+    "type": "wheel",
+    "name": "Epiphany",
+    "hash": "00620bc8f0bf"
+  },
+  "wheel-0069": {
+    "type": "wheel",
+    "name": "Punishment",
+    "hash": "9f9b1ba3b50f"
+  },
+  "wheel-0070": {
+    "type": "wheel",
+    "name": "Blessing",
+    "hash": "51693661b592"
+  },
+  "wheel-0071": {
+    "type": "wheel",
+    "name": "Vitality",
+    "hash": "09c5303db78d"
+  },
+  "wheel-0072": {
+    "type": "wheel",
+    "name": "Exile",
+    "hash": "12401a429ab0"
+  },
+  "wheel-0073": {
+    "type": "wheel",
+    "name": "Suction",
+    "hash": "330ca6711b86"
+  },
+  "wheel-0074": {
+    "type": "wheel",
+    "name": "Aged",
+    "hash": "6516d0c57bf3"
+  },
+  "wheel-0076": {
+    "type": "wheel",
+    "name": "Insight",
+    "hash": "55c17a6952ea"
+  },
+  "wheel-0077": {
+    "type": "wheel",
+    "name": "Duty's Gravitas",
+    "hash": "2a963b8045cb"
+  },
+  "wheel-0078": {
+    "type": "wheel",
+    "name": "Elevated Focus",
+    "hash": "47e96a16bf06"
+  },
+  "wheel-0079": {
+    "type": "wheel",
+    "name": "Cursed Binding",
+    "hash": "2c571473617f"
+  },
+  "wheel-0080": {
+    "type": "wheel",
+    "name": "Sever and Scar",
+    "hash": "4906dc7ca064"
+  },
+  "wheel-0081": {
+    "type": "wheel",
+    "name": "Cloaked in the Night",
+    "hash": "c8610ea1818d"
+  },
+  "wheel-0082": {
+    "type": "wheel",
+    "name": "Adventurer's Pack",
+    "hash": "ff5d72f7a5fb"
+  },
+  "wheel-0083": {
+    "type": "wheel",
+    "name": "Analysis of Death",
+    "hash": "cec67a7b0b65"
+  },
+  "wheel-0084": {
+    "type": "wheel",
+    "name": "To My Dearest Friend",
+    "hash": "6b1f5b7358da"
+  },
+  "wheel-0085": {
+    "type": "wheel",
+    "name": "Memory Syndrome",
+    "hash": "23b5207f6c50"
+  },
+  "wheel-0086": {
+    "type": "wheel",
+    "name": "Mind Barrier",
+    "hash": "0aee309feda9"
+  },
+  "wheel-0087": {
+    "type": "wheel",
+    "name": "Critical Point",
+    "hash": "114b3e5e5c22"
+  },
+  "wheel-0088": {
+    "type": "wheel",
+    "name": "Nobleman's Staff",
+    "hash": "423e85b41c31"
+  },
+  "wheel-0089": {
+    "type": "wheel",
+    "name": "Data is Flesh",
+    "hash": "1ff961e011e2"
+  },
+  "wheel-0090": {
+    "type": "wheel",
+    "name": "Moment of Reunion",
+    "hash": "f641de80e8ea"
+  },
+  "wheel-0091": {
+    "type": "wheel",
+    "name": "The Land of Nonexistence",
+    "hash": "b0a67311ef41"
+  },
+  "wheel-0092": {
+    "type": "wheel",
+    "name": "Hand of Oblivion",
+    "hash": "0cdd8359a008"
+  },
+  "wheel-0093": {
+    "type": "wheel",
+    "name": "35mm Magic",
+    "hash": "1671db1cddd6"
+  },
+  "wheel-0094": {
+    "type": "wheel",
+    "name": "The Gaze of Isarawu",
+    "hash": "4a16e8e67428"
+  },
+  "wheel-0095": {
+    "type": "wheel",
+    "name": "Man in the Mirror",
+    "hash": "193b1b792ba9"
+  },
+  "wheel-0096": {
+    "type": "wheel",
+    "name": "Silver Cod's Determination",
+    "hash": "e27fc230ddf4"
+  },
+  "wheel-0097": {
+    "type": "wheel",
+    "name": "Til the Snow Melts",
+    "hash": "388329ba8a96"
+  },
+  "wheel-0098": {
+    "type": "wheel",
+    "name": "Deep Sea's Call",
+    "hash": "de4a195c2224"
+  },
+  "wheel-0099": {
+    "type": "wheel",
+    "name": "Kiss of Farewell",
+    "hash": "0692ffe48b18"
+  },
+  "wheel-0100": {
+    "type": "wheel",
+    "name": "Poetic Bygone Days",
+    "hash": "d03f2d30ac28"
+  },
+  "wheel-0101": {
+    "type": "wheel",
+    "name": "Million Loving Gaze",
+    "hash": "862d6558bb66"
+  },
+  "wheel-0102": {
+    "type": "wheel",
+    "name": "Slumber Beneath the Glacier",
+    "hash": "844016b3ba45"
+  },
+  "wheel-0103": {
+    "type": "wheel",
+    "name": "Fate Roulette",
+    "hash": "c901fabebfef"
+  },
+  "wheel-0104": {
+    "type": "wheel",
+    "name": "Gateway of Truth",
+    "hash": "2f40217ecea4"
+  },
+  "wheel-0105": {
+    "type": "wheel",
+    "name": "Never-Ending Performance",
+    "hash": "9490d8940897"
+  },
+  "wheel-0106": {
+    "type": "wheel",
+    "name": "Shepherd's Staff",
+    "hash": "b023c6521990"
+  },
+  "wheel-0107": {
+    "type": "wheel",
+    "name": "Blue Stone Throne",
+    "hash": "233ab50491c8"
+  },
+  "wheel-0109": {
+    "type": "wheel",
+    "name": "Macabre Delicacies",
+    "hash": "422ec1997c82"
+  },
+  "wheel-0110": {
+    "type": "wheel",
+    "name": "Witch's Wide-brimmed Hat",
+    "hash": "4b8f6c7bcff8"
+  },
+  "wheel-0111": {
+    "type": "wheel",
+    "name": "Blue-Ringed Toxin",
+    "hash": "6a95f1a10197"
+  },
+  "wheel-0112": {
+    "type": "wheel",
+    "name": "Lone Feather",
+    "hash": "458bc2c84052"
+  },
+  "wheel-0113": {
+    "type": "wheel",
+    "name": "The Divus' Visage",
+    "hash": "3891489e1496"
+  },
+  "wheel-0114": {
+    "type": "wheel",
+    "name": "Navigator at Sea",
+    "hash": "9e7462ebc1e0"
+  },
+  "wheel-0115": {
+    "type": "wheel",
+    "name": "Thirsting Brush",
+    "hash": "8dbdf5e0b100"
+  },
+  "wheel-0116": {
+    "type": "wheel",
+    "name": "Impending Sun",
+    "hash": "c0b4718b8d3b"
+  },
+  "wheel-0117": {
+    "type": "wheel",
+    "name": "Light of Intellect",
+    "hash": "8080ccb5adb4"
+  },
+  "wheel-0118": {
+    "type": "wheel",
+    "name": "Magnolia's Lure",
+    "hash": "8e34a72fafa2"
+  },
+  "wheel-0119": {
+    "type": "wheel",
+    "name": "Imprisoned Madness",
+    "hash": "8dd02836e058"
+  },
+  "wheel-0120": {
+    "type": "wheel",
+    "name": "Spring in Yakutsk",
+    "hash": "a2116073c899"
+  },
+  "wheel-0121": {
+    "type": "wheel",
+    "name": "Sunfall",
+    "hash": "bd2d3b289a0d"
+  },
+  "wheel-0122": {
+    "type": "wheel",
+    "name": "Birth of a Soul",
+    "hash": "bc5390fa2ed3"
+  },
+  "wheel-0123": {
+    "type": "wheel",
+    "name": "Dusk and Dawn",
+    "hash": "7e97ba9937f8"
+  },
+  "wheel-0124": {
+    "type": "wheel",
+    "name": "Heart of Silver",
+    "hash": "20429789e382"
+  },
+  "wheel-0125": {
+    "type": "wheel",
+    "name": "Annihilated Rebirth",
+    "hash": "be9c8f55a575"
+  },
+  "wheel-0126": {
+    "type": "wheel",
+    "name": "We Will Meet Again",
+    "hash": "3a65aca4f42c"
+  },
+  "wheel-0128": {
+    "type": "wheel",
+    "name": "Eternal Weave",
+    "hash": "3233f6e8a457"
+  },
+  "wheel-0130": {
+    "type": "wheel",
+    "name": "Private Afternoon",
+    "hash": "187e377f8d90"
+  },
+  "wheel-0131": {
+    "type": "wheel",
+    "name": "Uteri Somnia",
+    "hash": "2d0d79ec1d47"
+  },
+  "wheel-0132": {
+    "type": "wheel",
+    "name": "Rota Fortunae",
+    "hash": "8d888a5d0429"
+  },
+  "wheel-0136": {
+    "type": "wheel",
+    "name": "Greed",
+    "hash": "bbe6f7d1e2ee"
+  },
+  "wheel-0137": {
+    "type": "wheel",
+    "name": "Hypnotic Pendulum",
+    "hash": "69e9f79e0a21"
+  },
+  "wheel-0165": {
+    "type": "wheel",
+    "name": "Sakura Reveries",
+    "hash": "4a8401c91c1c"
+  },
+  "wheel-0166": {
+    "type": "wheel",
+    "name": "To the Stars",
+    "hash": "f385b20281c4"
+  },
+  "wheel-0167": {
+    "type": "wheel",
+    "name": "Fragrant Morphogenesis",
+    "hash": "2c8b2a155b7c"
+  },
+  "wheel-0168": {
+    "type": "wheel",
+    "name": "Muddied Fairy Tale",
+    "hash": "efe6e1411bdf"
+  },
+  "wheel-0169": {
+    "type": "wheel",
+    "name": "The Errant Compass",
+    "hash": "419af05b0e3c"
+  },
+  "wheel-0170": {
+    "type": "wheel",
+    "name": "Dreaming of Wonderland",
+    "hash": "aa3aa794bc99"
+  },
+  "wheel-0171": {
+    "type": "wheel",
+    "name": "Living Cage",
+    "hash": "e1aa04329bc4"
+  },
+  "wheel-0172": {
+    "type": "wheel",
+    "name": "Cetus Occasus",
+    "hash": "d58fe5a0279f"
+  },
+  "wheel-0173": {
+    "type": "wheel",
+    "name": "Undying Hungerbone",
+    "hash": "e86d7295baa5"
+  },
+  "wheel-0174": {
+    "type": "wheel",
+    "name": "Falling Upward",
+    "hash": "5d0e424dad4d"
+  },
+  "wheel-0175": {
+    "type": "wheel",
+    "name": "Honeyed Deceit",
+    "hash": "665afb572726"
+  },
+  "wheel-0176": {
+    "type": "wheel",
+    "name": "Serene Truth",
+    "hash": "0ea3dbbfd6e9"
+  },
+  "wheel-0177": {
+    "type": "wheel",
+    "name": "Soul Synchronization",
+    "hash": "6f7c041cf63f"
+  },
+  "wheel-0178": {
+    "type": "wheel",
+    "name": "Ever Sunward",
+    "hash": "e8341bb9a581"
+  },
+  "wheel-0179": {
+    "type": "wheel",
+    "name": "Shadowed by the Past",
+    "hash": "7ace70f241cc"
+  },
+  "wheel-0180": {
+    "type": "wheel",
+    "name": "Darker than Darkness",
+    "hash": "c06cc61d5a4f"
+  },
+  "wheel-0181": {
+    "type": "wheel",
+    "name": "The Seer's Riddle",
+    "hash": "e9c4cf3b4088"
+  },
+  "wheel-0182": {
+    "type": "wheel",
+    "name": "She and Her Tree Hole",
+    "hash": "1fd3829537e0"
+  },
+  "wheel-0183": {
+    "type": "wheel",
+    "name": "Imago's Clinic",
+    "hash": "55790ad49552"
+  },
+  "wheel-0184": {
+    "type": "wheel",
+    "name": "Next Time It Rains",
+    "hash": "ac955bba29fc"
+  },
+  "wheel-0185": {
+    "type": "wheel",
+    "name": "A Sleepless Wish",
+    "hash": "84cff7965a8a"
+  },
+  "wheel-0186": {
+    "type": "wheel",
+    "name": "A Deathless Dream",
+    "hash": "025d980a1f14"
+  },
+  "wheel-0187": {
+    "type": "wheel",
+    "name": "A Shore Unreached",
+    "hash": "37bf99ac830e"
+  },
+  "covenant-0001": {
+    "type": "covenant",
+    "name": "Deus Ex Machina",
+    "hash": "ff26d5e96c83"
+  },
+  "covenant-0002": {
+    "type": "covenant",
+    "name": "Re-evolution",
+    "hash": "6fb54d1eb224"
+  },
+  "covenant-0003": {
+    "type": "covenant",
+    "name": "Scarlet Embrace",
+    "hash": "5a8f95168d7d"
+  },
+  "covenant-0004": {
+    "type": "covenant",
+    "name": "Crimson Pulse",
+    "hash": "6dfe7e441a3f"
+  },
+  "covenant-0005": {
+    "type": "covenant",
+    "name": "Twisted Twins: Black",
+    "hash": "e256501863b7"
+  },
+  "covenant-0006": {
+    "type": "covenant",
+    "name": "Burial Ground's Sighs",
+    "hash": "19ebadeb4bf4"
+  },
+  "covenant-0007": {
+    "type": "covenant",
+    "name": "Twisted Twins: White",
+    "hash": "2ce0762881f2"
+  },
+  "covenant-0008": {
+    "type": "covenant",
+    "name": "Cursed Rabbit",
+    "hash": "8126116e7021"
+  },
+  "covenant-0009": {
+    "type": "covenant",
+    "name": "Paradox",
+    "hash": "fcd232037a4f"
+  },
+  "covenant-0010": {
+    "type": "covenant",
+    "name": "Photosynthesis Ritual",
+    "hash": "f50ac2265650"
+  },
+  "covenant-0011": {
+    "type": "covenant",
+    "name": "Returnal Line",
+    "hash": "8baa49ba9333"
+  },
+  "covenant-0012": {
+    "type": "covenant",
+    "name": "Ring of Chamber 36",
+    "hash": "239f5572b87f"
+  },
+  "covenant-0013": {
+    "type": "covenant",
+    "name": "Life Drain",
+    "hash": "35e8cc1a2535"
+  },
+  "covenant-0014": {
+    "type": "covenant",
+    "name": "April Tribute",
+    "hash": "a822e1e48fec"
+  },
+  "covenant-0015": {
+    "type": "covenant",
+    "name": "Organic Form",
+    "hash": "7abb630d1151"
+  },
+  "covenant-0016": {
+    "type": "covenant",
+    "name": "Sweet Slug",
+    "hash": "505d2af7347f"
+  },
+  "covenant-0017": {
+    "type": "covenant",
+    "name": "Dream of Medicine",
+    "hash": "85ccc7128485"
+  },
+  "covenant-0018": {
+    "type": "covenant",
+    "name": "Feast from Afar",
+    "hash": "6f98002a6b51"
+  },
+  "covenant-0019": {
+    "type": "covenant",
+    "name": "Unstained Chronicle",
+    "hash": "cf51ef46d4f1"
+  },
+  "covenant-0020": {
+    "type": "covenant",
+    "name": "Steppenwolf",
+    "hash": "b5397d1e1e6b"
+  },
+  "covenant-0021": {
+    "type": "covenant",
+    "name": "Cocoon of the Maiden",
+    "hash": "4187d624d0d9"
+  },
+  "covenant-0022": {
+    "type": "covenant",
+    "name": "Lunawright",
+    "hash": "a2defd435eaa"
+  },
+  "covenant-0023": {
+    "type": "covenant",
+    "name": "Doom Recurring",
+    "hash": "99305f1f8af7"
+  },
+  "covenant-0024": {
+    "type": "covenant",
+    "name": "Mare Cogitans",
+    "hash": "ad2e4bfe4a5e"
+  },
+  "posse-0001": {
+    "type": "posse",
+    "name": "Encounter in Pure White",
+    "hash": "2859f12e15dd"
+  },
+  "posse-0002": {
+    "type": "posse",
+    "name": "Voices in Your Head",
+    "hash": "cd4c38908a7d"
+  },
+  "posse-0003": {
+    "type": "posse",
+    "name": "Warded Injection",
+    "hash": "9217972e157d"
+  },
+  "posse-0004": {
+    "type": "posse",
+    "name": "A Mouse's Wisdom",
+    "hash": "ba48d3018cb9"
+  },
+  "posse-0005": {
+    "type": "posse",
+    "name": "Tiny Wish",
+    "hash": "dbd136fc8749"
+  },
+  "posse-0006": {
+    "type": "posse",
+    "name": "Obsession Eternal",
+    "hash": "28f64e44b3fe"
+  },
+  "posse-0007": {
+    "type": "posse",
+    "name": "Unequal Exchange",
+    "hash": "816da1670da4"
+  },
+  "posse-0008": {
+    "type": "posse",
+    "name": "Funus Aeternum",
+    "hash": "a63ae65ecfe1"
+  },
+  "posse-0009": {
+    "type": "posse",
+    "name": "The Final Vow",
+    "hash": "eba6fba11ea4"
+  },
+  "posse-0010": {
+    "type": "posse",
+    "name": "Aurita's Treasure",
+    "hash": "f6d56379e90a"
+  },
+  "posse-0011": {
+    "type": "posse",
+    "name": "Roaring Blood and Sand",
+    "hash": "35d9d0b10223"
+  },
+  "posse-0012": {
+    "type": "posse",
+    "name": "Ephemeral Eternity",
+    "hash": "8ab8aa82f009"
+  },
+  "posse-0013": {
+    "type": "posse",
+    "name": "Feast of Decay",
+    "hash": "86bc301d914e"
+  },
+  "posse-0014": {
+    "type": "posse",
+    "name": "Bone-Chilling Embrace",
+    "hash": "fdeec6f90b2d"
+  },
+  "posse-0015": {
+    "type": "posse",
+    "name": "Lakeside Glimpse",
+    "hash": "a3a9efe03d52"
+  },
+  "posse-0016": {
+    "type": "posse",
+    "name": "Gateway of Retrospection",
+    "hash": "65b7303101b2"
+  },
+  "posse-0017": {
+    "type": "posse",
+    "name": "Truth Behind Grey Mist",
+    "hash": "3bac2fc0a5c3"
+  },
+  "posse-0018": {
+    "type": "posse",
+    "name": "Midsummer Vision",
+    "hash": "9372df07e328"
+  },
+  "posse-0019": {
+    "type": "posse",
+    "name": "Victory of Roses",
+    "hash": "4ab031421980"
+  },
+  "posse-0020": {
+    "type": "posse",
+    "name": "Miracle's Dawn",
+    "hash": "9b480a96ce9e"
+  },
+  "posse-0021": {
+    "type": "posse",
+    "name": "Giant's Reign",
+    "hash": "c62e81734691"
+  },
+  "posse-0022": {
+    "type": "posse",
+    "name": "All of Her",
+    "hash": "c797a81ec192"
+  },
+  "posse-0023": {
+    "type": "posse",
+    "name": "The Lone Seed",
+    "hash": "4936e7334174"
+  },
+  "posse-0024": {
+    "type": "posse",
+    "name": "The Mountains' Resolve",
+    "hash": "17d34f222104"
+  },
+  "posse-0025": {
+    "type": "posse",
+    "name": "Festival of Tides",
+    "hash": "c6ca1bc0766c"
+  },
+  "posse-0026": {
+    "type": "posse",
+    "name": "Spring's Verse",
+    "hash": "50003e7483fd"
+  },
+  "posse-0027": {
+    "type": "posse",
+    "name": "A Gun's Cry",
+    "hash": "dfebd5baa31b"
+  },
+  "posse-0028": {
+    "type": "posse",
+    "name": "Symphony Fourth",
+    "hash": "206013cd446e"
+  },
+  "posse-0029": {
+    "type": "posse",
+    "name": "The Gated Answer",
+    "hash": "30f955614ea9"
+  },
+  "posse-0030": {
+    "type": "posse",
+    "name": "Plague of Illusions",
+    "hash": "0027a420750c"
+  },
+  "posse-0031": {
+    "type": "posse",
+    "name": "Blessing of the Stars",
+    "hash": "cc3188b2ee93"
+  },
+  "posse-0032": {
+    "type": "posse",
+    "name": "Black Swan's Dance",
+    "hash": "3d0befa24092"
+  },
+  "posse-0033": {
+    "type": "posse",
+    "name": "Tavern's Opening",
+    "hash": "bc5639c14679"
+  },
+  "posse-0034": {
+    "type": "posse",
+    "name": "Sacred Mending",
+    "hash": "9d33b6106d8a"
+  },
+  "posse-0035": {
+    "type": "posse",
+    "name": "Undying Thunder",
+    "hash": "8d5aadad024f"
+  },
+  "posse-0036": {
+    "type": "posse",
+    "name": "Derision of Destiny",
+    "hash": "85e75fd04034"
+  },
+  "posse-0037": {
+    "type": "posse",
+    "name": "Cruel Homage",
+    "hash": "9b9182cff9a0"
+  },
+  "posse-0038": {
+    "type": "posse",
+    "name": "Undying Sun",
+    "hash": "bdbe787da4da"
+  },
+  "posse-0039": {
+    "type": "posse",
+    "name": "Sacred Bleeding Heart",
+    "hash": "a8970e848d45"
+  },
+  "posse-0040": {
+    "type": "posse",
+    "name": "Voracious Resolve",
+    "hash": "e09c72e6769e"
+  },
+  "posse-0041": {
+    "type": "posse",
+    "name": "Beachside Memento",
+    "hash": "cd9483923a82"
+  },
+  "posse-0042": {
+    "type": "posse",
+    "name": "Void Hues",
+    "hash": "65752f0bfabc"
+  },
+  "posse-0043": {
+    "type": "posse",
+    "name": "A Fleeting Dream",
+    "hash": "8553e1bcf3b9"
+  },
+  "posse-0044": {
+    "type": "posse",
+    "name": "Wayward Ship",
+    "hash": "f1ab1a715261"
+  },
+  "posse-0045": {
+    "type": "posse",
+    "name": "Reunion's Wish",
+    "hash": "f023bdb918b8"
+  },
+  "posse-0046": {
+    "type": "posse",
+    "name": "From the Mist Realm",
+    "hash": "1793d49d1067"
+  },
+  "posse-0047": {
+    "type": "posse",
+    "name": "Manor Echoes",
+    "hash": "5b2d73b9b496"
+  },
+  "posse-0048": {
+    "type": "posse",
+    "name": "Year-End Sparks",
+    "hash": "830cadff7303"
+  },
+  "posse-0049": {
+    "type": "posse",
+    "name": "Drowned Innocence",
+    "hash": "482561da24e0"
+  },
+  "posse-0050": {
+    "type": "posse",
+    "name": "Orbis Fatum",
+    "hash": "30c7da08900d"
+  },
+  "posse-0051": {
+    "type": "posse",
+    "name": "For the New World",
+    "hash": "739651e7b4e3"
+  },
+  "posse-0052": {
+    "type": "posse",
+    "name": "The Hollow One",
+    "hash": "b113abb895fa"
+  },
+  "posse-0053": {
+    "type": "posse",
+    "name": "Cetus-Devouring Storm",
+    "hash": "828d552a70d0"
+  },
+  "posse-0054": {
+    "type": "posse",
+    "name": "Primordial Memory: Drain",
+    "hash": "2ba48259c42a"
+  },
+  "posse-0055": {
+    "type": "posse",
+    "name": "Primordial Memory: Catalysis",
+    "hash": "2a51654ee2e7"
+  },
+  "posse-0056": {
+    "type": "posse",
+    "name": "Primordial Memory: Healing",
+    "hash": "d3680ca95eca"
+  },
+  "posse-0057": {
+    "type": "posse",
+    "name": "Primordial Memory: Toxin",
+    "hash": "a878e9fd3519"
+  },
+  "posse-0058": {
+    "type": "posse",
+    "name": "Primordial Memory: Spike",
+    "hash": "84281590bc03"
+  },
+  "posse-0059": {
+    "type": "posse",
+    "name": "Primordial Memory: Might",
+    "hash": "df8d6c755b4f"
+  },
+  "posse-0060": {
+    "type": "posse",
+    "name": "Primordial Memory: Bastion",
+    "hash": "a05f845329c6"
+  },
+  "posse-0061": {
+    "type": "posse",
+    "name": "Primordial Memory: Fury",
+    "hash": "464d09afa81a"
+  },
+  "posse-0062": {
+    "type": "posse",
+    "name": "That Which is No Lie",
+    "hash": "09878243546e"
+  },
+  "posse-0063": {
+    "type": "posse",
+    "name": "Pages Ever New",
+    "hash": "6bb55e5b62a9"
+  },
+  "posse-0064": {
+    "type": "posse",
+    "name": "Nightborn Evil",
+    "hash": "df58e6a17d19"
+  },
+  "posse-0065": {
+    "type": "posse",
+    "name": "The Unfallen Throne",
+    "hash": "89134f00fa68"
+  },
+  "overlay.global.abyss": {
+    "type": "keyword",
+    "name": "Abyss",
+    "hash": "f133c25b8f20"
+  },
+  "overlay.global.abyssal-energy": {
+    "type": "keyword",
+    "name": "Abyssal Energy",
+    "hash": "f53d5ef3306f"
+  },
+  "overlay.global.aequor": {
+    "type": "keyword",
+    "name": "Aequor",
+    "hash": "b5e94ed37a21"
+  },
+  "overlay.global.aftershock": {
+    "type": "keyword",
+    "name": "Aftershock",
+    "hash": "c55a947c854d"
+  },
+  "overlay.global.alert": {
+    "type": "keyword",
+    "name": "Alert",
+    "hash": "41f0b89c4429"
+  },
+  "overlay.global.ancient-embers": {
+    "type": "keyword",
+    "name": "Ancient Embers",
+    "hash": "0d11a346cbb1"
+  },
+  "overlay.global.annihilation": {
+    "type": "keyword",
+    "name": "Annihilation",
+    "hash": "6c0a02b6ba38"
+  },
+  "overlay.global.arithmetica-harmony": {
+    "type": "keyword",
+    "name": "Arithmetica Harmony",
+    "hash": "c5199c80fad3"
+  },
+  "overlay.global.ascension": {
+    "type": "keyword",
+    "name": "Ascension",
+    "hash": "0b4c0ba8a7a6"
+  },
+  "overlay.global.ashen-ruins": {
+    "type": "keyword",
+    "name": "Ashen Ruins",
+    "hash": "74ab5a090da3"
+  },
+  "overlay.global.astral-reign": {
+    "type": "keyword",
+    "name": "Astral Reign",
+    "hash": "1d34a05401e1"
+  },
+  "overlay.global.barrier": {
+    "type": "keyword",
+    "name": "Barrier",
+    "hash": "a0b05ede2388"
+  },
+  "overlay.global.divine-realm-aequor": {
+    "type": "keyword",
+    "name": "Benthos: Aequor",
+    "hash": "bd6eb21adb89"
+  },
+  "overlay.global.divine-realm-aequor-mastery": {
+    "type": "keyword",
+    "name": "Benthos: Aequor Mastery",
+    "hash": "8f0068963016"
+  },
+  "overlay.global.divine-realm-raging-waves": {
+    "type": "keyword",
+    "name": "Benthos: Raging Waves",
+    "hash": "8bf5879032f1"
+  },
+  "overlay.global.divine-realm-surging-tides": {
+    "type": "keyword",
+    "name": "Benthos: Surging Tides",
+    "hash": "0f55da5c9b72"
+  },
+  "overlay.global.divine-realm-tentacle-stance": {
+    "type": "keyword",
+    "name": "Benthos: Tentacle Stance",
+    "hash": "5077056e53c5"
+  },
+  "overlay.global.divine-realm-tranquil-sea": {
+    "type": "keyword",
+    "name": "Benthos: Tranquil Sea",
+    "hash": "97c0d07cda7b"
+  },
+  "overlay.global.blackened-flame": {
+    "type": "keyword",
+    "name": "Blackened Flame",
+    "hash": "0a588dce88f1"
+  },
+  "overlay.global.bleed": {
+    "type": "keyword",
+    "name": "Bleed",
+    "hash": "06e3ca1ab6c2"
+  },
+  "overlay.global.blighten": {
+    "type": "keyword",
+    "name": "Blighten",
+    "hash": "50b2a5e53167"
+  },
+  "overlay.global.burn": {
+    "type": "keyword",
+    "name": "Burn",
+    "hash": "7e216d5231cf"
+  },
+  "overlay.global.caro": {
+    "type": "keyword",
+    "name": "Caro",
+    "hash": "e9e51cddbf27"
+  },
+  "overlay.global.chaos": {
+    "type": "keyword",
+    "name": "Chaos",
+    "hash": "806dac4e3959"
+  },
+  "overlay.global.charge-unto-glory": {
+    "type": "keyword",
+    "name": "Charge unto Glory",
+    "hash": "12d5aa49d0b5"
+  },
+  "overlay.global.clear-memory": {
+    "type": "keyword",
+    "name": "Clear Memory",
+    "hash": "1e3036b6f562"
+  },
+  "overlay.global.primary-color": {
+    "type": "keyword",
+    "name": "Color",
+    "hash": "040e4981111d"
+  },
+  "overlay.global.corrosion": {
+    "type": "keyword",
+    "name": "Corrosion",
+    "hash": "c9399cd939a3"
+  },
+  "overlay.global.counter": {
+    "type": "keyword",
+    "name": "Counter",
+    "hash": "d5953f6b6f1f"
+  },
+  "overlay.global.crimson-frenzy": {
+    "type": "keyword",
+    "name": "Crimson Frenzy",
+    "hash": "334926131149"
+  },
+  "overlay.global.crimson-furnace": {
+    "type": "keyword",
+    "name": "Crimson Furnace",
+    "hash": "124c5e51cd0e"
+  },
+  "overlay.global.psyche-analysis-crumble": {
+    "type": "keyword",
+    "name": "Crumble",
+    "hash": "6685a4eeb125"
+  },
+  "overlay.global.death-resistance": {
+    "type": "keyword",
+    "name": "Death Resistance",
+    "hash": "b72c681e04ec"
+  },
+  "overlay.global.delayed-sacrifice": {
+    "type": "keyword",
+    "name": "Delayed Sacrifice",
+    "hash": "61d80fd9bf82"
+  },
+  "overlay.global.destroy": {
+    "type": "keyword",
+    "name": "Destroy",
+    "hash": "bfb4395c9328"
+  },
+  "overlay.global.devour": {
+    "type": "keyword",
+    "name": "Devour",
+    "hash": "d2beed607685"
+  },
+  "overlay.global.diagnosis": {
+    "type": "keyword",
+    "name": "Diagnosis",
+    "hash": "81c203ca8ea9"
+  },
+  "overlay.global.diagnostic-records": {
+    "type": "keyword",
+    "name": "Diagnostic Records",
+    "hash": "a9ad205722ef"
+  },
+  "overlay.global.dimension-shuttle": {
+    "type": "keyword",
+    "name": "Dimension Shuttle",
+    "hash": "33c2262c712f"
+  },
+  "overlay.global.discover": {
+    "type": "keyword",
+    "name": "Discover",
+    "hash": "38ee3bd13f2a"
+  },
+  "overlay.global.echo": {
+    "type": "keyword",
+    "name": "Echo",
+    "hash": "1b00afb4bde8"
+  },
+  "overlay.global.pallid-egg-elation": {
+    "type": "keyword",
+    "name": "Elation (Pallid Egg)",
+    "hash": "857e823c5a6f"
+  },
+  "overlay.global.embryo-fusion": {
+    "type": "keyword",
+    "name": "Embryo Fusion",
+    "hash": "13129a894e29"
+  },
+  "overlay.global.embryo-fusion-double": {
+    "type": "keyword",
+    "name": "Embryo Fusion Double",
+    "hash": "33a300220f7f"
+  },
+  "overlay.global.enhance": {
+    "type": "keyword",
+    "name": "Enhance",
+    "hash": "08a39148f64c"
+  },
+  "overlay.global.gauntward-escort": {
+    "type": "keyword",
+    "name": "Escort",
+    "hash": "e9b807cd05ec"
+  },
+  "overlay.global.exhaust": {
+    "type": "keyword",
+    "name": "Exhaust",
+    "hash": "3f1cd6f3e5d8"
+  },
+  "overlay.global.fainted": {
+    "type": "keyword",
+    "name": "Fainted",
+    "hash": "b49e66f357d3"
+  },
+  "overlay.global.fateful-cage": {
+    "type": "keyword",
+    "name": "Fateful Cage",
+    "hash": "455699433c03"
+  },
+  "overlay.global.final-rule": {
+    "type": "keyword",
+    "name": "Final Rule",
+    "hash": "26a112bebf1e"
+  },
+  "overlay.global.fixed-dmg": {
+    "type": "keyword",
+    "name": "Fixed DMG",
+    "hash": "bc2de10b1e3e"
+  },
+  "overlay.global.fleeting": {
+    "type": "keyword",
+    "name": "Fleeting",
+    "hash": "fbc11a2da468"
+  },
+  "overlay.global.forbidden-lore": {
+    "type": "keyword",
+    "name": "Forbidden Lore",
+    "hash": "d04b6d1bb6aa"
+  },
+  "overlay.global.fortress": {
+    "type": "keyword",
+    "name": "Fortress",
+    "hash": "437893422c89"
+  },
+  "overlay.global.fragile": {
+    "type": "keyword",
+    "name": "Fragile",
+    "hash": "c5b597c93400"
+  },
+  "overlay.global.freeze": {
+    "type": "keyword",
+    "name": "Freeze",
+    "hash": "f9090d8f3929"
+  },
+  "overlay.global.fullness": {
+    "type": "keyword",
+    "name": "Fullness",
+    "hash": "5fb38057c81f"
+  },
+  "overlay.global.gnosis-rouse": {
+    "type": "keyword",
+    "name": "Gnosis Rouse",
+    "hash": "fc796e2394c6"
+  },
+  "overlay.global.gauntward-hunt": {
+    "type": "keyword",
+    "name": "Hunt",
+    "hash": "0c44b5c6494a"
+  },
+  "overlay.global.infinite-devour": {
+    "type": "keyword",
+    "name": "Infinite Devour",
+    "hash": "5b59b0d75ecb"
+  },
+  "overlay.global.innate": {
+    "type": "keyword",
+    "name": "Innate",
+    "hash": "0eb2c3d68b62"
+  },
+  "overlay.global.keyflare-rouse": {
+    "type": "keyword",
+    "name": "Keyflare Rouse",
+    "hash": "8b37787ac0fd"
+  },
+  "overlay.global.leap": {
+    "type": "keyword",
+    "name": "Leap",
+    "hash": "ea0ba010d9f8"
+  },
+  "overlay.global.lemurian": {
+    "type": "keyword",
+    "name": "Lemurian",
+    "hash": "0c61ea57f785"
+  },
+  "overlay.global.lamp-of-salvation-lost": {
+    "type": "keyword",
+    "name": "Lost",
+    "hash": "9b19c9682197"
+  },
+  "overlay.global.madness": {
+    "type": "keyword",
+    "name": "Madness",
+    "hash": "154513747277"
+  },
+  "overlay.global.mental-interference": {
+    "type": "keyword",
+    "name": "Mental Interference",
+    "hash": "3fe059e36c67"
+  },
+  "overlay.global.psyche-analysis-mind-barrier": {
+    "type": "keyword",
+    "name": "Mind Barrier (Psyche Analysis)",
+    "hash": "78c21af1df28"
+  },
+  "overlay.global.moored-off": {
+    "type": "keyword",
+    "name": "Moored Off",
+    "hash": "f782b66f22a8"
+  },
+  "overlay.global.over-exalt": {
+    "type": "keyword",
+    "name": "Over-Exalt",
+    "hash": "4812513c6509"
+  },
+  "overlay.global.paintover": {
+    "type": "keyword",
+    "name": "Paintover",
+    "hash": "2b719429c64c"
+  },
+  "overlay.global.perception": {
+    "type": "keyword",
+    "name": "Perception",
+    "hash": "dfe64880f8f8"
+  },
+  "overlay.global.perception-warp": {
+    "type": "keyword",
+    "name": "Perception Warp",
+    "hash": "23d9d714fbad"
+  },
+  "overlay.global.pierce-dmg": {
+    "type": "keyword",
+    "name": "Pierce DMG",
+    "hash": "0a0e9e5b0193"
+  },
+  "overlay.global.pistoles-de-marie": {
+    "type": "keyword",
+    "name": "Pistoles de Marie",
+    "hash": "5f8858e96b1e"
+  },
+  "overlay.global.poison": {
+    "type": "keyword",
+    "name": "Poison",
+    "hash": "edb2743b08fd"
+  },
+  "overlay.global.prepare": {
+    "type": "keyword",
+    "name": "Prepare",
+    "hash": "b8b9d7a5f3ba"
+  },
+  "overlay.global.primordia-mastery-scaling": {
+    "type": "keyword",
+    "name": "Primordia Mastery Scaling",
+    "hash": "75dd4eab89af"
+  },
+  "overlay.global.primordia-chaos": {
+    "type": "keyword",
+    "name": "Primordia: Chaos",
+    "hash": "a9fd0b859811"
+  },
+  "overlay.global.propagation-caro": {
+    "type": "keyword",
+    "name": "Propagation: Caro",
+    "hash": "e616308381e4"
+  },
+  "overlay.global.pure-aequor": {
+    "type": "keyword",
+    "name": "Pure Aequor",
+    "hash": "4aef85bb0fd9"
+  },
+  "overlay.global.pure-dmg": {
+    "type": "keyword",
+    "name": "Pure DMG",
+    "hash": "7d09350cfa5a"
+  },
+  "overlay.global.pure-ultra": {
+    "type": "keyword",
+    "name": "Pure Ultra",
+    "hash": "a3fc8caa6751"
+  },
+  "overlay.global.pursuit": {
+    "type": "keyword",
+    "name": "Pursuit",
+    "hash": "15dcd35cc5d3"
+  },
+  "overlay.global.quasar": {
+    "type": "keyword",
+    "name": "Quasar",
+    "hash": "cde0d22c5c9a"
+  },
+  "overlay.global.raging-waves": {
+    "type": "keyword",
+    "name": "Raging Waves",
+    "hash": "3d5fdef2b665"
+  },
+  "overlay.global.realm-charge": {
+    "type": "keyword",
+    "name": "Realm Charge",
+    "hash": "fb4efb022b8e"
+  },
+  "overlay.global.resonance": {
+    "type": "keyword",
+    "name": "Resonance",
+    "hash": "c1fac5b87d14"
+  },
+  "overlay.global.retain": {
+    "type": "keyword",
+    "name": "Retain",
+    "hash": "093f0f46c28d"
+  },
+  "overlay.global.rouse": {
+    "type": "keyword",
+    "name": "Rouse",
+    "hash": "a67406392b0b"
+  },
+  "overlay.global.rush-headlong": {
+    "type": "keyword",
+    "name": "Rush Headlong",
+    "hash": "85a3941a5f47"
+  },
+  "overlay.global.sacrifice": {
+    "type": "keyword",
+    "name": "Sacrifice",
+    "hash": "8efb49f260b1"
+  },
+  "overlay.global.sealed": {
+    "type": "keyword",
+    "name": "Sealed",
+    "hash": "7792bfc4e50c"
+  },
+  "overlay.global.argent-return-sealed": {
+    "type": "keyword",
+    "name": "Sealed (Argent Return)",
+    "hash": "6e21c7eff6ae"
+  },
+  "overlay.global.set-sail": {
+    "type": "keyword",
+    "name": "Set Sail",
+    "hash": "5223792fe6ef"
+  },
+  "overlay.global.singularity-annihilation": {
+    "type": "keyword",
+    "name": "Singularity Annihilation",
+    "hash": "87ae0372fb19"
+  },
+  "overlay.global.singularity-beacon": {
+    "type": "keyword",
+    "name": "Singularity Beacon",
+    "hash": "4c1558c9cdcc"
+  },
+  "overlay.global.singularity-prism": {
+    "type": "keyword",
+    "name": "Singularity Prism",
+    "hash": "44a43787445a"
+  },
+  "overlay.global.singularity-ultra": {
+    "type": "keyword",
+    "name": "Singularity: Ultra",
+    "hash": "872352279868"
+  },
+  "overlay.global.sprint": {
+    "type": "keyword",
+    "name": "Sprint",
+    "hash": "875e5b2dc113"
+  },
+  "overlay.global.stagnation": {
+    "type": "keyword",
+    "name": "Stagnation",
+    "hash": "f59e14f042aa"
+  },
+  "overlay.global.steal": {
+    "type": "keyword",
+    "name": "Steal",
+    "hash": "7216d689cc5c"
+  },
+  "overlay.global.stellar-protection": {
+    "type": "keyword",
+    "name": "Stellar Protection",
+    "hash": "2962bed5730c"
+  },
+  "overlay.global.str": {
+    "type": "keyword",
+    "name": "STR",
+    "hash": "4df597356d99"
+  },
+  "overlay.global.strength": {
+    "type": "keyword",
+    "name": "STR▼",
+    "hash": "05296f20a4d6"
+  },
+  "overlay.global.stun": {
+    "type": "keyword",
+    "name": "Stun",
+    "hash": "8b6553806f0f"
+  },
+  "overlay.global.surging-tides": {
+    "type": "keyword",
+    "name": "Surging Tides",
+    "hash": "b469d2989abd"
+  },
+  "overlay.global.team-unique": {
+    "type": "keyword",
+    "name": "Team Unique",
+    "hash": "87025c4e91b5"
+  },
+  "overlay.global.temporary-counter": {
+    "type": "keyword",
+    "name": "Temporary Counter",
+    "hash": "8f1b303b888f"
+  },
+  "overlay.global.temporary-enhance": {
+    "type": "keyword",
+    "name": "Temporary Enhance",
+    "hash": "f27e44b7cbf6"
+  },
+  "overlay.global.temporary-str": {
+    "type": "keyword",
+    "name": "Temporary STR",
+    "hash": "10adf2e1e836"
+  },
+  "overlay.global.tentacle-dmg": {
+    "type": "keyword",
+    "name": "Tentacle DMG",
+    "hash": "78cd73364a06"
+  },
+  "overlay.global.tentacle-gathering": {
+    "type": "keyword",
+    "name": "Tentacle Gathering",
+    "hash": "514b7fddb52c"
+  },
+  "overlay.global.tranquil-sea": {
+    "type": "keyword",
+    "name": "Tranquil Sea",
+    "hash": "7f5574affce6"
+  },
+  "overlay.global.transcendence": {
+    "type": "keyword",
+    "name": "Transcendence",
+    "hash": "d10230650589"
+  },
+  "overlay.global.turn-unique": {
+    "type": "keyword",
+    "name": "Turn Unique",
+    "hash": "b71084f29df0"
+  },
+  "overlay.global.ultra": {
+    "type": "keyword",
+    "name": "Ultra",
+    "hash": "2c11b1af4944"
+  },
+  "overlay.global.ultra-mastery": {
+    "type": "keyword",
+    "name": "Ultra Mastery",
+    "hash": "cc1cf2f0fcd9"
+  },
+  "overlay.global.ultra-round": {
+    "type": "keyword",
+    "name": "Ultra Round",
+    "hash": "60e52fd79a18"
+  },
+  "overlay.global.ultra-space": {
+    "type": "keyword",
+    "name": "Ultra Space",
+    "hash": "e140142d68a4"
+  },
+  "overlay.global.unyielding-heart": {
+    "type": "keyword",
+    "name": "Unyielding Heart",
+    "hash": "b20dd7475ca6"
+  },
+  "overlay.global.usable-x-times": {
+    "type": "keyword",
+    "name": "Usable X times",
+    "hash": "0cf124783b45"
+  },
+  "overlay.global.vision": {
+    "type": "keyword",
+    "name": "Vision",
+    "hash": "6fefcac6d45a"
+  },
+  "overlay.global.void": {
+    "type": "keyword",
+    "name": "Void",
+    "hash": "f48a0490da13"
+  },
+  "overlay.global.vulnerable": {
+    "type": "keyword",
+    "name": "Vulnerable",
+    "hash": "4296bd8729c4"
+  },
+  "overlay.global.warlust": {
+    "type": "keyword",
+    "name": "Warlust",
+    "hash": "7913ec2c013f"
+  },
+  "overlay.global.weakness": {
+    "type": "keyword",
+    "name": "Weakness",
+    "hash": "b1266c65399b"
+  },
+  "dzone": {
+    "type": "dzone",
+    "name": "D-Tide seasons",
+    "hash": "b5049daefbe1"
+  },
+  "timeline": {
+    "type": "timeline",
+    "name": "Banners and events",
+    "hash": "92a615bc655e"
+  }
+}

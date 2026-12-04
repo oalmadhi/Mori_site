@@ -1,0 +1,28 @@
+---
+/** Buttons that switch every scaling value inside the nearest [data-levels] container. */
+interface Props {
+  count: number;
+  /** Zero-based level selected on load. */
+  selected?: number;
+  label?: string;
+  /** Text before each number, e.g. "Lv" or "+". */
+  prefix?: string;
+  /** Number shown on the first button. */
+  start?: number;
+}
+const { count, selected = count - 1, label = 'Level', prefix = '', start = 1 } = Astro.props;
+---
+
+{
+  count > 1 && (
+    <div class="flex flex-wrap items-center gap-1.5" role="group" aria-label={label}>
+      <span class="eyebrow mr-1">{label}</span>
+      {Array.from({ length: count }, (_, index) => (
+        <button type="button" class="chip tabular-nums" data-level={index} aria-pressed={index === selected ? 'true' : 'false'}>
+          {prefix}
+          {index + start}
+        </button>
+      ))}
+    </div>
+  )
+}

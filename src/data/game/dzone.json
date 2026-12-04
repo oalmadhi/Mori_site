@@ -1,0 +1,2357 @@
+{
+  "seasons": [
+    {
+      "id": "dzone-0001",
+      "period": 1,
+      "name": "Dissoluted Abyss",
+      "start": "2024-01-31T21:00:00Z",
+      "end": "2024-02-14T20:59:58Z",
+      "ruleset": "Faded Legacy"
+    },
+    {
+      "id": "dzone-0002",
+      "period": 2,
+      "name": "Dissoluted Abyss",
+      "start": "2024-02-14T21:00:00Z",
+      "end": "2024-02-28T20:59:58Z",
+      "ruleset": "Faded Legacy"
+    },
+    {
+      "id": "dzone-0003",
+      "period": 3,
+      "name": "Dissoluted Abyss",
+      "start": "2024-02-28T21:00:00Z",
+      "end": "2024-03-14T00:59:58Z",
+      "ruleset": "Faded Legacy"
+    },
+    {
+      "id": "dzone-0004",
+      "period": 4,
+      "name": "Dissoluted Abyss",
+      "start": "2024-03-14T01:00:00Z",
+      "end": "2024-03-28T00:59:58Z",
+      "ruleset": "Faded Legacy"
+    },
+    {
+      "id": "dzone-0005",
+      "period": 5,
+      "name": "Dissoluted Abyss",
+      "start": "2024-03-28T01:00:00Z",
+      "end": "2024-04-11T00:59:58Z",
+      "ruleset": "Faded Legacy"
+    },
+    {
+      "id": "dzone-0006",
+      "period": 6,
+      "name": "Dissoluted Abyss",
+      "start": "2024-04-11T01:00:00Z",
+      "end": "2024-04-27T00:59:58Z",
+      "ruleset": "Faded Legacy"
+    },
+    {
+      "id": "dzone-0007",
+      "period": 7,
+      "name": "Dissoluted Abyss",
+      "start": "2024-04-27T01:00:00Z",
+      "end": "2024-05-11T00:59:58Z",
+      "ruleset": "Faded Legacy"
+    },
+    {
+      "id": "dzone-0008",
+      "period": 8,
+      "name": "Dissoluted Abyss",
+      "start": "2024-05-11T01:00:00Z",
+      "end": "2024-05-25T00:59:58Z",
+      "ruleset": "Faded Legacy"
+    },
+    {
+      "id": "dzone-0009",
+      "period": 9,
+      "name": "Dissoluted Abyss",
+      "start": "2024-05-25T01:00:00Z",
+      "end": "2024-06-10T00:59:58Z",
+      "ruleset": "Faded Legacy"
+    },
+    {
+      "id": "dzone-0010",
+      "period": 10,
+      "name": "Dissoluted Abyss",
+      "start": "2024-06-10T01:00:00Z",
+      "end": "2024-06-24T00:59:58Z",
+      "ruleset": "Faded Legacy"
+    },
+    {
+      "id": "dzone-0011",
+      "period": 11,
+      "name": "Dissoluted Abyss",
+      "start": "2024-06-24T01:00:00Z",
+      "end": "2024-07-08T00:59:58Z",
+      "ruleset": "Faded Legacy"
+    },
+    {
+      "id": "dzone-0012",
+      "period": 12,
+      "name": "Dissoluted Abyss",
+      "start": "2024-07-08T01:00:00Z",
+      "end": "2024-07-22T00:59:58Z",
+      "ruleset": "Faded Legacy"
+    },
+    {
+      "id": "dzone-0013",
+      "period": 13,
+      "name": "Dissoluted Abyss",
+      "start": "2024-07-22T01:00:00Z",
+      "end": "2024-08-05T00:59:58Z",
+      "ruleset": "Faded Legacy"
+    },
+    {
+      "id": "dzone-0014",
+      "period": 14,
+      "name": "Dissoluted Abyss",
+      "start": "2024-08-05T01:00:00Z",
+      "end": "2024-08-19T00:59:58Z",
+      "ruleset": "Faded Legacy"
+    },
+    {
+      "id": "dzone-0015",
+      "period": 15,
+      "name": "Dissoluted Abyss",
+      "start": "2024-08-19T01:00:00Z",
+      "end": "2024-09-02T00:59:58Z",
+      "ruleset": "Faded Legacy"
+    },
+    {
+      "id": "dzone-0016",
+      "period": 16,
+      "name": "Dissoluted Abyss",
+      "start": "2024-09-02T01:00:00Z",
+      "end": "2024-09-16T00:59:58Z",
+      "ruleset": "Faded Legacy"
+    },
+    {
+      "id": "dzone-0017",
+      "period": 17,
+      "name": "Dissoluted Abyss",
+      "start": "2024-09-16T01:00:00Z",
+      "end": "2024-09-30T00:59:58Z",
+      "ruleset": "Faded Legacy"
+    },
+    {
+      "id": "dzone-0018",
+      "period": 18,
+      "name": "Dissoluted Abyss",
+      "start": "2024-09-30T01:00:00Z",
+      "end": "2024-10-14T00:59:58Z",
+      "ruleset": "Faded Legacy"
+    },
+    {
+      "id": "dzone-0019",
+      "period": 19,
+      "name": "Dissoluted Abyss",
+      "start": "2024-10-14T01:00:00Z",
+      "end": "2024-10-28T00:59:58Z",
+      "ruleset": "Faded Legacy"
+    },
+    {
+      "id": "dzone-0020",
+      "period": 20,
+      "name": "Dissoluted Abyss",
+      "start": "2024-10-28T01:00:00Z",
+      "end": "2024-11-11T00:59:58Z",
+      "ruleset": "Faded Legacy"
+    },
+    {
+      "id": "dzone-0021",
+      "period": 21,
+      "name": "Dissoluted Abyss",
+      "start": "2024-11-11T01:00:00Z",
+      "end": "2024-11-25T00:59:58Z",
+      "ruleset": "Faded Legacy"
+    },
+    {
+      "id": "dzone-0022",
+      "period": 22,
+      "name": "Dissoluted Abyss",
+      "start": "2024-11-25T01:00:00Z",
+      "end": "2024-12-09T00:59:58Z",
+      "ruleset": "Faded Legacy"
+    },
+    {
+      "id": "dzone-0023",
+      "period": 23,
+      "name": "Dissoluted Abyss",
+      "start": "2024-12-09T01:00:00Z",
+      "end": "2024-12-23T00:59:58Z",
+      "ruleset": "Faded Legacy"
+    },
+    {
+      "id": "dzone-0024",
+      "period": 24,
+      "name": "Dissoluted Abyss",
+      "start": "2024-12-23T01:00:00Z",
+      "end": "2025-01-06T00:59:58Z",
+      "ruleset": "Faded Legacy"
+    },
+    {
+      "id": "dzone-0025",
+      "period": 25,
+      "name": "Dissoluted Abyss",
+      "start": "2025-01-06T01:00:00Z",
+      "end": "2025-01-20T00:59:58Z",
+      "ruleset": "Faded Legacy"
+    },
+    {
+      "id": "dzone-0026",
+      "period": 26,
+      "name": "Dissoluted Abyss",
+      "start": "2025-01-20T01:00:00Z",
+      "end": "2025-02-03T00:59:58Z",
+      "ruleset": "Faded Legacy"
+    },
+    {
+      "id": "dzone-0027",
+      "period": 27,
+      "name": "Dissoluted Abyss",
+      "start": "2025-02-03T01:00:00Z",
+      "end": "2025-02-17T00:59:58Z",
+      "ruleset": "Faded Legacy"
+    },
+    {
+      "id": "dzone-0028",
+      "period": 28,
+      "name": "Dissoluted Abyss",
+      "start": "2025-02-17T01:00:00Z",
+      "end": "2025-03-03T00:59:58Z",
+      "ruleset": "Astral Reign"
+    },
+    {
+      "id": "dzone-0029",
+      "period": 29,
+      "name": "Dissoluted Abyss",
+      "start": "2025-03-03T01:00:00Z",
+      "end": "2025-03-17T00:59:58Z",
+      "ruleset": "Astral Reign"
+    },
+    {
+      "id": "dzone-0030",
+      "period": 30,
+      "name": "Dissoluted Abyss",
+      "start": "2025-03-17T01:00:00Z",
+      "end": "2025-03-31T00:59:58Z",
+      "ruleset": "Astral Reign"
+    },
+    {
+      "id": "dzone-0031",
+      "period": 31,
+      "name": "Dissoluted Abyss",
+      "start": "2025-03-31T01:00:00Z",
+      "end": "2025-04-14T00:59:58Z",
+      "ruleset": "Astral Reign"
+    },
+    {
+      "id": "dzone-0032",
+      "period": 32,
+      "name": "Dissoluted Abyss",
+      "start": "2025-04-14T01:00:00Z",
+      "end": "2025-04-28T00:59:58Z",
+      "ruleset": "Astral Reign"
+    },
+    {
+      "id": "dzone-0033",
+      "period": 33,
+      "name": "Dissoluted Abyss",
+      "start": "2025-04-28T01:00:00Z",
+      "end": "2025-05-12T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "ULTRA"
+    },
+    {
+      "id": "dzone-0034",
+      "period": 34,
+      "name": "Dissoluted Abyss",
+      "start": "2025-05-12T01:00:00Z",
+      "end": "2025-05-26T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "AEQUOR"
+    },
+    {
+      "id": "dzone-0035",
+      "period": 35,
+      "name": "Dissoluted Abyss",
+      "start": "2025-05-26T01:00:00Z",
+      "end": "2025-06-09T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "CARO"
+    },
+    {
+      "id": "dzone-0036",
+      "period": 36,
+      "name": "Dissoluted Abyss",
+      "start": "2025-06-09T01:00:00Z",
+      "end": "2025-06-23T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "ULTRA"
+    },
+    {
+      "id": "dzone-0037",
+      "period": 37,
+      "name": "Dissoluted Abyss",
+      "start": "2025-06-23T01:00:00Z",
+      "end": "2025-07-07T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "CHAOS"
+    },
+    {
+      "id": "dzone-0038",
+      "period": 38,
+      "name": "Dissoluted Abyss",
+      "start": "2025-07-07T01:00:00Z",
+      "end": "2025-07-21T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "CARO"
+    },
+    {
+      "id": "dzone-0039",
+      "period": 39,
+      "name": "Dissoluted Abyss",
+      "start": "2025-07-21T01:00:00Z",
+      "end": "2025-08-04T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "CARO"
+    },
+    {
+      "id": "dzone-0040",
+      "period": 40,
+      "name": "Dissoluted Abyss",
+      "start": "2025-08-04T01:00:00Z",
+      "end": "2025-08-18T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "AEQUOR"
+    },
+    {
+      "id": "dzone-0041",
+      "period": 41,
+      "name": "Dissoluted Abyss",
+      "start": "2025-08-18T01:00:00Z",
+      "end": "2025-09-01T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "CHAOS"
+    },
+    {
+      "id": "dzone-0042",
+      "period": 42,
+      "name": "Dissoluted Abyss",
+      "start": "2025-09-01T01:00:00Z",
+      "end": "2025-09-15T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "ULTRA"
+    },
+    {
+      "id": "dzone-0043",
+      "period": 43,
+      "name": "Dissoluted Abyss",
+      "start": "2025-09-15T01:00:00Z",
+      "end": "2025-09-29T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "CARO"
+    },
+    {
+      "id": "dzone-0044",
+      "period": 44,
+      "name": "Dissoluted Abyss",
+      "start": "2025-09-29T01:00:00Z",
+      "end": "2025-10-13T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "AEQUOR"
+    },
+    {
+      "id": "dzone-0045",
+      "period": 45,
+      "name": "Dissoluted Abyss",
+      "start": "2025-10-13T01:00:00Z",
+      "end": "2025-10-27T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "CHAOS"
+    },
+    {
+      "id": "dzone-0046",
+      "period": 46,
+      "name": "Dissoluted Abyss",
+      "start": "2025-10-27T01:00:00Z",
+      "end": "2025-11-10T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "ULTRA"
+    },
+    {
+      "id": "dzone-0047",
+      "period": 47,
+      "name": "Dissoluted Abyss",
+      "start": "2025-11-10T01:00:00Z",
+      "end": "2025-11-24T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "CARO"
+    },
+    {
+      "id": "dzone-0048",
+      "period": 48,
+      "name": "Dissoluted Abyss",
+      "start": "2025-11-24T01:00:00Z",
+      "end": "2025-12-08T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "AEQUOR"
+    },
+    {
+      "id": "dzone-0049",
+      "period": 49,
+      "name": "Dissoluted Abyss",
+      "start": "2025-12-08T01:00:00Z",
+      "end": "2025-12-22T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "ULTRA"
+    },
+    {
+      "id": "dzone-0050",
+      "period": 50,
+      "name": "Dissoluted Abyss",
+      "start": "2025-12-22T01:00:00Z",
+      "end": "2026-01-05T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "CHAOS"
+    },
+    {
+      "id": "dzone-0051",
+      "period": 51,
+      "name": "Dissoluted Abyss",
+      "start": "2026-01-05T01:00:00Z",
+      "end": "2026-01-19T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "AEQUOR"
+    },
+    {
+      "id": "dzone-0052",
+      "period": 52,
+      "name": "Dissoluted Abyss",
+      "start": "2026-01-19T01:00:00Z",
+      "end": "2026-02-02T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "CARO"
+    },
+    {
+      "id": "dzone-0053",
+      "period": 53,
+      "name": "Dissoluted Abyss",
+      "start": "2026-02-02T01:00:00Z",
+      "end": "2026-02-16T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "ULTRA"
+    },
+    {
+      "id": "dzone-0054",
+      "period": 54,
+      "name": "Dissoluted Abyss",
+      "start": "2026-02-16T01:00:00Z",
+      "end": "2026-03-02T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "CHAOS"
+    },
+    {
+      "id": "dzone-0055",
+      "period": 55,
+      "name": "Dissoluted Abyss",
+      "start": "2026-03-02T01:00:00Z",
+      "end": "2026-03-16T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "AEQUOR"
+    },
+    {
+      "id": "dzone-0056",
+      "period": 56,
+      "name": "Dissoluted Abyss",
+      "start": "2026-03-16T01:00:00Z",
+      "end": "2026-03-30T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "CARO"
+    },
+    {
+      "id": "dzone-0057",
+      "period": 57,
+      "name": "Dissoluted Abyss",
+      "start": "2026-03-30T01:00:00Z",
+      "end": "2026-04-13T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "ULTRA"
+    },
+    {
+      "id": "dzone-0058",
+      "period": 58,
+      "name": "Dissoluted Abyss",
+      "start": "2026-04-13T01:00:00Z",
+      "end": "2026-04-27T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "CHAOS"
+    },
+    {
+      "id": "dzone-0059",
+      "period": 59,
+      "name": "Dissoluted Abyss",
+      "start": "2026-04-27T01:00:00Z",
+      "end": "2026-05-11T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "ULTRA"
+    },
+    {
+      "id": "dzone-0060",
+      "period": 60,
+      "name": "Dissoluted Abyss",
+      "start": "2026-05-11T01:00:00Z",
+      "end": "2026-05-25T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "AEQUOR"
+    },
+    {
+      "id": "dzone-0061",
+      "period": 61,
+      "name": "Dissoluted Abyss",
+      "start": "2026-05-25T01:00:00Z",
+      "end": "2026-06-08T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "CARO"
+    },
+    {
+      "id": "dzone-0062",
+      "period": 62,
+      "name": "Dissoluted Abyss",
+      "start": "2026-06-08T01:00:00Z",
+      "end": "2026-06-22T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "ULTRA"
+    },
+    {
+      "id": "dzone-0063",
+      "period": 63,
+      "name": "Dissoluted Abyss",
+      "start": "2026-06-22T01:00:00Z",
+      "end": "2026-07-06T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "AEQUOR"
+    },
+    {
+      "id": "dzone-0064",
+      "period": 64,
+      "name": "Dissoluted Abyss",
+      "start": "2026-07-06T01:00:00Z",
+      "end": "2026-07-20T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "CARO"
+    },
+    {
+      "id": "dzone-0065",
+      "period": 65,
+      "name": "Dissoluted Abyss",
+      "start": "2026-07-20T01:00:00Z",
+      "end": "2026-08-03T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "CHAOS"
+    },
+    {
+      "id": "dzone-0066",
+      "period": 66,
+      "name": "Dissoluted Abyss",
+      "start": "2026-08-03T01:00:00Z",
+      "end": "2026-08-17T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "AEQUOR"
+    },
+    {
+      "id": "dzone-0067",
+      "period": 67,
+      "name": "Dissoluted Abyss",
+      "start": "2026-08-17T01:00:00Z",
+      "end": "2026-08-31T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "CARO"
+    },
+    {
+      "id": "dzone-0068",
+      "period": 68,
+      "name": "Dissoluted Abyss",
+      "start": "2026-08-31T01:00:00Z",
+      "end": "2026-09-14T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "ULTRA"
+    },
+    {
+      "id": "dzone-0069",
+      "period": 69,
+      "name": "Dissoluted Abyss",
+      "start": "2026-09-14T01:00:00Z",
+      "end": "2026-09-28T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "CHAOS"
+    },
+    {
+      "id": "dzone-0070",
+      "period": 70,
+      "name": "Dissoluted Abyss",
+      "start": "2026-09-28T01:00:00Z",
+      "end": "2026-10-12T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "AEQUOR"
+    },
+    {
+      "id": "dzone-0071",
+      "period": 71,
+      "name": "Dissoluted Abyss",
+      "start": "2026-10-12T01:00:00Z",
+      "end": "2026-10-26T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "CHAOS"
+    },
+    {
+      "id": "dzone-0072",
+      "period": 72,
+      "name": "Dissoluted Abyss",
+      "start": "2026-10-26T01:00:00Z",
+      "end": "2026-11-09T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "CARO"
+    },
+    {
+      "id": "dzone-0073",
+      "period": 73,
+      "name": "Dissoluted Abyss",
+      "start": "2026-11-09T01:00:00Z",
+      "end": "2026-11-23T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "ULTRA"
+    },
+    {
+      "id": "dzone-0074",
+      "period": 74,
+      "name": "Dissoluted Abyss",
+      "start": "2026-11-23T01:00:00Z",
+      "end": "2026-12-07T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "AEQUOR"
+    }
+  ],
+  "details": [
+    {
+      "id": "dzone-0072",
+      "zones": [
+        {
+          "name": "Zone 1",
+          "startingRelics": [
+            "Caro Ring",
+            "Hierophant's Staff"
+          ],
+          "enemyCount": 9,
+          "threats": [
+            "C",
+            "B",
+            "A",
+            "S",
+            "SS",
+            "SSS",
+            "▼"
+          ],
+          "bosses": [
+            {
+              "name": "\"Painkiller\"",
+              "badge": "Boss",
+              "traits": [
+                "Dominion",
+                "Humanoid"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 41,
+                  "hp": 22317,
+                  "hpBars": 1
+                },
+                {
+                  "level": 55,
+                  "hp": 67510,
+                  "hpBars": 1
+                },
+                {
+                  "level": 65,
+                  "hp": 170527,
+                  "hpBars": 1
+                },
+                {
+                  "level": 75,
+                  "hp": 417355,
+                  "hpBars": 1
+                },
+                {
+                  "level": 85,
+                  "hp": 1021052,
+                  "hpBars": 1
+                },
+                {
+                  "level": 94,
+                  "hp": 2505968,
+                  "hpBars": 1
+                },
+                {
+                  "level": 99,
+                  "hp": 6284985,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "name": "\"Surgical Blade\"",
+              "badge": "Boss",
+              "traits": [
+                "Dominion",
+                "Humanoid"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 41,
+                  "hp": 18919,
+                  "hpBars": 1
+                },
+                {
+                  "level": 55,
+                  "hp": 57231,
+                  "hpBars": 1
+                },
+                {
+                  "level": 65,
+                  "hp": 144563,
+                  "hpBars": 1
+                },
+                {
+                  "level": 75,
+                  "hp": 353811,
+                  "hpBars": 1
+                },
+                {
+                  "level": 85,
+                  "hp": 865591,
+                  "hpBars": 1
+                },
+                {
+                  "level": 94,
+                  "hp": 2038678,
+                  "hpBars": 1
+                },
+                {
+                  "level": 99,
+                  "hp": 4615058,
+                  "hpBars": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Zone 2",
+          "startingRelics": [
+            "Celestial Astrolabe",
+            "Caro Ring"
+          ],
+          "enemyCount": 11,
+          "threats": [
+            "C",
+            "B",
+            "A",
+            "S",
+            "SS",
+            "SSS",
+            "▼"
+          ],
+          "bosses": [
+            {
+              "name": "\"Vengeance Blade\"",
+              "badge": "Boss",
+              "traits": [
+                "Dominion",
+                "Awakener",
+                "Aequor"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 44,
+                  "hp": 31185,
+                  "hpBars": 2
+                },
+                {
+                  "level": 57,
+                  "hp": 88338,
+                  "hpBars": 2
+                },
+                {
+                  "level": 67,
+                  "hp": 222320,
+                  "hpBars": 2
+                },
+                {
+                  "level": 77,
+                  "hp": 572369,
+                  "hpBars": 2
+                },
+                {
+                  "level": 87,
+                  "hp": 1378432,
+                  "hpBars": 2
+                },
+                {
+                  "level": 95,
+                  "hp": 3209929,
+                  "hpBars": 2
+                },
+                {
+                  "level": 100,
+                  "hp": 7253648,
+                  "hpBars": 2
+                }
+              ]
+            },
+            {
+              "name": "Personal Butler",
+              "badge": "Elite",
+              "traits": [
+                "Kynde",
+                "Aequor",
+                "Beast"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 43,
+                  "hp": 16246,
+                  "hpBars": 1
+                },
+                {
+                  "level": 56,
+                  "hp": 45078,
+                  "hpBars": 1
+                },
+                {
+                  "level": 66,
+                  "hp": 108657,
+                  "hpBars": 1
+                },
+                {
+                  "level": 76,
+                  "hp": 274924,
+                  "hpBars": 1
+                },
+                {
+                  "level": 86,
+                  "hp": 671155,
+                  "hpBars": 1
+                },
+                {
+                  "level": 94,
+                  "hp": 1592307,
+                  "hpBars": 1
+                },
+                {
+                  "level": 99,
+                  "hp": 3715156,
+                  "hpBars": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Zone 3",
+          "startingRelics": [
+            "Trickster's Hat",
+            "Caro Ring"
+          ],
+          "enemyCount": 1,
+          "threats": [
+            "C",
+            "B",
+            "A",
+            "S",
+            "SS",
+            "SSS",
+            "▼"
+          ],
+          "bosses": [
+            {
+              "name": "\"@2 Performer\"",
+              "badge": "Boss",
+              "traits": [
+                "Dominion",
+                "Awakener"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 47,
+                  "hp": 31437,
+                  "hpBars": 1
+                },
+                {
+                  "level": 59,
+                  "hp": 101612,
+                  "hpBars": 1
+                },
+                {
+                  "level": 69,
+                  "hp": 269199,
+                  "hpBars": 1
+                },
+                {
+                  "level": 79,
+                  "hp": 703508,
+                  "hpBars": 1
+                },
+                {
+                  "level": 89,
+                  "hp": 1746722,
+                  "hpBars": 1
+                },
+                {
+                  "level": 96,
+                  "hp": 4080534,
+                  "hpBars": 1
+                },
+                {
+                  "level": 101,
+                  "hp": 9304720,
+                  "hpBars": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Zone 4",
+          "startingRelics": [
+            "Our Home",
+            "Caro Ring"
+          ],
+          "enemyCount": 5,
+          "threats": [
+            "C",
+            "B",
+            "A",
+            "S",
+            "SS",
+            "SSS",
+            "▼"
+          ],
+          "bosses": [
+            {
+              "name": "Foulblood Tyrant",
+              "badge": "Boss",
+              "traits": [
+                "Dominion",
+                "Aequor",
+                "Beast"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 50,
+                  "hp": 2238,
+                  "hpBars": 1
+                },
+                {
+                  "level": 61,
+                  "hp": 6327,
+                  "hpBars": 1
+                },
+                {
+                  "level": 71,
+                  "hp": 17014,
+                  "hpBars": 1
+                },
+                {
+                  "level": 81,
+                  "hp": 42421,
+                  "hpBars": 1
+                },
+                {
+                  "level": 91,
+                  "hp": 99667,
+                  "hpBars": 1
+                },
+                {
+                  "level": 97,
+                  "hp": 221668,
+                  "hpBars": 1
+                },
+                {
+                  "level": 102,
+                  "hp": 500937,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "name": "Blightfin Tyrant",
+              "badge": "Boss",
+              "traits": [
+                "Dominion",
+                "Aequor",
+                "Beast"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 50,
+                  "hp": 2014,
+                  "hpBars": 1
+                },
+                {
+                  "level": 61,
+                  "hp": 5694,
+                  "hpBars": 1
+                },
+                {
+                  "level": 71,
+                  "hp": 15313,
+                  "hpBars": 1
+                },
+                {
+                  "level": 81,
+                  "hp": 38179,
+                  "hpBars": 1
+                },
+                {
+                  "level": 91,
+                  "hp": 89701,
+                  "hpBars": 1
+                },
+                {
+                  "level": 97,
+                  "hp": 199501,
+                  "hpBars": 1
+                },
+                {
+                  "level": 102,
+                  "hp": 450843,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "name": "Doomscale Tyrant",
+              "badge": "Boss",
+              "traits": [
+                "Dominion",
+                "Aequor",
+                "Beast"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 50,
+                  "hp": 1790,
+                  "hpBars": 1
+                },
+                {
+                  "level": 61,
+                  "hp": 5062,
+                  "hpBars": 1
+                },
+                {
+                  "level": 71,
+                  "hp": 13611,
+                  "hpBars": 1
+                },
+                {
+                  "level": 81,
+                  "hp": 33937,
+                  "hpBars": 1
+                },
+                {
+                  "level": 91,
+                  "hp": 79734,
+                  "hpBars": 1
+                },
+                {
+                  "level": 97,
+                  "hp": 177334,
+                  "hpBars": 1
+                },
+                {
+                  "level": 102,
+                  "hp": 400750,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "name": "Lantern Devotee",
+              "badge": "Elite",
+              "traits": [
+                "Kynde",
+                "Aequor",
+                "Lightbearers"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 49,
+                  "hp": 19182,
+                  "hpBars": 1
+                },
+                {
+                  "level": 60,
+                  "hp": 68956,
+                  "hpBars": 1
+                },
+                {
+                  "level": 70,
+                  "hp": 189723,
+                  "hpBars": 1
+                },
+                {
+                  "level": 80,
+                  "hp": 466952,
+                  "hpBars": 1
+                },
+                {
+                  "level": 90,
+                  "hp": 1113530,
+                  "hpBars": 1
+                },
+                {
+                  "level": 96,
+                  "hp": 2469571,
+                  "hpBars": 1
+                },
+                {
+                  "level": 101,
+                  "hp": 5592381,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "name": "Personal Butler",
+              "badge": "Elite",
+              "traits": [
+                "Kynde",
+                "Aequor",
+                "Beast"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 49,
+                  "hp": 16943,
+                  "hpBars": 1
+                },
+                {
+                  "level": 60,
+                  "hp": 60907,
+                  "hpBars": 1
+                },
+                {
+                  "level": 70,
+                  "hp": 167577,
+                  "hpBars": 1
+                },
+                {
+                  "level": 80,
+                  "hp": 412445,
+                  "hpBars": 1
+                },
+                {
+                  "level": 90,
+                  "hp": 983550,
+                  "hpBars": 1
+                },
+                {
+                  "level": 96,
+                  "hp": 2265628,
+                  "hpBars": 1
+                },
+                {
+                  "level": 101,
+                  "hp": 5247187,
+                  "hpBars": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Zone 5",
+          "startingRelics": [
+            "Caro Ring",
+            "In Twilight"
+          ],
+          "enemyCount": 14,
+          "threats": [
+            "C",
+            "B",
+            "A",
+            "S",
+            "SS",
+            "SSS",
+            "▼"
+          ],
+          "bosses": [
+            {
+              "name": "\"Water Lily\"",
+              "badge": "Boss",
+              "traits": [
+                "Dominion",
+                "Awakener"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 53,
+                  "hp": 41466,
+                  "hpBars": 2
+                },
+                {
+                  "level": 63,
+                  "hp": 117132,
+                  "hpBars": 2
+                },
+                {
+                  "level": 73,
+                  "hp": 296548,
+                  "hpBars": 2
+                },
+                {
+                  "level": 83,
+                  "hp": 699269,
+                  "hpBars": 2
+                },
+                {
+                  "level": 93,
+                  "hp": 1625955,
+                  "hpBars": 2
+                },
+                {
+                  "level": 98,
+                  "hp": 3956207,
+                  "hpBars": 2
+                },
+                {
+                  "level": 103,
+                  "hp": 9181395,
+                  "hpBars": 2
+                }
+              ]
+            },
+            {
+              "name": "Mr. Integrity",
+              "badge": "Elite",
+              "traits": [
+                "Kynde",
+                "Humanoid",
+                "Sculptors",
+                "Lightbearers"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 52,
+                  "hp": 17038,
+                  "hpBars": 1
+                },
+                {
+                  "level": 62,
+                  "hp": 46015,
+                  "hpBars": 1
+                },
+                {
+                  "level": 72,
+                  "hp": 114703,
+                  "hpBars": 1
+                },
+                {
+                  "level": 82,
+                  "hp": 263268,
+                  "hpBars": 1
+                },
+                {
+                  "level": 92,
+                  "hp": 631593,
+                  "hpBars": 1
+                },
+                {
+                  "level": 97,
+                  "hp": 1480346,
+                  "hpBars": 1
+                },
+                {
+                  "level": 102,
+                  "hp": 3385464,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "name": "Ms. Humility",
+              "badge": "Elite",
+              "traits": [
+                "Kynde",
+                "Humanoid",
+                "Sculptors",
+                "Lightbearers"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 52,
+                  "hp": 14419,
+                  "hpBars": 1
+                },
+                {
+                  "level": 62,
+                  "hp": 38941,
+                  "hpBars": 1
+                },
+                {
+                  "level": 72,
+                  "hp": 97069,
+                  "hpBars": 1
+                },
+                {
+                  "level": 82,
+                  "hp": 222794,
+                  "hpBars": 1
+                },
+                {
+                  "level": 92,
+                  "hp": 534493,
+                  "hpBars": 1
+                },
+                {
+                  "level": 97,
+                  "hp": 1483803,
+                  "hpBars": 1
+                },
+                {
+                  "level": 102,
+                  "hp": 3654247,
+                  "hpBars": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dzone-0073",
+      "zones": [
+        {
+          "name": "Zone 1",
+          "startingRelics": [
+            "Filigree Agate",
+            "Ultra Ring"
+          ],
+          "enemyCount": 8,
+          "threats": [
+            "C",
+            "B",
+            "A",
+            "S",
+            "SS",
+            "SSS",
+            "▼"
+          ],
+          "bosses": [
+            {
+              "name": "Immaculate Compassion",
+              "badge": "Boss",
+              "traits": [
+                "Dominion",
+                "Lightbearers"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 41,
+                  "hp": 39370,
+                  "hpBars": 1
+                },
+                {
+                  "level": 55,
+                  "hp": 125183,
+                  "hpBars": 1
+                },
+                {
+                  "level": 65,
+                  "hp": 331394,
+                  "hpBars": 1
+                },
+                {
+                  "level": 75,
+                  "hp": 891233,
+                  "hpBars": 1
+                },
+                {
+                  "level": 85,
+                  "hp": 2179400,
+                  "hpBars": 1
+                },
+                {
+                  "level": 94,
+                  "hp": 5124055,
+                  "hpBars": 1
+                },
+                {
+                  "level": 99,
+                  "hp": 11595997,
+                  "hpBars": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Zone 2",
+          "startingRelics": [
+            "Eerie Hook",
+            "Ultra Ring"
+          ],
+          "enemyCount": 13,
+          "threats": [
+            "C",
+            "B",
+            "A",
+            "S",
+            "SS",
+            "SSS",
+            "▼"
+          ],
+          "bosses": [
+            {
+              "name": "\"Blade of Utopia\"",
+              "badge": "Boss",
+              "traits": [
+                "Dominion",
+                "Awakener"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 44,
+                  "hp": 27644,
+                  "hpBars": 2
+                },
+                {
+                  "level": 57,
+                  "hp": 77881,
+                  "hpBars": 2
+                },
+                {
+                  "level": 67,
+                  "hp": 195457,
+                  "hpBars": 2
+                },
+                {
+                  "level": 77,
+                  "hp": 502765,
+                  "hpBars": 2
+                },
+                {
+                  "level": 87,
+                  "hp": 1210779,
+                  "hpBars": 2
+                },
+                {
+                  "level": 95,
+                  "hp": 3066826,
+                  "hpBars": 2
+                },
+                {
+                  "level": 100,
+                  "hp": 7606530,
+                  "hpBars": 2
+                }
+              ]
+            },
+            {
+              "name": "\"Neferure\"",
+              "badge": "Elite",
+              "traits": [
+                "Kynde",
+                "Beast"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 43,
+                  "hp": 7562,
+                  "hpBars": 2
+                },
+                {
+                  "level": 56,
+                  "hp": 20884,
+                  "hpBars": 2
+                },
+                {
+                  "level": 66,
+                  "hp": 50251,
+                  "hpBars": 2
+                },
+                {
+                  "level": 76,
+                  "hp": 127080,
+                  "hpBars": 2
+                },
+                {
+                  "level": 86,
+                  "hp": 310391,
+                  "hpBars": 2
+                },
+                {
+                  "level": 94,
+                  "hp": 735055,
+                  "hpBars": 2
+                },
+                {
+                  "level": 99,
+                  "hp": 1706808,
+                  "hpBars": 2
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Zone 3",
+          "startingRelics": [
+            "Ultra Ring",
+            "Doctor's Case"
+          ],
+          "enemyCount": 1,
+          "threats": [
+            "C",
+            "B",
+            "A",
+            "S",
+            "SS",
+            "SSS",
+            "▼"
+          ],
+          "bosses": [
+            {
+              "name": "\"Iron Pickaxe\" Lucen",
+              "badge": "Boss",
+              "traits": [
+                "Dominion",
+                "Humanoid"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 47,
+                  "hp": 32131,
+                  "hpBars": 1
+                },
+                {
+                  "level": 59,
+                  "hp": 103855,
+                  "hpBars": 1
+                },
+                {
+                  "level": 69,
+                  "hp": 275142,
+                  "hpBars": 1
+                },
+                {
+                  "level": 79,
+                  "hp": 719039,
+                  "hpBars": 1
+                },
+                {
+                  "level": 89,
+                  "hp": 1785285,
+                  "hpBars": 1
+                },
+                {
+                  "level": 96,
+                  "hp": 4134445,
+                  "hpBars": 1
+                },
+                {
+                  "level": 101,
+                  "hp": 9367037,
+                  "hpBars": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Zone 4",
+          "startingRelics": [
+            "Malignant Child",
+            "Ultra Ring"
+          ],
+          "enemyCount": 4,
+          "threats": [
+            "C",
+            "B",
+            "A",
+            "S",
+            "SS",
+            "SSS",
+            "▼"
+          ],
+          "bosses": [
+            {
+              "name": "\"Fatebound\"",
+              "badge": "Boss",
+              "traits": [
+                "Dominion",
+                "Ultra",
+                "Beast",
+                "Humanoid"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 50,
+                  "hp": 64433,
+                  "hpBars": 2
+                },
+                {
+                  "level": 61,
+                  "hp": 182206,
+                  "hpBars": 2
+                },
+                {
+                  "level": 71,
+                  "hp": 489992,
+                  "hpBars": 2
+                },
+                {
+                  "level": 81,
+                  "hp": 1221705,
+                  "hpBars": 2
+                },
+                {
+                  "level": 91,
+                  "hp": 2870409,
+                  "hpBars": 2
+                },
+                {
+                  "level": 97,
+                  "hp": 6384014,
+                  "hpBars": 2
+                },
+                {
+                  "level": 102,
+                  "hp": 14426974,
+                  "hpBars": 2
+                }
+              ]
+            },
+            {
+              "name": "Claw of Swift Assault",
+              "badge": "Elite",
+              "traits": [
+                "Kynde",
+                "Beast",
+                "Unknown",
+                "Ultra"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 49,
+                  "hp": 14615,
+                  "hpBars": 1
+                },
+                {
+                  "level": 60,
+                  "hp": 52538,
+                  "hpBars": 1
+                },
+                {
+                  "level": 70,
+                  "hp": 144551,
+                  "hpBars": 1
+                },
+                {
+                  "level": 80,
+                  "hp": 355773,
+                  "hpBars": 1
+                },
+                {
+                  "level": 90,
+                  "hp": 848404,
+                  "hpBars": 1
+                },
+                {
+                  "level": 96,
+                  "hp": 1881578,
+                  "hpBars": 1
+                },
+                {
+                  "level": 101,
+                  "hp": 4260862,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "name": "Frenzied Wild Dog",
+              "badge": "Elite",
+              "traits": [
+                "Kynde",
+                "Beast"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 49,
+                  "hp": 12968,
+                  "hpBars": 1
+                },
+                {
+                  "level": 60,
+                  "hp": 46616,
+                  "hpBars": 1
+                },
+                {
+                  "level": 70,
+                  "hp": 128259,
+                  "hpBars": 1
+                },
+                {
+                  "level": 80,
+                  "hp": 315675,
+                  "hpBars": 1
+                },
+                {
+                  "level": 90,
+                  "hp": 752784,
+                  "hpBars": 1
+                },
+                {
+                  "level": 96,
+                  "hp": 1680153,
+                  "hpBars": 1
+                },
+                {
+                  "level": 101,
+                  "hp": 3819447,
+                  "hpBars": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Zone 5",
+          "startingRelics": [
+            "Ritual Dagger",
+            "Ultra Ring"
+          ],
+          "enemyCount": 13,
+          "threats": [
+            "C",
+            "B",
+            "A",
+            "S",
+            "SS",
+            "SSS",
+            "▼"
+          ],
+          "bosses": [
+            {
+              "name": "\"Mareel Glow\"",
+              "badge": "Boss",
+              "traits": [
+                "Dominion",
+                "Awakener",
+                "Aequor"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 53,
+                  "hp": 33041,
+                  "hpBars": 2
+                },
+                {
+                  "level": 63,
+                  "hp": 93009,
+                  "hpBars": 2
+                },
+                {
+                  "level": 73,
+                  "hp": 235469,
+                  "hpBars": 2
+                },
+                {
+                  "level": 83,
+                  "hp": 555361,
+                  "hpBars": 2
+                },
+                {
+                  "level": 93,
+                  "hp": 1292446,
+                  "hpBars": 2
+                },
+                {
+                  "level": 98,
+                  "hp": 3162410,
+                  "hpBars": 2
+                },
+                {
+                  "level": 103,
+                  "hp": 7350006,
+                  "hpBars": 2
+                }
+              ]
+            },
+            {
+              "name": "Frenzied Wild Dog",
+              "badge": "Elite",
+              "traits": [
+                "Kynde",
+                "Beast"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 52,
+                  "hp": 26179,
+                  "hpBars": 1
+                },
+                {
+                  "level": 62,
+                  "hp": 70566,
+                  "hpBars": 1
+                },
+                {
+                  "level": 72,
+                  "hp": 175861,
+                  "hpBars": 1
+                },
+                {
+                  "level": 82,
+                  "hp": 403667,
+                  "hpBars": 1
+                },
+                {
+                  "level": 92,
+                  "hp": 968569,
+                  "hpBars": 1
+                },
+                {
+                  "level": 97,
+                  "hp": 2237357,
+                  "hpBars": 1
+                },
+                {
+                  "level": 102,
+                  "hp": 5077277,
+                  "hpBars": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dzone-0074",
+      "zones": [
+        {
+          "name": "Zone 1",
+          "startingRelics": [
+            "Aequor Ring",
+            "Voyager's Parasol"
+          ],
+          "enemyCount": 10,
+          "threats": [
+            "C",
+            "B",
+            "A",
+            "S",
+            "SS",
+            "SSS",
+            "▼"
+          ],
+          "bosses": [
+            {
+              "name": "Oracle Steward",
+              "badge": "Boss",
+              "traits": [
+                "Dominion",
+                "Departed",
+                "Aequor"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 41,
+                  "hp": 38432,
+                  "hpBars": 1
+                },
+                {
+                  "level": 55,
+                  "hp": 116412,
+                  "hpBars": 1
+                },
+                {
+                  "level": 65,
+                  "hp": 294047,
+                  "hpBars": 1
+                },
+                {
+                  "level": 75,
+                  "hp": 719557,
+                  "hpBars": 1
+                },
+                {
+                  "level": 85,
+                  "hp": 1759077,
+                  "hpBars": 1
+                },
+                {
+                  "level": 94,
+                  "hp": 4191502,
+                  "hpBars": 1
+                },
+                {
+                  "level": 99,
+                  "hp": 9860938,
+                  "hpBars": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Zone 2",
+          "startingRelics": [
+            "Aequor Ring",
+            "Nightmare Manifest"
+          ],
+          "enemyCount": 13,
+          "threats": [
+            "C",
+            "B",
+            "A",
+            "S",
+            "SS",
+            "SSS",
+            "▼"
+          ],
+          "bosses": [
+            {
+              "name": "\"Lemurian Deipara\"",
+              "badge": "Boss",
+              "traits": [
+                "Dominion",
+                "Awakener",
+                "Aequor"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 44,
+                  "hp": 52473,
+                  "hpBars": 2
+                },
+                {
+                  "level": 57,
+                  "hp": 147864,
+                  "hpBars": 2
+                },
+                {
+                  "level": 67,
+                  "hp": 371261,
+                  "hpBars": 2
+                },
+                {
+                  "level": 77,
+                  "hp": 955142,
+                  "hpBars": 2
+                },
+                {
+                  "level": 87,
+                  "hp": 2300839,
+                  "hpBars": 2
+                },
+                {
+                  "level": 95,
+                  "hp": 5504323,
+                  "hpBars": 2
+                },
+                {
+                  "level": 100,
+                  "hp": 12818640,
+                  "hpBars": 2
+                }
+              ]
+            },
+            {
+              "name": "Lantern Devotee",
+              "badge": "Elite",
+              "traits": [
+                "Kynde",
+                "Aequor",
+                "Lightbearers"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 43,
+                  "hp": 24922,
+                  "hpBars": 1
+                },
+                {
+                  "level": 56,
+                  "hp": 68736,
+                  "hpBars": 1
+                },
+                {
+                  "level": 66,
+                  "hp": 165296,
+                  "hpBars": 1
+                },
+                {
+                  "level": 76,
+                  "hp": 417950,
+                  "hpBars": 1
+                },
+                {
+                  "level": 86,
+                  "hp": 1020900,
+                  "hpBars": 1
+                },
+                {
+                  "level": 94,
+                  "hp": 2368155,
+                  "hpBars": 1
+                },
+                {
+                  "level": 99,
+                  "hp": 5361782,
+                  "hpBars": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Zone 3",
+          "startingRelics": [
+            "Preserved Butterfly",
+            "Aequor Ring"
+          ],
+          "enemyCount": 1,
+          "threats": [
+            "C",
+            "B",
+            "A",
+            "S",
+            "SS",
+            "SSS",
+            "▼"
+          ],
+          "bosses": [
+            {
+              "name": "\"The Apostle of Judgment\"",
+              "badge": "Boss",
+              "traits": [
+                "Dominion",
+                "Humanoid"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 47,
+                  "hp": 8622,
+                  "hpBars": 3
+                },
+                {
+                  "level": 59,
+                  "hp": 27867,
+                  "hpBars": 3
+                },
+                {
+                  "level": 69,
+                  "hp": 73827,
+                  "hpBars": 3
+                },
+                {
+                  "level": 79,
+                  "hp": 192933,
+                  "hpBars": 3
+                },
+                {
+                  "level": 89,
+                  "hp": 479028,
+                  "hpBars": 3
+                },
+                {
+                  "level": 96,
+                  "hp": 1161264,
+                  "hpBars": 3
+                },
+                {
+                  "level": 101,
+                  "hp": 2718713,
+                  "hpBars": 3
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Zone 4",
+          "startingRelics": [
+            "Veil of the Nameless Deity",
+            "Aequor Ring"
+          ],
+          "enemyCount": 3,
+          "threats": [
+            "C",
+            "B",
+            "A",
+            "S",
+            "SS",
+            "SSS",
+            "▼"
+          ],
+          "bosses": [
+            {
+              "name": "\"Abyss Dweller\"",
+              "badge": "Boss",
+              "traits": [
+                "Dominion",
+                "Awakener",
+                "Aequor"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 50,
+                  "hp": 29332,
+                  "hpBars": 2
+                },
+                {
+                  "level": 61,
+                  "hp": 82945,
+                  "hpBars": 2
+                },
+                {
+                  "level": 71,
+                  "hp": 223055,
+                  "hpBars": 2
+                },
+                {
+                  "level": 81,
+                  "hp": 556148,
+                  "hpBars": 2
+                },
+                {
+                  "level": 91,
+                  "hp": 1306674,
+                  "hpBars": 2
+                },
+                {
+                  "level": 97,
+                  "hp": 3427947,
+                  "hpBars": 2
+                },
+                {
+                  "level": 102,
+                  "hp": 8466950,
+                  "hpBars": 2
+                }
+              ]
+            },
+            {
+              "name": "\"Oceanic Memories\"",
+              "badge": "Elite",
+              "traits": [
+                "Kynde",
+                "Departed",
+                "Aequor"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 49,
+                  "hp": 12183,
+                  "hpBars": 1
+                },
+                {
+                  "level": 60,
+                  "hp": 43798,
+                  "hpBars": 1
+                },
+                {
+                  "level": 70,
+                  "hp": 120505,
+                  "hpBars": 1
+                },
+                {
+                  "level": 80,
+                  "hp": 296589,
+                  "hpBars": 1
+                },
+                {
+                  "level": 90,
+                  "hp": 707270,
+                  "hpBars": 1
+                },
+                {
+                  "level": 96,
+                  "hp": 1624132,
+                  "hpBars": 1
+                },
+                {
+                  "level": 101,
+                  "hp": 3754723,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "name": "Martyr",
+              "badge": "Elite",
+              "traits": [
+                "Kynde",
+                "Departed",
+                "Aequor"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 49,
+                  "hp": 20042,
+                  "hpBars": 1
+                },
+                {
+                  "level": 60,
+                  "hp": 72051,
+                  "hpBars": 1
+                },
+                {
+                  "level": 70,
+                  "hp": 198239,
+                  "hpBars": 1
+                },
+                {
+                  "level": 80,
+                  "hp": 487911,
+                  "hpBars": 1
+                },
+                {
+                  "level": 90,
+                  "hp": 1163511,
+                  "hpBars": 1
+                },
+                {
+                  "level": 96,
+                  "hp": 2713211,
+                  "hpBars": 1
+                },
+                {
+                  "level": 101,
+                  "hp": 6327786,
+                  "hpBars": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Zone 5",
+          "startingRelics": [
+            "Vitality Injection",
+            "Aequor Ring"
+          ],
+          "enemyCount": 10,
+          "threats": [
+            "C",
+            "B",
+            "A",
+            "S",
+            "SS",
+            "SSS",
+            "▼"
+          ],
+          "bosses": [
+            {
+              "name": "\"To Horla\"",
+              "badge": "Boss",
+              "traits": [
+                "Dominion",
+                "Plant"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 53,
+                  "hp": 28509,
+                  "hpBars": 2
+                },
+                {
+                  "level": 63,
+                  "hp": 80143,
+                  "hpBars": 2
+                },
+                {
+                  "level": 73,
+                  "hp": 202784,
+                  "hpBars": 2
+                },
+                {
+                  "level": 83,
+                  "hp": 478254,
+                  "hpBars": 2
+                },
+                {
+                  "level": 93,
+                  "hp": 1112489,
+                  "hpBars": 2
+                },
+                {
+                  "level": 98,
+                  "hp": 2933350,
+                  "hpBars": 2
+                },
+                {
+                  "level": 103,
+                  "hp": 7045972,
+                  "hpBars": 2
+                }
+              ]
+            },
+            {
+              "name": "Feel the Evolution",
+              "badge": "Elite",
+              "traits": [
+                "Kynde",
+                "Insectoid"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 52,
+                  "hp": 91963,
+                  "hpBars": 1
+                },
+                {
+                  "level": 62,
+                  "hp": 246936,
+                  "hpBars": 1
+                },
+                {
+                  "level": 72,
+                  "hp": 614627,
+                  "hpBars": 1
+                },
+                {
+                  "level": 82,
+                  "hp": 1410763,
+                  "hpBars": 1
+                },
+                {
+                  "level": 92,
+                  "hp": 3382238,
+                  "hpBars": 1
+                },
+                {
+                  "level": 97,
+                  "hp": 7755849,
+                  "hpBars": 1
+                },
+                {
+                  "level": 102,
+                  "hp": 17530090,
+                  "hpBars": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

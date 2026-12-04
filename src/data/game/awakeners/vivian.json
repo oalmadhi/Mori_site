@@ -1,0 +1,553 @@
+{
+  "id": "awakener-0062",
+  "slug": "vivian",
+  "name": "Vivian",
+  "displayName": "Vivian",
+  "realm": "CHAOS",
+  "rarity": "SSR",
+  "type": "CHORUS",
+  "availability": "LIMITED_ASTRAL_REIGN",
+  "releaseDate": "2026-10-19",
+  "faction": "The Fools",
+  "tags": [
+    "str-up",
+    "corrosion",
+    "divine-realm"
+  ],
+  "isDivine": true,
+  "lineupToken": "xs",
+  "ingameId": "C20",
+  "images": {
+    "card": "assets/game/awakeners/vivian-card.webp",
+    "portrait": "assets/game/awakeners/vivian.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0181",
+    "wheel-0182"
+  ],
+  "posseIds": [
+    "posse-0064"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/vivian",
+  "profile": {
+    "title": "Vivian",
+    "gender": "Female",
+    "birthday": "22-Feb",
+    "voiceActor": "Yuduki Kazuka"
+  },
+  "stats": {
+    "base": {
+      "CON": 35,
+      "ATK": 23,
+      "DEF": 25
+    },
+    "scaling": {
+      "CON": 1.65,
+      "ATK": 1.05,
+      "DEF": 1.15
+    },
+    "substats": {
+      "CritRate": 6.6,
+      "CritDamage": 50,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 15,
+      "RealmMastery": 0,
+      "SigilYield": 0.6,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 1.6,
+      "CritDamage": 0,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 0,
+      "RealmMastery": 0,
+      "SigilYield": 0.6,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.vivian.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Vivian obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.vivian.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Vivian obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.vivian.soup-rains-from-above",
+      "name": "Soup Rains from Above",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "Inflict [Corrosion:Arg1] (+[Arg2]% of {STR}) {Corrosion} on all enemies. {Turn Unique}: {derived:derived.vivian.cauldron|Cauldron} countdown -1.\n{overlay:Quality Nap}",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "5000",
+              "6000",
+              "7000",
+              "8000",
+              "9000",
+              "10000"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "1000",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.vivian.whatevers-at-hand",
+      "name": "Whatever's at Hand",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Choose 1 other Awakener to gain [Energy:Arg1] Aliemus. {Turn Unique}: {Concoct} once. {overlay:Potions} {derived:derived.vivian.cauldron|Cauldron}\n{overlay:Quality Nap}",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "22",
+              "24",
+              "26",
+              "28",
+              "30"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.vivian.parchment-scroll",
+      "name": "Parchment Scroll",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Vivian gains [Arg2]% Base Aliemus. {Rouse}: Shuffle 1 copy of each of Vivian's Skills into the Draw Pile. {Turn Unique}: When Vivian falls asleep from {Quality Nap}, she gains [Energy:Arg3] Aliemus and discards all of her Command Cards, generating [Power:Arg4] {STR} for each card discarded.",
+        "args": {
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ],
+            "suffix": "%"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "17",
+              "19",
+              "21",
+              "23",
+              "25"
+            ]
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "7.5",
+              "9",
+              "10.5",
+              "12",
+              "13.5",
+              "15"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.vivian.the-sleeper-of-heaths",
+      "name": "The Sleeper of Heaths",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "150",
+      "desc": {
+        "template": "Recover [Heal:Arg1] HP, with a 5% chance to increase the amount recovered by 50%. This chance increases by 1% for every 1% Crit. Rate Vivian has. Gain [Power:Arg2] {STR} and Temporary {STR} equal to [Arg3]% of Permanent {STR}. {Quality Nap}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "40",
+              "48",
+              "56",
+              "64",
+              "72",
+              "80"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "20",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.vivian.the-satiated-darkness",
+      "name": "The Satiated Darkness",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "HP Recovery is tripled."
+      }
+    }
+  ],
+  "derivedSkills": [
+    {
+      "id": "derived.vivian.cauldron",
+      "name": "Cauldron",
+      "fromSkillId": "skill.vivian.whatevers-at-hand",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Playable only when the countdown reaches 0. Trigger the Potion effect and dispel {Void} from self. Cannot {Concoct} for the rest of this turn. At turn start, countdown -1."
+      }
+    }
+  ],
+  "talents": [
+    {
+      "id": "talent.vivian.primordial-breath",
+      "name": "Primordial Breath",
+      "family": "passive",
+      "desc": {
+        "template": "·When Vivian is in the party, replace the {Chaos} Realm with the {overlay:Primordia: Chaos} Realm."
+      }
+    },
+    {
+      "id": "talent.vivian.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Obtain [Arg1] Aliemus after the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.vivian.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\n{The Sleeper of Heaths} also grants Temporary {STR} equal to an additional [Arg3]% of Permanent {STR}.\nThe bonus from {Boiling Anger} to {STR} Gain, {Corrosion}, and Aliemus Gain is increased from 50% to [Arg5]%.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12",
+              "13",
+              "15"
+            ]
+          },
+          "Arg4": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          },
+          "Arg5": {
+            "kind": "linear",
+            "base": "55",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.vivian.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "7",
+              "10",
+              "14",
+              "17"
+            ]
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "5",
+              "7",
+              "10",
+              "12"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.vivian.heir-to-the-throne",
+      "name": "Heir to the Throne",
+      "slot": "E1",
+      "desc": {
+        "template": "The {STR} scaling of {Soup Rains from Above} +100%, plus an additional 5% for every 1% Crit Rate from Vivian herself, her WoD, and her Covenant. {Whatever's at Hand} grants the selected Awakener +10% Temporary Crit Rate, plus an additional 0.3% for every 1% Crit Rate from Vivian herself, her WoD, and her Covenant. This effect is boosted by {Boiling Anger}."
+      }
+    },
+    {
+      "id": "enlighten.vivian.unclean-toad-god",
+      "name": "Unclean Toad God",
+      "slot": "E2",
+      "desc": {
+        "template": "{Turn Unique}: After Vivian plays a basic \"Strike\" or \"Defense\", draw 1 of her Skills, prioritizing a Skill not already in hand."
+      }
+    },
+    {
+      "id": "enlighten.vivian.pact-of-the-temple",
+      "name": "Pact of the Temple",
+      "slot": "E3",
+      "desc": {
+        "template": "The Permanent {STR} gained from {The Sleeper of Heaths} is increased by 50%. All {Potions} additionally cause all enemies to take 10% more Active and {Tentacle DMG} this turn."
+      }
+    },
+    {
+      "id": "enlighten.vivian.the-satiated-darkness",
+      "name": "The Satiated Darkness",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "HP Recovery is tripled."
+      }
+    },
+    {
+      "id": "enlighten.vivian.once-in-a-life-potion",
+      "name": "Once-in-a-Life Potion",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Parchment Scroll} is enhanced. Vivian's Skills cost 1 less Arithmetica."
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "id": "overlay.vivian.boiling-anger",
+      "name": "Boiling Anger",
+      "type": "mechanic",
+      "desc": {
+        "template": "When {Quality Nap} would trigger, consume 1 stack to prevent Vivian from falling asleep. The {STR} Gain, {Corrosion}, and Aliemus Gain from that action are increased by [DescArg1]%. All stacks are removed at turn end.",
+        "args": {
+          "DescArg1": {
+            "kind": "fixed",
+            "value": "50",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "overlay.vivian.concoct",
+      "name": "Concoct",
+      "type": "tag",
+      "desc": {
+        "template": "Each {Concoct} increases the \"Cauldron\" countdown by 3.\nEach \"Cauldron\" can be Concocted up to [DescArg1] {plural:[DescArg1]|time|times}([DescArg2]/[DescArg1]).\nIf there is no Cauldron in hand: generate 1 Cauldron and select 1 type of Potion to make.\nIf a Cauldron is already in hand: instead, all of the Potion's effects are increased by 100%, and gain +1 {Boiling Anger} stack.",
+        "args": {
+          "DescArg1": {
+            "kind": "fixed",
+            "value": "3"
+          },
+          "DescArg2": {
+            "kind": "fixed",
+            "value": "X"
+          }
+        }
+      }
+    },
+    {
+      "id": "overlay.vivian.potions",
+      "name": "Potions",
+      "type": "tag",
+      "desc": {
+        "template": "Gain 1 stack of {overlay:Boiling Anger}.\nEffects differ based on the type of Potion concocted:\n{Creekwort Potion}: Draw 2 cards.\n{Beadlily Potion}: Gain 2 Arithmetica.\n{Howlberry Potion}: All Awakeners gain 10 Fixed Aliemus.\nA chosen ingredient is removed from Vivian's stock until all ingredients have been chosen, then the stock resets."
+      }
+    },
+    {
+      "id": "overlay.vivian.quality-nap",
+      "name": "Quality Nap",
+      "type": "tag",
+      "desc": {
+        "template": "After this effect resolves, the Awakener falls asleep and cannot act for the rest of this turn."
+      }
+    },
+    {
+      "id": "overlay.vivian.unclean-toad-god",
+      "name": "Unclean Toad God",
+      "type": "tag",
+      "desc": {
+        "template": "{Turn Unique}: After Vivian plays a basic \"Strike\" or \"Defense\", draw 1 of her Skills, prioritizing a Skill not already in hand."
+      }
+    }
+  ],
+  "builds": []
+}

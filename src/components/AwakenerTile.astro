@@ -1,0 +1,64 @@
+---
+/** Compact portrait tile linking to an awakener page. */
+import { asset, href } from '../lib/url';
+import { isNew } from '../lib/game';
+import { REALM_LABEL, TYPE_LABEL } from '../lib/labels';
+import type { AwakenerLite } from '../lib/types';
+
+interface Props {
+  awakener: AwakenerLite;
+  /** Optional tier letters shown as small badges, e.g. { Story: 'S', Endgame: 'A' }. */
+  tiers?: Record<string, string | undefined>;
+  size?: 'sm' | 'md';
+}
+const { awakener, tiers, size = 'md' } = Astro.props;
+const badges = Object.entries(tiers ?? {}).filter(([, tier]) => tier);
+---
+
+<a
+  href={href(`/awakeners/${awakener.slug}/`)}
+  class="card card-hover group flex flex-col overflow-hidden"
+  data-realm={awakener.realm}
+  data-rarity={awakener.rarity}
+  title={awakener.displayName}
+>
+  <div class="portrait !rounded-none !border-0 !border-b !border-line">
+    {
+      awakener.images.portrait && (
+        <img src={asset(awakener.images.portrait)} alt="" width="120" height="120" loading="lazy" decoding="async" />
+      )
+    }
+    <span class="absolute left-1.5 top-1.5 rounded bg-black/65 px-1.5 py-0.5 text-[0.62rem] font-bold tracking-wide rarity-text">
+      {awakener.rarity === 'Genesis' ? 'GEN' : awakener.rarity}
+    </span>
+    {
+      isNew(awakener.releaseDate) && (
+        <span class="absolute right-1.5 top-1.5 rounded bg-accent px-1.5 py-0.5 text-[0.62rem] font-bold text-accent-ink">NEW</span>
+      )
+    }
+    {
+      badges.length > 0 && (
+        <span class="absolute bottom-1.5 right-1.5 flex gap-1">
+          {badges.map(([label, tier]) => (
+            <span class="tier !h-5 !min-w-5 !text-[0.7rem]" data-tier={tier} title={`${label}: ${tier}`}>
+              {tier}
+            </span>
+          ))}
+        </span>
+      )
+    }
+  </div>
+  <div class:list={['px-2 py-1.5', size === 'sm' && 'text-center']}>
+    <p class="truncate text-[0.82rem] font-semibold leading-tight group-hover:text-accent-strong">{awakener.displayName}</p>
+    {
+      size === 'md' && (
+        <p class="mt-0.5 flex items-center gap-1.5 text-[0.7rem] text-faint">
+          <span class="realm-dot" />
+          <span class="truncate">
+            {REALM_LABEL[awakener.realm]} · {TYPE_LABEL[awakener.type]}
+          </span>
+        </p>
+      )
+    }
+  </div>
+</a>

@@ -1,0 +1,793 @@
+{
+  "id": "awakener-0001",
+  "slug": "24",
+  "name": "24",
+  "displayName": "\"24\"",
+  "realm": "CHAOS",
+  "rarity": "SSR",
+  "type": "ASSAULT",
+  "availability": "LIMITED_FADED_LEGACY",
+  "releaseDate": "2024-04-27",
+  "faction": "Hybrid",
+  "tags": [
+    "weakness",
+    "vulnerable",
+    "poison",
+    "bleed",
+    "counter",
+    "str-up",
+    "str-down",
+    "tentacle-dmg",
+    "pierce-dmg",
+    "arithmetica",
+    "hand-limit",
+    "keyflare"
+  ],
+  "lineupToken": "S",
+  "ingameId": "C06",
+  "images": {
+    "card": "assets/game/awakeners/24-card.webp",
+    "portrait": "assets/game/awakeners/24.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0020",
+    "wheel-0096"
+  ],
+  "posseIds": [
+    "posse-0022"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/24",
+  "profile": {
+    "title": "\"24\"",
+    "gender": "Female",
+    "birthday": "19-Jul",
+    "voiceActor": "Itou Satsuki"
+  },
+  "stats": {
+    "base": {
+      "CON": 35,
+      "ATK": 45,
+      "DEF": 20
+    },
+    "scaling": {
+      "CON": 1.65,
+      "ATK": 2.1,
+      "DEF": 0.95
+    },
+    "substats": {
+      "CritRate": 6.6,
+      "CritDamage": 50,
+      "AliemusRegen": 0.4,
+      "KeyflareRegen": 15,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 1.6,
+      "CritDamage": 0,
+      "AliemusRegen": 0.4,
+      "KeyflareRegen": 0,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.24.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. \"24\" obtains [Energy:Arg2] Aliemus.\nDepressed Persona: Gain an additional [DescArg1] Aliemus. Manic Persona: Deal [DescArg2] {plural:[DescArg2]|additional instance|additional instances} of DMG",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "DescArg1": {
+            "kind": "fixed",
+            "value": "5"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          },
+          "DescArg2": {
+            "kind": "fixed",
+            "value": "1"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.24.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. \"24\" Gain [Energy:Arg2] Aliemus.\nDepressed Persona: Gain an additional [DescArg1] Aliemus. Manic Persona: Gain [DescArg2] {plural:[DescArg2]|additional instance|additional instances} of Shield",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "DescArg1": {
+            "kind": "fixed",
+            "value": "5"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          },
+          "DescArg2": {
+            "kind": "fixed",
+            "value": "1"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.24.symbiotic-aberration",
+      "name": "Symbiotic Aberration",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG to all enemies. \"24\" obtains [Energy:Arg2] Aliemus.\nDepressed Persona: Also grant other Awakeners [DescArg1]× Aliemus. Manic Persona: Gain another [DescArg2]× Aliemus",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "35",
+              "42",
+              "49",
+              "56",
+              "63",
+              "70"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "DescArg1": {
+            "kind": "fixed",
+            "value": "1"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "8"
+          },
+          "DescArg2": {
+            "kind": "fixed",
+            "value": "2"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.24.frenzied-slash",
+      "name": "Frenzied Slash",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "desc": {
+        "template": "Randomly deal [Damage:Arg1] DMG [Arg2] {plural:[Arg2]|time|times}.\nDepressed Persona: Reduces the Arithmetica Cost of [DescArg1] {plural:[DescArg1]|card|cards} with the highest cost in your hand by 1, and obtain Temporary {Retain}. Manic Persona: DMG instances +[DescArg2]",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "18.75",
+              "22.5",
+              "26.25",
+              "30",
+              "33.75",
+              "37.5"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "DescArg1": {
+            "kind": "fixed",
+            "value": "1"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "3"
+          },
+          "DescArg2": {
+            "kind": "fixed",
+            "value": "2"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.24.mediating-personalities",
+      "name": "Mediating Personalities",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "\"24\" gains [Energy:Arg1] Aliemus. {Rouse}:\nDifferent effects based on the current team's Realm\n{Chaos}: The Crit. Rate and Crit. DMG of \"24\" +[StateArg4]%. Each time a Posse is used, the Exalt Final DMG of \"24\" +[StateArg1]%.\n{Aequor}: The DMG \"24\" deals enjoys a [StateArg2]% {Tentacle DMG} bonus and inflicts {Poison} equal to 10% of DMG dealt. \"24\"'s Exalt can trigger 50% {Poison} on enemies.\n{Caro}: For every 1 Arithmetica \"24\" consumes, {Embryo Fusion} +[Blood:DescArg1], \"24\" gains [StateArg3] {STR}. Her Exalt enjoys an additional 300% {STR} bonus.\n{Ultra}: The DMG \"24\" deals enjoys a [StateArg5]% {Counter} DMG Bonus. Shuffle 1 {derived:Insight} into the Discard Pile at turn end, Hand Limit +2.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "DescArg1": {
+            "kind": "fixed",
+            "value": "5"
+          },
+          "StateArg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ],
+            "suffix": "%"
+          },
+          "StateArg2": {
+            "kind": "scaling",
+            "values": [
+              "50",
+              "55",
+              "60",
+              "65",
+              "70",
+              "75"
+            ],
+            "suffix": "%"
+          },
+          "StateArg3": {
+            "kind": "scaling",
+            "values": [
+              "2",
+              "2.4",
+              "2.8",
+              "3.2",
+              "3.6",
+              "4"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "StateArg4": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "16",
+              "17",
+              "18",
+              "19",
+              "20"
+            ],
+            "suffix": "%"
+          },
+          "StateArg5": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "21",
+              "22",
+              "23",
+              "24",
+              "25"
+            ],
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.24.twisted-carrion-revel",
+      "name": "Twisted Carrion Revel",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Deal [Damage:Arg1] {Pierce DMG}, increasing the Base DMG of {Twisted Carrion Revel} by 20% for this battle.\n\"24\" switches between Depressed and Manic Personas. Trigger additional effects based on the current {Realm and Persona}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "75",
+              "90",
+              "105",
+              "120",
+              "135",
+              "150"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.24.aberrant-vivisection",
+      "name": "Aberrant Vivisection",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Obtain 24 Realm Mastery. The next Command Card of \"24\" will be effective 3 times."
+      }
+    }
+  ],
+  "derivedSkills": [],
+  "talents": [
+    {
+      "id": "talent.24.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.24.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nBase DMG caused by \"24\" +[Arg3]%, and Final DMG to \"Sculptors' Association\" enemies +[Arg4]%.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "23",
+              "26",
+              "29",
+              "32",
+              "35",
+              "38",
+              "41",
+              "44",
+              "50"
+            ]
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50",
+              "55",
+              "60",
+              "70"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.24.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "7",
+              "10",
+              "14",
+              "17"
+            ]
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "4"
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.24.hysteria",
+      "name": "Hysteria",
+      "slot": "E1",
+      "desc": {
+        "template": "{Frenzied Slash} increases Base DMG by 33%. While in Depressed Persona, the Arithmetica Cost of corresponding cards is reduced by an additional 1; while in Manic Persona, the number of hits is increased by additional 1."
+      }
+    },
+    {
+      "id": "enlighten.24.restraint-bonds",
+      "name": "Restraint Bonds",
+      "slot": "E2",
+      "desc": {
+        "template": "{Symbiotic Aberration} generates 2 more Aliemus. In Depressed state, inflict {Weakness} on all enemies for 1 turn; in Manic state, inflict {Vulnerable} on all enemies for 1 turn."
+      }
+    },
+    {
+      "id": "enlighten.24.pavlovian-conditioning-study",
+      "name": "Pavlovian Conditioning Study",
+      "slot": "E3",
+      "desc": {
+        "template": "At turn end, \"24\" obtains 10 Aliemus. Each time \"24\" releases Exalt, the Aliemus obtained from this effect in battle +1."
+      }
+    },
+    {
+      "id": "enlighten.24.aberrant-vivisection",
+      "name": "Aberrant Vivisection",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Obtain 24 Realm Mastery. The next Command Card of \"24\" will be effective 3 times."
+      }
+    },
+    {
+      "id": "enlighten.24.animus-projection",
+      "name": "Animus Projection",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Mediating Personalities} is enhanced: The Persona Effect Bonus of \"24\"'s Command Cards is doubled; this effect expires after \"24\" unleashes Exalt each turn."
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "id": "overlay.24.depressed-persona",
+      "name": "Depressed Persona",
+      "type": "mechanic",
+      "desc": {
+        "template": "24 starts exploration in this persona. {skill:skill.24.twisted-carrion-revel|Twisted Carrion Revel} switches her to Manic Persona. {Realm and Persona} covers the Exalt's realm-specific effects."
+      }
+    },
+    {
+      "id": "overlay.24.manic-persona",
+      "name": "Manic Persona",
+      "type": "mechanic",
+      "desc": {
+        "template": "24 enters this persona by using {skill:skill.24.twisted-carrion-revel|Twisted Carrion Revel} in Depressed Persona. Using that Exalt again switches her back. {Realm and Persona} covers the Exalt's realm-specific effects."
+      }
+    },
+    {
+      "id": "overlay.24.realm-and-persona",
+      "name": "Realm and Persona",
+      "type": "tag",
+      "desc": {
+        "template": "At the start of the exploration, \"24\" enters Depressed Persona state.\n{Chaos}: Depressed: Gain [StateArg1] Keyflare. Next Posse takes effect 2 times.\n{Chaos}: Manic: Inflict DMG 3 times, increasing all DMG dealt by \"24\" by [StateArg2].\n{Aequor}: Depressed: Inflict {Weakness} and {Vulnerable} on the target for 2 turns, generating 1 Tentacle with {Tentacle DMG} +[StateArg3].\n{Aequor}: Manic: This instance of DMG enjoys [StateArg4]% {Tentacle DMG} bonus and inflicts {Poison} for 30% of DMG to all enemies.\n{Caro}: Depressed: {Embryo Fusion} +[Blood:StateArg5], accumulating [StateArg6] {Crimson Furnace}.\n{Caro}: Manic: DMG enjoys a 6× {STR} bonus and inflicts {Bleed} for 200% of DMG on the target, gaining [StateArg7] {STR}.\n{Ultra}: Depressed: Add 2 {derived:Insight} cards to hand, temporarily reducing the target's {STR▼} by [StateArg8].\n{Ultra}: Manic: Gain {Counter} equal to 15% of DMG dealt, then inflict the same amount of {Pure DMG} on other enemies. For each {derived:Insight} played this turn, increase that DMG by [StateArg9], up to [StateArg10].",
+        "args": {
+          "StateArg1": {
+            "kind": "scaling",
+            "values": [
+              "750",
+              "800",
+              "850",
+              "900",
+              "950",
+              "1000"
+            ]
+          },
+          "StateArg2": {
+            "kind": "scaling",
+            "values": [
+              "40",
+              "48",
+              "56",
+              "64",
+              "72",
+              "80"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "StateArg3": {
+            "kind": "scaling",
+            "values": [
+              "9.75",
+              "11.7",
+              "13.65",
+              "15.6",
+              "17.55",
+              "19.5"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "StateArg4": {
+            "kind": "scaling",
+            "values": [
+              "600",
+              "660",
+              "720",
+              "780",
+              "840",
+              "900"
+            ],
+            "suffix": "%"
+          },
+          "StateArg5": {
+            "kind": "scaling",
+            "values": [
+              "75",
+              "80",
+              "85",
+              "90",
+              "95",
+              "100"
+            ]
+          },
+          "StateArg6": {
+            "kind": "scaling",
+            "values": [
+              "80",
+              "96",
+              "112",
+              "128",
+              "144",
+              "160"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          },
+          "StateArg7": {
+            "kind": "scaling",
+            "values": [
+              "9.75",
+              "11.7",
+              "13.65",
+              "15.6",
+              "17.55",
+              "19.5"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "StateArg8": {
+            "kind": "scaling",
+            "values": [
+              "45",
+              "54",
+              "63",
+              "72",
+              "81",
+              "90"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "StateArg9": {
+            "kind": "scaling",
+            "values": [
+              "75",
+              "90",
+              "105",
+              "120",
+              "135",
+              "150"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "StateArg10": {
+            "kind": "scaling",
+            "values": [
+              "375",
+              "450",
+              "525",
+              "600",
+              "675",
+              "750"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    }
+  ],
+  "builds": [
+    {
+      "id": "dps",
+      "label": "DPS",
+      "covenantIds": [
+        "covenant-0014",
+        "covenant-0020",
+        "covenant-0004"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0121"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0018"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0088"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0087",
+            "wheel-0083"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "CRIT_RATE"
+        ],
+        [
+          "CRIT_DMG"
+        ],
+        [
+          "DMG_AMP"
+        ],
+        [
+          "KEYFLARE_REGEN"
+        ]
+      ],
+      "wheelMainstats": [
+        "CRIT_RATE",
+        "CRIT_DMG"
+      ]
+    },
+    {
+      "id": "support",
+      "label": "Support",
+      "covenantIds": [
+        "covenant-0002",
+        "covenant-0006"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0016"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0015"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0077"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0020"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "KEYFLARE_REGEN"
+        ],
+        [
+          "DMG_AMP"
+        ]
+      ],
+      "wheelMainstats": [
+        "KEYFLARE_REGEN",
+        "DMG_AMP"
+      ]
+    }
+  ]
+}

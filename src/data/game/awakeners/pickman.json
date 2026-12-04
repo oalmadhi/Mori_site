@@ -1,0 +1,631 @@
+{
+  "id": "awakener-0040",
+  "slug": "pickman",
+  "name": "Pickman",
+  "displayName": "Pickman",
+  "realm": "CARO",
+  "rarity": "SSR",
+  "type": "CHORUS",
+  "availability": "LIMITED_ASTRAL_REIGN",
+  "releaseDate": "2025-09-08",
+  "faction": "The Fools",
+  "tags": [
+    "weakness",
+    "vulnerable",
+    "str-up",
+    "steal-str",
+    "discover",
+    "arithmetica",
+    "draw"
+  ],
+  "lineupToken": "9",
+  "ingameId": "B12",
+  "images": {
+    "card": "assets/game/awakeners/pickman-card.webp",
+    "portrait": "assets/game/awakeners/pickman.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0012",
+    "wheel-0115"
+  ],
+  "posseIds": [
+    "posse-0042"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/pickman",
+  "profile": {
+    "title": "Pickman",
+    "gender": "Male",
+    "birthday": "17-Feb",
+    "voiceActor": "Noda Takumi"
+  },
+  "stats": {
+    "base": {
+      "CON": 34,
+      "ATK": 31,
+      "DEF": 34
+    },
+    "scaling": {
+      "CON": 1.6,
+      "ATK": 1.45,
+      "DEF": 1.6
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0.8,
+      "KeyflareRegen": 15,
+      "RealmMastery": 2,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 0,
+      "AliemusRegen": 0.8,
+      "KeyflareRegen": 0,
+      "RealmMastery": 2,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.pickman.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Pickman obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.pickman.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Pickman gains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.pickman.chromaphage",
+      "name": "Chromaphage",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "4",
+      "keywords": [
+        "retain"
+      ],
+      "desc": {
+        "template": "Deal [Damage:Arg1] guaranteed Critical DMG to all enemies [Arg3] {plural:[Arg3]|time|times}, {Stealing} [Arg2] {STR} from the target each time. For each time the {Discover} effect is triggered this turn, this card's Base Arithmetica Cost -1. If {derived:Inspiration!} has been triggered, deal DMG 2 more times.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "30",
+              "36",
+              "42",
+              "48",
+              "54",
+              "60"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "4.8",
+              "5.6",
+              "6.4",
+              "7.2",
+              "8"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "3"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.pickman.lifelike-rendition",
+      "name": "Lifelike Rendition",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "{Embryo Fusion} +[Arg1]. Remove {Void} state. {Discover} 3 {Painted Silver Relics} and choose 1 to obtain. The Relic lasts for [Arg2] {plural:[Arg2]|turn|turns}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "22",
+              "24",
+              "26",
+              "28",
+              "30"
+            ]
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "1"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.pickman.morgue-studio",
+      "name": "Morgue Studio",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Pickman gains [Energy:Arg1] Aliemus. {Rouse}: Gain 1 stack of {Fantasia}. For each stack of {Creativity} Pickman gains, {Embryo Fusion}+ [Arg2].",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "22",
+              "24",
+              "26",
+              "28",
+              "30"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.pickman.truth-in-delusion",
+      "name": "Truth in Delusion",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "[{Devour}: The next Command Card played this turn costs 2 less Arithmetica.] Gain [Power:Arg1] {STR}. This turn, other Awakeners' Exalt Final DMG, Shield, and Healing are increased by [Arg2]%, plus an additional [Float:Arg3]% per stack of {Crimson Frenzy}. {Discover} 3 \"Skills\" of deployed Awakeners with {Painted Orison}, choose 1 to place into your hand and grant it {Exhaust} and {Retain}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "15",
+            "suffix": "%"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "0.2",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.pickman.art-is-madness",
+      "name": "Art is Madness",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Gain 1 stack of {Fantasia} and additionally {Discover} 1 time."
+      }
+    }
+  ],
+  "derivedSkills": [
+    {
+      "id": "derived.pickman.inspiration",
+      "name": "Inspiration!",
+      "fromSkillId": "skill.pickman.chromaphage",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Consume 1 stack of {Fantasia}, choose all {Discover} effects. Gain 1 stack of {Creativity}."
+      }
+    }
+  ],
+  "talents": [
+    {
+      "id": "talent.pickman.painters-eye",
+      "name": "Painter's Eye",
+      "family": "passive",
+      "desc": {
+        "template": "After Pickman triggers the {Discover} effect or uses {Chromaphage}, he gains 1 stack of {Creativity}."
+      }
+    },
+    {
+      "id": "talent.pickman.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.pickman.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\n{Truth in Delusion} additionally increases the Final DMG dealt by other Awakeners' Exalt this turn by [Arg3]%, and after use, Pickman's Base Aliemus -5.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12",
+              "13",
+              "15"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.pickman.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "linear",
+            "base": "4",
+            "gain": "3"
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "linear",
+            "base": "4",
+            "gain": "3"
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.pickman.cross-hatched-rendering",
+      "name": "Cross-Hatched Rendering",
+      "slot": "E1",
+      "desc": {
+        "template": "\"Strike\" or \"Defense\" draws 1 \"Skill\" from deployed Awakeners, takes effect up to 1 time per turn."
+      }
+    },
+    {
+      "id": "enlighten.pickman.centered-composition",
+      "name": "Centered Composition",
+      "slot": "E2",
+      "desc": {
+        "template": "The Painted {Orisons} are upgraded to {Advanced Orisons}, and the Painted {Silver Relics} are upgraded to {Golden Relics}."
+      }
+    },
+    {
+      "id": "enlighten.pickman.invocation-of-the-muse",
+      "name": "Invocation of the Muse",
+      "slot": "E3",
+      "desc": {
+        "template": "After Pickman consumes {Creativity}, he additionally gains 50 Aliemus, and can use Exalt 2 times this turn."
+      }
+    },
+    {
+      "id": "enlighten.pickman.art-is-madness",
+      "name": "Art is Madness",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Gain 1 stack of {Fantasia} and additionally {Discover} 1 time."
+      }
+    },
+    {
+      "id": "enlighten.pickman.world-in-the-painting",
+      "name": "World in the Painting",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Morgue Studio} is enhanced: The duration of the Painted Golden Relic created by {Lifelike Rendition} increases from 1 turn to 2 turns."
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "id": "overlay.pickman.collaboration",
+      "name": "Collaboration",
+      "type": "mechanic",
+      "desc": {
+        "template": "The next Exalt by other Awakeners this turn increases Crit Rate by [StateArg1]%, and the Awakener consuming {Collaboration} gains Aliemus equal to [StateArg1]% of the wielder's Aliemus Regen.",
+        "args": {
+          "StateArg1": {
+            "kind": "scaling",
+            "values": [
+              "13",
+              "17",
+              "21",
+              "25"
+            ],
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "overlay.pickman.constructed-imagery",
+      "name": "Constructed Imagery",
+      "type": "mechanic",
+      "desc": {
+        "template": "All eight Imagery cards have {Exhaust}.\nSun: Gain 2 Arithmetica.\nStars: Draw 3 cards.\nSpring: All Awakeners gain 10 Aliemus.\nVerse: Gain 150 temporary Realm Mastery.\nButterfly: Add a Command Card of your choice from the Draw Pile to your hand and reduce its Arithmetica cost by 1.\nCloud: Gain 500 Keyflare.\nBouquet: Apply {Weakness} to all enemies for 2 turns.\nCat: Apply {Vulnerable} to all enemies for 2 turns."
+      }
+    },
+    {
+      "id": "overlay.pickman.creativity",
+      "name": "Creativity",
+      "type": "mechanic",
+      "desc": {
+        "template": "When Pickman has 10 stacks of {Creativity} and releases Exalt, he consumes all {Creativity} stacks to gain one stack of {Fantasia}, this also grants 15 Aliemus to all teammates. His {Creativity} can stack up to 10 and is preserved between battles."
+      }
+    },
+    {
+      "id": "overlay.pickman.fantasia",
+      "name": "Fantasia",
+      "type": "mechanic",
+      "desc": {
+        "template": "When Pickman triggers the {Discover} effect, provide the {Inspiration!} option: Consume 1 stack of {Fantasia}, choose all {Discover} effects, and gain 1 stack of {Creativity}."
+      }
+    },
+    {
+      "id": "overlay.pickman.painted-orisons",
+      "name": "Painted Orisons",
+      "type": "mechanic",
+      "desc": {
+        "template": "Includes the following {Orisons}: {orison:0002@v-0003|Computation}, {orison:0001@v-0001|Finesse}, {orison:0003@v-0005|Berserk}, {orison:0016@v-0031|Catalyst}, {orison:0014@v-0027|Might}, {orison:0006@v-0011|Bastion}, {orison:0018@v-0035|Drain}, {orison:0017@v-0033|Insight}."
+      }
+    },
+    {
+      "id": "overlay.pickman.painted-relics",
+      "name": "Painted Relics",
+      "type": "mechanic",
+      "desc": {
+        "template": "Includes the following \"{Astral Reign} Relics\": {relic:0207@v-0340|Malignant Child}, {relic:0255@v-0437|Rite of Spring}, {relic:0188@v-0301|Iron Lock}, {relic:0164@v-0238|Filigree Agate}, {relic:0078@v-0092|Blessed Blood}, {relic:0258@v-0446|Rusted Saw}, {relic:0174@v-0270|Gilded Reverie}, {relic:0079@v-0097|Bloody Pebble}."
+      }
+    }
+  ],
+  "builds": [
+    {
+      "id": "supp",
+      "label": "Supp",
+      "covenantIds": [
+        "covenant-0017",
+        "covenant-0002",
+        "covenant-0003"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0012"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0034"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0084"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0016",
+            "wheel-0015"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "KEYFLARE_REGEN"
+        ],
+        [
+          "ALIEMUS_REGEN"
+        ]
+      ],
+      "wheelMainstats": [
+        "KEYFLARE_REGEN",
+        "ALIEMUS_REGEN"
+      ]
+    },
+    {
+      "id": "sub-dps",
+      "label": "Sub DPS",
+      "covenantIds": [
+        "covenant-0017",
+        "covenant-0014"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0006"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0055"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0083"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0005"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "CRIT_DMG"
+        ],
+        [
+          "KEYFLARE_REGEN"
+        ]
+      ],
+      "wheelMainstats": [
+        "CRIT_DMG",
+        "KEYFLARE_REGEN"
+      ]
+    }
+  ]
+}

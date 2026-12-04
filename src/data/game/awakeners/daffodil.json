@@ -1,0 +1,1162 @@
+{
+  "id": "awakener-0012",
+  "slug": "daffodil",
+  "name": "Daffodil",
+  "displayName": "Daffodil",
+  "realm": "ULTRA",
+  "rarity": "SSR",
+  "type": "ASSAULT",
+  "availability": "LIMITED_FADED_LEGACY",
+  "releaseDate": "2023-12-20",
+  "faction": "The Unknowable",
+  "tags": [
+    "weakness",
+    "vulnerable",
+    "poison",
+    "counter",
+    "str-up",
+    "pierce-dmg",
+    "arithmetica",
+    "draw",
+    "keyflare"
+  ],
+  "lineupToken": "H",
+  "ingameId": "D02",
+  "images": {
+    "card": "assets/game/awakeners/daffodil-card.webp",
+    "portrait": "assets/game/awakeners/daffodil.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0031",
+    "wheel-0110"
+  ],
+  "posseIds": [
+    "posse-0017"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/daffodil",
+  "profile": {
+    "title": "Daffodil",
+    "gender": "Female",
+    "birthday": "10-Oct",
+    "voiceActor": "Koshimizu Ami"
+  },
+  "stats": {
+    "base": {
+      "CON": 33,
+      "ATK": 41,
+      "DEF": 31
+    },
+    "scaling": {
+      "CON": 1.55,
+      "ATK": 1.95,
+      "DEF": 1.45
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 52.4,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 15,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0.8,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 2.4,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 0,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0.8,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.daffodil.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Daffodil obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.daffodil.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Daffodil obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.daffodil.skull-reaver",
+      "name": "Skull Reaver",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG to the enemy with the lowest HP, which enjoys a 5× {STR} bonus. After Daffodil kills an enemy in any way, the Base DMG of {Skull Reaver} permanently +25% for the rest of this stage. {Leap}: Instead, deal [Damage:Arg2] DMG to the enemy with the highest HP.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "50",
+              "60",
+              "70",
+              "80",
+              "90",
+              "100"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "75",
+              "90",
+              "105",
+              "120",
+              "135",
+              "150"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.daffodil.heterogeneous-tides",
+      "name": "Heterogeneous Tides",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Obtain [Power:Arg1] {STR} and {Vulnerable} all enemies. {Leap}: Change to: Obtain [Power:Arg2] {Temporary STR} and {Vulnerable} all enemies.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "2",
+              "2.4",
+              "2.8",
+              "3.2",
+              "3.6",
+              "4"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.daffodil.dimensional-projection",
+      "name": "Dimensional Projection",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "3",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Daffodil gains [Energy:Arg1] Aliemus. {Rouse}: Each time a Daffodil card enters {overlay:Ultra Space}, put 1 {derived:Insight} into your hand, up to 2 times per turn. Immediately create 1 Temporary {Skull Reaver} and put it into your hand. Its Arithmetica Cost becomes 0.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.daffodil.sea-of-primordial-essence",
+      "name": "Sea of Primordial Essence",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG to all enemies; which enjoys a [Arg4]× {STR} bonus. Create one custom {derived:Thousand Mirage} and place it into hand. If it is not an {Ultra Round} and there is no {derived:Thousand Mirage} in the {overlay:Ultra Space}, copy it into the {overlay:Ultra Space} (considered as triggering {overlay:Dimension Shuttle} once); otherwise, place one {derived:Insight} into hand.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "50",
+              "60",
+              "70",
+              "80",
+              "90",
+              "100"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg4": {
+            "kind": "fixed",
+            "value": "3"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.daffodil.phantasmal-haze",
+      "name": "Phantasmal Haze",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Additionally, place 2 copies of {derived:Thousand Mirage} into hand, increasing the Base DMG of {Skull Reaver} by 50% in this battle."
+      }
+    }
+  ],
+  "derivedSkills": [
+    {
+      "id": "derived.daffodil.thousand-mirage-base-cards",
+      "name": "Thousand Mirage: Base Cards",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "desc": {
+        "template": "Choose a base {derived:Thousand Mirage} card before adding extra effects."
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-counter",
+      "name": "Thousand Mirage – Mirror",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "2",
+      "keywords": [
+        "exhaust",
+        "retain"
+      ],
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. This DMG enjoys a [Arg2]x {STR} bonus. Obtain {Temporary Counter} equal to [Arg3]% DMG dealt.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "100",
+              "120",
+              "140",
+              "160",
+              "180",
+              "200"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "4"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "50",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-damage",
+      "name": "Thousand Mirage – Scythe",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "4",
+      "keywords": [
+        "exhaust",
+        "retain"
+      ],
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. This DMG receives a [Arg2]x {STR} bonus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "300",
+              "360",
+              "420",
+              "480",
+              "540",
+              "600"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "6"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-effect-aliemus",
+      "name": "Aliemus",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Gain [Energy:Arg1] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "10"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-effect-blessing",
+      "name": "Divinia",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Immune to {Fragile}, {Weakness}, {Vulnerable} for 1 turn. Gain [Block:Arg1] Shield.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "30",
+              "36",
+              "42",
+              "48",
+              "54",
+              "60"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-effect-brawn",
+      "name": "Brawn",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Enjoys an additional 2× {STR} bonus. Obtain [Power:Arg1] {STR}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "2.5",
+              "3",
+              "3.5",
+              "4",
+              "4.5",
+              "5"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-effect-catalyst",
+      "name": "Catalyst",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Other Awakeners gain [Energy:Arg1] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-effect-computation",
+      "name": "Computation",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Obtain 1 Arithmetica."
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-effect-critical-fateweaving",
+      "name": "Critical Fateweaving",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Temporary Crit. Rate +[Arg1]%. In this battle, the Base DMG of {Skull Reaver} and {derived:Thousand Mirage} +5%.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "25",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-effect-critical-hit",
+      "name": "Critical Hit",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Increase Crit. Rate by [Arg1]% and Crit. DMG by [Arg2]%.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "50",
+            "suffix": "%"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "25",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-effect-curse",
+      "name": "Curse",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "All enemies {STR▼} temporarily reduced by [Exhaustion:Arg1], Shield gained and {STR▼} reduced by 50% for 1 turn.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "18",
+              "21",
+              "24",
+              "27",
+              "30"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-effect-directed-catalysis",
+      "name": "Directed Catalysis",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Choose an Awakener to gain [Energy:Arg1] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "15"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-effect-finesse",
+      "name": "Finesse",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Draw 1 card."
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-effect-hpr-aliemus",
+      "name": "Hpr. Aliemus",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Gain [Energy:Arg1] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "20"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-effect-hpr-brawn",
+      "name": "Hpr. Brawn",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Enjoys an additional 4× {STR} bonus. Obtain [Power:Arg1] {STR}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-effect-hpr-catalysis",
+      "name": "Hpr. Catalysis",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Other Awakeners gain [Energy:Arg1] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "10"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-effect-hpr-computation",
+      "name": "Hpr. Computation",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Obtain 2 Arithmetica."
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-effect-hpr-directed-catalysis",
+      "name": "Hpr. Directed Catalysis",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Choose an Awakener to gain [Energy:Arg1] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "30"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-effect-hpr-finesse",
+      "name": "Hpr. Finesse",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Draw 2 cards."
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-effect-hpr-insight",
+      "name": "Hpr. Insight",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Add 2 {derived:Insight} cards to your Draw Pile."
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-effect-hpr-keyflare",
+      "name": "Hpr. Keyflare",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Obtain [Arg1] Keyflare. In this battle, the Base DMG of {Skull Reaver} and {derived:Thousand Mirage} +10%.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "500"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-effect-hpr-vulnerable",
+      "name": "Hpr. Vulnerable",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Apply 2 stacks of {Vulnerable} to all enemies."
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-effect-hpr-weakness",
+      "name": "Hpr. Weakness",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Apply 2 stacks of {Weakness} to all enemies."
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-effect-insight",
+      "name": "Insight",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Add 1 {derived:Insight} to your Draw Pile."
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-effect-keyflare",
+      "name": "Keyflare",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Gain [Arg1] Keyflare. Gain [Block:Arg2] Shield.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "250"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "18",
+              "21",
+              "24",
+              "27",
+              "30"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-effect-pierce-critical-hit",
+      "name": "Pierce Critical Hit",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "This card's Crit. Rate and Crit. DMG increase by 50%, dealing {Pierce DMG}."
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-effect-pierce",
+      "name": "Pierce",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Deal {Pierce DMG}. Reduce the Arithmetica Cost of the highest Arithmetica card in hand by 1."
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-effect-precise-retrieval",
+      "name": "Precise Retrieval",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Choose 1 card from the Draw Pile to add to your hand and reduce its Arithmetica Cost by 1."
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-effect-retrieve",
+      "name": "Retrieve",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Choose 1 card from the Draw Pile and add it to your hand."
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-effect-vulnerable",
+      "name": "Vulnerable",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Inflict 1 stack of {Vulnerable} on all enemies."
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-effect-weakness",
+      "name": "Weakness",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Apply 1 stack of {Weakness} to all enemies."
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-extra-effects",
+      "name": "Thousand Mirage: Extra Effects",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "desc": {
+        "template": "Choose extra effects to add to a {derived:Thousand Mirage} card."
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage-poison",
+      "name": "Thousand Mirage – Miasma",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "keywords": [
+        "exhaust",
+        "retain"
+      ],
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. This DMG enjoys a [Arg2]x {STR} bonus. Inflict {Poison} equal to [Arg3]% DMG dealt.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "62.5",
+              "75",
+              "87.5",
+              "100",
+              "112.5",
+              "125"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "3"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "50",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.daffodil.thousand-mirage",
+      "name": "Thousand Mirage",
+      "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
+      "desc": {
+        "template": "Customize a {derived:Thousand Mirage} card by choosing a base card and adding extra effects."
+      }
+    }
+  ],
+  "talents": [
+    {
+      "id": "talent.daffodil.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.daffodil.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nWhen {Ashen Ruins} refreshes, the discount chance +[Arg3]%, and the discount rate +[Arg4]%.\n{Skull Reaver} Base DMG +[Arg5]%, which is calculated independently of the Base DMG increase from scoring kills.\n\"{derived:derived.daffodil.thousand-mirage-poison|Miasma: Thousand Mirage}\" counts as triggering the Kill effects of {Skull Reaver} and {Mist of Avarice} once, up to 5 times per exploration.\nIf the target of \"{derived:derived.daffodil.thousand-mirage-damage|Scythe: Thousand Mirage}\" has less than 25% HP, or is Killed after it is played, it deals 1 additional instance of DMG.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "5"
+          },
+          "Arg4": {
+            "kind": "linear",
+            "base": "1",
+            "gain": "1"
+          },
+          "Arg5": {
+            "kind": "scaling",
+            "values": [
+              "40",
+              "46",
+              "52",
+              "58",
+              "64",
+              "70",
+              "76",
+              "82",
+              "88",
+              "100"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.daffodil.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "linear",
+            "base": "4",
+            "gain": "3"
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "linear",
+            "base": "4",
+            "gain": "4"
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.daffodil.infinite-passage",
+      "name": "Infinite Passage",
+      "slot": "E1",
+      "desc": {
+        "template": "\"Basic Strike\" enjoys 2× {STR} bonus and gains {Leap}: Obtain 1 Arithmetica. \"Basic Defense\" grants {STR} equal to [Arg1]% of ATK and gains {Leap}: Obtain 1 Arithmetica.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "1",
+              "1.2",
+              "1.4",
+              "1.6",
+              "1.8",
+              "2"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "enlighten.daffodil.mist-of-avarice",
+      "name": "Mist of Avarice",
+      "slot": "E2",
+      "desc": {
+        "template": "When Daffodil kills an enemy by any means, the team's Crit. Rate is permanently increased by 5% for this stage."
+      }
+    },
+    {
+      "id": "enlighten.daffodil.essence-sediment",
+      "name": "Essence Sediment",
+      "slot": "E3",
+      "desc": {
+        "template": "Each time an {derived:Insight} card is played, Daffodil gains 2 Aliemus and {STR} equal to 1% of ATK, with a maximum of 5 triggers per turn."
+      }
+    },
+    {
+      "id": "enlighten.daffodil.phantasmal-haze",
+      "name": "Phantasmal Haze",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Additionally, place 2 copies of {derived:Thousand Mirage} into hand, increasing the Base DMG of {Skull Reaver} by 50% in this battle."
+      }
+    },
+    {
+      "id": "enlighten.daffodil.dead-souls",
+      "name": "Dead Souls",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Dimensional Projection} is enhanced: When played, immediately generate 1 Temporary {Skull Reaver} with 0 Arithmetica Cost and place it into {Ultra Space}."
+      }
+    }
+  ],
+  "overlays": [],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0014",
+        "covenant-0020"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0055"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0031"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0083"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0121"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "CRIT_DMG"
+        ],
+        [
+          "KEYFLARE_REGEN",
+          "DMG_AMP"
+        ]
+      ],
+      "wheelMainstats": [
+        "CRIT_DMG",
+        "KEYFLARE_REGEN",
+        "DMG_AMP"
+      ]
+    }
+  ]
+}

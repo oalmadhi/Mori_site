@@ -1,0 +1,587 @@
+{
+  "id": "awakener-0016",
+  "slug": "faint",
+  "name": "Faint",
+  "displayName": "Faint",
+  "realm": "CARO",
+  "rarity": "SSR",
+  "type": "WARDEN",
+  "availability": "PERMANENT",
+  "releaseDate": "2023-11-29",
+  "faction": "Among the Stars",
+  "tags": [
+    "weakness",
+    "counter",
+    "str-up",
+    "str-down",
+    "steal-str",
+    "dispel",
+    "death-resistance",
+    "heal"
+  ],
+  "lineupToken": "r",
+  "ingameId": "B09",
+  "images": {
+    "card": "assets/game/awakeners/faint-card.webp",
+    "portrait": "assets/game/awakeners/faint.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0010"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/faint",
+  "profile": {
+    "title": "Faint",
+    "gender": "Female",
+    "birthday": "7-Mar",
+    "voiceActor": "Itou Satsuki"
+  },
+  "stats": {
+    "base": {
+      "CON": 28,
+      "ATK": 21,
+      "DEF": 33
+    },
+    "scaling": {
+      "CON": 1.3,
+      "ATK": 1,
+      "DEF": 1.55
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 15,
+      "RealmMastery": 0,
+      "SigilYield": 0.6,
+      "DamageAmplification": 0,
+      "DeathResistance": 5.6
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 0,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 0,
+      "RealmMastery": 0,
+      "SigilYield": 0.6,
+      "DamageAmplification": 0,
+      "DeathResistance": 5.6
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.faint.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Faint obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.faint.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Faint obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.faint.nutrient-absorption",
+      "name": "Nutrient Absorption",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "Gain [Power:Arg1] {STR}. Temporarily reduce all enemies' {STR▼} by [Exhaustion:Arg2].",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "12",
+              "14.4",
+              "16.8",
+              "19.2",
+              "21.6",
+              "24"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "8",
+              "9.6",
+              "11.2",
+              "12.8",
+              "14.4",
+              "16"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.faint.sprouting-bud",
+      "name": "Sprouting Bud",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "keywords": [
+        "retain"
+      ],
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield, and restore [Heal:Arg2] HP. If {Death Resistance} has been triggered in this battle, this card will take effect one additional time.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "18",
+              "21",
+              "24",
+              "27",
+              "30"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "18",
+              "21",
+              "24",
+              "27",
+              "30"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.faint.boundless-starlight",
+      "name": "Boundless Starlight",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Faint gains [Energy:Arg1] Aliemus. {Rouse}: Gain [Counterattack:Arg3] {plural:[Counterattack:Arg3]|stack|stacks} of {Counter}. The {Death Resistance} decay rate is reduced from 50% to 45% during this battle. When Faint plays a card, {Steal} [Arg2] {STR} from all enemies. At turn end, trigger 50% {Counter} against the front-row enemy.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "60",
+              "72",
+              "84",
+              "96",
+              "108",
+              "120"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.faint.cradle-of-stars",
+      "name": "Cradle of Stars",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "[{Devour}: Place 1 {Sprouting Bud} with 0 Arithmetica Cost into Hand and add {Exhaust}. {Weakness} all enemies for 2 turns.] Gain [Counterattack:Arg1] {plural:[Counterattack:Arg1]|stack|stacks} of {Counter}. If {Death Resistance} is below [Arg2]%, +[Arg3]%, with an additional +1% for each stack of {Crimson Frenzy}. Dispel your own {Fragile}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "60",
+              "72",
+              "84",
+              "96",
+              "108",
+              "120"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "200",
+              "220",
+              "240",
+              "260",
+              "280",
+              "300"
+            ],
+            "suffix": "%"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "100",
+              "110",
+              "120",
+              "130",
+              "140",
+              "150"
+            ],
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.faint.blossom-from-cocoon",
+      "name": "Blossom from Cocoon",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Temporarily reduces all enemies' {STR▼} by [Arg1]% of Faint's DEF (scales with {Cradle of Stars} level up).",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "40",
+              "48",
+              "56",
+              "64",
+              "72",
+              "80"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    }
+  ],
+  "derivedSkills": [],
+  "talents": [
+    {
+      "id": "talent.faint.secondary-swaddle",
+      "name": "Secondary Swaddle",
+      "family": "passive",
+      "desc": {
+        "template": "For every 1% {Death Resistance} attribute Faint has, increase the {Counter} provided by {Cradle of Stars} and {Boundless Starlight} by 0.2%,{Cradle of Stars} {Death Resistance} Limit +2%."
+      }
+    },
+    {
+      "id": "talent.faint.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.faint.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nFaint's {STR} Reduction effect +[Arg4]%. After playing Faint's Command Cards, temporarily {Steal} {STR} equal to [Arg3]% of Faint's ATK from all \"Humanoid\" enemies, triggers up to 3 times per turn.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "5.5",
+              "6",
+              "6.5",
+              "7",
+              "7.5",
+              "8",
+              "8.5",
+              "9",
+              "10"
+            ]
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15",
+              "16",
+              "17",
+              "18",
+              "20"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.faint.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "6",
+              "8",
+              "11",
+              "13"
+            ]
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "linear",
+            "base": "4",
+            "gain": "3"
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.faint.binary-stars",
+      "name": "Binary Stars",
+      "slot": "E1",
+      "desc": {
+        "template": "\"Basic Strike\" deals DMG twice and grants Temporary {Counter} equal to 50% of DMG dealt."
+      }
+    },
+    {
+      "id": "enlighten.faint.withering-hymn",
+      "name": "Withering Hymn",
+      "slot": "E2",
+      "desc": {
+        "template": "\"Basic Defense\" Shield Generation +25% and grants {Counter} equal to the amount of Shield."
+      }
+    },
+    {
+      "id": "enlighten.faint.cradle-of-love",
+      "name": "Cradle of Love",
+      "slot": "E3",
+      "desc": {
+        "template": "Each time {Death Resistance} is triggered, trigger 100% {Counter} on front row enemies. Each time {Death Resistance} is triggered in this battle, {Counter} Trigger multiplier +25%."
+      }
+    },
+    {
+      "id": "enlighten.faint.blossom-from-cocoon",
+      "name": "Blossom from Cocoon",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Temporarily reduces all enemies' {STR▼} by [Arg1]% of Faint's DEF (scales with {Cradle of Stars} level up).",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "40",
+              "48",
+              "56",
+              "64",
+              "72",
+              "80"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "enlighten.faint.ever-barren-rainbow",
+      "name": "Ever-Barren Rainbow",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Boundless Starlight} is enhanced: When played, immediately and permanently {Steal} {STR} equal to 25% of ATK from all enemies."
+      }
+    }
+  ],
+  "overlays": [],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0006",
+        "covenant-0008"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0123"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0050"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0081"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0093"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "KEYFLARE_REGEN"
+        ]
+      ],
+      "wheelMainstats": [
+        "KEYFLARE_REGEN"
+      ]
+    }
+  ]
+}

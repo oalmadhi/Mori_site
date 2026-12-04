@@ -1,0 +1,669 @@
+{
+  "id": "awakener-0024",
+  "slug": "horla",
+  "name": "Horla",
+  "displayName": "Horla",
+  "realm": "ULTRA",
+  "rarity": "SSR",
+  "type": "CHORUS",
+  "availability": "LIMITED_FADED_LEGACY",
+  "releaseDate": "2024-07-15",
+  "faction": "Outlanders",
+  "tags": [
+    "weakness",
+    "vulnerable",
+    "counter",
+    "str-up",
+    "str-down",
+    "death-resistance",
+    "heal"
+  ],
+  "lineupToken": "A",
+  "ingameId": "D06",
+  "images": {
+    "card": "assets/game/awakeners/horla-card.webp",
+    "portrait": "assets/game/awakeners/horla.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0035",
+    "wheel-0100"
+  ],
+  "posseIds": [
+    "posse-0026"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/horla",
+  "profile": {
+    "title": "Horla",
+    "gender": "Female",
+    "birthday": "14-Feb",
+    "voiceActor": "Tachibana Yuki"
+  },
+  "stats": {
+    "base": {
+      "CON": 25,
+      "ATK": 26,
+      "DEF": 23
+    },
+    "scaling": {
+      "CON": 1.15,
+      "ATK": 1.2,
+      "DEF": 1.05
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0.4,
+      "KeyflareRegen": 15,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 5.6
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 0,
+      "AliemusRegen": 0.4,
+      "KeyflareRegen": 0,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 5.6
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.horla.snarl-psalm",
+      "name": "Snarl Psalm",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Horla obtains [Energy:Arg3] Aliemus. Counts as a \"Strike\". {Leap}: Switch {Emotion} state to {Anger}. For each stack of {Anger} {Metaphor} consumed, deal an additional 2 instances of DMG.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.horla.elegy-psalm",
+      "name": "Elegy Psalm",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Horla obtains [Energy:Arg2] Aliemus. Considered as a \"Defense\". {Leap}: Switch {Emotion} state to {Grief}. For each stack of '{Grief}' {Metaphor} consumed, restore [Heal:Arg3] HP.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "12.5",
+              "15",
+              "17.5",
+              "20",
+              "22.5",
+              "25"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.horla.carol-psalm",
+      "name": "Carol Psalm",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Choose 1 other Awakeners to gain [Energy:Arg1] Aliemus. {Leap}: Switch {Emotion} state to {Happiness}. For each stack of {Happiness} {Metaphor} consumed, increase the amount of Aliemus granted by [Energy:Arg2].",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15"
+            ]
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "10"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.horla.dirge-psalm",
+      "name": "Dirge Psalm",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "Gain [Power:Arg1] {STR}. Temporarily reduce all enemies' {STR▼} by [Exhaustion:Arg2]. {Leap}: Switch {Emotion} state to {Fear}. For each stack of {Fear} {Metaphor} consumed, gain an additional [Power:Arg3] {STR}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "18",
+              "21",
+              "24",
+              "27",
+              "30"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "4.8",
+              "5.6",
+              "6.4",
+              "7.2",
+              "8"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.horla.prelude-verse",
+      "name": "Prelude Verse",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Horla gains [Energy:Arg1] Aliemus. {Rouse}: Immediately gain 1 stack of {Metaphor} for each {Emotion} other than the current one; also gain 1 stack at turn start. Each {Metaphor} stacks up to 3 times. Each stack of {Metaphor} is consumed when a Psalm {Leap} s, granting a corresponding bonus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.horla.resplendent-chapters",
+      "name": "Resplendent Chapters",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Restore [Heal:Arg1] HP, obtain [Power:Arg2] {STR}. other Awakeners gain [Energy:Arg3] Aliemus. All Awakeners Temporary Crit. Rate and Crit. DMG +[Arg4]%. If Horla is currently under an {Emotion} state, improve the effect provided by {Resplendent Chapters} corresponding to the {Emotion} state by 150%.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "18",
+              "21",
+              "24",
+              "27",
+              "30"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "4.8",
+              "5.6",
+              "6.4",
+              "7.2",
+              "8"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "5"
+          },
+          "Arg4": {
+            "kind": "fixed",
+            "value": "8",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.horla.ink-stained-sonnet",
+      "name": "Ink-Stained Sonnet",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Further increase the {Emotion} state bonus effect to 600%. Obtain 3 stacks of universal {Metaphor}, which can be treated as a {Metaphor} of any {Emotion}. Universal {Metaphor} takes priority for being consumed when a {Leap} effect is triggered."
+      }
+    }
+  ],
+  "derivedSkills": [],
+  "talents": [
+    {
+      "id": "talent.horla.writing-with-feeling",
+      "name": "Writing with Feeling",
+      "family": "passive",
+      "desc": {
+        "template": "Horla's \"Strike\" and \"Defend\" Command Cards are treated as Psalms.\nWhen Horla's Command Cards trigger their {Leap} effect, she enters the {Emotion} state associated with that Psalm. Horla can only have one {Emotion} state active at a time, and triggering a different Psalm's {Leap} effect will change the {Emotion} state to the corresponding {Emotion}. Each {Emotion} has a team-wide passive buff that is active while Horla remains in that {Emotion}. Each {Emotion} state enhances a different effect of Horla's Exalt. The {Emotion} state persists throughout the exploration.\nFor every 1% {Death Resistance} Horla has, the passive effect value of Horla's current {Emotion} state +0.1% of the original value."
+      }
+    },
+    {
+      "id": "talent.horla.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.horla.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nAt the start of Boss Battles, gain {Death Resistance} equal to [Arg3]% of Horla's {Death Resistance} attribute. Each time {Death Resistance} is triggered, the corresponding {Emotion} effect of {Resplendent Chapters} +[Arg4]% until turn end.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12",
+              "13",
+              "15"
+            ]
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "50",
+              "60",
+              "70",
+              "80",
+              "90",
+              "100",
+              "110",
+              "120",
+              "130",
+              "150"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.horla.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "5",
+              "7",
+              "10",
+              "12"
+            ]
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "5",
+              "8",
+              "10",
+              "12"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "2"
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.horla.emberbound",
+      "name": "Emberbound",
+      "slot": "E1",
+      "desc": {
+        "template": "{Snarl Psalm}: Applies 1 stack of {Vulnerable} to all enemies.\n{Elegy Psalm}: Applies 1 stack of {Weakness} to all enemies."
+      }
+    },
+    {
+      "id": "enlighten.horla.chamber-of-shadows",
+      "name": "Chamber of Shadows",
+      "slot": "E2",
+      "desc": {
+        "template": "Horla's Psalms gain {Retain}."
+      }
+    },
+    {
+      "id": "enlighten.horla.blossoms-and-verses-reunited",
+      "name": "Blossoms and Verses",
+      "slot": "E3",
+      "desc": {
+        "template": "Each time the first \"Psalm\" is played in a turn, Horla gains 10 Aliemus.\nEnhance the bonus effect corresponding to the current {Emotion} state when using {Resplendent Chapters} from 150% to 250%."
+      }
+    },
+    {
+      "id": "enlighten.horla.ink-stained-sonnet",
+      "name": "Ink-Stained Sonnet",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Further increase the {Emotion} state bonus effect to 600%. Obtain 3 stacks of universal {Metaphor}, which can be treated as a {Metaphor} of any {Emotion}. Universal {Metaphor} takes priority for being consumed when a {Leap} effect is triggered."
+      }
+    },
+    {
+      "id": "enlighten.horla.spring-in-the-embers",
+      "name": "Spring in the Embers",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Prelude Verse} is enhanced: After triggering {Annihilation}, Horla's next Command Card played this turn will {Leap}. Whenever Horla consumes ≥ 3 stacks of {Metaphor}, current {Emotion}'s effect +35% temporarily (cannot stack)."
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "id": "overlay.horla.anger",
+      "name": "Anger",
+      "type": "mechanic",
+      "desc": {
+        "template": "The Final DMG dealt by all Awakeners +[StateArg1]%. Increase the temporary Crit. Rate and Crit. DMG gained by {Resplendent Chapters}.",
+        "args": {
+          "StateArg1": {
+            "kind": "fixed",
+            "value": "20",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "overlay.horla.emotion",
+      "name": "Emotion",
+      "type": "mechanic",
+      "desc": {
+        "template": "When Horla's Command Cards trigger their {Leap} Effect, she enters the corresponding {Emotion} state.\nHorla can only have one {Emotion} active at a time, and each {Emotion} grants a team-wide passive buff while active.\nThe current {Emotion} also enhances a different effect of {Resplendent Chapters}."
+      }
+    },
+    {
+      "id": "overlay.horla.fear",
+      "name": "Fear",
+      "type": "mechanic",
+      "desc": {
+        "template": "All Awakeners' {STR} gained, {Counter} gained, and {Poison} inflicted +[StateArg1]%. Increase the {STR} Generation of {Resplendent Chapters}.",
+        "args": {
+          "StateArg1": {
+            "kind": "fixed",
+            "value": "20",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "overlay.horla.grief",
+      "name": "Grief",
+      "type": "mechanic",
+      "desc": {
+        "template": "All Awakeners' Shield Generated, HP Recovery, and {STR} Reduction effect +[StateArg1]%. Increase the HP Recovery of {Resplendent Chapters}.",
+        "args": {
+          "StateArg1": {
+            "kind": "fixed",
+            "value": "20",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "overlay.horla.happiness",
+      "name": "Happiness",
+      "type": "mechanic",
+      "desc": {
+        "template": "The Aliemus generated by all Awakeners +[StateArg1]%. Arithmetica and Command Cards at turn end can be {Retained} until the next turn. {Resplendent Chapters} generates more Aliemus.",
+        "args": {
+          "StateArg1": {
+            "kind": "fixed",
+            "value": "20",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "overlay.horla.metaphor",
+      "name": "Metaphor",
+      "type": "mechanic",
+      "desc": {
+        "template": "Each type of {Metaphor} can have a maximum of 3 stacks. Different {Metaphors} will enhance different effects of the Psalms:\n{Snarl Psalm}: Consumes all {Anger} {Metaphors}, each stack of {Metaphor} deals an additional 2 instances of DMG.\n{Elegy Psalm}: Consumes all {Grief} {Metaphors}, each stack of {Metaphor} provides additional HP Recovery.\n{Carol Psalm}: Consumes all {Happiness} {Metaphors}, each stack of {Metaphor} grants an additional 10 Aliemus.\n{Dirge Psalm}: Consumes all {Fear} {Metaphors}, each stack of {Metaphor} grants an additional {STR}."
+      }
+    },
+    {
+      "id": "overlay.horla.poetry-page",
+      "name": "Poetry Page",
+      "type": "tag",
+      "desc": {
+        "template": "Rain's Dirge: Recover [DescArg1] HP.\nWind's Psalm: Gain [DescArg2] {STR}.\nFloral Hymn: Grant all Awakeners [DescArg3] Aliemus.\nMoon's Anthem: Crit. Rate +[DescArg4] this turn.\nScaling guide: {Primordia Mastery Scaling}",
+        "args": {
+          "DescArg1": {
+            "kind": "computed",
+            "formula": "primordiaPosseScaled",
+            "base": "esotericResearchDepth",
+            "multiplier": 0.12,
+            "bucket": "utility"
+          },
+          "DescArg2": {
+            "kind": "computed",
+            "formula": "primordiaPosseScaled",
+            "base": "esotericResearchDepth",
+            "multiplier": 0.035,
+            "bucket": "offensive"
+          },
+          "DescArg3": {
+            "kind": "computed",
+            "formula": "primordiaPosseScaled",
+            "base": "fixed",
+            "baseValue": 10,
+            "bucket": "utility"
+          },
+          "DescArg4": {
+            "kind": "computed",
+            "formula": "primordiaPosseScaled",
+            "base": "fixed",
+            "baseValue": 30,
+            "suffix": "%",
+            "bucket": "utility"
+          }
+        }
+      }
+    }
+  ],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0006",
+        "covenant-0007"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0123"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0035"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0085"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0100"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "DEATH_RESISTANCE"
+        ],
+        [
+          "KEYFLARE_REGEN"
+        ]
+      ],
+      "wheelMainstats": [
+        "DEATH_RESISTANCE",
+        "KEYFLARE_REGEN"
+      ]
+    }
+  ]
+}

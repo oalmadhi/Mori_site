@@ -1,0 +1,595 @@
+{
+  "id": "awakener-0058",
+  "slug": "pontos",
+  "name": "Pontos",
+  "displayName": "Pontos",
+  "realm": "AEQUOR",
+  "rarity": "SSR",
+  "type": "WARDEN",
+  "availability": "LIMITED_ASTRAL_REIGN",
+  "releaseDate": "2026-06-29",
+  "faction": "Out of the Aeon",
+  "tags": [
+    "str-down",
+    "tentacle-dmg",
+    "fixed-dmg",
+    "prepare",
+    "dispel",
+    "divine-realm"
+  ],
+  "isDivine": true,
+  "lineupToken": "xn",
+  "ingameId": "O13",
+  "images": {
+    "card": "assets/game/awakeners/pontos-card.webp",
+    "portrait": "assets/game/awakeners/pontos.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0169",
+    "wheel-0171"
+  ],
+  "posseIds": [
+    "posse-0052"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/pontos",
+  "profile": {
+    "title": "Pontos",
+    "gender": "Male",
+    "birthday": "27-Aug",
+    "voiceActor": "Suwabe Junichi"
+  },
+  "stats": {
+    "base": {
+      "CON": 42,
+      "ATK": 31,
+      "DEF": 41
+    },
+    "scaling": {
+      "CON": 2,
+      "ATK": 1.45,
+      "DEF": 1.95
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 52.4,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 15,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0.8,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 2.4,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 0,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0.8,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.pontos.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Pontos gains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.pontos.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Pontos gains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.pontos.gaunt-ravage",
+      "name": "Gaunt Ravage",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "X",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG to all enemies with a guaranteed crit. Gain [Energy:Arg2] Aliemus. Trigger X additional times.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "30",
+              "36",
+              "42",
+              "48",
+              "54",
+              "60"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "4",
+              "5",
+              "6",
+              "7",
+              "8"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.pontos.gauntwards-call",
+      "name": "Gauntwards' Call",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "If released for the first time in this battle, generate 3 different {derived:Gaunts} into hand and gain [Block:Arg1] Shield. For every 4 permanent {derived:Gaunts} owned, upgrade 1 of them into \"Conjoined {derived:Gaunts}\". Otherwise, draw 3 {derived:Gaunt} cards.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "30",
+              "36",
+              "42",
+              "48",
+              "54",
+              "60"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.pontos.wrath-of-the-abyss",
+      "name": "Wrath of the Abyss",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "3",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Pontos gains [Arg2]% Base Aliemus. {Rouse}: For every 3 {derived:Gaunts} in the deck,{Relentless Hunt} gains 1 stack of {Pack Hunt}. For every 1 Pontos card played, the Temporary {STR▼} effect of the next {Relentless Hunt} +[Arg3]%, which triggers up to 3 times per turn.",
+        "args": {
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ],
+            "suffix": "%"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "25",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.pontos.relentless-hunt",
+      "name": "Relentless Hunt",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "150",
+      "desc": {
+        "template": "Remove own {STR▼} state. All enemies' {STR▼} -[Exhaustion:Arg8] temporarily. Deal {Fixed DMG} equal to [Arg2]% {Tentacle DMG} to the lowest-HP enemy. If this kills the target, generate 1 Permanent {derived:Gaunt} into hand. Max 3 Permanent {derived:Gaunts} generated per battle.",
+        "args": {
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "3000",
+              "3600",
+              "4200",
+              "4800",
+              "5400",
+              "6000"
+            ],
+            "suffix": "%"
+          },
+          "Arg8": {
+            "kind": "scaling",
+            "values": [
+              "18",
+              "21.6",
+              "25.2",
+              "28.8",
+              "32.4",
+              "36"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.pontos.another-ebwynnos",
+      "name": "Another Ebwynnos",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "{Fixed DMG} dealt is tripled; if this secures a kill, additionally generate 1 {derived:Gaunt}. Reduce the Arithmetica Cost of all {derived:Gaunts} by 1."
+      }
+    }
+  ],
+  "derivedSkills": [
+    {
+      "id": "derived.pontos.gaunts",
+      "name": "Gaunts",
+      "fromSkillId": "skill.pontos.gauntwards-call",
+      "desc": {
+        "template": "{derived:Gaunts} are Pontos's Buff Cards, with 3 types: {derived:Raid-Gaunt}, {derived:Vex-Gaunt}, and {derived:Slay-Gaunt}. When generating Permanent {derived:Gaunts}, if the Permanent {derived:Gaunts} exceed 6, randomly upgrade 1 into a \"Conjoined {derived:Gaunts}\" with +1 Arithmetica Cost but takes effect 1 additional time. A \"Conjoined {derived:Gaunts}\" counts as 2 {derived:Gaunts} in the deck.\nIf all {derived:Gaunts} have been upgraded, place 1 {Adv. Insight} with {Destroy} into hand."
+      }
+    },
+    {
+      "id": "derived.pontos.raid-gaunt",
+      "name": "Raid-Gaunt",
+      "fromSkillId": "skill.pontos.gauntwards-call",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Shuffle [Arg1] {derived:Insight} into the Draw Pile. Other Awakeners gain [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "1"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.pontos.slay-gaunt",
+      "name": "Slay-Gaunt",
+      "fromSkillId": "skill.pontos.gauntwards-call",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal {Fixed DMG} equal to [Arg5]% {Tentacle DMG} to the lowest-HP enemy, and gain Temporary Crit. DMG equal to [Arg3]% of Pontos's Base Crit. DMG.",
+        "args": {
+          "Arg3": {
+            "kind": "fixed",
+            "value": "15",
+            "suffix": "%"
+          },
+          "Arg5": {
+            "kind": "scaling",
+            "values": [
+              "1000",
+              "1200",
+              "1400",
+              "1600",
+              "1800",
+              "2000"
+            ],
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.pontos.vex-gaunt",
+      "name": "Vex-Gaunt",
+      "fromSkillId": "skill.pontos.gauntwards-call",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "All enemies' {STR▼} -[Exhaustion:Arg1] temporarily. {Tentacle DMG} +[TentaclePower:Arg2].",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "6",
+              "7.2",
+              "8.4",
+              "9.6",
+              "10.8",
+              "12"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "7.5",
+              "9",
+              "10.5",
+              "12",
+              "13.5",
+              "15"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    }
+  ],
+  "talents": [
+    {
+      "id": "talent.pontos.lightless-bottom",
+      "name": "Lightless Bottom",
+      "family": "passive",
+      "desc": {
+        "template": "When Pontos is on the team, the {Aequor Realm} transforms into {overlay:Benthos: Aequor} Realm."
+      }
+    },
+    {
+      "id": "talent.pontos.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Obtain [Arg1] Aliemus after the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.pontos.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nPontos deals +[Arg3]% {Fixed DMG} to \"Kindreds of Rapture.\"\n{Relentless Hunt} gains {Tentacle DMG} equal to [Arg4]% of ATK for every 10 Aliemus consumed. When {Gaunt Ravage} deals DMG, it also temporarily reduces the target's {STR▼} by an amount equal to [Arg5]% of DEF.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "50",
+              "55",
+              "60",
+              "65",
+              "70",
+              "75",
+              "80",
+              "85",
+              "90",
+              "100"
+            ]
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "1",
+              "1.2",
+              "1.4",
+              "1.6",
+              "1.8",
+              "2",
+              "2.2",
+              "2.4",
+              "2.6",
+              "3"
+            ]
+          },
+          "Arg5": {
+            "kind": "scaling",
+            "values": [
+              "1",
+              "1.2",
+              "1.4",
+              "1.6",
+              "1.8",
+              "2",
+              "2.2",
+              "2.4",
+              "2.6",
+              "3"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.pontos.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "linear",
+            "base": "4",
+            "gain": "4"
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "linear",
+            "base": "4",
+            "gain": "4"
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.pontos.lure-of-light",
+      "name": "Lure of Light",
+      "slot": "E1",
+      "desc": {
+        "template": "{derived:Slay-Gaunt} {Fixed DMG} +10%,{Relentless Hunt} Base {STR▼} effect +5%. For every 1% Crit. DMG provided by Pontos and his equipped WoD & Covenant, the {Fixed DMG} of {derived:Slay-Gaunt} additionally +0.2%, and the Base {STR▼} effect of {Relentless Hunt} additionally +0.1%."
+      }
+    },
+    {
+      "id": "enlighten.pontos.hollow-shell",
+      "name": "Hollow Shell",
+      "slot": "E2",
+      "desc": {
+        "template": "{Gaunt Ravage} Base DMG +25%, DMG and Aliemus effects trigger X+1 times."
+      }
+    },
+    {
+      "id": "enlighten.pontos.revelry-in-absence",
+      "name": "Revelry in Absence",
+      "slot": "E3",
+      "desc": {
+        "template": "Draw 1 {derived:Gaunt} at the {ordinal:1st} play of \"Strike\" and \"Defense\" each turn. {derived:Gaunt} gains \"{Aftershock}: Arithmetica Cost -1\"."
+      }
+    },
+    {
+      "id": "enlighten.pontos.another-ebwynnos",
+      "name": "Another Ebwynnos",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "{Fixed DMG} dealt is tripled; if this secures a kill, additionally generate 1 {derived:Gaunt}. Reduce the Arithmetica Cost of all {derived:Gaunts} by 1."
+      }
+    },
+    {
+      "id": "enlighten.pontos.abyssal-engulfment",
+      "name": "Abyssal Engulfment",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Wrath of the Abyss} is enhanced: Gain +15 Aliemus at the {ordinal:1st} play of \"Strike\" and \"Defense\" each turn. The number of {derived:Gaunts} required to gain {Pack Hunt} is reduced from 3 to 2."
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "id": "overlay.pontos.pack-hunt",
+      "name": "Pack Hunt",
+      "type": "mechanic",
+      "desc": {
+        "template": "Each {Gaunt} played consumes 1 stack of {Pack Hunt} for 1 extra trigger. Max 9 stacks. Stacks persist after battle."
+      }
+    }
+  ],
+  "builds": []
+}

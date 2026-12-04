@@ -1,0 +1,667 @@
+{
+  "id": "awakener-0035",
+  "slug": "murphy-fauxborn",
+  "name": "Murphy: Fauxborn",
+  "displayName": "Murphy: Fauxborn",
+  "realm": "AEQUOR",
+  "rarity": "Genesis",
+  "type": "CHORUS",
+  "availability": "LIMITED_ASTRAL_REIGN",
+  "releaseDate": "2025-11-24",
+  "faction": "Out of the Aeon",
+  "tags": [
+    "tentacle-dmg",
+    "aftershock",
+    "prepare",
+    "dispel",
+    "arithmetica",
+    "divine-realm",
+    "draw",
+    "keyflare",
+    "lemurian",
+    "tentacles",
+    "sacrifice"
+  ],
+  "isDivine": true,
+  "lineupToken": "G",
+  "ingameId": "O02EX",
+  "images": {
+    "card": "assets/game/awakeners/murphy-fauxborn-card.webp",
+    "portrait": "assets/game/awakeners/murphy-fauxborn.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0111",
+    "wheel-0131"
+  ],
+  "posseIds": [
+    "posse-0044"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/murphy-fauxborn",
+  "profile": {
+    "title": "Murphy: Fauxborn",
+    "gender": "Female",
+    "birthday": "22-Dec",
+    "voiceActor": "Noto Mamiko"
+  },
+  "stats": {
+    "base": {
+      "CON": 24,
+      "ATK": 29,
+      "DEF": 28
+    },
+    "scaling": {
+      "CON": 1.1,
+      "ATK": 1.35,
+      "DEF": 1.3
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 51.2,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 17.4,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 1.2,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 2.4,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.murphy-fauxborn.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Murphy: Fauxborn obtains [Energy:Arg2] Aliemus",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.murphy-fauxborn.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Murphy: Fauxborn gains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.murphy-fauxborn.waltz-of-lemuria",
+      "name": "Waltz of Lemuria",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "keywords": [
+        "retain"
+      ],
+      "desc": {
+        "template": "Gain Keyflare equal to [Arg6]% Keyflare Regen. Trigger different effects based on current Tentacle Stance:\n{Surging Tides}: {Tentacle DMG} +[TentaclePower:Arg8], generate 1 Tentacle.\n{Tranquil Sea}: Gain [Block:Arg9] Shield, {Retain} 50% Shield to next turn.\n{Raging Waves}: Deal [Damage:Arg4] DMG [Arg3] {plural:[Arg3]|time|times} to the enemy with Highest HP, which enjoys a [Arg5]% {Tentacle DMG} bonus.",
+        "args": {
+          "Arg3": {
+            "kind": "fixed",
+            "value": "5"
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "30",
+              "36",
+              "42",
+              "48",
+              "54",
+              "60"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg5": {
+            "kind": "scaling",
+            "values": [
+              "50",
+              "55",
+              "60",
+              "65",
+              "70",
+              "75"
+            ],
+            "suffix": "%"
+          },
+          "Arg6": {
+            "kind": "scaling",
+            "values": [
+              "200",
+              "220",
+              "240",
+              "260",
+              "280",
+              "300"
+            ],
+            "suffix": "%"
+          },
+          "Arg8": {
+            "kind": "scaling",
+            "values": [
+              "10.5",
+              "12.6",
+              "14.7",
+              "16.8",
+              "18.9",
+              "21"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg9": {
+            "kind": "scaling",
+            "values": [
+              "41",
+              "49.2",
+              "57.4",
+              "65.6",
+              "73.8",
+              "82"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.murphy-fauxborn.abyss-hymns",
+      "name": "Abyss Hymns",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Gain 2 Arithmetica and draw 2 cards. Suffer {Sacrifice} equal to [Arg1]% Max HP at the start of next turn. {Aftershock}: Remove {Sacrifice} stacks equal to [Float:Arg2]% Max HP.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "5",
+            "suffix": "%"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "2.5",
+              "3",
+              "3.5",
+              "4",
+              "4.5",
+              "5"
+            ],
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.murphy-fauxborn.tidal-sacrament",
+      "name": "Tidal Sacrament",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Murphy: Fauxborn gains [Energy:Arg1] Aliemus. {Rouse}: DMG dealt by Murphy: Fauxborn inflicts [Arg2]% {Sacrifice}. At turn start, gain 1 stack of {Life Seal}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "35",
+              "38",
+              "41",
+              "44",
+              "47",
+              "50"
+            ],
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.murphy-fauxborn.princess-of-delusions",
+      "name": "Princess of Delusions",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Suffer {Sacrifice} equal to [Arg2]% Max HP at the start of next turn.\nInflict [Arg3] {plural:[Arg3]|stack|stacks} of {Birth Ritual} on all enemies. Deal [Damage:Arg5] DMG [Arg4] {plural:[Arg4]|time|times} to the enemy with Highest HP, which enjoys an [Arg6]% {Tentacle DMG} bonus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "40",
+              "48",
+              "56",
+              "64",
+              "72",
+              "80"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "10",
+            "suffix": "%"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15"
+            ]
+          },
+          "Arg4": {
+            "kind": "fixed",
+            "value": "5"
+          },
+          "Arg5": {
+            "kind": "scaling",
+            "values": [
+              "40",
+              "48",
+              "56",
+              "64",
+              "72",
+              "80"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg6": {
+            "kind": "scaling",
+            "values": [
+              "100",
+              "110",
+              "120",
+              "130",
+              "140",
+              "150"
+            ],
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.murphy-fauxborn.aetherial-loop",
+      "name": "Aetherial Loop",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Inflict +5 stacks of {Birth Ritual}. Generate 3 {Waltz of Lemuria} with 2 Arithmetica Cost, with {Prepare} and {Exhaust}."
+      }
+    }
+  ],
+  "derivedSkills": [],
+  "talents": [
+    {
+      "id": "talent.murphy-fauxborn.lightless-bottom",
+      "name": "Lightless Bottom",
+      "family": "passive",
+      "desc": {
+        "template": "When Murphy: Fauxborn is on the team, the {Aequor Realm} transforms into {overlay:Benthos: Aequor} Realm."
+      }
+    },
+    {
+      "id": "talent.murphy-fauxborn.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.murphy-fauxborn.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nWhenever Murphy: Fauxborn deals DMG, inflict {Sacrifice} stacks equal to [Arg3]% of DMG dealt on the target. {Life Seal} state's {Birth Ritual} stack increase effect is doubled.\nWhen there are 1/2/3 other {Lemurian} Awakeners in the team: Max HP +6%/15%/30%; gain Shield equal to 50%/125%/250% of Murphy: Fauxborn's DEF after any {Lemurian} Awakener releases Exalt. Limited to once per turn; does not benefit from Shield Generation Boost.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "14",
+              "18",
+              "22",
+              "26",
+              "30",
+              "34",
+              "38",
+              "42",
+              "50"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.murphy-fauxborn.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "6",
+              "9",
+              "11",
+              "14"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "6",
+              "8",
+              "11",
+              "13"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.murphy-fauxborn.kneelers-supplication",
+      "name": "Kneeler's Supplication",
+      "slot": "E1",
+      "desc": {
+        "template": "{Waltz of Lemuria} {Tentacle DMG}, Shield Generation, and Final DMG +10%, with an additional 0.2% increase for each point of Keyflare Regen Lv.."
+      }
+    },
+    {
+      "id": "enlighten.murphy-fauxborn.inverted-pregnancy",
+      "name": "Inverted Pregnancy",
+      "slot": "E2",
+      "desc": {
+        "template": "Murphy: Fauxborn's Crit. Rate +3% per Tentacle. Murphy: Fauxborn's Crit. DMG +3% per 1% Max HP value of {Sacrifice} or {Delayed Sacrifice} stacks."
+      }
+    },
+    {
+      "id": "enlighten.murphy-fauxborn.profane-apocalypse",
+      "name": "Profane Apocalypse",
+      "slot": "E3",
+      "desc": {
+        "template": "Draw 1 {Abyss Hymns} when \"Strike\" or \"Defense\" is used. Takes effect once per turn."
+      }
+    },
+    {
+      "id": "enlighten.murphy-fauxborn.aetherial-loop",
+      "name": "Aetherial Loop",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Inflict +5 stacks of {Birth Ritual}. Generate 3 {Waltz of Lemuria} with 2 Arithmetica Cost, with {Prepare} and {Exhaust}."
+      }
+    },
+    {
+      "id": "enlighten.murphy-fauxborn.celestial-resonance",
+      "name": "Celestial Resonance",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Tidal Sacrament} is enhanced: When played, immediately gain 2 stacks of {Life Seal}. If in the {Surging Tides} stance at turn end, gain 1 additional stack of {Life Seal}."
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "id": "overlay.murphy-fauxborn.birth-ritual",
+      "name": "Birth Ritual",
+      "type": "mechanic",
+      "desc": {
+        "template": "Each stack inflicts {Sacrifice} stacks equal to 1% of Active or {Tentacle DMG} taken. Stacks up to 75. Removed at turn end."
+      }
+    },
+    {
+      "id": "overlay.murphy-fauxborn.life-seal",
+      "name": "Life Seal",
+      "type": "mechanic",
+      "desc": {
+        "template": "Each stack grants the next {Princess of Delusions} +20% {Birth Ritual}, up to 5 stacks, at which point the next {Princess of Delusions} DMG count doubles."
+      }
+    }
+  ],
+  "builds": [
+    {
+      "id": "support",
+      "label": "Support",
+      "covenantIds": [
+        "covenant-0017",
+        "covenant-0013"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0131"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0014"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0090"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0104",
+            "wheel-0001"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "KEYFLARE_REGEN"
+        ],
+        [
+          "DMG_AMP",
+          "ALIEMUS_REGEN"
+        ]
+      ],
+      "wheelMainstats": [
+        "KEYFLARE_REGEN",
+        "DMG_AMP",
+        "ALIEMUS_REGEN"
+      ]
+    },
+    {
+      "id": "dps",
+      "label": "DPS",
+      "covenantIds": [
+        "covenant-0017",
+        "covenant-0014"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0027"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0055"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0090"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0104"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "CRIT_RATE"
+        ],
+        [
+          "KEYFLARE_REGEN"
+        ],
+        [
+          "CRIT_DMG"
+        ]
+      ],
+      "wheelMainstats": [
+        "CRIT_RATE",
+        "KEYFLARE_REGEN"
+      ]
+    }
+  ]
+}

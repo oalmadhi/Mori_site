@@ -1,0 +1,564 @@
+{
+  "id": "awakener-0022",
+  "slug": "hameln",
+  "name": "Hameln",
+  "displayName": "Hameln",
+  "realm": "CHAOS",
+  "rarity": "SSR",
+  "type": "CHORUS",
+  "availability": "LIMITED_FADED_LEGACY",
+  "releaseDate": "2024-09-09",
+  "faction": "The Unknowable",
+  "tags": [
+    "weakness",
+    "vulnerable",
+    "poison",
+    "bleed",
+    "str-up",
+    "str-down",
+    "steal-str",
+    "pierce-dmg",
+    "prepare",
+    "arithmetica"
+  ],
+  "lineupToken": "X",
+  "ingameId": "D12",
+  "images": {
+    "card": "assets/game/awakeners/hameln-card.webp",
+    "portrait": "assets/game/awakeners/hameln.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0040",
+    "wheel-0105"
+  ],
+  "posseIds": [
+    "posse-0028"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/hameln",
+  "profile": {
+    "title": "Hameln",
+    "gender": "Male",
+    "birthday": "21-Sep",
+    "voiceActor": "Nomiya Kazunori"
+  },
+  "stats": {
+    "base": {
+      "CON": 32,
+      "ATK": 33,
+      "DEF": 31
+    },
+    "scaling": {
+      "CON": 1.5,
+      "ATK": 1.55,
+      "DEF": 1.45
+    },
+    "substats": {
+      "CritRate": 5.8,
+      "CritDamage": 50,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 17.4,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0.8,
+      "CritDamage": 0,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 2.4,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.hameln.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Hameln obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.hameln.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Hameln obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.hameln.soul-overture",
+      "name": "Soul Overture",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "keywords": [
+        "prepare",
+        "retain"
+      ],
+      "desc": {
+        "template": "Randomly deal 3 instances of [Damage:Arg1] {Pierce DMG}. Each hit has a 50% chance to randomly apply 1 {Marvelous Debuff} to the target. If used with 0 Arithmetica Cost, it Deal an additional 2 hits.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "24",
+              "28",
+              "32",
+              "36",
+              "40"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.hameln.memory-rondo",
+      "name": "Memory Rondo",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "desc": {
+        "template": "Obtain [Power:Arg1] {STR}. Add 2 {derived:Insight} to your hand. If you lack the required Arithmetica, you can still play this card, but its effect will be changed to shuffle 2 {derived:Insight} cards into your Draw Pile.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "2",
+              "2.4",
+              "2.8",
+              "3.2",
+              "3.6",
+              "4"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.hameln.laudable-masterpiece",
+      "name": "Laudable Masterpiece",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "3",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Hameln gains [Energy:Arg1] Aliemus. {Rouse}: At each turn start, place 1 {derived:Symphony of Harmony} into hand.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.hameln.primal-chord",
+      "name": "Primal Chord",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Randomly deal [Damage:Arg1] {Pierce DMG} 3 times, {Stealing} [Arg2] {STR} each time. Choose 1 non-Derived Command Card in hand that does not have {Exhaust}, {Rondino}, or {Crescendo}, and add {Rondino} to it. If there are no cards in your hand which qualify, deal DMG 3 more times.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "30",
+              "36",
+              "42",
+              "48",
+              "54",
+              "60"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "6",
+              "7.2",
+              "8.4",
+              "9.6",
+              "10.8",
+              "12"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.hameln.the-final-sonata",
+      "name": "The Final Sonata",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Each time DMG is dealt, randomly apply 1 {Marvelous Debuff} to the target. Choose 1 additional card when adding {Rondino}."
+      }
+    }
+  ],
+  "derivedSkills": [
+    {
+      "id": "derived.hameln.ascending-scale",
+      "name": "Ascending Scale",
+      "fromSkillId": "skill.hameln.laudable-masterpiece",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "The next non-Derived Command Card you play has +2 Arithmetica Cost and takes effect 2 times."
+      }
+    },
+    {
+      "id": "derived.hameln.descending-scale",
+      "name": "Descending Scale",
+      "fromSkillId": "skill.hameln.laudable-masterpiece",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "The next non-Derived Command Card you play has -2 Arithmetica Cost."
+      }
+    },
+    {
+      "id": "derived.hameln.symphony-of-harmony",
+      "name": "Symphony of Harmony",
+      "fromSkillId": "skill.hameln.laudable-masterpiece",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "0",
+      "keywords": [
+        "exhaust",
+        "retain"
+      ],
+      "desc": {
+        "template": "Choose: {derived:Ascending Scale} or {derived:Descending Scale}."
+      }
+    }
+  ],
+  "talents": [
+    {
+      "id": "talent.hameln.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.hameln.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nAfter playing {derived:Insight}, gain Temporary {STR} equal to [Arg3]% of ATK, and trigger {Crescendo} once. This effect can trigger up to 5 times per turn.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12",
+              "13",
+              "15"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.hameln.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "linear",
+            "base": "4",
+            "gain": "3"
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.hameln.mind-concerto",
+      "name": "Mind Concerto",
+      "slot": "E1",
+      "desc": {
+        "template": "\"Basic Strike\" and \"Basic Defense\" obtain Temporary {STR} equivalent to 15% of ATK. If either {Rondino} or {Crescendo} are triggered, the obtained Temporary {STR} is doubled."
+      }
+    },
+    {
+      "id": "enlighten.hameln.oneiric-waltz",
+      "name": "Oneiric Waltz",
+      "slot": "E2",
+      "desc": {
+        "template": "{Rondino} reduces the Arithmetica Cost of granted cards by 2."
+      }
+    },
+    {
+      "id": "enlighten.hameln.moonlit-rhapsody",
+      "name": "Moonlit Rhapsody",
+      "slot": "E3",
+      "desc": {
+        "template": "After triggering the {Melody} effect or playing the {derived:Symphony of Harmony}, Hameln gains 1% Crit. Rate and Crit. DMG. For every 10 triggers, the number of DMG instances of {Soul Overture} and {Primal Chord} +1 in this battle, up to 3 times."
+      }
+    },
+    {
+      "id": "enlighten.hameln.the-final-sonata",
+      "name": "The Final Sonata",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Each time DMG is dealt, randomly apply 1 {Marvelous Debuff} to the target. Choose 1 additional card when adding {Rondino}."
+      }
+    },
+    {
+      "id": "enlighten.hameln.all-realms-resound",
+      "name": "All Realms Resound",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Laudable Masterpiece} is enhanced: At turn start, for every 1 Command Card with {Rondino} or {Crescendo}, Hameln gains 5 Aliemus. When Hameln unleashes Exalt, for every 2 Command Cards with {Rondino} or {Crescendo}, deal +1 hit."
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "id": "overlay.hameln.crescendo",
+      "name": "Crescendo",
+      "type": "mechanic",
+      "desc": {
+        "template": "Play this card to grant Hameln 3 Aliemus."
+      }
+    },
+    {
+      "id": "overlay.hameln.marvelous-debuff",
+      "name": "Marvelous Debuff",
+      "type": "mechanic",
+      "desc": {
+        "template": "Possible inflictions include: {Bleed} equal to 150% of DMG dealt; {Poison} equal to 75% of DMG dealt; 1 stack of {Vulnerable}; 1 stack of {Weakness}; or [DescArg1] Temp. {STR▼}.",
+        "args": {
+          "DescArg1": {
+            "kind": "computed",
+            "formula": "scaled",
+            "base": "accountStageGrowth",
+            "multiplier": 0.025
+          }
+        }
+      }
+    },
+    {
+      "id": "overlay.hameln.melody",
+      "name": "Melody",
+      "type": "mechanic",
+      "desc": {
+        "template": "Collective term for Hameln's {Melody} effects: {Rondino} and {Crescendo}."
+      }
+    },
+    {
+      "id": "overlay.hameln.rondino",
+      "name": "Rondino",
+      "type": "mechanic",
+      "desc": {
+        "template": "Upon playing, take effect +1 time and transform into {Crescendo}."
+      }
+    }
+  ],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0013",
+        "covenant-0002"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0001"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0014"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0078"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0104"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "KEYFLARE_REGEN"
+        ],
+        [
+          "ALIEMUS_REGEN",
+          "DMG_AMP"
+        ]
+      ],
+      "wheelMainstats": [
+        "KEYFLARE_REGEN",
+        "ALIEMUS_REGEN",
+        "DMG_AMP"
+      ]
+    }
+  ]
+}

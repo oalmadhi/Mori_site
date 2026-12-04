@@ -1,0 +1,111 @@
+---
+import Base from '../../layouts/Base.astro';
+import Desc from '../../components/Desc.astro';
+import AwakenerChip from '../../components/AwakenerChip.astro';
+import { awakenerById, posses } from '../../lib/game';
+import { asset } from '../../lib/url';
+import { REALM_LABEL } from '../../lib/labels';
+
+const equippable = posses.filter((posse) => posse.equippable !== false).sort((a, b) => a.name.localeCompare(b.name));
+const special = posses.filter((posse) => posse.equippable === false);
+const realms = ['CHAOS', 'AEQUOR', 'CARO', 'ULTRA', 'FADED_LEGACY', 'OTHER'] as const;
+---
+
+<Base
+  title="Posses"
+  description={`All ${equippable.length} Morimens posses: the team-wide active skill you pick for each line-up, with effects and linked Awakeners.`}
+>
+  <header class="mb-5">
+    <p class="eyebrow">Database</p>
+    <h1 class="page-title mt-1">Posses</h1>
+    <p class="prose-guide mt-2">
+      Each line-up brings one posse, an active skill paid for with Keyflare. Treat it as a fifth team member: pick the one that
+      covers what your team lacks. Values marked with * are base values that grow in Primordia realms.
+    </p>
+  </header>
+
+  <section data-filter-root>
+    <div class="card mb-5 grid gap-3 p-3 sm:p-4 md:grid-cols-[minmax(0,18rem)_1fr_auto] md:items-center">
+      <input type="search" class="input" placeholder="Filter by name or effect" data-filter-text aria-label="Filter by name or effect" />
+      <div class="flex flex-wrap items-center gap-1.5">
+        {
+          realms.map((realm) => (
+            <button type="button" class="chip" data-realm={realm} data-filter-key="realm" data-filter-value={realm} aria-pressed="false">
+              <span class="realm-dot" />
+              {REALM_LABEL[realm]}
+            </button>
+          ))
+        }
+        <button type="button" class="chip" data-filter-key="linked" data-filter-value="yes" aria-pressed="false">Linked to an Awakener</button>
+      </div>
+      <p class="text-sm text-faint md:text-right">
+        <span class="font-semibold text-text" data-filter-count>{equippable.length}</span> of {equippable.length} shown
+        <button type="button" class="link ml-2" data-filter-reset>Reset</button>
+      </p>
+    </div>
+
+    <div class="grid gap-2.5 md:grid-cols-2 2xl:grid-cols-3">
+      {
+        equippable.map((posse) => {
+          const owner = posse.ownerAwakenerId ? awakenerById.get(posse.ownerAwakenerId) : undefined;
+          return (
+            <article
+              class="card scroll-mt-20 flex gap-3 p-3"
+              id={posse.slug}
+              data-realm={posse.realm}
+              data-filter-item
+              data-name={`${posse.name} ${posse.desc?.template ?? ''}`}
+              data-linked={owner ? 'yes' : 'no'}
+            >
+              {posse.images.icon && (
+                <img src={asset(posse.images.icon)} alt="" width="56" height="56" loading="lazy" class="h-14 w-14 flex-none object-contain" />
+              )}
+              <div class="min-w-0 flex-1">
+                <h2 class="text-[0.98rem] font-semibold">{posse.name}</h2>
+                <p class="mt-0.5 flex flex-wrap items-center gap-x-2 text-[0.72rem] text-faint">
+                  <span class="realm-text">{REALM_LABEL[posse.realm]}</span>
+                  {posse.source && <span>{posse.source}</span>}
+                </p>
+                <Desc desc={posse.desc} class="mt-1.5 !text-[0.86rem]" />
+                {owner && (
+                  <p class="mt-2">
+                    <AwakenerChip awakener={owner} note="linked" />
+                  </p>
+                )}
+              </div>
+            </article>
+          );
+        })
+      }
+    </div>
+    <p class="callout mt-5" data-filter-empty hidden>No posse matches these filters.</p>
+  </section>
+
+  {
+    special.length > 0 && (
+      <section class="mt-10">
+        <h2 class="section-title mb-1">Primordial Memories</h2>
+        <p class="mb-3 text-sm text-faint">
+          These cannot be equipped. They appear as extra options when a Primordia: Chaos Awakener is on the team.
+        </p>
+        <div class="grid gap-2.5 md:grid-cols-2 2xl:grid-cols-3">
+          {special.map((posse) => (
+            <article class="card flex gap-3 p-3">
+              {posse.images.icon && (
+                <img src={asset(posse.images.icon)} alt="" width="48" height="48" loading="lazy" class="h-12 w-12 flex-none object-contain" />
+              )}
+              <div class="min-w-0 flex-1">
+                <h3 class="text-[0.95rem] font-semibold">{posse.name}</h3>
+                <Desc desc={posse.desc} class="mt-1 !text-[0.86rem]" />
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+    )
+  }
+
+  <script>
+    import '../../scripts/filter.ts';
+  </script>
+</Base>

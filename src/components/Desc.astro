@@ -1,0 +1,16 @@
+---
+/** Renders a game description template as safe HTML. */
+import { renderHtml, type Level } from '../lib/describe';
+import type { Desc } from '../lib/types';
+
+interface Props {
+  desc?: Desc;
+  level?: Level;
+  maxLevel?: number;
+  class?: string;
+}
+const { desc, level = 'max', maxLevel, class: className } = Astro.props;
+const html = renderHtml(desc, { level, maxLevel });
+---
+
+{html ? <div class:list={['desc', className]} set:html={html} /> : <p class:list={['desc italic', className]}>No description.</p>}

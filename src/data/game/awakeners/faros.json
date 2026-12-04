@@ -1,0 +1,533 @@
+{
+  "id": "awakener-0017",
+  "slug": "faros",
+  "name": "Faros",
+  "displayName": "Faros",
+  "realm": "AEQUOR",
+  "rarity": "SSR",
+  "type": "CHORUS",
+  "availability": "PERMANENT",
+  "releaseDate": "2023-11-29",
+  "faction": "The Fools",
+  "tags": [
+    "poison",
+    "tentacle-dmg",
+    "dispel",
+    "arithmetica",
+    "draw",
+    "hand-limit",
+    "lemurian",
+    "tentacles"
+  ],
+  "lineupToken": "p",
+  "ingameId": "O03",
+  "images": {
+    "card": "assets/game/awakeners/faros-card.webp",
+    "portrait": "assets/game/awakeners/faros.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0052"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/faros",
+  "profile": {
+    "title": "Faros",
+    "gender": "Female",
+    "birthday": "8-Apr",
+    "voiceActor": "Fujisaki Momoko"
+  },
+  "stats": {
+    "base": {
+      "CON": 26,
+      "ATK": 28,
+      "DEF": 32
+    },
+    "scaling": {
+      "CON": 1.2,
+      "ATK": 1.3,
+      "DEF": 1.5
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 15,
+      "RealmMastery": 2,
+      "SigilYield": 0,
+      "DamageAmplification": 1.6,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 0,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 0,
+      "RealmMastery": 2,
+      "SigilYield": 0,
+      "DamageAmplification": 1.6,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.faros.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Faros obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.faros.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Faros obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.faros.ocean-of-elation",
+      "name": "Ocean of Elation",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG and an equal amount of {Poison}, which enjoys a [Arg4]% {Tentacle DMG} bonus. Generate [Arg2] {plural:[Arg2]|Temporary Tentacle|Temporary Tentacles}. {Tentacle DMG} +[TentaclePower:Arg3].",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "16",
+              "19.2",
+              "22.4",
+              "25.6",
+              "28.8",
+              "32"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "1"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "3.75",
+              "4.5",
+              "5.25",
+              "6",
+              "6.75",
+              "7.5"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg4": {
+            "kind": "fixed",
+            "value": "50",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.faros.deep-currents",
+      "name": "Deep Currents",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "1",
+      "keywords": [
+        "retain"
+      ],
+      "desc": {
+        "template": "Within this turn, after causing {Tentacle DMG}, [{Poison}:Arg1] {plural:[{Poison}:Arg1]|stack|stacks} of {Poison} are applied to all enemies.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "9",
+              "10.8",
+              "12.6",
+              "14.4",
+              "16.2",
+              "18"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.faros.abyssal-obsession",
+      "name": "Abyssal Obsession",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Faros gains [Energy:Arg1] Aliemus. {Rouse}: Gain 1 Tentacle. For each card Faros plays, draw [Arg2] {plural:[Arg2]|card|cards}, trigger [Arg3]% {Poison} on all enemies, up to 3 times per turn.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "1"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "10",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.faros.lost-city-of-lemuria",
+      "name": "Lost City of Lemuria",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Dispel self {Vulnerable} state. Choose up to 3 cards from the Draw Pile and add them to your hand.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "36",
+              "43.2",
+              "50.4",
+              "57.6",
+              "64.8",
+              "72"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.faros.light-of-the-lost",
+      "name": "Light of the Lost",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Hand Limit +2. At turn end, choose 1 card in hand to {Retain} and reduce its Arithmetica Cost by 1 for 3 turns."
+      }
+    }
+  ],
+  "derivedSkills": [],
+  "talents": [
+    {
+      "id": "talent.faros.homesick",
+      "name": "Homesick",
+      "family": "passive",
+      "desc": {
+        "template": "For each 1% DMG Amplification Faros has, the Shield granted by {Lost City of Lemuria} increases by 0.6%."
+      }
+    },
+    {
+      "id": "talent.faros.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.faros.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nFaros inflicts [Arg3]% more {Poison}. For every point of Aliemus {Exhausted} by {Lost City of Lemuria}, Temporary DMG Amplification +1%. After use, command all Tentacles to attack once at the end of the turn, but these attacks deal only [Arg4]% DMG.\nWhen there are 1/2/3 other \"Lemuria\" Awakeners in the team, DMG Amplification +20%/50%/100%.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12",
+              "13",
+              "15"
+            ]
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "30",
+              "32",
+              "34",
+              "36",
+              "38",
+              "40",
+              "42",
+              "44",
+              "46",
+              "50"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.faros.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "5",
+              "8",
+              "10",
+              "12"
+            ]
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "6",
+              "8",
+              "11",
+              "13"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.faros.jagged-shore",
+      "name": "Jagged Shore",
+      "slot": "E1",
+      "desc": {
+        "template": "{Ocean of Elation} enjoys 100% more {Tentacle DMG} bonus. Also gain 1 Temporary Tentacle."
+      }
+    },
+    {
+      "id": "enlighten.faros.congealed-ambergris",
+      "name": "Congealed Ambergris",
+      "slot": "E2",
+      "desc": {
+        "template": "\"Basic Strike\" and \"Basic Defense\" allow 1 Tentacle to attack once, but only deal 50% DMG."
+      }
+    },
+    {
+      "id": "enlighten.faros.faint-candlelight",
+      "name": "Faint Candlelight",
+      "slot": "E3",
+      "desc": {
+        "template": "At turn end, for each card in hand, trigger 3% {Poison} on all enemies and gain 3 Aliemus."
+      }
+    },
+    {
+      "id": "enlighten.faros.light-of-the-lost",
+      "name": "Light of the Lost",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Hand Limit +2. At turn end, choose 1 card in hand to {Retain} and reduce its Arithmetica Cost by 1 for 3 turns."
+      }
+    },
+    {
+      "id": "enlighten.faros.to-the-radiant-shore",
+      "name": "To the Radiant Shore",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Abyssal Obsession} is enhanced: After Faros plays a card, Tentacles inflict {Poison} equal to 8% of {Tentacle DMG} generated this turn, up to 3 times."
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "id": "overlay.faros.dimmed-candle",
+      "name": "Dimmed candle",
+      "type": "mechanic",
+      "desc": {
+        "template": "At turn end, for each card in hand, trigger 3% {Poison} on all enemies and gain 3 Aliemus."
+      }
+    }
+  ],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0018",
+        "covenant-0008",
+        "covenant-0002"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0052"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0122"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0091"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0102"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "KEYFLARE_REGEN"
+        ],
+        [
+          "DMG_AMP",
+          "ALIEMUS_REGEN"
+        ]
+      ],
+      "wheelMainstats": [
+        "KEYFLARE_REGEN",
+        "DMG_AMP",
+        "ALIEMUS_REGEN"
+      ]
+    }
+  ]
+}

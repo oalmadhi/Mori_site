@@ -1,0 +1,589 @@
+{
+  "id": "awakener-0046",
+  "slug": "sorel",
+  "name": "Sorel",
+  "displayName": "Sorel",
+  "realm": "CARO",
+  "rarity": "SSR",
+  "type": "ASSAULT",
+  "availability": "LIMITED_FADED_LEGACY",
+  "releaseDate": "2024-01-10",
+  "faction": "Outlanders",
+  "tags": [
+    "str-up",
+    "death-resistance",
+    "heal",
+    "self-harm"
+  ],
+  "lineupToken": "B",
+  "ingameId": "B04",
+  "images": {
+    "card": "assets/game/awakeners/sorel-card.webp",
+    "portrait": "assets/game/awakeners/sorel.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0004",
+    "wheel-0101"
+  ],
+  "posseIds": [
+    "posse-0019"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/sorel",
+  "profile": {
+    "title": "Sorel",
+    "gender": "Female",
+    "birthday": "9-Feb",
+    "voiceActor": "Tamura Yukari"
+  },
+  "stats": {
+    "base": {
+      "CON": 31,
+      "ATK": 44,
+      "DEF": 23
+    },
+    "scaling": {
+      "CON": 1.45,
+      "ATK": 2.05,
+      "DEF": 1.05
+    },
+    "substats": {
+      "CritRate": 6.6,
+      "CritDamage": 51.2,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 15,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 1.6,
+      "CritDamage": 1.2,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 0,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.sorel.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Sorel obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.sorel.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Sorel obtains [Energy:Arg3] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.sorel.elegance-of-rose",
+      "name": "Elegance of Rose",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "Randomly deal [Damage:Arg1] DMG [Arg3] {plural:[Arg3]|time|times}. Restore [Heal:Arg2] HP at turn end.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "16",
+              "19.2",
+              "22.4",
+              "25.6",
+              "28.8",
+              "32"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "4"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.sorel.diamond-in-the-rough",
+      "name": "Diamond in the Rough",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Lose [Arg1]% of current HP. {Embryo Fusion} +[Blood:Arg2]. For the remaining duration of this turn, each time you deal 1 instance of Active DMG, restore [Arg3] HP at turn end.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "10",
+            "suffix": "%"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "40",
+              "44",
+              "48",
+              "52",
+              "56",
+              "60"
+            ]
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "1.5",
+              "1.8",
+              "2.1",
+              "2.4",
+              "2.7",
+              "3"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.sorel.host-ladys-privilege",
+      "name": "Host Lady's Privilege",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Sorel gains [Energy:Arg1] Aliemus. {Rouse}: Gain [Power:Arg2] {STR}. For each instance of DMG dealt by Sorel, gain [Power:Arg3] Temporary {STR}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "6",
+              "7.2",
+              "8.4",
+              "9.6",
+              "10.8",
+              "12"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "3.6",
+              "4.2",
+              "4.8",
+              "5.4",
+              "6"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.sorel.carousel-of-ambition",
+      "name": "Carousel of Ambition",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "[{Infinite Devour}: This {Carousel of Ambition} deals +[Arg3] {plural:[Arg3]|instance|instances} of DMG, HP Recovery +[Heal:Arg6].] Randomly deal [Damage:Arg2] DMG [Arg1] {plural:[Arg1]|time|times}. Restore [Heal:Arg4] HP at turn end.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "6"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "30",
+              "36",
+              "42",
+              "48",
+              "54",
+              "60"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "3"
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "18",
+              "21",
+              "24",
+              "27",
+              "30"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          },
+          "Arg6": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "4.8",
+              "5.6",
+              "6.4",
+              "7.2",
+              "8"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.sorel.roses-infinite-desire",
+      "name": "Rose's Infinite Desire",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Makes the next 3 Command Cards of Sorel take effect 2 times. Each time this Exalt deals DMG, at turn end, it heals HP equal to [Arg1]% CON.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "2.5",
+              "3",
+              "3.5",
+              "4",
+              "4.5",
+              "5"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          }
+        }
+      }
+    }
+  ],
+  "derivedSkills": [],
+  "talents": [
+    {
+      "id": "talent.sorel.guardian-of-vanity",
+      "name": "Guardian of Vanity",
+      "family": "passive",
+      "desc": {
+        "template": "For every 1% Crit. Rate Sorel and her equipped WoD & Covenant have, increase the Aliemus obtained from \"Basic Defense\" by 0.2."
+      }
+    },
+    {
+      "id": "talent.sorel.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.sorel.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nSorel gains Temporary {STR} equal to [Arg3]% of her ATK after {Devour}, triggering a maximum of 5 times per turn.\n{Carousel of Ambition} generates 1 Temporary {Elegance of Rose} and makes its Arithmetica Cost 0.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "22",
+              "24",
+              "26",
+              "28",
+              "30",
+              "32",
+              "34",
+              "36",
+              "40"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.sorel.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "4"
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "2"
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.sorel.flowing-rill",
+      "name": "Flowing Rill",
+      "slot": "E1",
+      "desc": {
+        "template": "If current HP is below 50%, \"Basic Strike\" deals 2 instances of DMG, {Embryo Fusion} +20. \"Base DEF\" gains 2 Shield, {Embryo Fusion} +20."
+      }
+    },
+    {
+      "id": "enlighten.sorel.vintage-nectar",
+      "name": "Vintage Nectar",
+      "slot": "E2",
+      "desc": {
+        "template": "{Elegance of Rose} Base DMG +25%, and each instance of DMG dealt temporarily increases Crit. Rate by 5%."
+      }
+    },
+    {
+      "id": "enlighten.sorel.lustrous-pearl",
+      "name": "Lustrous Pearl",
+      "slot": "E3",
+      "desc": {
+        "template": "At battle start, gain {Embryo Fusion} equal to 50% of its maximum. Repeat this effect after triggering {Death Resistance}. Each time Sorel deals DMG, increase her DMG this turn by 6% of her ATK."
+      }
+    },
+    {
+      "id": "enlighten.sorel.roses-infinite-desire",
+      "name": "Rose's Infinite Desire",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Makes the next 3 Command Cards of Sorel take effect 2 times. Each time this Exalt deals DMG, at turn end, it heals HP equal to [Arg1]% CON.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "2.5",
+              "3",
+              "3.5",
+              "4",
+              "4.5",
+              "5"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          }
+        }
+      }
+    },
+    {
+      "id": "enlighten.sorel.carlate-profond",
+      "name": "Écarlate Profond",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Host Lady's Privilege} is enhanced: Each time Sorel deals DMG: Her own Temporary Final DMG +2%, other Awakeners' Temporary Final DMG +1%, up to 25 times per turn."
+      }
+    }
+  ],
+  "overlays": [],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0014",
+        "covenant-0012"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0004"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0008"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0083"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0101",
+            "wheel-0036"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "CRIT_RATE"
+        ],
+        [
+          "CRIT_DMG"
+        ],
+        [
+          "KEYFLARE_REGEN"
+        ]
+      ],
+      "wheelMainstats": [
+        "CRIT_RATE",
+        "CRIT_DMG"
+      ]
+    }
+  ]
+}

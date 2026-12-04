@@ -1,0 +1,526 @@
+{
+  "id": "awakener-0028",
+  "slug": "leigh",
+  "name": "Leigh",
+  "displayName": "Leigh",
+  "realm": "CARO",
+  "rarity": "SSR",
+  "type": "CHORUS",
+  "availability": "PERMANENT",
+  "releaseDate": "2023-11-29",
+  "faction": "Hybrid",
+  "tags": [
+    "str-up",
+    "pierce-dmg",
+    "dispel",
+    "heal",
+    "self-harm"
+  ],
+  "lineupToken": "O",
+  "ingameId": "B08",
+  "images": {
+    "card": "assets/game/awakeners/leigh-card.webp",
+    "portrait": "assets/game/awakeners/leigh.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0009"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/leigh",
+  "profile": {
+    "title": "Leigh",
+    "gender": "Female",
+    "birthday": "28-Jun",
+    "voiceActor": "Kosaka Honoka"
+  },
+  "stats": {
+    "base": {
+      "CON": 19,
+      "ATK": 19,
+      "DEF": 19
+    },
+    "scaling": {
+      "CON": 0.9,
+      "ATK": 0.9,
+      "DEF": 0.9
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 15,
+      "RealmMastery": 4,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 2.8
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 0,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 0,
+      "RealmMastery": 4,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 2.8
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.leigh.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Leigh obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.leigh.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Leigh obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.leigh.pain-of-unfulfilled-desires",
+      "name": "Pain of Unfulfilled Desires",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Lose [Arg1]% of current HP. {Embryo Fusion}+[Blood:Arg3]. Gain [Power:Arg2] Temporary {STR}.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "10",
+            "suffix": "%"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "22",
+              "24",
+              "26",
+              "28",
+              "30"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.leigh.pain-and-pleasure",
+      "name": "Pain and Pleasure",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "desc": {
+        "template": "Randomly deal [Damage:Arg1] DMG [Arg2] {plural:[Arg2]|time|times}. At the start of next turn, gain 1 Shield for every 2 HP lost.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "30",
+              "36",
+              "42",
+              "48",
+              "54",
+              "60"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "3"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.leigh.sanguivore",
+      "name": "Sanguivore",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "1",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Leigh gains [Energy:Arg1] Aliemus. {Rouse}: After Leigh plays a card, {Embryo Fusion} +[Blood:Arg2].",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "21",
+              "22",
+              "23",
+              "24",
+              "25"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.leigh.flatterers-embrace",
+      "name": "Flatterer's Embrace",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "[{Devour}: Restore [Arg4]% of lost HP. Dispel self {Vulnerable} state.] Restore [Heal:Arg1] HP. Obtain [Power:Arg2] {STR}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "60",
+              "72",
+              "84",
+              "96",
+              "108",
+              "120"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "12.5",
+              "15",
+              "17.5",
+              "20",
+              "22.5",
+              "25"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg4": {
+            "kind": "fixed",
+            "value": "16",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.leigh.pallid-bloodied-kiss",
+      "name": "Pallid Bloodied Kiss",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Obtain 100% more {STR}, and all Awakener gain a 10% increase in Crit. Rate and Crit. DMG."
+      }
+    }
+  ],
+  "derivedSkills": [],
+  "talents": [
+    {
+      "id": "talent.leigh.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.leigh.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nLeigh's {STR} Generation effect +[Arg4]%. After playing Leigh's Command Card, gain {STR} equal to [Arg3]% of Leigh's ATK. This effect can increase by up to 200% based on current lost HP. Triggers up to 3 times per turn.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "2",
+              "2.3",
+              "2.6",
+              "2.9",
+              "3.2",
+              "3.5",
+              "3.8",
+              "4.1",
+              "4.4",
+              "5"
+            ]
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12",
+              "13",
+              "15"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.leigh.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "scaling",
+            "values": [
+              "2",
+              "4",
+              "6",
+              "8",
+              "9"
+            ]
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "2",
+              "4",
+              "6",
+              "8",
+              "9"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "scaling",
+            "values": [
+              "2",
+              "4",
+              "6",
+              "8",
+              "9"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.leigh.newborn-sanguivore",
+      "name": "Newborn Sanguivore",
+      "slot": "E1",
+      "desc": {
+        "template": "{Pain and Pleasure} Base DMG +100%; deals {Pierce DMG}, gain {Retain}."
+      }
+    },
+    {
+      "id": "enlighten.leigh.step-into-the-sunlight",
+      "name": "Step into the Sunlight",
+      "slot": "E2",
+      "desc": {
+        "template": "{Pain of Unfulfilled Desires} Obtain 10 Aliemus."
+      }
+    },
+    {
+      "id": "enlighten.leigh.basement-journal",
+      "name": "Basement Journal",
+      "slot": "E3",
+      "desc": {
+        "template": "When {Flatterer's Embrace} triggers {Devour}, the obtained {STR} is doubled."
+      }
+    },
+    {
+      "id": "enlighten.leigh.pallid-bloodied-kiss",
+      "name": "Pallid Bloodied Kiss",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Obtain 100% more {STR}, and all Awakener gain a 10% increase in Crit. Rate and Crit. DMG."
+      }
+    },
+    {
+      "id": "enlighten.leigh.insatiable-craving",
+      "name": "Insatiable Craving",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Sanguivore} is enhanced: After Leigh plays a card, her next Exalt is enhanced: gain Temporary {STR} equal to 10% of Permanent {STR}. This effect stacks up to 5 times."
+      }
+    }
+  ],
+  "overlays": [],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0008",
+        "covenant-0006"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0122"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0009"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0078"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0095"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "KEYFLARE_REGEN"
+        ]
+      ],
+      "wheelMainstats": [
+        "KEYFLARE_REGEN"
+      ]
+    }
+  ]
+}

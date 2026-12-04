@@ -1,0 +1,143 @@
+---
+import Base from '../../layouts/Base.astro';
+import Desc from '../../components/Desc.astro';
+import Icon from '../../components/Icon.astro';
+import LevelPicker from '../../components/LevelPicker.astro';
+import AwakenerChip from '../../components/AwakenerChip.astro';
+import { awakenerById, tagById, wheelUsers, wheels } from '../../lib/game';
+import { asset, href } from '../../lib/url';
+import { levelCount, renderText } from '../../lib/describe';
+import { AVAILABILITY_LABEL, MAINSTAT_LABEL, REALM_LABEL, WHEEL_TIER_LABEL } from '../../lib/labels';
+import type { WheelTier } from '../../lib/types';
+
+export function getStaticPaths() {
+  return wheels.map((wheel) => ({ params: { slug: wheel.slug }, props: { wheel } }));
+}
+
+const { wheel } = Astro.props;
+const owner = wheel.ownerAwakenerId ? awakenerById.get(wheel.ownerAwakenerId) : undefined;
+const users = wheelUsers.get(wheel.id) ?? [];
+const levels = levelCount(wheel.desc);
+const tags = (wheel.tags ?? []).map((id) => tagById.get(id)).filter((tag) => tag !== undefined);
+const teamUnique = (wheel.desc?.template ?? '').includes('{Team Unique}');
+const summary = renderText(wheel.desc, { level: 'min' });
+---
+
+<Base
+  title={`${wheel.name} (${wheel.rarity} wheel)`}
+  description={`${wheel.name}: ${wheel.rarity} Wheel of Destiny with ${MAINSTAT_LABEL[wheel.mainstat]}. ${summary.slice(0, 150)}`}
+  image={wheel.images.art}
+>
+  <nav class="mb-4 text-sm text-faint" aria-label="Breadcrumb">
+    <a class="link" href={href('/wheels/')}>Wheels of Destiny</a>
+    <span class="mx-1.5">/</span>
+    <span class="text-muted">{wheel.name}</span>
+  </nav>
+
+  <div class="grid gap-5 md:grid-cols-[13.75rem_1fr]" data-rarity={wheel.rarity} data-realm={wheel.realm}>
+    <div>
+      {
+        wheel.images.art && (
+          <img
+            src={asset(wheel.images.art)}
+            alt={`${wheel.name} art`}
+            width="220"
+            height="446"
+            class="card mx-auto w-[11rem] overflow-hidden md:w-full"
+          />
+        )
+      }
+    </div>
+    <div class="grid content-start gap-5">
+      <header>
+        <p class="eyebrow flex flex-wrap items-center gap-x-2">
+          <span class="rarity-text">{wheel.rarity}</span>
+          <span>·</span>
+          <span class="realm-text">{REALM_LABEL[wheel.realm]}</span>
+          <span>·</span>
+          <span>{AVAILABILITY_LABEL[wheel.availability]}</span>
+        </p>
+        <h1 class="page-title mt-1.5">{wheel.name}</h1>
+      </header>
+
+      <section class="card p-4" data-levels>
+        <div class="mb-2 flex flex-wrap items-center justify-between gap-3">
+          <h2 class="eyebrow text-accent-strong">Effect</h2>
+          <LevelPicker count={levels} selected={0} label="Ascension" start={0} />
+        </div>
+        <Desc desc={wheel.desc} level="min" class="!text-[0.95rem]" />
+        {
+          teamUnique && (
+            <p class="mt-3 text-[0.8rem] text-faint">
+              Team Unique: only one copy of this effect works per team, so never equip it twice in the same line-up.
+            </p>
+          )
+        }
+      </section>
+
+      <dl class="card grid gap-x-6 gap-y-3 p-4 text-sm sm:grid-cols-2">
+        <div>
+          <dt class="eyebrow">Main stat</dt>
+          <dd class="mt-0.5 font-semibold">{MAINSTAT_LABEL[wheel.mainstat]}</dd>
+        </div>
+        {
+          owner && (
+            <div>
+              <dt class="eyebrow">Signature of</dt>
+              <dd class="mt-1">
+                <AwakenerChip awakener={owner} />
+              </dd>
+            </div>
+          )
+        }
+        {
+          wheel.source && (
+            <div class="sm:col-span-2">
+              <dt class="eyebrow">How to get it</dt>
+              <dd class="mt-0.5 text-muted">{wheel.source}</dd>
+            </div>
+          )
+        }
+        {
+          tags.length > 0 && (
+            <div class="sm:col-span-2">
+              <dt class="eyebrow">Mechanics</dt>
+              <dd class="mt-1 flex flex-wrap gap-1.5">
+                {tags.map((tag) => (
+                  <span class="chip">{tag.label}</span>
+                ))}
+              </dd>
+            </div>
+          )
+        }
+      </dl>
+
+      <section>
+        <h2 class="section-title mb-3">Who uses it</h2>
+        {
+          users.length > 0 ? (
+            <ul class="flex flex-wrap gap-2">
+              {users.map((user) => (
+                <li>
+                  <AwakenerChip awakener={user.awakener} note={WHEEL_TIER_LABEL[user.tier as WheelTier] ?? user.tier} />
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p class="callout">
+              No community build lists this wheel as a top pick.
+              {wheel.rarity === 'R' && ' R wheels are still common on supports in Faded Legacy stages, where their effects are strong for the cost.'}
+            </p>
+          )
+        }
+      </section>
+
+      <p>
+        <a class="btn btn-sm" href={wheel.skeydbUrl} rel="noopener" target="_blank">
+          Exact stats on SKeyDB
+          <Icon name="external" size={14} />
+        </a>
+      </p>
+    </div>
+  </div>
+</Base>

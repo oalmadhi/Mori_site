@@ -1,0 +1,95 @@
+---
+import Base from '../../layouts/Base.astro';
+import AwakenerTile from '../../components/AwakenerTile.astro';
+import { awakeners, searchTags } from '../../lib/game';
+import { REALMS, REALM_LABEL, TYPE_LABEL } from '../../lib/labels';
+
+const types = ['ASSAULT', 'CHORUS', 'WARDEN'] as const;
+const rarities = ['Genesis', 'SSR', 'SR'] as const;
+const usedTags = new Set(awakeners.flatMap((awakener) => awakener.tags));
+const tags = searchTags.filter((tag) => usedTags.has(tag.id)).sort((a, b) => a.label.localeCompare(b.label));
+---
+
+<Base
+  title="Awakeners"
+  description={`All ${awakeners.length} Morimens Awakeners with skills, talents, enlightens, builds and team advice. Filter by realm, role, rarity or mechanic.`}
+>
+  <header class="mb-5">
+    <p class="eyebrow">Database</p>
+    <h1 class="page-title mt-1">Awakeners</h1>
+    <p class="prose-guide mt-2">
+      Every released Awakener, synced from open game data. Open one for the full kit, recommended wheels and covenants, and the
+      teammates that fit best.
+    </p>
+  </header>
+
+  <section data-filter-root>
+    <div class="card mb-5 grid gap-3 p-3 sm:p-4">
+      <div class="grid gap-3 md:grid-cols-[minmax(0,18rem)_minmax(0,14rem)_1fr] md:items-center">
+        <input type="search" class="input" placeholder="Filter by name" data-filter-text aria-label="Filter by name" />
+        <select class="input" data-filter-key="tag" aria-label="Filter by mechanic">
+          <option value="">Any mechanic</option>
+          {tags.map((tag) => <option value={tag.id}>{tag.label}</option>)}
+        </select>
+        <p class="text-sm text-faint md:text-right">
+          <span class="font-semibold text-text" data-filter-count>{awakeners.length}</span> of {awakeners.length} shown
+          <button type="button" class="link ml-2" data-filter-reset>Reset</button>
+        </p>
+      </div>
+      <div class="flex flex-wrap gap-x-5 gap-y-2">
+        <div class="flex flex-wrap items-center gap-1.5">
+          {
+            REALMS.map((realm) => (
+              <button type="button" class="chip" data-realm={realm} data-filter-key="realm" data-filter-value={realm} aria-pressed="false">
+                <span class="realm-dot" />
+                {REALM_LABEL[realm]}
+              </button>
+            ))
+          }
+        </div>
+        <div class="flex flex-wrap items-center gap-1.5">
+          {
+            types.map((type) => (
+              <button type="button" class="chip" data-filter-key="type" data-filter-value={type} aria-pressed="false">
+                {TYPE_LABEL[type]}
+              </button>
+            ))
+          }
+        </div>
+        <div class="flex flex-wrap items-center gap-1.5">
+          {
+            rarities.map((rarity) => (
+              <button type="button" class="chip" data-filter-key="rarity" data-filter-value={rarity} aria-pressed="false">
+                {rarity}
+              </button>
+            ))
+          }
+          <button type="button" class="chip" data-filter-key="divine" data-filter-value="yes" aria-pressed="false">Divine realm</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-3 gap-2.5 sm:grid-cols-4 md:grid-cols-5 lg:grid-cols-6 xl:grid-cols-8">
+      {
+        awakeners.map((awakener) => (
+          <div
+            data-filter-item
+            data-name={`${awakener.name} ${awakener.displayName}`}
+            data-realm={awakener.realm}
+            data-type={awakener.type}
+            data-rarity={awakener.rarity}
+            data-tag={awakener.tags.join(' ')}
+            data-divine={awakener.isDivine ? 'yes' : 'no'}
+          >
+            <AwakenerTile awakener={awakener} />
+          </div>
+        ))
+      }
+    </div>
+    <p class="callout mt-5" data-filter-empty hidden>No Awakener matches these filters.</p>
+  </section>
+
+  <script>
+    import '../../scripts/filter.ts';
+  </script>
+</Base>

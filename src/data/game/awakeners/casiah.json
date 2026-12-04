@@ -1,0 +1,507 @@
+{
+  "id": "awakener-0007",
+  "slug": "casiah",
+  "name": "Casiah",
+  "displayName": "Casiah",
+  "realm": "ULTRA",
+  "rarity": "SSR",
+  "type": "CHORUS",
+  "availability": "PERMANENT",
+  "releaseDate": "2023-11-29",
+  "faction": "The Unknowable",
+  "tags": [
+    "str-up",
+    "aftershock",
+    "arithmetica",
+    "discard",
+    "draw"
+  ],
+  "lineupToken": "m",
+  "ingameId": "D09",
+  "images": {
+    "card": "assets/game/awakeners/casiah-card.webp",
+    "portrait": "assets/game/awakeners/casiah.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0038"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/casiah",
+  "profile": {
+    "title": "Casiah",
+    "gender": "Female",
+    "birthday": "1-Apr",
+    "voiceActor": "Nanao Rin"
+  },
+  "stats": {
+    "base": {
+      "CON": 29,
+      "ATK": 30,
+      "DEF": 26
+    },
+    "scaling": {
+      "CON": 1.35,
+      "ATK": 1.4,
+      "DEF": 1.2
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0.4,
+      "KeyflareRegen": 15,
+      "RealmMastery": 4,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 0,
+      "AliemusRegen": 0.4,
+      "KeyflareRegen": 0,
+      "RealmMastery": 4,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.casiah.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Casiah obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.casiah.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Casiah obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.casiah.telekinesis",
+      "name": "Telekinesis",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Counts as a \"Strike\". Choose any 1 card from {overlay:Ultra Space} and add it to your hand, reducing its Arithmetica Cost by 2. Randomly deal [Damage:Arg1] DMG [Arg2] {plural:[Arg2]|time|times}, and gain [Power:Arg3] Temporary {STR}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "24",
+              "28",
+              "32",
+              "36",
+              "40"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "3"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "12",
+              "14.4",
+              "16.8",
+              "19.2",
+              "21.6",
+              "24"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.casiah.poof",
+      "name": "Poof!",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Energy:Arg1] Aliemus. Discard Symptom Cards and State Cards from hand, shuffle the other cards in hand into the Draw Pile, then draw the same number of cards. {Leap}: Refund the Arithmetica Cost of {Poof!}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.casiah.opening-act",
+      "name": "Opening Act",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Casiah gains [Energy:Arg1] Aliemus. {Rouse}: Casiah gains [Power:Arg2] Temporary {STR} for each card played.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "12",
+              "14.4",
+              "16.8",
+              "19.2",
+              "21.6",
+              "24"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.casiah.magic-carnival",
+      "name": "Magic Carnival",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG to all enemies. Draw [Arg2] {plural:[Arg2]|card|cards}. For each Casiah Command Card drawn, deal [Damage:Arg1] DMG to a random enemy. Increase all of Casiah's Base DMG by [Arg3]%.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "75",
+              "90",
+              "105",
+              "120",
+              "135",
+              "150"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "3"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "0",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.casiah.unfettered-mirth",
+      "name": "Unfettered Mirth",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "This Exalt's DMG instance ×3. The following 5 Casiah Command Cards grant {STR} equal to 10% of Casiah's ATK."
+      }
+    }
+  ],
+  "derivedSkills": [],
+  "talents": [
+    {
+      "id": "talent.casiah.master-of-magic",
+      "name": "Master of Magic",
+      "family": "passive",
+      "desc": {
+        "template": "For every 1 Realm Mastery provided by Casiah and her equipped Wheel of Destiny & Covenant,{Magic Carnival} increases all of Casiah's Base DMG by 0.2%."
+      }
+    },
+    {
+      "id": "talent.casiah.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.casiah.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThe Awakener's CON, ATK, and DEF increase by [Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nAt battle start, if there are any \"Beast\" enemies, Casiah's {STR} Generation +[Arg3]% during this battle. After {Poof!} is released for the first time each turn, it triggers the {Aftershock} effect of the card shuffled into the Draw Pile",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "23",
+              "26",
+              "29",
+              "32",
+              "35",
+              "38",
+              "41",
+              "44",
+              "50"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.casiah.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "6",
+              "9",
+              "11",
+              "14"
+            ]
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "6",
+              "9",
+              "12",
+              "14"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "5",
+              "8",
+              "10",
+              "12"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.casiah.minds-whisper",
+      "name": "Mind's Whisper",
+      "slot": "E1",
+      "desc": {
+        "template": "For every card {Poof!} shuffled in, Casiah gains 3 Aliemus."
+      }
+    },
+    {
+      "id": "enlighten.casiah.veil-of-illusion",
+      "name": "Veil of Illusion",
+      "slot": "E2",
+      "desc": {
+        "template": "{Magic Carnival} draws an additional card. Drawing a Symptom or State Card also deals 1 instance of DMG to a random enemy."
+      }
+    },
+    {
+      "id": "enlighten.casiah.legendary-copycat",
+      "name": "Legendary Copycat",
+      "slot": "E3",
+      "desc": {
+        "template": "{Telekinesis} gains {Aftershock}: Shuffle 1 {derived:Insight} into the Draw Pile."
+      }
+    },
+    {
+      "id": "enlighten.casiah.unfettered-mirth",
+      "name": "Unfettered Mirth",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "This Exalt's DMG instance ×3. The following 5 Casiah Command Cards grant {STR} equal to 10% of Casiah's ATK."
+      }
+    },
+    {
+      "id": "enlighten.casiah.a-thousand-and-one-miracles",
+      "name": "A Thousand and One Miracles",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Opening Act} is enhanced: Whenever any Awakener plays \"Strike,\" Casiah's {Opening Act} is triggered, generating Temporary {STR}."
+      }
+    }
+  ],
+  "overlays": [],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0017",
+        "covenant-0006"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0052"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0038"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0080"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "KEYFLARE_REGEN"
+        ],
+        [
+          "REALM_MASTERY",
+          "DMG_AMP"
+        ]
+      ],
+      "wheelMainstats": [
+        "KEYFLARE_REGEN",
+        "REALM_MASTERY",
+        "DMG_AMP"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,546 @@
+{
+  "id": "awakener-0053",
+  "slug": "winkle",
+  "name": "Winkle",
+  "displayName": "Winkle",
+  "realm": "ULTRA",
+  "rarity": "SSR",
+  "type": "WARDEN",
+  "availability": "PERMANENT",
+  "releaseDate": "2023-11-29",
+  "faction": "Among the Stars",
+  "tags": [
+    "counter",
+    "dispel",
+    "discard",
+    "draw",
+    "keyflare"
+  ],
+  "lineupToken": "t",
+  "ingameId": "D05",
+  "images": {
+    "card": "assets/game/awakeners/winkle-card.webp",
+    "portrait": "assets/game/awakeners/winkle.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0034"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/winkle",
+  "profile": {
+    "title": "Winkle",
+    "gender": "Female",
+    "birthday": "7-Sep",
+    "voiceActor": "Nanao Rin"
+  },
+  "stats": {
+    "base": {
+      "CON": 30,
+      "ATK": 27,
+      "DEF": 34
+    },
+    "scaling": {
+      "CON": 1.4,
+      "ATK": 1.25,
+      "DEF": 1.6
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0.8,
+      "KeyflareRegen": 15,
+      "RealmMastery": 0,
+      "SigilYield": 0.6,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 0,
+      "AliemusRegen": 0.8,
+      "KeyflareRegen": 0,
+      "RealmMastery": 0,
+      "SigilYield": 0.6,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.winkle.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Winkle obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.winkle.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Winkle obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.winkle.energy-beam",
+      "name": "Energy Beam",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "Remove all enemy {Barrier} and deal [Damage:Arg1] DMG and 1 turn of {Weakness}. Gain [Arg3] Keyflare. {Leap}: Instead, obtains [Energy:Arg2] Aliemus",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "40",
+              "48",
+              "56",
+              "64",
+              "72",
+              "80"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "16",
+              "17",
+              "18",
+              "19",
+              "20"
+            ]
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "200",
+              "210",
+              "220",
+              "230",
+              "240",
+              "250"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.winkle.psyche-reforged",
+      "name": "Psyche Reforged",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield, discard all cards in hand, and for each card discarded, the Shield gained +50%. {Leap}: Do not discard cards and draw 1 card; the Shield gained +100%.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "24",
+              "28",
+              "32",
+              "36",
+              "40"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.winkle.self-imprisonment",
+      "name": "Self-Imprisonment",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Winkle gains [Energy:Arg1] Aliemus. {Rouse}: Winkle's Shield and {Counter} +10%. After playing a card, gain [Energy:Arg2] Aliemus and [Counterattack:Arg3] {plural:[Counterattack:Arg3]|stack|stacks} of {Counter}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "5"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "18",
+              "21",
+              "24",
+              "27",
+              "30"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.winkle.formless-shifting",
+      "name": "Formless Shifting",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Dispel self {Fragile} state and gain [Block:Arg1] Shield. Obtain [Counterattack:Arg3] {plural:[Counterattack:Arg3]|stack|stacks} of {Counter}. Choose 1 other Awakeners to grant them [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "32",
+              "38.4",
+              "44.8",
+              "51.2",
+              "57.6",
+              "64"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "35",
+              "38",
+              "41",
+              "44",
+              "47",
+              "50"
+            ]
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "40",
+              "48",
+              "56",
+              "64",
+              "72",
+              "80"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.winkle.space-time-fold",
+      "name": "Space-Time Fold",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Grants the selected Awakener 35 Aliemus at turn start for 3 turns."
+      }
+    }
+  ],
+  "derivedSkills": [],
+  "talents": [
+    {
+      "id": "talent.winkle.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.winkle.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nAfter unleashing {Annihilation}, Winkle gains [Arg3] Aliemus, 3-turn cooldown.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20",
+              "22",
+              "24",
+              "26",
+              "30"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.winkle.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "6",
+              "9",
+              "12",
+              "14"
+            ]
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "5",
+              "8",
+              "10",
+              "13"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "linear",
+            "base": "4",
+            "gain": "3"
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.winkle.dread-of-the-darkness",
+      "name": "Dread of the Darkness",
+      "slot": "E1",
+      "desc": {
+        "template": "\"Basic Strike\" and {Energy Beam} DMG enjoy a 50% {Counter} bonus."
+      }
+    },
+    {
+      "id": "enlighten.winkle.forsaken-homeland",
+      "name": "Forsaken Homeland",
+      "slot": "E2",
+      "desc": {
+        "template": "{Psyche Reforged} grants Shield equal to [Arg1]% of DEF for each card discarded (the effect increases with the level of {Psyche Reforged}). Draw 1 card immediately if {Leap} is triggered.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "enlighten.winkle.rebirth-through-death",
+      "name": "Rebirth Through Death",
+      "slot": "E3",
+      "desc": {
+        "template": "{Formless Shifting} increases Shield Generation and {Counter} by 25%. The selected Awakener can release Exalt twice this turn before entering cooldown."
+      }
+    },
+    {
+      "id": "enlighten.winkle.space-time-fold",
+      "name": "Space-Time Fold",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Grants the selected Awakener 35 Aliemus at turn start for 3 turns."
+      }
+    },
+    {
+      "id": "enlighten.winkle.thus-spoke-the-outcast",
+      "name": "Thus Spoke the Outcast",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Self-Imprisonment} is enhanced: When played, another Awakener with the lowest Aliemus gains 80 Aliemus."
+      }
+    }
+  ],
+  "overlays": [],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0002",
+        "covenant-0013"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0041"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0034"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0078"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0095",
+            "wheel-0015",
+            "wheel-0016",
+            "wheel-0050",
+            "wheel-0038"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "KEYFLARE_REGEN"
+        ],
+        [
+          "ALIEMUS_REGEN"
+        ],
+        [
+          "DMG_AMP"
+        ]
+      ],
+      "wheelMainstats": [
+        "KEYFLARE_REGEN",
+        "ALIEMUS_REGEN"
+      ]
+    }
+  ]
+}

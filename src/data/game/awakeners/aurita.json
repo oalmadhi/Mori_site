@@ -1,0 +1,511 @@
+{
+  "id": "awakener-0005",
+  "slug": "aurita",
+  "name": "Aurita",
+  "displayName": "Aurita",
+  "realm": "AEQUOR",
+  "rarity": "SSR",
+  "type": "ASSAULT",
+  "availability": "WELFARE",
+  "releaseDate": "2023-11-29",
+  "faction": "The Fools",
+  "tags": [
+    "str-up",
+    "tentacle-dmg",
+    "pierce-dmg",
+    "aftershock",
+    "discard",
+    "draw",
+    "tentacles"
+  ],
+  "lineupToken": "n",
+  "ingameId": "O05",
+  "images": {
+    "card": "assets/game/awakeners/aurita-card.webp",
+    "portrait": "assets/game/awakeners/aurita.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0054"
+  ],
+  "posseIds": [
+    "posse-0010"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/aurita",
+  "profile": {
+    "title": "Aurita",
+    "gender": "Female",
+    "birthday": "8-Jun",
+    "voiceActor": "Tamura Yukari"
+  },
+  "stats": {
+    "base": {
+      "CON": 26,
+      "ATK": 28,
+      "DEF": 25
+    },
+    "scaling": {
+      "CON": 1.2,
+      "ATK": 1.3,
+      "DEF": 1.15
+    },
+    "substats": {
+      "CritRate": 6.6,
+      "CritDamage": 50,
+      "AliemusRegen": 0.4,
+      "KeyflareRegen": 15,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 1.6,
+      "CritDamage": 0,
+      "AliemusRegen": 0.4,
+      "KeyflareRegen": 0,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.aurita.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Aurita obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.aurita.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Aurita obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.aurita.gland-division",
+      "name": "Gland Division",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Shuffle [Arg2] {Gland Division} into the Discard Pile. {Aftershock}: Gain [Energy:Arg3] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "12",
+              "14.4",
+              "16.8",
+              "19.2",
+              "21.6",
+              "24"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "1"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.aurita.power-of-friendship",
+      "name": "Power of Friendship",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "{Tentacle DMG} +[TentaclePower:Arg1]. Discard all cards in hand, then draw the same amount of cards. Shuffle 1 {Gland Division} into the Discard Pile.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "7.5",
+              "9",
+              "10.5",
+              "12",
+              "13.5",
+              "15"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.aurita.self-proliferation",
+      "name": "Self-Proliferation",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "3",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Aurita gains [Energy:Arg1] Aliemus. {Rouse}: Gain 1 Tentacle and put 2 {Gland Division} into your hand. Whenever Aurita deals DMG, command [Arg2] {plural:[Arg2]|Tentacle|Tentacles} to attack once.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "1"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.aurita.clamorous-ocean",
+      "name": "Clamorous Ocean",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Expend up to 10 {Gland Division} from the Draw Pile and Discard Pile, each provides 1 more DMG instance. Place 2 {Gland Division} into hand. Increase Aurita's DMG output in this battle by [Arg2].",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "24",
+              "28.8",
+              "33.6",
+              "38.4",
+              "43.2",
+              "48"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "12",
+              "14.4",
+              "16.8",
+              "19.2",
+              "21.6",
+              "24"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.aurita.jellyfish-congregation",
+      "name": "Jellyfish Congregation",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Grants additional {STR} and {Tentacle DMG} equal to 24% ATK. The next 5 times {Gland Division} is played, draw 1 card and activate it one additional time."
+      }
+    }
+  ],
+  "derivedSkills": [],
+  "talents": [
+    {
+      "id": "talent.aurita.happy-little-fairy",
+      "name": "Happy Little Fairy",
+      "family": "passive",
+      "desc": {
+        "template": "For every 1 Aliemus Regen Lv. Aurita has, gain {Tentacle DMG} equal to 1% of her ATK at the start of battle. For every 1% Crit. Rate Aurita has, gain {Tentacle DMG} equal to 1% of her ATK at the start of battle."
+      }
+    },
+    {
+      "id": "talent.aurita.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.aurita.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nFor every {Gland Division} consumed by {Clamorous Ocean}, Aurita's DMG output for the rest of the battle +[Arg3]% ATK. If {Clamorous Ocean} consumes at least 20 {Gland Division} the number of times {Gland Division} deals DMG when played and consumed increases by 1. The first [Arg4] {Gland Division} played each turn do not add {Arithmetica Harmony}",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "1"
+          },
+          "Arg4": {
+            "kind": "fixed",
+            "value": "10"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.aurita.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "5",
+              "8",
+              "10",
+              "12"
+            ]
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "6",
+              "8",
+              "11",
+              "13"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "5",
+              "7",
+              "10",
+              "12"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.aurita.bubbling-journey",
+      "name": "Bubbling Journey",
+      "slot": "E1",
+      "desc": {
+        "template": "{Power of Friendship} allows you to draw 1 additional card."
+      }
+    },
+    {
+      "id": "enlighten.aurita.slick-slide-adventure",
+      "name": "Slick-Slide Adventure",
+      "slot": "E2",
+      "desc": {
+        "template": "\"Basic Strike\", {Gland Division} and {Clamorous Ocean} increase Base DMG by 100%, dealing {Pierce DMG}."
+      }
+    },
+    {
+      "id": "enlighten.aurita.lets-all-have-fun-together",
+      "name": "Let's All Have Fun Together!",
+      "slot": "E3",
+      "desc": {
+        "template": "\"Basic Defense\" draws 1 card. Every 3 turns, add 1 {Gland Division} with {Exhaust} and {Fleeting}."
+      }
+    },
+    {
+      "id": "enlighten.aurita.jellyfish-congregation",
+      "name": "Jellyfish Congregation",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Grants additional {STR} and {Tentacle DMG} equal to 24% ATK. The next 5 times {Gland Division} is played, draw 1 card and activate it one additional time."
+      }
+    },
+    {
+      "id": "enlighten.aurita.sparkling-friendship",
+      "name": "Sparkling Friendship",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Self-Proliferation} is enhanced. Aurita's \"Basic Strike\" and {Clamorous Ocean} deal 3 additional instances of DMG."
+      }
+    }
+  ],
+  "overlays": [],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0003",
+        "covenant-0004"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0014"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0036"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0090"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0097",
+            "wheel-0004",
+            "wheel-0083",
+            "wheel-0096"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "CRIT_RATE"
+        ],
+        [
+          "CRIT_DMG"
+        ],
+        [
+          "ALIEMUS_REGEN"
+        ]
+      ],
+      "wheelMainstats": [
+        "CRIT_RATE",
+        "CRIT_DMG"
+      ]
+    }
+  ]
+}

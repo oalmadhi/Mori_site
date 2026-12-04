@@ -1,0 +1,564 @@
+{
+  "id": "awakener-0004",
+  "slug": "alva",
+  "name": "Alva",
+  "displayName": "Alva",
+  "realm": "CHAOS",
+  "rarity": "SSR",
+  "type": "WARDEN",
+  "availability": "PERMANENT",
+  "releaseDate": "2023-11-29",
+  "faction": "Outlanders",
+  "tags": [
+    "vulnerable",
+    "alert",
+    "dispel",
+    "death-resistance",
+    "discard",
+    "draw",
+    "strike"
+  ],
+  "lineupToken": "F",
+  "ingameId": "C11",
+  "images": {
+    "card": "assets/game/awakeners/alva-card.webp",
+    "portrait": "assets/game/awakeners/alva.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0025"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/alva",
+  "profile": {
+    "title": "Alva",
+    "gender": "Female",
+    "birthday": "20-Jan",
+    "voiceActor": "Ninomiya Yukino"
+  },
+  "stats": {
+    "base": {
+      "CON": 32,
+      "ATK": 34,
+      "DEF": 37
+    },
+    "scaling": {
+      "CON": 1.5,
+      "ATK": 1.6,
+      "DEF": 1.75
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 15,
+      "RealmMastery": 0,
+      "SigilYield": 0.6,
+      "DamageAmplification": 0,
+      "DeathResistance": 5.6
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 0,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 0,
+      "RealmMastery": 0,
+      "SigilYield": 0.6,
+      "DamageAmplification": 0,
+      "DeathResistance": 5.6
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.alva.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Alva obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.alva.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Alva obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.alva.combat-stance",
+      "name": "Combat Stance",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "0",
+      "keywords": [
+        "retain"
+      ],
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. If this is in your hand at the end of the turn, the next time you play it, it grants Shield 1 additional time. Dispel all Awakener {Sealed} States. This card is unaffected by {Sealed}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.alva.precision-slash",
+      "name": "Precision Slash",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Each point of Shield increases DMG by 3. In this turn, for every 1 \"Defense\" played, Arithmetica Cost -1. Counts as a \"Strike\".",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "60",
+              "72",
+              "84",
+              "96",
+              "108",
+              "120"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.alva.outstanding-veteran",
+      "name": "Outstanding Veteran",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Alva gains [Energy:Arg1] Aliemus. {Rouse}: Gain [Arg2] {Alert}. The DMG dealt by Alva's Command Cards increases with her current Shield, by 3 per point of Shield.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "4.8",
+              "5.6",
+              "6.4",
+              "7.2",
+              "8"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.alva.endless-justice",
+      "name": "Endless Justice",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Discard all Symptom Cards and State Cards from hand, and draw a number of cards equal to the quantity discarded. {Vulnerable} All enemies for 1 turn.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "50",
+              "60",
+              "70",
+              "80",
+              "90",
+              "100"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.alva.justice-and-truth",
+      "name": "Justice and Truth",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Add 1 {Combat Stance} and {Precision Slash} with {Exhaust} to your hand. Alva's Crit. DMG in this battle +25%."
+      }
+    }
+  ],
+  "derivedSkills": [],
+  "talents": [
+    {
+      "id": "talent.alva.dynamic-vision",
+      "name": "Dynamic Vision",
+      "family": "passive",
+      "desc": {
+        "template": "For every 1% {Death Resistance} that Alva has, the Base DMG +0.5%."
+      }
+    },
+    {
+      "id": "talent.alva.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.alva.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nBase DMG dealt by \"Strike\" and {Precision Slash} is increased by [Arg3]% of the Shield gained this turn. Alva's Final DMG against {Caro} Realm enemies is increased by [Arg4]%. {Turn Unique}: After playing {Precision Slash}, Alva gains [Arg5] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "23",
+              "26",
+              "29",
+              "32",
+              "35",
+              "38",
+              "41",
+              "44",
+              "50"
+            ]
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "50",
+              "55",
+              "60",
+              "65",
+              "70",
+              "75",
+              "80",
+              "85",
+              "90",
+              "100"
+            ]
+          },
+          "Arg5": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "16",
+              "17",
+              "18",
+              "19",
+              "20",
+              "21",
+              "22",
+              "23",
+              "25"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.alva.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "linear",
+            "base": "4",
+            "gain": "3"
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "7",
+              "11",
+              "14",
+              "18"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.alva.unyielding-bastion",
+      "name": "Unyielding Bastion",
+      "slot": "E1",
+      "desc": {
+        "template": "{Combat Stance} is considered \"Defense\"."
+      }
+    },
+    {
+      "id": "enlighten.alva.relentless-fighter",
+      "name": "Relentless Fighter",
+      "slot": "E2",
+      "desc": {
+        "template": "{Endless Justice} Draw quantity +1."
+      }
+    },
+    {
+      "id": "enlighten.alva.all-for-justice",
+      "name": "All for Justice",
+      "slot": "E3",
+      "desc": {
+        "template": "{Endless Justice} grants Alva +50% Temporary Crit. Rate and Crit. DMG. Each card it discards increases its Shield multiplier by 20%."
+      }
+    },
+    {
+      "id": "enlighten.alva.justice-and-truth",
+      "name": "Justice and Truth",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Add 1 {Combat Stance} and {Precision Slash} with {Exhaust} to your hand. Alva's Crit. DMG in this battle +25%."
+      }
+    },
+    {
+      "id": "enlighten.alva.crusade-to-utopia",
+      "name": "Crusade to Utopia",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Outstanding Veteran} is enhanced: The first time Alva's Command Card deals DMG each turn, gain Shield equal to 80% DEF."
+      }
+    }
+  ],
+  "overlays": [],
+  "builds": [
+    {
+      "id": "standard-support",
+      "label": "Standard Support",
+      "covenantIds": [
+        "covenant-0007",
+        "covenant-0009",
+        "covenant-0018"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0122"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0021"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0091"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0094",
+            "wheel-0093"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "KEYFLARE_REGEN"
+        ],
+        [
+          "DMG_AMP",
+          "DEATH_RESISTANCE"
+        ]
+      ],
+      "wheelMainstats": [
+        "REALM_MASTERY",
+        "SIGIL_YIELD"
+      ]
+    },
+    {
+      "id": "dps-arc-2",
+      "label": "DPS Arc 2",
+      "covenantIds": [
+        "covenant-0017",
+        "covenant-0014"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0024"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0055"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0091"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0021"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "CRIT_RATE"
+        ],
+        [
+          "CRIT_DMG"
+        ],
+        [
+          "DEATH_RESISTANCE"
+        ]
+      ],
+      "wheelMainstats": [
+        "CRIT_RATE",
+        "CRIT_DMG"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,717 @@
+{
+  "id": "awakener-0047",
+  "slug": "tawil",
+  "name": "Tawil",
+  "displayName": "Tawil",
+  "realm": "CHAOS",
+  "rarity": "SSR",
+  "type": "CHORUS",
+  "availability": "LIMITED_FADED_LEGACY",
+  "releaseDate": "2024-11-18",
+  "faction": "Gateway",
+  "tags": [
+    "barrier",
+    "str-up",
+    "pierce-dmg",
+    "prepare",
+    "arithmetica",
+    "discard",
+    "draw",
+    "keyflare",
+    "max-hp-dmg"
+  ],
+  "lineupToken": "W",
+  "ingameId": "C15",
+  "images": {
+    "card": "assets/game/awakeners/tawil-card.webp",
+    "portrait": "assets/game/awakeners/tawil.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0027",
+    "wheel-0104"
+  ],
+  "posseIds": [
+    "posse-0029"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/tawil",
+  "profile": {
+    "title": "Tawil",
+    "gender": "Female",
+    "birthday": "31-Dec",
+    "voiceActor": "Yamamoto Ai"
+  },
+  "stats": {
+    "base": {
+      "CON": 32,
+      "ATK": 32,
+      "DEF": 32
+    },
+    "scaling": {
+      "CON": 1.5,
+      "ATK": 1.5,
+      "DEF": 1.5
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 17.4,
+      "RealmMastery": 2,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 0,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 2.4,
+      "RealmMastery": 2,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.tawil.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Tawil obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.tawil.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Tawil obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.tawil.omniscient-verity",
+      "name": "Omniscient Verity",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "desc": {
+        "template": "While in hand, if the card at the top of the Draw Pile is a Command Card, become a copy of it. Revert after playing and gain [Energy:Arg1] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.tawil.pinions-of-time",
+      "name": "Pinions of Time",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain"
+      ],
+      "desc": {
+        "template": "Obtain [Power:Arg1] {STR}. Shuffle {derived:Twin Wings} into the Draw Pile.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "3.6",
+              "4.2",
+              "4.8",
+              "5.4",
+              "6"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.tawil.the-silver-key-gate",
+      "name": "The Silver Key Gate",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "1",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Tawil obtains [Energy:Arg1] Aliemus. Place 1 {derived:Silver Key Dawn} into hand. Gain +50% Keyflare for every point of Arithmetica consumed by Tawil.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.tawil.omnifex-convergence",
+      "name": "Omnifex Convergence",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Your own Command Cards' Final DMG is increased by 15% this turn. Gain [Arg1] Keyflare. {Discover} [Arg3] {plural:[Arg3]|Skill Card|Skill Cards} from the current Realm; choose up to 3 to place into hand and treat them as Tawil's cards; these cards gain {Exhaust} and {Retain}. The next Tawil Command Card played takes effect 1 additional time.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "100",
+              "120",
+              "140",
+              "160",
+              "180",
+              "200"
+            ]
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.tawil.infinite-radiant-brilliance",
+      "name": "Infinite Radiant Brilliance",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Tawil's DMG, Shield Generation, and HP Recovery temporarily increase by 35%. {Discover} 3 Skill Cards from 10 instead of 5 current realm cards and immediately obtain 3 Arithmetica."
+      }
+    }
+  ],
+  "derivedSkills": [
+    {
+      "id": "derived.tawil.echoes-of-the-past",
+      "name": "Echoes of the Past",
+      "fromSkillId": "skill.tawil.the-silver-key-gate",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "0",
+      "keywords": [
+        "exhaust",
+        "retain"
+      ],
+      "desc": {
+        "template": "Restore Current HP and Shield to the state at the end of the previous Turn."
+      }
+    },
+    {
+      "id": "derived.tawil.emissarys-verdict",
+      "name": "Emissary's Verdict",
+      "fromSkillId": "skill.tawil.pinions-of-time",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Deal {Pure DMG} equal to [Arg1]% of the target's max HP to the enemy in the backmost row. This DMG cannot be less than 300% of self's Max HP.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "15",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.tawil.four-wings",
+      "name": "Four Wings",
+      "fromSkillId": "skill.tawil.pinions-of-time",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "2",
+      "keywords": [
+        "exhaust"
+      ],
+      "desc": {
+        "template": "When Arithmetica is insufficient, it consumes 500 Keyflare to play. Deal 4 instances of [Damage:Arg1] DMG, draw 1 card. For each hit, {Steal} [Arg2] Temporary {STR} from the target. Shuffle {derived:Six Wings} into the Draw Pile.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.tawil.honey-mead",
+      "name": "Honey Mead",
+      "fromSkillId": "skill.tawil.pinions-of-time",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Obtain 1 stack of Temporary {Barrier}."
+      }
+    },
+    {
+      "id": "derived.tawil.innocent-return-gift",
+      "name": "Innocent Return Gift",
+      "fromSkillId": "skill.tawil.pinions-of-time",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Choose an Awakener to gain [Energy:Arg1] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "60"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.tawil.memories",
+      "name": "Memories",
+      "fromSkillId": "skill.tawil.pinions-of-time",
+      "desc": {
+        "template": "Choose 1 of these {derived:Memories} to trigger its effect. A chosen memory cannot be selected again during this exploration."
+      }
+    },
+    {
+      "id": "derived.tawil.mutated-heart",
+      "name": "Heart of Mutation",
+      "fromSkillId": "skill.tawil.pinions-of-time",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Discard all cards in your hand and draw a number of cards equal to that quantity +3."
+      }
+    },
+    {
+      "id": "derived.tawil.polar-dusklight",
+      "name": "Polar Dusklight",
+      "fromSkillId": "skill.tawil.pinions-of-time",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Choose 1 card from the Draw Pile or Discard Pile and add it to your hand, reducing its Arithmetica Cost to 0."
+      }
+    },
+    {
+      "id": "derived.tawil.silver-key-dawn",
+      "name": "Silver Key Dawn",
+      "fromSkillId": "skill.tawil.the-silver-key-gate",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "0",
+      "keywords": [
+        "exhaust",
+        "retain"
+      ],
+      "desc": {
+        "template": "Choose 1 unlocked Posse from 3 randomly unlocked Posses to activate immediately, and it will take effect twice."
+      }
+    },
+    {
+      "id": "derived.tawil.six-wings",
+      "name": "Six Wings",
+      "fromSkillId": "skill.tawil.pinions-of-time",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "2",
+      "keywords": [
+        "exhaust"
+      ],
+      "desc": {
+        "template": "Can be played by consuming 500 Keyflare when Arithmetica is insufficient. Deal 6 instances of [Damage:Arg1] {Pierce DMG}. You can choose one out of six {derived:Memories} to trigger its effect; this \"Memory\" cannot be selected again during this exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "30",
+              "36",
+              "42",
+              "48",
+              "54",
+              "60"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.tawil.twin-wings",
+      "name": "Twin Wings",
+      "fromSkillId": "skill.tawil.pinions-of-time",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "2",
+      "keywords": [
+        "exhaust"
+      ],
+      "desc": {
+        "template": "Can be played by consuming 500 Keyflare when Arithmetica is insufficient. Deal [Damage:Arg1] DMG 2 times, and Tawil obtains [Energy:Arg2] Aliemus. Draw a card. Shuffle {derived:Four Wings} into the Draw Pile.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "24",
+              "28",
+              "32",
+              "36",
+              "40"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.tawil.utopian-veil",
+      "name": "Utopian Veil",
+      "fromSkillId": "skill.tawil.pinions-of-time",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "View 3 Posse and choose 1 to release immediately."
+      }
+    }
+  ],
+  "talents": [
+    {
+      "id": "talent.tawil.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.tawil.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} level.\nThe Awakeners' CON, Attack, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nWhen Tawil plays a card originally belonging to other Awakeners in the team, the corresponding Awakeners' Final DMG, Shield, and HP Recovery in this turn +[Arg3]%, and this effect does not stack.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "16",
+              "17",
+              "18",
+              "19",
+              "20",
+              "21",
+              "22",
+              "23",
+              "25"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.tawil.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.tawil.boundless-sagacity",
+      "name": "Boundless Sagacity",
+      "slot": "E1",
+      "desc": {
+        "template": "{Omniscient Verity} reduces the Arithmetica of the card it changes into by 1. {Pinions of Time} places an additional {derived:Insight} into hand."
+      }
+    },
+    {
+      "id": "enlighten.tawil.omniscient-and-omnipotent",
+      "name": "Omniscient and Omnipotent",
+      "slot": "E2",
+      "desc": {
+        "template": "{Omnifex Convergence} cards obtained via {Discover} gain {Prepare 1}."
+      }
+    },
+    {
+      "id": "enlighten.tawil.nonexistent-existence",
+      "name": "Nonexistent Existence",
+      "slot": "E3",
+      "desc": {
+        "template": "\"Basic Strike\" and \"Basic Defense\" grant Tawil 3% Crit. Rate and Crit. DMG, up to 30%. When triggering {Death Resistance} for the first time during exploration, place one {derived:Echoes of the Past} into hand."
+      }
+    },
+    {
+      "id": "enlighten.tawil.infinite-radiant-brilliance",
+      "name": "Infinite Radiant Brilliance",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Tawil's DMG, Shield Generation, and HP Recovery temporarily increase by 35%. {Discover} 3 Skill Cards from 10 instead of 5 current realm cards and immediately obtain 3 Arithmetica."
+      }
+    },
+    {
+      "id": "enlighten.tawil.the-first-logos",
+      "name": "The First Logos",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {The Silver Key Gate} is enhanced: After Tawil unleashes Exalt, other Awakeners' Command Card Final DMG +15% this turn, and the next 1 other Awakener's Command Card takes effect 1 additional time."
+      }
+    }
+  ],
+  "overlays": [],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0017",
+        "covenant-0014",
+        "covenant-0004",
+        "covenant-0013"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0027"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0055"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0090"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0104"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "CRIT_RATE"
+        ],
+        [
+          "KEYFLARE_REGEN"
+        ],
+        [
+          "CRIT_DMG"
+        ]
+      ],
+      "wheelMainstats": [
+        "CRIT_RATE",
+        "KEYFLARE_REGEN"
+      ]
+    }
+  ]
+}

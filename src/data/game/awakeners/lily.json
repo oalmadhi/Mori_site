@@ -1,0 +1,575 @@
+{
+  "id": "awakener-0029",
+  "slug": "lily",
+  "name": "Lily",
+  "displayName": "Lily",
+  "realm": "CHAOS",
+  "rarity": "SSR",
+  "type": "WARDEN",
+  "availability": "LIMITED_FADED_LEGACY",
+  "releaseDate": "2024-01-31",
+  "faction": "Hybrid",
+  "tags": [
+    "poison",
+    "prepare",
+    "death-resistance",
+    "heal",
+    "strike"
+  ],
+  "lineupToken": "v",
+  "ingameId": "C10",
+  "images": {
+    "card": "assets/game/awakeners/lily-card.webp",
+    "portrait": "assets/game/awakeners/lily.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0024",
+    "wheel-0093",
+    "wheel-0170"
+  ],
+  "posseIds": [
+    "posse-0018"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/lily",
+  "profile": {
+    "title": "Lily",
+    "gender": "Female",
+    "birthday": "15-Jun",
+    "voiceActor": "Mori Erika"
+  },
+  "stats": {
+    "base": {
+      "CON": 38,
+      "ATK": 28,
+      "DEF": 38
+    },
+    "scaling": {
+      "CON": 1.8,
+      "ATK": 1.3,
+      "DEF": 1.8
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 15,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 1.6,
+      "DeathResistance": 2.8
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 0,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 0,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 1.6,
+      "DeathResistance": 2.8
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.lily.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Lily obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.lily.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Lily's base Shield +0.25% for each 1% {Death Resistance}. Lily obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.lily.strike-to-protect",
+      "name": "Strike to Protect",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "4",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG, considered a \"Strike\". For each stack of {Endure}, increase DMG by 2. Trigger [Arg3]% of the target's {Poison} effect. For every 1% of Max HP worth of {Endure}, increase the {Poison} multiplier triggered by +0.5%, up to an additional +100%. Remove {Endure} after playing this.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "75",
+              "90",
+              "105",
+              "120",
+              "135",
+              "150"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "100",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.lily.forbidden-swamp",
+      "name": "Forbidden Swamp",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield and inflict [{Poison}:Arg2] {plural:[{Poison}:Arg2]|stack|stacks} of {Poison} on all enemies. For every 1% {Death Resistance} Lily has, the Base Shield +0.25%. Until the start of next turn, gain [Arg3] {plural:[Arg3]|stack|stacks} of {Endure} for each attack received.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "12",
+              "14.4",
+              "16.8",
+              "19.2",
+              "21.6",
+              "24"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "48",
+              "57.6",
+              "67.2",
+              "76.8",
+              "86.4",
+              "96"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "24",
+              "28",
+              "32",
+              "36",
+              "40"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.lily.slime-convergence",
+      "name": "Slime Convergence",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Lily gains [Energy:Arg1] Aliemus. {Rouse}: At turn start, gain {Endure} equal to 15% of Max HP. When Lily grants Shield, inflict [{Poison}:Arg2] {plural:[{Poison}:Arg2]|stack|stacks} of {Poison} on all enemies.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "50",
+              "60",
+              "70",
+              "80",
+              "90",
+              "100"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.lily.undying-flower-upon-slime",
+      "name": "Undying Flower Upon Slime",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Restore [Arg2]% of {Endure} stacks as HP and remove {Endure}. Each time you are attacked, inflict [{Poison}:Arg4] {plural:[{Poison}:Arg4]|stack|stacks} of {Poison} to the attacker for 1 turn.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "36",
+              "43.2",
+              "50.4",
+              "57.6",
+              "64.8",
+              "72"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "10",
+            "suffix": "%"
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "65",
+              "78",
+              "91",
+              "104",
+              "117",
+              "130"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.lily.at-your-behest",
+      "name": "At Your Behest",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Increase {Endure} Limit by 100% for this battle, granting {Endure} equal to Max HP. Add 2 {Strike to Protect} cards with additional {Exhaust} to your hand."
+      }
+    }
+  ],
+  "derivedSkills": [],
+  "talents": [
+    {
+      "id": "talent.lily.surging-darkness",
+      "name": "Surging Darkness",
+      "family": "passive",
+      "desc": {
+        "template": "For every 1% {Death Resistance} Lily and her equipped WoD & Covenant have, the Base Shield of {Forbidden Swamp} and \"Basic Defense\" +0.25%, and in Boss Battles, the accumulation and limit of {Endure} increase by 0.25%.\nWhen Lily is in the team, gain 1 stack of {Endure} for each lost HP, with an {Endure} stack limit equal to Max HP."
+      }
+    },
+    {
+      "id": "talent.lily.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.lily.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nLily's Final DMG from \"Strike\" +[Arg3]%. After being attacked by an {Ultra} enemy, gain Delayed HP Recovery equal to [Arg4]% of the HP lost from the attack. {Strike to Protect}'s DMG increase based on {Endure} stacks effect enjoys [Arg5]% DMG Amplification bonus.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "50",
+              "55",
+              "60",
+              "65",
+              "70",
+              "75",
+              "80",
+              "85",
+              "90",
+              "100"
+            ]
+          },
+          "Arg4": {
+            "kind": "linear",
+            "base": "12",
+            "gain": "2"
+          },
+          "Arg5": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "7",
+              "9",
+              "11",
+              "13",
+              "15",
+              "17",
+              "19",
+              "21",
+              "25"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.lily.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "8",
+              "11",
+              "15",
+              "18"
+            ]
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "6",
+              "8",
+              "11",
+              "13"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "8",
+              "11",
+              "15",
+              "18"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.lily.blackened-nourishment",
+      "name": "Blackened Nourishment",
+      "slot": "E1",
+      "desc": {
+        "template": "When your current HP is below 50%,{Forbidden Swamp} gains an additional shield, and the {Poison} effect is doubled."
+      }
+    },
+    {
+      "id": "enlighten.lily.viscous-devour",
+      "name": "Viscous Devour",
+      "slot": "E2",
+      "desc": {
+        "template": "{Strike to Protect} {Prepare 1} upgraded to {Prepare 2}, Base DMG and Crit. Rate increased by 20%."
+      }
+    },
+    {
+      "id": "enlighten.lily.never-forget",
+      "name": "Never Forget...",
+      "slot": "E3",
+      "desc": {
+        "template": "At turn start, obtain {Endure} equal to 10% Max HP. {Undying Flower Upon Slime} and {Strike to Protect} only remove half of the {Endure}."
+      }
+    },
+    {
+      "id": "enlighten.lily.at-your-behest",
+      "name": "At Your Behest",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Increase {Endure} Limit by 100% for this battle, granting {Endure} equal to Max HP. Add 2 {Strike to Protect} cards with additional {Exhaust} to your hand."
+      }
+    },
+    {
+      "id": "enlighten.lily.lilium-immaculatum",
+      "name": "Lilium Immaculatum",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Slime Convergence} is enhanced. Gain 50% more Shield from {Undying Flower Upon Slime}. After using it, each attack taken this turn increases the effect of {Endure} consumed by the next {Strike to Protect} by 40%, up to 5 stacks."
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "id": "overlay.lily.endure",
+      "name": "Endure",
+      "type": "mechanic",
+      "desc": {
+        "template": "For every 1 point of HP lost, gain 1 stack of {Endure}, up to 100% of Max HP. {Endure} will carry over to the next battle."
+      }
+    }
+  ],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0018",
+        "covenant-0007",
+        "covenant-0006"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0024"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0025"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0091"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0123"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "DEATH_RESISTANCE"
+        ],
+        [
+          "KEYFLARE_REGEN"
+        ]
+      ],
+      "wheelMainstats": [
+        "DEATH_RESISTANCE",
+        "KEYFLARE_REGEN"
+      ]
+    }
+  ]
+}

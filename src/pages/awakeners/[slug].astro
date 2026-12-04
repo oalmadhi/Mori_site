@@ -1,0 +1,495 @@
+---
+import Base from '../../layouts/Base.astro';
+import Desc from '../../components/Desc.astro';
+import Icon from '../../components/Icon.astro';
+import LevelPicker from '../../components/LevelPicker.astro';
+import SkillCard from '../../components/SkillCard.astro';
+import WheelRow from '../../components/WheelRow.astro';
+import CovenantRow from '../../components/CovenantRow.astro';
+import PosseRow from '../../components/PosseRow.astro';
+import { awakenerDetail, awakeners, covenantById, isNew, posseById, tagById, wheelById } from '../../lib/game';
+import { asset, href } from '../../lib/url';
+import { levelCount } from '../../lib/describe';
+import {
+  AVAILABILITY_LABEL,
+  DIVINE_REALM_LABEL,
+  ENLIGHTEN_LABEL,
+  REALM_LABEL,
+  SKILL_SLOT_LABEL,
+  TALENT_LABEL,
+  TYPE_HINT,
+  TYPE_LABEL,
+  WHEEL_TIER_LABEL,
+  formatDate,
+  statLabel,
+} from '../../lib/labels';
+import { AUTO_LABEL, ROLE_LABEL, profileBySlug, ratings } from '../../lib/knowledge';
+
+export function getStaticPaths() {
+  return awakeners.map((awakener) => ({ params: { slug: awakener.slug } }));
+}
+
+const { slug } = Astro.params;
+const a = awakenerDetail(slug as string);
+const profile = profileBySlug.get(a.slug);
+const rating = ratings[a.slug];
+
+const commandSkills = a.skills.filter((skill) => skill.family === 'command');
+const rouse = a.skills.find((skill) => skill.slot === 'Rouse');
+const exalt = a.skills.find((skill) => skill.slot === 'Exalt');
+const overExalt = a.skills.find((skill) => skill.slot === 'OverExalt');
+const skillLevels = Math.max(1, ...a.skills.map((skill) => levelCount(skill.desc)));
+const passive = (a.talents ?? []).filter((talent) => talent.family === 'passive');
+const otherTalents = (a.talents ?? []).filter((talent) => talent.family !== 'passive');
+const enlightens = (a.enlightens ?? []).filter((enlighten) => enlighten.slot !== 'OverExalt');
+const signatureWheels = (a.signatureWheelIds ?? []).map((id) => wheelById.get(id)).filter((wheel) => wheel !== undefined);
+const ownPosses = (a.posseIds ?? []).map((id) => posseById.get(id)).filter((posse) => posse !== undefined);
+const tags = a.tags.map((id) => tagById.get(id)).filter((tag) => tag !== undefined);
+
+const sections = [
+  profile && { id: 'overview', label: 'Overview' },
+  { id: 'skills', label: 'Skills' },
+  { id: 'talents', label: 'Talents' },
+  { id: 'enlightens', label: 'Enlightens' },
+  { id: 'build', label: 'Build' },
+  { id: 'teams', label: 'Teams' },
+].filter((section) => section !== undefined && section !== false) as { id: string; label: string }[];
+
+const baseStats = Object.entries(a.stats?.base ?? {});
+const keyflareRegen = a.stats?.substats?.KeyflareRegen;
+const description = profile?.summary ?? `${a.displayName} is a ${REALM_LABEL[a.realm]} ${TYPE_LABEL[a.type]} Awakener in Morimens. Skills, talents, enlightens, best wheels and covenants.`;
+---
+
+<Base title={`${a.displayName} build, skills and teams`} description={description} image={a.images.portrait}>
+  <nav class="mb-4 text-sm text-faint" aria-label="Breadcrumb">
+    <a class="link" href={href('/awakeners/')}>Awakeners</a>
+    <span class="mx-1.5">/</span>
+    <span class="text-muted">{a.displayName}</span>
+  </nav>
+
+  <header class="card overflow-hidden" data-realm={a.realm} data-rarity={a.rarity}>
+    <div class="grid gap-0 md:grid-cols-[11rem_1fr]">
+      <div
+        class="relative flex items-end justify-center overflow-hidden border-b border-line bg-gradient-to-b from-[color-mix(in_srgb,var(--realm)_22%,#10131a)] to-[#10131a] md:border-b-0 md:border-r"
+      >
+        {
+          a.images.card && (
+            <img
+              src={asset(a.images.card)}
+              alt={`${a.displayName} card art`}
+              width="240"
+              height="600"
+              class="h-56 w-auto object-cover object-top md:h-full md:max-h-[26rem] md:w-full"
+            />
+          )
+        }
+      </div>
+      <div class="grid content-start gap-4 p-4 sm:p-6">
+        <div>
+          <p class="eyebrow flex flex-wrap items-center gap-x-2 gap-y-1">
+            <span class="rarity-text">{a.rarity}</span>
+            <span>·</span>
+            <span class="realm-text">{a.isDivine ? DIVINE_REALM_LABEL[a.realm] : REALM_LABEL[a.realm]}</span>
+            <span>·</span>
+            <span>{TYPE_LABEL[a.type]} ({TYPE_HINT[a.type]})</span>
+            {isNew(a.releaseDate) && <span class="rounded bg-accent px-1.5 py-0.5 text-[0.62rem] font-bold text-accent-ink">NEW</span>}
+          </p>
+          <h1 class="page-title mt-1.5">{a.displayName}</h1>
+          {profile && <p class="mt-2 max-w-3xl text-[0.98rem] text-muted">{profile.summary}</p>}
+        </div>
+
+        {
+          rating && (
+            <div class="grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
+              {[
+                { label: 'Story · main damage', tier: rating.story.carry },
+                { label: 'Story · support', tier: rating.story.support },
+                { label: 'Endgame · main damage', tier: rating.endgame.carry },
+                { label: 'Endgame · support', tier: rating.endgame.support },
+              ]
+                .filter((entry) => entry.tier)
+                .map((entry) => (
+                  <div class="flex items-center gap-2.5 rounded-lg border border-line bg-panel-2 px-3 py-2">
+                    <span class="tier" data-tier={entry.tier}>{entry.tier}</span>
+                    <span class="text-[0.78rem] font-medium leading-tight text-muted">{entry.label}</span>
+                  </div>
+                ))}
+              {profile && (
+                <div class="flex items-center gap-2.5 rounded-lg border border-line bg-panel-2 px-3 py-2">
+                  <span class="flex h-[1.6rem] min-w-[1.6rem] items-center justify-center rounded-md bg-panel-3 px-1 text-[0.85rem] font-extrabold text-info">
+                    {profile.auto.score}/5
+                  </span>
+                  <span class="text-[0.78rem] font-medium leading-tight text-muted">Auto-battle · {AUTO_LABEL[profile.auto.score]}</span>
+                </div>
+              )}
+            </div>
+          )
+        }
+        {
+          rating && (
+            <p class="-mt-2 text-[0.75rem] text-faint">
+              {rating.assumes ? `Ratings assume ${rating.assumes}. ` : ''}
+              Confidence: {rating.confidence}. <a class="link" href={href('/about/#ratings')}>How we rate</a>
+            </p>
+          )
+        }
+
+        <dl class="grid grid-cols-2 gap-x-6 gap-y-2 text-sm sm:grid-cols-3 lg:grid-cols-4">
+          <div>
+            <dt class="eyebrow">Availability</dt>
+            <dd class="mt-0.5 text-muted">{AVAILABILITY_LABEL[a.availability]}</dd>
+          </div>
+          {
+            a.releaseDate && (
+              <div>
+                <dt class="eyebrow">Released</dt>
+                <dd class="mt-0.5 text-muted">{formatDate(a.releaseDate)}</dd>
+              </div>
+            )
+          }
+          {
+            a.faction && (
+              <div>
+                <dt class="eyebrow">Faction</dt>
+                <dd class="mt-0.5 text-muted">{a.faction}</dd>
+              </div>
+            )
+          }
+          {
+            baseStats.length > 0 && (
+              <div>
+                <dt class="eyebrow">Base stats (Lv 1)</dt>
+                <dd class="mt-0.5 text-muted tabular-nums">{baseStats.map(([key, value]) => `${key} ${value}`).join(' · ')}</dd>
+              </div>
+            )
+          }
+          {
+            keyflareRegen !== undefined && (
+              <div>
+                <dt class="eyebrow">Keyflare Regen</dt>
+                <dd class="mt-0.5 text-muted tabular-nums">{keyflareRegen}</dd>
+              </div>
+            )
+          }
+        </dl>
+
+        {
+          tags.length > 0 && (
+            <ul class="flex flex-wrap gap-1.5" aria-label="Mechanics in this kit">
+              {tags.map((tag) => (
+                <li class="chip">{tag.label}</li>
+              ))}
+            </ul>
+          )
+        }
+
+        <div class="flex flex-wrap gap-2">
+          <a class="btn btn-primary btn-sm" href={href(`/builder/?a=${a.slug}`)}>
+            <Icon name="builder" size={15} />
+            Build a team around {a.name}
+          </a>
+          <a class="btn btn-sm" href={a.skeydbUrl} rel="noopener" target="_blank">
+            Exact stats on SKeyDB
+            <Icon name="external" size={14} />
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="sticky top-14 z-20 -mx-4 my-5 border-y border-line bg-bg/90 px-4 py-2 backdrop-blur sm:mx-0 sm:rounded-lg sm:border" aria-label="On this page">
+    <ul class="scroll-x flex gap-1.5">
+      {
+        sections.map((section) => (
+          <li>
+            <a class="chip" href={`#${section.id}`}>{section.label}</a>
+          </li>
+        ))
+      }
+    </ul>
+  </nav>
+
+  <div class="grid gap-10">
+    {
+      profile && (
+        <section id="overview" aria-labelledby="overview-title">
+          <h2 id="overview-title" class="section-title mb-3">Overview</h2>
+          <div class="grid gap-3 lg:grid-cols-3">
+            <div class="card p-4 lg:col-span-2">
+              <p class="eyebrow">How to play</p>
+              <ol class="mt-2 grid gap-2 text-[0.93rem] text-muted">
+                {profile.playstyle.map((step, index) => (
+                  <li class="flex gap-2.5">
+                    <span class="flex h-5 w-5 flex-none items-center justify-center rounded-full bg-accent/20 text-[0.7rem] font-bold text-accent-strong">
+                      {index + 1}
+                    </span>
+                    <span>{step}</span>
+                  </li>
+                ))}
+              </ol>
+              <p class="eyebrow mt-4">Team fit</p>
+              <p class="mt-1 text-[0.93rem] text-muted">{profile.teamNote}</p>
+              <p class="eyebrow mt-4">Investment</p>
+              <p class="mt-1 text-[0.93rem] text-muted">{profile.investment}</p>
+            </div>
+            <div class="grid content-start gap-3">
+              <div class="card p-4">
+                <p class="eyebrow">Roles</p>
+                <ul class="mt-2 flex flex-wrap gap-1.5">
+                  {profile.roles.map((role) => (
+                    <li class="chip is-on">{ROLE_LABEL[role]}</li>
+                  ))}
+                </ul>
+                <p class="eyebrow mt-4 !text-good">Strengths</p>
+                <ul class="mt-1.5 grid gap-1 text-[0.9rem] text-muted">
+                  {profile.strengths.map((item) => (
+                    <li class="flex gap-2">
+                      <span class="text-good">+</span>
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+                <p class="eyebrow mt-3 !text-bad">Weaknesses</p>
+                <ul class="mt-1.5 grid gap-1 text-[0.9rem] text-muted">
+                  {profile.weaknesses.map((item) => (
+                    <li class="flex gap-2">
+                      <span class="text-bad">−</span>
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+              <div class="card p-4">
+                <p class="eyebrow">On auto-battle</p>
+                <p class="mt-1 text-[0.95rem] font-semibold">
+                  {profile.auto.score}/5 · {AUTO_LABEL[profile.auto.score]}
+                </p>
+                <ul class="mt-1.5 grid list-disc gap-1 pl-4 text-[0.88rem] text-muted">
+                  {profile.auto.reasons.map((reason) => (
+                    <li>{reason}</li>
+                  ))}
+                </ul>
+                <p class="mt-2 text-[0.72rem] text-faint">
+                  Estimated from the kit, not from logged runs. <a class="link" href={href('/about/#auto')}>Method</a>
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+      )
+    }
+
+    <section id="skills" aria-labelledby="skills-title" data-levels>
+      <div class="mb-3 flex flex-wrap items-center justify-between gap-3">
+        <h2 id="skills-title" class="section-title">Skills</h2>
+        <LevelPicker count={skillLevels} label="Skill level" />
+      </div>
+      <div class="grid gap-3 md:grid-cols-2">
+        {
+          commandSkills.map((skill) => (
+            <SkillCard
+              label={SKILL_SLOT_LABEL[skill.slot] ?? skill.slot}
+              name={skill.name}
+              cost={skill.cost}
+              keywords={skill.keywords}
+              desc={skill.desc}
+            />
+          ))
+        }
+        {
+          rouse && (
+            <SkillCard label="Rouse" name={rouse.name} cost={rouse.cost} keywords={rouse.keywords} desc={rouse.desc} tone="rouse" />
+          )
+        }
+        {exalt && <SkillCard label="Exalt" name={exalt.name} cost={exalt.cost} costUnit="Aliemus" desc={exalt.desc} tone="exalt" />}
+        {
+          overExalt && (
+            <SkillCard label="Over-Exalt (adds to the Exalt)" name={overExalt.name} cost={200} costUnit="Aliemus" desc={overExalt.desc} tone="exalt" />
+          )
+        }
+      </div>
+      {
+        (a.derivedSkills ?? []).length > 0 && (
+          <>
+            <h3 class="eyebrow mb-2 mt-5">Cards this kit generates</h3>
+            <div class="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
+              {(a.derivedSkills ?? []).map((skill) => (
+                <SkillCard label="Generated card" name={skill.name} cost={skill.cost} keywords={skill.keywords} desc={skill.desc} tone="generated" />
+              ))}
+            </div>
+          </>
+        )
+      }
+      {
+        (a.overlays ?? []).length > 0 && (
+          <>
+            <h3 class="eyebrow mb-2 mt-5">Statuses and terms unique to this kit</h3>
+            <dl class="card divide-y divide-line">
+              {(a.overlays ?? []).map((overlay) => (
+                <div class="grid gap-1 p-3.5 sm:grid-cols-[12rem_1fr] sm:gap-4">
+                  <dt class="font-semibold">{overlay.name}</dt>
+                  <dd>
+                    <Desc desc={overlay.desc} />
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </>
+        )
+      }
+    </section>
+
+    <section id="talents" aria-labelledby="talents-title">
+      <h2 id="talents-title" class="section-title mb-3">Talents</h2>
+      <div class="grid gap-3 md:grid-cols-2">
+        {
+          passive.map((talent) => (
+            <article class="card p-4 md:col-span-2">
+              <p class="eyebrow text-accent-strong">Passive</p>
+              <h3 class="mt-0.5 text-[1.02rem] font-semibold">{talent.name}</h3>
+              <Desc desc={talent.desc} class="mt-2" />
+            </article>
+          ))
+        }
+        {
+          otherTalents.map((talent) => {
+            const levels = levelCount(talent.desc, talent.maxLevel);
+            return (
+              <article class="card p-4" data-levels>
+                <div class="flex flex-wrap items-start justify-between gap-2">
+                  <div>
+                    <p class="eyebrow">{TALENT_LABEL[talent.family] ?? talent.family}</p>
+                    <h3 class="mt-0.5 text-[1.02rem] font-semibold">{talent.name}</h3>
+                  </div>
+                </div>
+                <Desc desc={talent.desc} maxLevel={talent.maxLevel} class="mt-2" />
+                <div class="mt-3">
+                  <LevelPicker count={levels} label="Level" />
+                </div>
+              </article>
+            );
+          })
+        }
+      </div>
+    </section>
+
+    <section id="enlightens" aria-labelledby="enlightens-title">
+      <h2 id="enlightens-title" class="section-title mb-1">Enlightens</h2>
+      <p class="mb-3 text-sm text-faint">Upgrades unlocked by extra copies. Over-Exalt is listed with the skills above.</p>
+      <ol class="card divide-y divide-line">
+        {
+          enlightens.map((enlighten) => (
+            <li class="grid gap-1.5 p-3.5 sm:grid-cols-[11rem_1fr] sm:gap-4 sm:p-4">
+              <div>
+                <p class="eyebrow text-accent-strong">{ENLIGHTEN_LABEL[enlighten.slot] ?? enlighten.slot}</p>
+                <p class="mt-0.5 font-semibold leading-snug">{enlighten.name}</p>
+              </div>
+              <Desc desc={enlighten.desc} />
+            </li>
+          ))
+        }
+      </ol>
+    </section>
+
+    <section id="build" aria-labelledby="build-title">
+      <h2 id="build-title" class="section-title mb-1">Build</h2>
+      <p class="mb-3 text-sm text-faint">
+        Wheel and covenant picks come from SKeyDB's community build data. The
+        <a class="link" href={href(`/builder/?a=${a.slug}`)}>line-up builder</a> adjusts them to the rest of your team.
+      </p>
+      {
+        (a.builds ?? []).length === 0 && (
+          <p class="callout">No community build is recorded for this Awakener yet. Signature gear is listed below.</p>
+        )
+      }
+      <div class="grid gap-4">
+        {
+          (a.builds ?? []).map((build) => (
+            <article class="card p-4">
+              <h3 class="text-[1.02rem] font-semibold">
+                {build.label} build
+                {build.summary && <span class="ml-2 text-sm font-normal text-faint">{build.summary}</span>}
+              </h3>
+              <div class="mt-3 grid gap-4 lg:grid-cols-[1fr_1fr]">
+                <div class="grid content-start gap-3">
+                  {(build.wheels ?? []).map((group) => (
+                    <div>
+                      <p class="eyebrow mb-1.5">{WHEEL_TIER_LABEL[group.tier] ?? group.tier} wheels</p>
+                      <div class="grid gap-1.5 sm:grid-cols-2">
+                        {group.wheelIds.map((id) => {
+                          const wheel = wheelById.get(id);
+                          return wheel ? <WheelRow wheel={wheel} /> : null;
+                        })}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+                <div class="grid content-start gap-3">
+                  {(build.covenantIds ?? []).length > 0 && (
+                    <div>
+                      <p class="eyebrow mb-1.5">Covenants, best first</p>
+                      <div class="grid gap-1.5 sm:grid-cols-2">
+                        {(build.covenantIds ?? []).map((id, index) => {
+                          const covenant = covenantById.get(id);
+                          return covenant ? <CovenantRow covenant={covenant} note={index === 0 ? 'First choice' : `Option ${index + 1}`} /> : null;
+                        })}
+                      </div>
+                    </div>
+                  )}
+                  {(build.wheelMainstats ?? []).length > 0 && (
+                    <div>
+                      <p class="eyebrow mb-1.5">Wheel main stats</p>
+                      <ul class="flex flex-wrap gap-1.5">
+                        {(build.wheelMainstats ?? []).map((stat) => (
+                          <li class="chip">{statLabel(stat)}</li>
+                        ))}
+                      </ul>
+                    </div>
+                  )}
+                  {(build.substatPriority ?? []).length > 0 && (
+                    <div>
+                      <p class="eyebrow mb-1.5">Covenant stat priority</p>
+                      <ol class="flex flex-wrap items-center gap-1.5 text-sm">
+                        {(build.substatPriority ?? []).map((group, index) => (
+                          <li class="flex items-center gap-1.5">
+                            {index > 0 && <span class="text-faint">&gt;</span>}
+                            <span class="chip">{group.map(statLabel).join(' = ')}</span>
+                          </li>
+                        ))}
+                      </ol>
+                    </div>
+                  )}
+                </div>
+              </div>
+            </article>
+          ))
+        }
+        {
+          (signatureWheels.length > 0 || ownPosses.length > 0) && (
+            <article class="card p-4">
+              <h3 class="text-[1.02rem] font-semibold">Signature gear</h3>
+              <div class="mt-3 grid gap-1.5 sm:grid-cols-2 lg:grid-cols-3">
+                {signatureWheels.map((wheel) => (
+                  <WheelRow wheel={wheel} note="Signature wheel" />
+                ))}
+                {ownPosses.map((posse) => (
+                  <PosseRow posse={posse} note="Linked posse" />
+                ))}
+              </div>
+            </article>
+          )
+        }
+      </div>
+    </section>
+
+    <section id="teams" aria-labelledby="teams-title">
+      <h2 id="teams-title" class="section-title mb-3">Teams</h2>
+      <slot name="teams">
+        <div class="callout" data-tone="accent">
+          <a class="link" href={href(`/builder/?a=${a.slug}`)}>Open the line-up builder</a> with {a.displayName} selected to see the best
+          partners, wheels and posse for the mode you play.
+        </div>
+      </slot>
+    </section>
+  </div>
+</Base>

@@ -1,0 +1,660 @@
+{
+  "id": "awakener-0052",
+  "slug": "wanda",
+  "name": "Wanda",
+  "displayName": "Wanda",
+  "realm": "ULTRA",
+  "rarity": "SSR",
+  "type": "WARDEN",
+  "availability": "LIMITED_FADED_LEGACY",
+  "releaseDate": "2024-03-14",
+  "faction": "Among the Stars",
+  "tags": [
+    "counter",
+    "str-down"
+  ],
+  "lineupToken": "D",
+  "ingameId": "D04",
+  "images": {
+    "card": "assets/game/awakeners/wanda-card.webp",
+    "portrait": "assets/game/awakeners/wanda.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0033",
+    "wheel-0094"
+  ],
+  "posseIds": [
+    "posse-0013"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/wanda",
+  "profile": {
+    "title": "Wanda",
+    "gender": "Female",
+    "birthday": "2-Nov",
+    "voiceActor": "Honda Mariko"
+  },
+  "stats": {
+    "base": {
+      "CON": 37,
+      "ATK": 24,
+      "DEF": 44
+    },
+    "scaling": {
+      "CON": 1.75,
+      "ATK": 1.1,
+      "DEF": 2.05
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 15,
+      "RealmMastery": 0,
+      "SigilYield": 0.6,
+      "DamageAmplification": 1.6,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 0,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 0,
+      "RealmMastery": 0,
+      "SigilYield": 0.6,
+      "DamageAmplification": 1.6,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.wanda.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Wanda obtains [Energy:Arg2] Aliemus. {Leap}: Obtain 1 stack of {Dreamlure}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.wanda.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Wanda obtains [Energy:Arg2] Aliemus. {Leap}: Obtain 1 stack of {Dreamlure}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.wanda.keeper-of-the-lost",
+      "name": "Keeper of the Lost",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "4",
+      "desc": {
+        "template": "Gain [Counterattack:Arg1] {plural:[Counterattack:Arg1]|stack|stacks} of {Counter}. Temporarily reduce all enemies' {STR▼} by [Exhaustion:Arg2]. {Leap}: Consume 5 stacks of {Dreamlure}. If successful, gain [Arg3] {plural:[Arg3]|additional stack|additional stacks} of {Counter}; otherwise, gain 2 stacks of {Dreamlure}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "30",
+              "36",
+              "42",
+              "48",
+              "54",
+              "60"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "24",
+              "28.8",
+              "33.6",
+              "38.4",
+              "43.2",
+              "48"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "40",
+              "48",
+              "56",
+              "64",
+              "72",
+              "80"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.wanda.spine-needle-chains",
+      "name": "Spine Needle Chains",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "desc": {
+        "template": "Randomly deal [Damage:Arg1] DMG [Arg2] {plural:[Arg2]|time|times}; this damage enjoys [Arg4]% {Counter} bonus. Each attack temporarily reduces the target's {STR▼} by [Exhaustion:Arg3]. {Leap}: Spend 5 {Dreamlure}. If successful, refund the Arithmetica consumed and deal damage 2 more times; otherwise, gain 2 {Dreamlure}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "35",
+              "42",
+              "49",
+              "56",
+              "63",
+              "70"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "5"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "1.25",
+              "1.5",
+              "1.75",
+              "2",
+              "2.25",
+              "2.5"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "16",
+              "17",
+              "18",
+              "19",
+              "20"
+            ],
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.wanda.living-deads-delirium",
+      "name": "Living Dead's Delirium",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "1",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Wanda gains [Energy:Arg1] Aliemus. {Rouse}: Immediately gain 5 stacks of {Dreamlure}. Gain 1 stack of {Dreamlure} At turn start. Whenever {Dreamlure} reaches 5 or 10 stacks, gain [Block:Arg2] Shield.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.wanda.necropolis-of-dreams",
+      "name": "Necropolis of Dreams",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield and [Counterattack:Arg2] {plural:[Counterattack:Arg2]|stack|stacks} of {Counter}. The next {Leap} this turn is guaranteed to trigger. Choose to consume {Dreamlure} stacks to trigger {Slumber Counter} or {Echoes of Whispers}. If the number of {Dreamlure} stacks is less than 5, gain 1 stack of {Dreamlure}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "45",
+              "54",
+              "63",
+              "72",
+              "81",
+              "90"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.wanda.lost-dreams-guide",
+      "name": "Lost Dream's Guide",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "No longer consume {Dreamlure}, simultaneously trigger {derived:Hypnotic Veins}, {derived:Slumber Counter}, and {derived:Echoes of Whispers}."
+      }
+    }
+  ],
+  "derivedSkills": [
+    {
+      "id": "derived.wanda.echoes-of-whispers",
+      "name": "Echoes of Whispers",
+      "fromSkillId": "skill.wanda.necropolis-of-dreams",
+      "desc": {
+        "template": "{Exhaust} 10 stacks of {Dreamlure}, causing all enemies to enter the {Murmur} state for 1 turn: Active DMG dealt -[StateArg3]%, but the number of attacks is doubled.",
+        "args": {
+          "StateArg3": {
+            "kind": "fixed",
+            "value": "60",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.wanda.hypnotic-veins",
+      "name": "Hypnotic Veins",
+      "fromSkillId": "skill.wanda.lost-dreams-guide",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "desc": {
+        "template": "Obtain 1 stack of {Dreamlure}."
+      }
+    },
+    {
+      "id": "derived.wanda.slumber-counter",
+      "name": "Slumber Counter",
+      "fromSkillId": "skill.wanda.necropolis-of-dreams",
+      "desc": {
+        "template": "Consume 5 stacks of {Dreamlure}, Wanda obtains [StateArg1] Aliemus, and gains Temporary {Counter} equal to [StateArg2]% of permanent {Counter}.",
+        "args": {
+          "StateArg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15"
+            ]
+          },
+          "StateArg2": {
+            "kind": "scaling",
+            "values": [
+              "35",
+              "38",
+              "41",
+              "44",
+              "47",
+              "50"
+            ],
+            "suffix": "%"
+          }
+        }
+      }
+    }
+  ],
+  "talents": [
+    {
+      "id": "talent.wanda.revelation",
+      "name": "Revelation",
+      "family": "passive",
+      "desc": {
+        "template": "At the start of each turn, gain 1 stack of {Dreamlure}.\nFor each stack of {Dreamlure} consumed, the {Counter} gained from {Keeper of the Lost} and {Necropolis of Dreams} during this battle increases by 5% ATK.\nFor each 1% DMG Amplification provided by Wanda, her Wheel of Destiny, and Covenant, the {Counter} gained from {Necropolis of Dreams} increases by 1.25%."
+      }
+    },
+    {
+      "id": "talent.wanda.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.wanda.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nAll teammates' {STR} Reduction effect +[Arg3]%.\nAfter another Awakener plays a card that inflicts {STR▼}, reduce the Arithmetica Cost of the next {Keeper of the Lost} by 1.\nEach time you are attacked, gain a {Counter} equal to [Arg4]% of your ATK, stacking up to 50 times. This effect lasts for the entire exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12",
+              "13",
+              "15"
+            ]
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15",
+              "16",
+              "17",
+              "18",
+              "20"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.wanda.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "7",
+              "11",
+              "14",
+              "18"
+            ]
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "4"
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.wanda.the-revelation",
+      "name": "The Revelation",
+      "slot": "E1",
+      "desc": {
+        "template": "{Spine Needle Chains} increases Crit. Rate by 25%, and {Keeper of the Lost} total {Counter} generated +20%."
+      }
+    },
+    {
+      "id": "enlighten.wanda.lakeborne-dweller",
+      "name": "Lakeborne Dweller",
+      "slot": "E2",
+      "desc": {
+        "template": "Upgrade all effects when consuming {Dreamlure}: {Necropolis of Dreams} consumes 5 stacks to additionally obtain 15 Aliemus, and when consuming 10 stacks, it additionally causes 5% DMG reduction; {Spine Needle Chains} doubles the {STR} reduction effect; {Keeper of the Lost} increases the additional {Counter} amount by 50%."
+      }
+    },
+    {
+      "id": "enlighten.wanda.salvations-hand",
+      "name": "Venus and Fur",
+      "slot": "E3",
+      "desc": {
+        "template": "After the battle, obtain 5 additional Black Sigils. This effect is enhanced by the Sigil Yield. After Wanda plays a card, gain 1 stack of {Dreamlure}. This effect can trigger up to 2 times per turn."
+      }
+    },
+    {
+      "id": "enlighten.wanda.lost-dreams-guide",
+      "name": "Lost Dream's Guide",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "No longer consume {Dreamlure}, simultaneously trigger {derived:Hypnotic Veins}, {derived:Slumber Counter}, and {derived:Echoes of Whispers}."
+      }
+    },
+    {
+      "id": "enlighten.wanda.black-stone-decree",
+      "name": "Black Stone Decree",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Living Dead's Delirium} is enhanced: After Wanda unleashes Exalt, her next 2 Command Cards take effect 1 additional time."
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "id": "overlay.wanda.dreamlure",
+      "name": "Dreamlure",
+      "type": "mechanic",
+      "desc": {
+        "template": "When Wanda's skill triggers {Leap} with at least 5 {Dreamlure}, consume 5 stacks to grant the additional effect. {Dreamlure} carries over between battles. It caps at 10 stacks, or 15 with {Dimensional Image: Wanda}.",
+        "args": {
+          "DescArg1": {
+            "kind": "fixed",
+            "value": "10"
+          }
+        }
+      }
+    },
+    {
+      "id": "overlay.wanda.murmurs",
+      "name": "Murmurs",
+      "type": "mechanic",
+      "desc": {
+        "template": "Active DMG dealt -[StateArg1]%, double the number of attacks, and last for [Layer] {plural:[Layer]|turn|turns}.",
+        "args": {
+          "Layer": {
+            "kind": "fixed",
+            "value": "1"
+          },
+          "StateArg1": {
+            "kind": "fixed",
+            "value": "60",
+            "suffix": "%"
+          }
+        }
+      }
+    }
+  ],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0020",
+        "covenant-0017"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0033"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0053"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0081"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0023",
+            "wheel-0078"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "DMG_AMP"
+        ],
+        [
+          "SIGIL_YIELD"
+        ],
+        [
+          "DEATH_RESISTANCE"
+        ]
+      ],
+      "wheelMainstats": [
+        "DMG_AMP",
+        "SIGIL_YIELD"
+      ]
+    }
+  ]
+}

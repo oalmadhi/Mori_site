@@ -1,0 +1,589 @@
+{
+  "id": "awakener-0056",
+  "slug": "arachne",
+  "name": "Arachne",
+  "displayName": "Arachne",
+  "realm": "ULTRA",
+  "rarity": "SSR",
+  "type": "CHORUS",
+  "availability": "LIMITED_ASTRAL_REIGN",
+  "releaseDate": "2026-04-20",
+  "faction": "The Unknowable",
+  "tags": [
+    "final-verdict",
+    "pursuit",
+    "prepare",
+    "dispel",
+    "divine-realm",
+    "self-harm",
+    "spider"
+  ],
+  "isDivine": true,
+  "lineupToken": "3",
+  "ingameId": "D10",
+  "images": {
+    "card": "assets/game/awakeners/arachne-card.webp",
+    "portrait": "assets/game/awakeners/arachne.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0128",
+    "wheel-0132"
+  ],
+  "posseIds": [
+    "posse-0050"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/arachne",
+  "profile": {
+    "title": "Arachne",
+    "gender": "Female",
+    "birthday": "24-May",
+    "voiceActor": "Onishi Saori"
+  },
+  "stats": {
+    "base": {
+      "CON": 34,
+      "ATK": 25,
+      "DEF": 33
+    },
+    "scaling": {
+      "CON": 1.6,
+      "ATK": 1.15,
+      "DEF": 1.55
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 15,
+      "RealmMastery": 4,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 2.8
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 0,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 0,
+      "RealmMastery": 4,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 2.8
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.arachne.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Arachne gains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.arachne.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Arachne gains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.arachne.eternal-weave",
+      "name": "Eternal Weave",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Inflict [FateCut:Arg1] {Final Verdict} on all enemies, then create 1 {derived:Guiding Strings}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "300",
+              "360",
+              "420",
+              "480",
+              "540",
+              "600"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.arachne.fate-binding-web",
+      "name": "Fate-Binding Web",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Grant all other Awakeners [Energy:Arg2] Aliemus. The next {Eternal Weave} creates 2 additional {derived:Guiding Strings}; 1 in the Draw Pile, and 1 in the Discard Pile.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "35",
+              "42",
+              "49",
+              "56",
+              "63",
+              "70"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.arachne.puppet-stage-unveiled",
+      "name": "Puppet Stage Unveiled",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Arachne gains Aliemus equal to [Arg2]% of her Base Aliemus. {Rouse}: {Annihilation} changes to: \"Pull a chosen Command Card out from {Ultra Space} and into hand; it triggers +1 time when played. The next Command Card played triggers {overlay:Dimension Shuttle}.\"",
+        "args": {
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ],
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.arachne.moira-as-i-decree",
+      "name": "Moira, As I Decree",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "150",
+      "desc": {
+        "template": "Gain +[Arg2]% Temporary DMG Amplification and [Block:Arg1] Shield, and cleanse {Stagnation} from cards in hand.\n{Singularity Warp}: For the rest of this turn, whenever another Awakener plays a Command Card, consume 1 {Weaver} to unleash {Pursuit}: {derived:Infinite Threads}",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "100",
+              "120",
+              "140",
+              "160",
+              "180",
+              "200"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "75",
+              "80",
+              "85",
+              "90",
+              "95",
+              "100"
+            ],
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.arachne.elegy-over-fate",
+      "name": "Elegy Over Fate",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Generate up to 5 Temporary Base Copies of all cards with {Singularity Beacon} in hand and {Ultra Space}, randomly place them into the Draw Pile or Discard Pile, and set their Arithmetica Cost to 0."
+      }
+    }
+  ],
+  "derivedSkills": [
+    {
+      "id": "derived.arachne.guiding-strings",
+      "name": "Guiding Strings",
+      "fromSkillId": "skill.arachne.eternal-weave",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "0",
+      "keywords": [
+        "exhaust"
+      ],
+      "desc": {
+        "template": "Lose [Arg1]% of Max HP and gain 1 stack of {Weaver}.\nThis battle, HP lost from {derived:Guiding Strings} and {Final Verdict} dealt by Arachne each increase by [Arg2]%.\n{Fleeting}: Arachne randomly gains [Energy:Arg7]-[Energy:Arg8] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "2",
+            "suffix": "%"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "10",
+            "suffix": "%"
+          },
+          "Arg7": {
+            "kind": "fixed",
+            "value": "15"
+          },
+          "Arg8": {
+            "kind": "fixed",
+            "value": "30"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.arachne.infinite-threads",
+      "name": "Infinite Threads",
+      "fromSkillId": "skill.arachne.moira-as-i-decree",
+      "family": "pursuit",
+      "types": [
+        "pursuit"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Gain 5 Temporary stacks of {Singularity Prism}, and inflict [FateCut:Arg2] {Final Verdict} on the enemy with lowest HP.",
+        "args": {
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "1200",
+              "1440",
+              "1680",
+              "1920",
+              "2160",
+              "2400"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    }
+  ],
+  "talents": [
+    {
+      "id": "talent.arachne.destined-threads",
+      "name": "Destined Threads",
+      "family": "passive",
+      "desc": {
+        "template": "·When Arachne is in the party, replace the {Ultra} Realm with the {overlay:Singularity: Ultra} Realm."
+      }
+    },
+    {
+      "id": "talent.arachne.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.arachne.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nArachne deals +[Arg3]% {Final Verdict}. The {Final Verdict} dealt to Mutant enemies is doubled.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "30",
+              "37",
+              "44",
+              "51",
+              "58",
+              "65",
+              "72",
+              "79",
+              "86",
+              "100"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.arachne.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "linear",
+            "base": "4",
+            "gain": "3"
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "5",
+              "7",
+              "10",
+              "12"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "linear",
+            "base": "4",
+            "gain": "3"
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.arachne.future-as-i-foresee",
+      "name": "Future, As I Foresee",
+      "slot": "E1",
+      "desc": {
+        "template": "Arachne's Exalt grants +25% Temporary DMG Amplification.\n\nFor every point of Realm Mastery provided by Arachne and her equipped WoD & Covenant, the Temporary DMG Amplification additionally +0.25%."
+      }
+    },
+    {
+      "id": "enlighten.arachne.universe-as-i-conceive",
+      "name": "Universe, As I Conceive",
+      "slot": "E2",
+      "desc": {
+        "template": "{Final Verdict} inflicted by {Eternal Weave} +50%. {Fate-Binding Web} gains {Prepare} and {Retain}."
+      }
+    },
+    {
+      "id": "enlighten.arachne.destiny-as-i-arrange",
+      "name": "Destiny, As I Arrange",
+      "slot": "E3",
+      "desc": {
+        "template": "Max {Weaver} stacks increases from 3 to 5, and {Singularity Prism} gained from {derived:Infinite Threads} is doubled."
+      }
+    },
+    {
+      "id": "enlighten.arachne.elegy-over-fate",
+      "name": "Elegy Over Fate",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Generate up to 5 Temporary Base Copies of all cards with {Singularity Beacon} in hand and {Ultra Space}, randomly place them into the Draw Pile or Discard Pile, and set their Arithmetica Cost to 0."
+      }
+    },
+    {
+      "id": "enlighten.arachne.moiraes-finale",
+      "name": "Moirae's Finale",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Puppet Stage Unveiled} is enhanced: After triggering {Annihilation}, immediately deal {Pure DMG} equal to 50% {Final Verdict} to all enemies. The DMG Amplification and Shield gained from the next Exalt +50%."
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "id": "overlay.arachne.final-verdict",
+      "name": "Final Verdict",
+      "type": "mechanic",
+      "desc": {
+        "template": "If the target's HP is equal to or below the number of stacks, remove all {Final Verdict} and instantly kill them."
+      }
+    },
+    {
+      "id": "overlay.arachne.singularity-warp",
+      "name": "Singularity Warp",
+      "type": "mechanic",
+      "desc": {
+        "template": "Annihilate a card from {Ultra Space} to enable the next {Singularity Warp} trigger this turn, modifying the effects of this Exalt when released. {Singularity Warp} effects will always trigger if released during an {Ultra Round}."
+      }
+    },
+    {
+      "id": "overlay.arachne.weaver",
+      "name": "Weaver",
+      "type": "mechanic",
+      "desc": {
+        "template": "The Fate-{Weaver} draws her threads. Max [DescArg1] {plural:[DescArg1]|stack|stacks}. Persists between battles. If Arachne's Exalt triggers {Singularity Warp}, she can consume these to perform her {Pursuit}: {Infinite Threads}.",
+        "args": {
+          "DescArg1": {
+            "kind": "fixed",
+            "value": "3"
+          }
+        }
+      }
+    }
+  ],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "summary": "Sparse early guide content; prioritize Realm Mastery wheels while Arachne recommendations settle.",
+      "covenantIds": [
+        "covenant-0006",
+        "covenant-0017",
+        "covenant-0008"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0128"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0058",
+            "wheel-0021"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0132",
+            "wheel-0089"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "REALM_MASTERY"
+        ],
+        [
+          "DMG_AMP"
+        ]
+      ],
+      "wheelMainstats": [
+        "REALM_MASTERY",
+        "DMG_AMP"
+      ]
+    }
+  ]
+}

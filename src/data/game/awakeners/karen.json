@@ -1,0 +1,591 @@
+{
+  "id": "awakener-0026",
+  "slug": "karen",
+  "name": "Karen",
+  "displayName": "Karen",
+  "realm": "CHAOS",
+  "rarity": "SSR",
+  "type": "CHORUS",
+  "availability": "PERMANENT",
+  "releaseDate": "2023-11-29",
+  "faction": "Outlanders",
+  "tags": [
+    "weakness",
+    "vulnerable",
+    "poison",
+    "prepare",
+    "dispel",
+    "arithmetica",
+    "draw",
+    "heal",
+    "keyflare"
+  ],
+  "lineupToken": "l",
+  "ingameId": "C12",
+  "images": {
+    "card": "assets/game/awakeners/karen-card.webp",
+    "portrait": "assets/game/awakeners/karen.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0026"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/karen",
+  "profile": {
+    "title": "Karen",
+    "gender": "Female",
+    "birthday": "9-Sep",
+    "voiceActor": "Ninomiya Yukino"
+  },
+  "stats": {
+    "base": {
+      "CON": 30,
+      "ATK": 26,
+      "DEF": 29
+    },
+    "scaling": {
+      "CON": 1.4,
+      "ATK": 1.2,
+      "DEF": 1.35
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0.8,
+      "KeyflareRegen": 15,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 2.8
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 0,
+      "AliemusRegen": 0.8,
+      "KeyflareRegen": 0,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 2.8
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.karen.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Karen obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.karen.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Karen obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.karen.toad-stew",
+      "name": "Toad Stew",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "keywords": [
+        "prepare",
+        "retain"
+      ],
+      "desc": {
+        "template": "Inflict [{Poison}:Arg1] {plural:[{Poison}:Arg1]|stack|stacks} of {Poison} and 1 turn of {Weakness} on all enemies, and heal for [Heal:Arg2] HP.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "24",
+              "28",
+              "32",
+              "36",
+              "40"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.karen.silent-fealty",
+      "name": "Silent Fealty",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "0",
+      "keywords": [
+        "retain"
+      ],
+      "desc": {
+        "template": "Restore [Heal:Arg1] HP and gain [Block:Arg2] Shield. If held at turn end, Arithmetica Cost +1, and both HP restoration and Shield are doubled. Stacks up to [Arg3] {plural:[Arg3]|time|times}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "2"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.karen.dance-of-the-gibbous-moon",
+      "name": "Dance of the Gibbous Moon",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Karen gains [Energy:Arg1] Aliemus. {Rouse}: After Karen plays a card, restore [Heal:Arg2] HP and Gain [Energy:Arg3] Aliemus. After playing {derived:Marvelous Cuisine}, inflict [{Poison}:Arg4] {plural:[{Poison}:Arg4]|stack|stacks} of {Poison} on all enemies.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "9",
+              "10.8",
+              "12.6",
+              "14.4",
+              "16.2",
+              "18"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "5"
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "18",
+              "21",
+              "24",
+              "27",
+              "30"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.karen.heres-your-meal",
+      "name": "Here's Your Meal!",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Remove the {Stagnation} state from all cards in hand. Restore [Heal:Arg1] HP. Add 1 {derived:Marvelous Cuisine} to your hand. Inflict [{Poison}:Arg2] {plural:[{Poison}:Arg2]|stack|stacks} of {Poison} on all enemies.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "30",
+              "36",
+              "42",
+              "48",
+              "54",
+              "60"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.karen.bounteous-feast",
+      "name": "Bounteous Feast",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Shuffle 1 {derived:Marvelous Cuisine} into the Draw Pile and Discard Pile respectively."
+      }
+    }
+  ],
+  "derivedSkills": [
+    {
+      "id": "derived.karen.marvelous-cuisine",
+      "name": "Marvelous Cuisine",
+      "fromSkillId": "skill.karen.dance-of-the-gibbous-moon",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "0",
+      "keywords": [
+        "retain",
+        "exhaust"
+      ],
+      "desc": {
+        "template": "Obtain 1 Arithmetica, usable [Arg1] {plural:[Arg1]|time|times}.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "3"
+          }
+        }
+      }
+    }
+  ],
+  "talents": [
+    {
+      "id": "talent.karen.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.karen.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nFor every {derived:Marvelous Cuisine} in hand, Karen's HP Recovery and Shield Generation effect +[Arg4]%, up to 3 stacks. Every time {derived:Marvelous Cuisine} is played, Karen inflicts +[Arg3]% {Poison} during this battle, up to 20 stacks.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20",
+              "22",
+              "24",
+              "26",
+              "30"
+            ]
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12",
+              "13",
+              "15"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.karen.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "6",
+              "9",
+              "12",
+              "14"
+            ]
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "5",
+              "8",
+              "10",
+              "12"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "6",
+              "9",
+              "11",
+              "14"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.karen.maids-decree",
+      "name": "Maid's Decree",
+      "slot": "E1",
+      "desc": {
+        "template": "{Silent Fealty} maximum stack count increased to 3."
+      }
+    },
+    {
+      "id": "enlighten.karen.creamy-frosting",
+      "name": "Creamy Frosting",
+      "slot": "E2",
+      "desc": {
+        "template": "\"The {Toad Stew}\"'s {Poison} and HP Recovery effects +50%."
+      }
+    },
+    {
+      "id": "enlighten.karen.fermented-recipes",
+      "name": "Fermented Recipes",
+      "slot": "E3",
+      "desc": {
+        "template": "{derived:Marvelous Cuisine} has a 50% chance to trigger a random Marvelous Effect, including gaining 10 Aliemus for self, granting 5 Aliemus to allies, making all enemies {Vulnerable} for 1 turn, inflicting {Weakness} on all enemies for 1 turn, drawing 1 card, or obtaining 200 Keyflare."
+      }
+    },
+    {
+      "id": "enlighten.karen.bounteous-feast",
+      "name": "Bounteous Feast",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Shuffle 1 {derived:Marvelous Cuisine} into the Draw Pile and Discard Pile respectively."
+      }
+    },
+    {
+      "id": "enlighten.karen.mistmoon-banquet",
+      "name": "Mistmoon Banquet",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Dance of the Gibbous Moon} is enhanced: At turn end, if Karen's Command Card is {Retained}, trigger HP Recovery and Aliemus Generation effects twice."
+      }
+    }
+  ],
+  "overlays": [],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0002",
+        "covenant-0001"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0050"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0034"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0078"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0095"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "ALIEMUS_REGEN"
+        ],
+        [
+          "KEYFLARE_REGEN",
+          "DMG_AMP"
+        ]
+      ],
+      "wheelMainstats": [
+        "ALIEMUS_REGEN",
+        "KEYFLARE_REGEN",
+        "DMG_AMP"
+      ]
+    }
+  ]
+}

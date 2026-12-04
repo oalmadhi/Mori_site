@@ -1,0 +1,880 @@
+{
+  "id": "awakener-0032",
+  "slug": "miryam",
+  "name": "Miryam",
+  "displayName": "Miryam",
+  "realm": "AEQUOR",
+  "rarity": "SSR",
+  "type": "CHORUS",
+  "availability": "LIMITED_FADED_LEGACY",
+  "releaseDate": "2024-06-17",
+  "faction": "Out of the Aeon",
+  "tags": [
+    "weakness",
+    "vulnerable",
+    "poison",
+    "str-up",
+    "str-down",
+    "tentacle-dmg",
+    "pierce-dmg",
+    "prepare",
+    "arithmetica",
+    "draw",
+    "heal",
+    "lemurian",
+    "tentacles"
+  ],
+  "lineupToken": "w",
+  "ingameId": "O07",
+  "images": {
+    "card": "assets/game/awakeners/miryam-card.webp",
+    "portrait": "assets/game/awakeners/miryam.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0056",
+    "wheel-0098"
+  ],
+  "posseIds": [
+    "posse-0025"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/miryam",
+  "profile": {
+    "title": "Miryam",
+    "gender": "Female",
+    "birthday": "2-Jul",
+    "voiceActor": "Kitazaki Hitomi"
+  },
+  "stats": {
+    "base": {
+      "CON": 23,
+      "ATK": 35,
+      "DEF": 19
+    },
+    "scaling": {
+      "CON": 1.05,
+      "ATK": 1.65,
+      "DEF": 0.9
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 52.4,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 15,
+      "RealmMastery": 2,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 2.4,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 0,
+      "RealmMastery": 2,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.miryam.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG, which benefits from 100% {Tentacle DMG} bonus. Miryam gains [Energy:Arg2] Aliemus. {Ritual}: Final DMG +[Arg4]%/[Arg5]%/[Arg6]%.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          },
+          "Arg4": {
+            "kind": "fixed",
+            "value": "100",
+            "suffix": "%"
+          },
+          "Arg5": {
+            "kind": "fixed",
+            "value": "250",
+            "suffix": "%"
+          },
+          "Arg6": {
+            "kind": "fixed",
+            "value": "500",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.miryam.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Miryam obtains [Energy:Arg2] Aliemus. {Ritual}: Temporarily reduce all enemies' {STR▼} by [Exhaustion:Arg3]/[Exhaustion:Arg4]/[Exhaustion:Arg5].",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "6.25",
+              "7.5",
+              "8.75",
+              "10",
+              "11.25",
+              "12.5"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "15.625",
+              "18.75",
+              "21.875",
+              "25",
+              "28.125",
+              "31.25"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg5": {
+            "kind": "scaling",
+            "values": [
+              "31.25",
+              "37.5",
+              "43.75",
+              "50",
+              "56.25",
+              "62.5"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.miryam.exalted-pyre",
+      "name": "Exalted Pyre",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "Deal [Damage:Arg1] {Pierce DMG} and inflict an equal amount of {Poison}. {Ritual}: Gain [Power:Arg3]/[Power:Arg4]/[Power:Arg5] {STR} and [TentaclePower:Arg3]/[TentaclePower:Arg4]/[TentaclePower:Arg5] {Tentacle DMG}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "60",
+              "72",
+              "84",
+              "96",
+              "108",
+              "120"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "1.5",
+              "1.8",
+              "2.1",
+              "2.4",
+              "2.7",
+              "3"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "3.75",
+              "4.5",
+              "5.25",
+              "6",
+              "6.75",
+              "7.5"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg5": {
+            "kind": "scaling",
+            "values": [
+              "7.5",
+              "9",
+              "10.5",
+              "12",
+              "13.5",
+              "15"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.miryam.the-chosen-one",
+      "name": "The Chosen One",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "desc": {
+        "template": "Choose 1 other Awakeners to Gain [Energy:Arg2] Aliemus. {Ritual}: Gain [Arg4]/[Arg5]/[Arg6] Aliemus.",
+        "args": {
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "35",
+              "38",
+              "41",
+              "44",
+              "47",
+              "50"
+            ]
+          },
+          "Arg4": {
+            "kind": "fixed",
+            "value": "10"
+          },
+          "Arg5": {
+            "kind": "fixed",
+            "value": "25"
+          },
+          "Arg6": {
+            "kind": "fixed",
+            "value": "50"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.miryam.testament-of-faith",
+      "name": "Testament of Faith",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "3",
+      "keywords": [
+        "prepare",
+        "retain"
+      ],
+      "desc": {
+        "template": "Miryam gains [Energy:Arg1] Aliemus. {Rouse}: Spawn 1 Tentacle. Tentacle Limit +1. Inflict 1 stack of {Weakness} and {Vulnerable} on all enemies. Miryam's \"Strike\" and {Exalted Pyre} Crit. Rate +100%. Place 1 {Heretical Faith} into hand.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.miryam.pray-to-the-abyss",
+      "name": "Pray to the Abyss",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Place [Arg4] {Sacrament} into hand, inflict [{Poison}:Arg5] {Poison} on all enemies. Gain buffs based on Tentacle Stance: {Surging Tides}: gain [Power:Arg1] {STR} and [TentaclePower:Arg1] {Tentacle DMG}; {Tranquil Sea}: other Awakeners gain [Energy:Arg2] Aliemus; {Raging Waves}: trigger [Arg3]% of the {Poison} effect on all enemies.\n{overlay:Undying Piety}",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "7.5",
+              "9",
+              "10.5",
+              "12",
+              "13.5",
+              "15"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15"
+            ]
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "75",
+              "80",
+              "85",
+              "90",
+              "95",
+              "100"
+            ],
+            "suffix": "%"
+          },
+          "Arg4": {
+            "kind": "fixed",
+            "value": "1"
+          },
+          "Arg5": {
+            "kind": "scaling",
+            "values": [
+              "30",
+              "36",
+              "42",
+              "48",
+              "54",
+              "60"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.miryam.unacquainted-pain",
+      "name": "Unacquainted Pain",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Additionally places 2 copies of {derived:Sacrament} into hand. Spawn 1 Tentacle. Tentacle Limit +1"
+      }
+    }
+  ],
+  "derivedSkills": [
+    {
+      "id": "derived.miryam.call-of-the-divine-realm",
+      "name": "Call of the Divine Realm",
+      "fromSkillId": "skill.miryam.testament-of-faith",
+      "family": "curse",
+      "types": [
+        "curse"
+      ],
+      "cost": "0",
+      "keywords": [
+        "exhaust",
+        "retain"
+      ],
+      "desc": {
+        "template": "Choose an Awakener to gain [Arg1] Aliemus. Draw 2 cards.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "25"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.miryam.divine-realms-descent",
+      "name": "Divine Realm's Descent",
+      "fromSkillId": "skill.miryam.testament-of-faith",
+      "family": "curse",
+      "types": [
+        "curse"
+      ],
+      "cost": "0",
+      "keywords": [
+        "exhaust",
+        "retain"
+      ],
+      "desc": {
+        "template": "Choose an Awakener to gain [Arg1] Aliemus. Obtain 2 Arithmetica.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "25"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.miryam.divine-realms-illusion",
+      "name": "Divine Realm's Illusion",
+      "fromSkillId": "skill.miryam.testament-of-faith",
+      "desc": {
+        "template": "Randomly place 1 of these cards into your hand."
+      }
+    },
+    {
+      "id": "derived.miryam.faith-of-the-divine-realm",
+      "name": "Faith of the Divine Realm",
+      "fromSkillId": "skill.miryam.testament-of-faith",
+      "family": "curse",
+      "types": [
+        "curse"
+      ],
+      "cost": "0",
+      "keywords": [
+        "exhaust",
+        "retain"
+      ],
+      "desc": {
+        "template": "Choose an Awakener to gain [Arg1] Aliemus. {Weakness} and {Vulnerable} all enemies for 1 turn.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "25"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.miryam.heretical-faith",
+      "name": "Heretical Faith",
+      "fromSkillId": "skill.miryam.testament-of-faith",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "6",
+      "keywords": [
+        "prepare",
+        "retain",
+        "exhaust"
+      ],
+      "desc": {
+        "template": "Miryam gains [Energy:Arg3] Aliemus. {Rouse}: Spawn 1 Tentacle. Tentacle Limit +1. Apply 1 stack of {Weakness} and {Vulnerable} to all enemies. Put 1 {The End of Belief} into hand. Choose: {Iron Resolve} or {Revelate Devotion}.",
+        "args": {
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.miryam.iron-resolve",
+      "name": "Iron Resolve",
+      "fromSkillId": "skill.miryam.testament-of-faith",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield at turn start.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "35",
+              "42",
+              "49",
+              "56",
+              "63",
+              "70"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.miryam.obsession",
+      "name": "Obsession",
+      "fromSkillId": "skill.miryam.pray-to-the-abyss",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "0",
+      "keywords": [
+        "retain",
+        "exhaust"
+      ],
+      "desc": {
+        "template": "Miryam gains [Energy:Arg1] Aliemus. At turn end, if this card is in hand, it will transform into {derived:Sacrament} at the cost of reducing the next turn's Draw by 1.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "15"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.miryam.revelate-devotion",
+      "name": "Revelate Devotion",
+      "fromSkillId": "skill.miryam.testament-of-faith",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "desc": {
+        "template": "Gain [Power:Arg1] {STR} and [TentaclePower:Arg1] {Tentacle DMG} at turn start.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "1.75",
+              "2.1",
+              "2.45",
+              "2.8",
+              "3.15",
+              "3.5"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.miryam.sacrament",
+      "name": "Sacrament",
+      "fromSkillId": "skill.miryam.pray-to-the-abyss",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "0",
+      "keywords": [
+        "retain",
+        "exhaust"
+      ],
+      "desc": {
+        "template": "Recover 10% of lost HP. Can be transformed into {Obsession} through {Ritual}, enhancing this Command Card's effects."
+      }
+    },
+    {
+      "id": "derived.miryam.the-end-of-belief",
+      "name": "The End of Belief",
+      "fromSkillId": "skill.miryam.testament-of-faith",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "9",
+      "keywords": [
+        "prepare",
+        "retain",
+        "exhaust"
+      ],
+      "desc": {
+        "template": "Miryam gains [Energy:Arg1] Aliemus. {Rouse}: Apply 1 stack of {Weakness} and {Vulnerable} to all enemies. Spawn 1 Tentacle. Tentacle Limit +1. At turn end, randomly place 1 {derived:Divine Realm's Illusion} into hand.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "talents": [
+    {
+      "id": "talent.miryam.undying-piety",
+      "name": "Undying Piety",
+      "family": "passive",
+      "desc": {
+        "template": "At battle start, place 1 {derived:Obsession} into hand.\nMiryam's \"Basic Strike\" enjoys 50% {Tentacle DMG} bonus.\nFor every 1% Crit. DMG provided by Miryam and her equipped Wheel of Destiny & Covenant, enhance her Exalt's {STR} Generation, {Tentacle DMG}, Aliemus, and {Poison} Application/Trigger effects by 0.2%."
+      }
+    },
+    {
+      "id": "talent.miryam.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.miryam.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nAll Awakener's {Tentacle DMG} Generation +[Arg3]%.\nWhen there are 1/2/3 other {Lemurian} Awakeners in the team, all Awakeners' {Tentacle DMG} Generation is additionally increased by 6%/15%/30%.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15",
+              "16",
+              "17",
+              "18",
+              "20"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.miryam.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "7",
+              "10",
+              "14",
+              "17"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "scaling",
+            "values": [
+              "2",
+              "4",
+              "6",
+              "8",
+              "9"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.miryam.solitary-pilgrimage",
+      "name": "Solitary Pilgrimage",
+      "slot": "E1",
+      "desc": {
+        "template": "{Exalted Pyre} temporarily increases Temporary Crit. DMG by 15% of Miryam's Base Crit. DMG."
+      }
+    },
+    {
+      "id": "enlighten.miryam.final-descent",
+      "name": "Final Descent",
+      "slot": "E2",
+      "desc": {
+        "template": "{The Chosen One} increases Realm Mastery by 20 points, gains {Prepare 1} and {Retain}."
+      }
+    },
+    {
+      "id": "enlighten.miryam.vanitys-collapse",
+      "name": "Vanity's Collapse",
+      "slot": "E3",
+      "desc": {
+        "template": "{Ritual} effect +30%. For each {derived:Sacrament} converted into {derived:Obsession}, increase Miryam's Base DMG and the Base {Poison} of {Pray to the Abyss} by 15% in this battle."
+      }
+    },
+    {
+      "id": "enlighten.miryam.unacquainted-pain",
+      "name": "Unacquainted Pain",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Additionally places 2 copies of {derived:Sacrament} into hand. Spawn 1 Tentacle. Tentacle Limit +1"
+      }
+    },
+    {
+      "id": "enlighten.miryam.homeland-resurgence",
+      "name": "Homeland Resurgence",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Testament of Faith} is enhanced: For every 2 {derived:Sacrament} cards flipped, place 1 {derived:Divine Realm's Illusion} into hand."
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "id": "overlay.miryam.ritual",
+      "name": "Ritual",
+      "type": "mechanic",
+      "desc": {
+        "template": "Convert up to 3 {Sacrament} in hand into {Obsession}, gaining different additional effects based on the number of conversions."
+      }
+    },
+    {
+      "id": "overlay.miryam.undying-piety",
+      "name": "Undying Piety",
+      "type": "mechanic",
+      "desc": {
+        "template": "At battle start, place 1 {Obsession} into hand."
+      }
+    },
+    {
+      "id": "overlay.miryam.vanitys-collapse",
+      "name": "Vanity's Collapse",
+      "type": "mechanic",
+      "desc": {
+        "template": "Whenever 1 {Sacrament} is transformed into {Obsession}, the Base DMG dealt by Miryam in this battle +15%."
+      }
+    }
+  ],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0002",
+        "covenant-0017"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0056"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0034"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0078"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "KEYFLARE_REGEN"
+        ],
+        [
+          "CRIT_DMG"
+        ],
+        [
+          "ALIEMUS_REGEN"
+        ]
+      ],
+      "wheelMainstats": [
+        "KEYFLARE_REGEN",
+        "CRIT_DMG"
+      ]
+    }
+  ]
+}

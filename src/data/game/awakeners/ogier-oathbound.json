@@ -1,0 +1,472 @@
+{
+  "id": "awakener-0061",
+  "slug": "ogier-oathbound",
+  "name": "Ogier: Oathbound",
+  "displayName": "Ogier: Oathbound",
+  "realm": "CHAOS",
+  "rarity": "Genesis",
+  "type": "WARDEN",
+  "availability": "LIMITED_ASTRAL_REIGN",
+  "releaseDate": "2026-09-21",
+  "faction": "The Fools",
+  "tags": [
+    "str-up",
+    "str-down",
+    "corrosion",
+    "divine-realm"
+  ],
+  "isDivine": true,
+  "lineupToken": "xr",
+  "ingameId": "C03EX",
+  "images": {
+    "card": "assets/game/awakeners/ogier-oathbound-card.webp",
+    "portrait": "assets/game/awakeners/ogier-oathbound.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0178",
+    "wheel-0179"
+  ],
+  "posseIds": [
+    "posse-0063"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/ogier-oathbound",
+  "profile": {
+    "title": "Ogier: Oathbound",
+    "gender": "Male",
+    "birthday": "5-May",
+    "voiceActor": "Otowa Rina"
+  },
+  "stats": {
+    "base": {
+      "CON": 33,
+      "ATK": 40,
+      "DEF": 34
+    },
+    "scaling": {
+      "CON": 1.55,
+      "ATK": 1.9,
+      "DEF": 1.6
+    },
+    "substats": {
+      "CritRate": 6.6,
+      "CritDamage": 51.2,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 15,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 1.6,
+      "CritDamage": 1.2,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 0,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.ogier-oathbound.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Ogier: Oathbound gains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.ogier-oathbound.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg3] Shield. Ogier: Oathbound gains [Energy:Arg2] Aliemus.\nDraw 1 card",
+        "args": {
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.ogier-oathbound.sin-stained-spear",
+      "name": "Sin-Stained Spear",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG, enjoy a 300% {STR} bonus. {Turn Unique}: Gain 1 stack of {Undertow}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "100",
+              "120",
+              "140",
+              "160",
+              "180",
+              "200"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.ogier-oathbound.endless-shadow",
+      "name": "Endless Shadow",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "X5",
+      "desc": {
+        "template": "Temporarily reduce all enemies' {STR▼} by [Exhaustion:Arg1]. Gain [Power:Arg2] {STR}. Take effect X additional times (X ≤ 5).",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "4.8",
+              "5.6",
+              "6.4",
+              "7.2",
+              "8"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "1.5",
+              "1.8",
+              "2.1",
+              "2.4",
+              "2.7",
+              "3"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.ogier-oathbound.flesh-as-fortress",
+      "name": "Flesh as Fortress",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "3",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Ogier: Oathbound gains [Arg2]% Base Aliemus. {Rouse}: Ogier: Oathbound's \"Defense\" cards gain +50% Base Shield and \"Draw 1 card.\" Ogier: Oathbound's {Sin-Stained Spear} gains {Turn Unique}: When it deals DMG, apply {Corrosion} equal to the DMG dealt.",
+        "args": {
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ],
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.ogier-oathbound.unfallen-heart",
+      "name": "Unfallen Heart",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Gain [Block:Arg3] Shield and [Power:Arg4] {STR}. Consume all stacks of {Undertow}. For each stack consumed, gain 1 stack of {Guilt} and increase the Base Shield and {STR} generated by this Exalt by 33%.",
+        "args": {
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "35",
+              "42",
+              "49",
+              "56",
+              "63",
+              "70"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.ogier-oathbound.oath-to-tomorrow",
+      "name": "Oath to Tomorrow",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "{STR} gained is tripled."
+      }
+    }
+  ],
+  "derivedSkills": [],
+  "talents": [
+    {
+      "id": "talent.ogier-oathbound.primordial-breath",
+      "name": "Primordial Breath",
+      "family": "passive",
+      "desc": {
+        "template": "·When Ogier: Oathbound is in the party, replace the {Chaos} Realm with the {overlay:Primordia: Chaos} Realm."
+      }
+    },
+    {
+      "id": "talent.ogier-oathbound.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Obtain [Arg1] Aliemus after the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.ogier-oathbound.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\n{Endless Shadow} {STR} reduction and {STR} generation multipliers +[Arg3]%. Each activation grants the next {Sin-Stained Spear} an additional [Arg4]% {STR} bonus, up to an additional 1200%.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "linear",
+            "base": "10",
+            "gain": "10"
+          },
+          "Arg4": {
+            "kind": "linear",
+            "base": "20",
+            "gain": "20"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.ogier-oathbound.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "linear",
+            "base": "4",
+            "gain": "3"
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "8",
+              "12",
+              "16",
+              "19"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "linear",
+            "base": "4",
+            "gain": "3"
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.ogier-oathbound.stand-to-defend",
+      "name": "Stand to Defend",
+      "slot": "E1",
+      "desc": {
+        "template": "{Unfallen Heart} Shield and {STR} generation multipliers +10%. Each stack of {Undertow} grants Ogier: Oathbound +10% Crit. DMG.\nFor every 1% Crit. Rate provided by Ogier: Oathbound and his equipped WoD & Covenant, the Shield and {STR} generation multipliers of {Unfallen Heart} additionally +0.3%, and the Crit. DMG granted by each stack of {Undertow} additionally +0.3%."
+      }
+    },
+    {
+      "id": "enlighten.ogier-oathbound.bear-the-glimmer",
+      "name": "Bear the Glimmer",
+      "slot": "E2",
+      "desc": {
+        "template": "Strike takes effect 1 additional time. {Turn Unique}: When \"Strike\" is played, draw 1 {Sin-Stained Spear}."
+      }
+    },
+    {
+      "id": "enlighten.ogier-oathbound.fall-for-the-cause",
+      "name": "Fall for the Cause",
+      "slot": "E3",
+      "desc": {
+        "template": "Each stack of {Undertow} now increases the Final DMG of Ogier: Oathbound's Command Cards by 50%. The Base Shield and {STR} increase provided by {Unfallen Heart} for each stack of {Undertow} consumed becomes 50%."
+      }
+    },
+    {
+      "id": "enlighten.ogier-oathbound.oath-to-tomorrow",
+      "name": "Oath to Tomorrow",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "{STR} gained is tripled."
+      }
+    },
+    {
+      "id": "enlighten.ogier-oathbound.the-vow-sworn-anew",
+      "name": "The Vow, Sworn Anew",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Flesh as Fortress} is enhanced.\n{Sin-Stained Spear} gains +200% Base DMG and an additional 400% {STR} bonus. The Base Shield increase for Ogier: Oathbound's \"Defense\" cards becomes 100%."
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "id": "overlay.ogier-oathbound.guilt",
+      "name": "Guilt",
+      "type": "mechanic",
+      "desc": {
+        "template": "When a \"Skill\" of Ogier: Oathbound is played, consume 1 stack to draw 1 of his Defense Cards. The drawn card gains {Retain} until it is played. Max [DescArg1] {plural:[DescArg1]|stack|stacks}. {Guilt} persists between battles.",
+        "args": {
+          "DescArg1": {
+            "kind": "fixed",
+            "value": "3"
+          }
+        }
+      }
+    },
+    {
+      "id": "overlay.ogier-oathbound.undertow",
+      "name": "Undertow",
+      "type": "mechanic",
+      "desc": {
+        "template": "Each stack increases the Final DMG of Ogier: Oathbound's Command Cards by 33% and reduces turn-start draw by 1. Max [DescArg1] {plural:[DescArg1]|stack|stacks}. {Undertow} persists between battles.",
+        "args": {
+          "DescArg1": {
+            "kind": "fixed",
+            "value": "3"
+          }
+        }
+      }
+    }
+  ],
+  "builds": []
+}

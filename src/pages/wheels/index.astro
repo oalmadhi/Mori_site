@@ -1,0 +1,118 @@
+---
+import Base from '../../layouts/Base.astro';
+import Desc from '../../components/Desc.astro';
+import { awakenerById, searchTags, wheelUsers, wheels } from '../../lib/game';
+import { asset, href } from '../../lib/url';
+import { MAINSTAT_LABEL, REALM_LABEL } from '../../lib/labels';
+
+const rarityOrder = ['SSR', 'SR', 'R', 'N'];
+const sorted = wheels
+  .slice()
+  .sort((a, b) => rarityOrder.indexOf(a.rarity) - rarityOrder.indexOf(b.rarity) || a.name.localeCompare(b.name));
+const realms = ['CHAOS', 'AEQUOR', 'CARO', 'ULTRA', 'NEUTRAL'] as const;
+const mainstats = Object.entries(MAINSTAT_LABEL).sort((a, b) => a[1].localeCompare(b[1]));
+const usedTags = new Set(wheels.flatMap((wheel) => wheel.tags ?? []));
+const tags = searchTags.filter((tag) => usedTags.has(tag.id)).sort((a, b) => a.label.localeCompare(b.label));
+---
+
+<Base
+  title="Wheels of Destiny"
+  description={`All ${wheels.length} Morimens Wheels of Destiny with effects at every ascension, main stats and the Awakeners that use them best.`}
+>
+  <header class="mb-5">
+    <p class="eyebrow">Database</p>
+    <h1 class="page-title mt-1">Wheels of Destiny</h1>
+    <p class="prose-guide mt-2">
+      Each Awakener equips two wheels. Effects are shown at base ascension. Open a wheel to see every ascension level and who
+      wants it.
+    </p>
+  </header>
+
+  <section data-filter-root>
+    <div class="card mb-5 grid gap-3 p-3 sm:p-4">
+      <div class="grid gap-3 md:grid-cols-[minmax(0,16rem)_minmax(0,12rem)_minmax(0,12rem)_1fr] md:items-center">
+        <input type="search" class="input" placeholder="Filter by name or effect" data-filter-text aria-label="Filter by name or effect" />
+        <select class="input" data-filter-key="mainstat" aria-label="Filter by main stat">
+          <option value="">Any main stat</option>
+          {mainstats.map(([key, label]) => <option value={key}>{label}</option>)}
+        </select>
+        <select class="input" data-filter-key="tag" aria-label="Filter by mechanic">
+          <option value="">Any mechanic</option>
+          {tags.map((tag) => <option value={tag.id}>{tag.label}</option>)}
+        </select>
+        <p class="text-sm text-faint md:text-right">
+          <span class="font-semibold text-text" data-filter-count>{wheels.length}</span> of {wheels.length} shown
+          <button type="button" class="link ml-2" data-filter-reset>Reset</button>
+        </p>
+      </div>
+      <div class="flex flex-wrap gap-x-5 gap-y-2">
+        <div class="flex flex-wrap items-center gap-1.5">
+          {
+            rarityOrder.map((rarity) => (
+              <button type="button" class="chip" data-filter-key="rarity" data-filter-value={rarity} aria-pressed="false">
+                {rarity}
+              </button>
+            ))
+          }
+        </div>
+        <div class="flex flex-wrap items-center gap-1.5">
+          {
+            realms.map((realm) => (
+              <button type="button" class="chip" data-realm={realm} data-filter-key="realm" data-filter-value={realm} aria-pressed="false">
+                <span class="realm-dot" />
+                {REALM_LABEL[realm]}
+              </button>
+            ))
+          }
+        </div>
+        <div class="flex flex-wrap items-center gap-1.5">
+          <button type="button" class="chip" data-filter-key="recommended" data-filter-value="yes" aria-pressed="false">
+            In a recommended build
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid gap-2.5 md:grid-cols-2 2xl:grid-cols-3">
+      {
+        sorted.map((wheel) => {
+          const owner = wheel.ownerAwakenerId ? awakenerById.get(wheel.ownerAwakenerId) : undefined;
+          const users = wheelUsers.get(wheel.id) ?? [];
+          return (
+            <a
+              href={href(`/wheels/${wheel.slug}/`)}
+              class="card card-hover group flex gap-3 p-3"
+              data-filter-item
+              data-name={`${wheel.name} ${wheel.desc?.template ?? ''}`}
+              data-rarity={wheel.rarity}
+              data-realm={wheel.realm}
+              data-mainstat={wheel.mainstat}
+              data-tag={(wheel.tags ?? []).join(' ')}
+              data-recommended={users.length > 0 ? 'yes' : 'no'}
+            >
+              {wheel.images.mini && (
+                <img src={asset(wheel.images.mini)} alt="" width="56" height="56" loading="lazy" class="h-14 w-14 flex-none rounded-lg object-cover" />
+              )}
+              <div class="min-w-0 flex-1">
+                <h2 class="truncate text-[0.95rem] font-semibold group-hover:text-accent-strong">{wheel.name}</h2>
+                <p class="mt-0.5 flex flex-wrap items-center gap-x-2 text-[0.72rem] text-faint">
+                  <span class="rarity-text">{wheel.rarity}</span>
+                  <span>{MAINSTAT_LABEL[wheel.mainstat]}</span>
+                  {wheel.realm !== 'NEUTRAL' && <span class="realm-text">{REALM_LABEL[wheel.realm]}</span>}
+                  {owner && <span>Signature: {owner.displayName}</span>}
+                  {users.length > 0 && <span class="text-good">{users.length} recommended {users.length === 1 ? 'user' : 'users'}</span>}
+                </p>
+                <Desc desc={wheel.desc} level="min" class="mt-1.5 line-clamp-4 !text-[0.84rem]" />
+              </div>
+            </a>
+          );
+        })
+      }
+    </div>
+    <p class="callout mt-5" data-filter-empty hidden>No wheel matches these filters.</p>
+  </section>
+
+  <script>
+    import '../../scripts/filter.ts';
+  </script>
+</Base>

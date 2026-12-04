@@ -1,0 +1,556 @@
+{
+  "id": "awakener-0034",
+  "slug": "murphy",
+  "name": "Murphy",
+  "displayName": "Murphy",
+  "realm": "AEQUOR",
+  "rarity": "SSR",
+  "type": "WARDEN",
+  "availability": "LIMITED_FADED_LEGACY",
+  "releaseDate": "2024-02-21",
+  "faction": "Hybrid",
+  "tags": [
+    "weakness",
+    "vulnerable",
+    "tentacle-dmg",
+    "aftershock",
+    "dispel",
+    "arithmetica",
+    "keyflare",
+    "tentacles",
+    "sacrifice"
+  ],
+  "lineupToken": "q",
+  "ingameId": "O02",
+  "images": {
+    "card": "assets/game/awakeners/murphy-card.webp",
+    "portrait": "assets/game/awakeners/murphy.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0051",
+    "wheel-0102"
+  ],
+  "posseIds": [
+    "posse-0008"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/murphy",
+  "profile": {
+    "title": "Murphy",
+    "gender": "Female",
+    "birthday": "22-Dec",
+    "voiceActor": "Ouchi Akane"
+  },
+  "stats": {
+    "base": {
+      "CON": 31,
+      "ATK": 33,
+      "DEF": 37
+    },
+    "scaling": {
+      "CON": 1.45,
+      "ATK": 1.55,
+      "DEF": 1.75
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0.8,
+      "KeyflareRegen": 16.2,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 0,
+      "AliemusRegen": 0.8,
+      "KeyflareRegen": 1.2,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.murphy.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deals [Damage:Arg1] DMG. Murphy obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.murphy.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Murphy obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.murphy.vortex-reversed",
+      "name": "Vortex Reversed",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG to all enemies, with a [Arg4]% {Tentacle DMG} bonus. Apply {Weakness} and {Vulnerable} for [Arg2] {plural:[Arg2]|turn|turns}. Remove [Arg3]% {Sacrifice} stacks.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "1"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "35",
+              "38",
+              "41",
+              "44",
+              "47",
+              "50"
+            ],
+            "suffix": "%"
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "35",
+              "38",
+              "41",
+              "44",
+              "47",
+              "50"
+            ],
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.murphy.divine-maidens-birth",
+      "name": "Divine Maiden's Birth",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Gain a total of (Max HP [Block:Arg1]% + [Block:Arg2]) Shield and [Arg3] Arithmetica. At the start of the next turn, take Max HP [Arg5]% {Sacrifice}. {Aftershock}: {Tentacle DMG} +[TentaclePower:Arg4].",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "5",
+            "suffix": "%"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "1"
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg5": {
+            "kind": "fixed",
+            "value": "5",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.murphy.made-into-being",
+      "name": "Made into Being",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "3",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Murphy gains [Energy:Arg1] Aliemus. {Rouse}: Gain 1 Tentacle. After Murphy plays a card, gain 1 Temporary Tentacle that ignores the Tentacle Limit and Keyflare Regen equal to 1 Arithmetica Cost, up to 3 times per turn.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.murphy.delusions-heir",
+      "name": "Delusion's Heir",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "All enemies' DMG is reduced by [Arg1]%, but when you are attacked, you receive half the DMG as {Sacrifice} for 1 turn. Gain [Block:Arg2] Shield, and command all Tentacles to attack once.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "50",
+            "suffix": "%"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "30",
+              "36",
+              "42",
+              "48",
+              "54",
+              "60"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.murphy.oath-of-freedom",
+      "name": "Oath of Freedom",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "At turn start, obtain a Shield equal to 60% DEF and {Tentacle DMG} equal to 15% ATK, generating 2 temporary Tentacles that last for 3 turns."
+      }
+    }
+  ],
+  "derivedSkills": [],
+  "talents": [
+    {
+      "id": "talent.murphy.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.murphy.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\n{Tentacle DMG} +[Arg3]% of the Sacrificed HP when a {Sacrifice} is performed.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "4.4",
+              "4.8",
+              "5.2",
+              "5.6",
+              "6",
+              "6.4",
+              "6.8",
+              "7.2",
+              "8"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.murphy.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "linear",
+            "base": "4",
+            "gain": "3"
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "7",
+              "11",
+              "14",
+              "18"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.murphy.silent-defiance",
+      "name": "Silent Defiance",
+      "slot": "E1",
+      "desc": {
+        "template": "{Vortex Reversed} is {Retained}. For every 2 Tentacles, deal an additional instance of DMG."
+      }
+    },
+    {
+      "id": "enlighten.murphy.inextricable-bloodline",
+      "name": "Inextricable Bloodline",
+      "slot": "E2",
+      "desc": {
+        "template": "\"Basic Strike\" grants {Tentacle DMG} equal to [Arg1]% of Murphy's ATK, while \"Basic Defense\" grants {Tentacle DMG} equal to [Arg2]% of Murphy's ATK (effects scale with \"Strike\" and \"Defense\" skill levels).",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "2",
+              "2.4",
+              "2.8",
+              "3.2",
+              "3.6",
+              "4"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "2",
+              "2.4",
+              "2.8",
+              "3.2",
+              "3.6",
+              "4"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "enlighten.murphy.emancipating-touch",
+      "name": "Emancipating Touch",
+      "slot": "E3",
+      "desc": {
+        "template": "At turn end, Murphy obtains 5 Aliemus. After releasing the Posse, remove 2% Max HP's {Sacrifice}."
+      }
+    },
+    {
+      "id": "enlighten.murphy.oath-of-freedom",
+      "name": "Oath of Freedom",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "At turn start, obtain a Shield equal to 60% DEF and {Tentacle DMG} equal to 15% ATK, generating 2 temporary Tentacles that last for 3 turns."
+      }
+    },
+    {
+      "id": "enlighten.murphy.defiant-providence",
+      "name": "Defiant Providence",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Made into Being} is enhanced: Murphy's first {Vortex Reversed} played each turn deals ×2 hits; her first {Divine Maiden's Birth} played each turn generates ×2 Arithmetica."
+      }
+    }
+  ],
+  "overlays": [],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0013",
+        "covenant-0007"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0051"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0014"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0078"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0104",
+            "wheel-0090",
+            "wheel-0102"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "KEYFLARE_REGEN"
+        ],
+        [
+          "DMG_AMP",
+          "ALIEMUS_REGEN"
+        ]
+      ],
+      "wheelMainstats": [
+        "KEYFLARE_REGEN",
+        "DMG_AMP",
+        "ALIEMUS_REGEN"
+      ]
+    }
+  ]
+}

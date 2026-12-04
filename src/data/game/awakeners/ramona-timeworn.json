@@ -1,0 +1,592 @@
+{
+  "id": "awakener-0020",
+  "slug": "ramona-timeworn",
+  "name": "Ramona: Timeworn",
+  "displayName": "Ramona: Timeworn",
+  "realm": "CHAOS",
+  "rarity": "Genesis",
+  "type": "CHORUS",
+  "availability": "WELFARE",
+  "releaseDate": "2023-11-29",
+  "faction": "The Unknowable",
+  "tags": [
+    "str-up",
+    "str-down",
+    "arithmetica",
+    "draw",
+    "keyflare"
+  ],
+  "lineupToken": "i",
+  "ingameId": "C01EX",
+  "images": {
+    "card": "assets/game/awakeners/ramona-timeworn-card.webp",
+    "portrait": "assets/game/awakeners/ramona-timeworn.webp"
+  },
+  "posseIds": [
+    "posse-0016"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/ramona-timeworn",
+  "profile": {
+    "title": "Ramona: Timeworn",
+    "gender": "Female",
+    "birthday": "12-Dec",
+    "voiceActor": "Yamamoto Ai"
+  },
+  "stats": {
+    "base": {
+      "CON": 32,
+      "ATK": 32,
+      "DEF": 32
+    },
+    "scaling": {
+      "CON": 1.5,
+      "ATK": 1.5,
+      "DEF": 1.5
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 17.4,
+      "RealmMastery": 2,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 0,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 2.4,
+      "RealmMastery": 2,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.ramona-timeworn.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Ramona: Timeworn obtains [Energy:Arg2] Aliemus. {Loop}: Deal DMG [Arg3] {plural:[Arg3]|time|times}, Ramona: Timeworn's Crit. Rate +[Arg5]%.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "5"
+          },
+          "Arg5": {
+            "kind": "fixed",
+            "value": "0",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.ramona-timeworn.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Ramona: Timeworn obtains [Energy:Arg2] Aliemus. {Loop}: Temporarily reduce all enemies' {STR▼} by [Exhaustion:Arg3], draw 1 card, and Ramona: Timeworn further obtains [Energy:Arg5] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "18",
+              "21",
+              "24",
+              "27",
+              "30"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg5": {
+            "kind": "fixed",
+            "value": "0"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.ramona-timeworn.predetermined-strike",
+      "name": "Predetermined Strike",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG, {STR} is [Arg2]× more effective on {Predetermined Strike}. Each time a Posse is used, the {STR} multiplier +1 for this battle. {Loop}: Choose {Rebirth Tribunal} or {Ode to Tomorrow}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "50",
+              "60",
+              "70",
+              "80",
+              "90",
+              "100"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "3"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.ramona-timeworn.sight-unbound",
+      "name": "Sight Unbound",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "Obtain [Power:Arg1] {STR}. Choose 1 card from the Draw Pile and add it to your hand, reducing its Arithmetica Cost by 1. {Loop}: Instead, choose 1 card from the Draw Pile or Discard Pile and add it to your hand, setting its Arithmetica Cost to 0.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "3.6",
+              "4.2",
+              "4.8",
+              "5.4",
+              "6"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.ramona-timeworn.entropy-undone",
+      "name": "Entropy Undone",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "3",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Ramona: Timeworn gains [Energy:Arg1] Aliemus. {Rouse}: When Ramona: Timeworn plays a card without triggering {Loop}, she gains 1 stack of {Negentropy} and gain [Arg2] Keyflare, up to 3 times per turn.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "50"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.ramona-timeworn.paradox-converged",
+      "name": "Paradox Converged",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Obtain [Arg1] Keyflare. Place the temporary copies of the last 3 different non-Derived Command Cards played in the previous turn into hand, with -1 Arithmetica Cost, {Exhaust}, {Fleeting}. If there are not enough Command Cards to place into hand, draw a card for each Command Card missing.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "100",
+              "120",
+              "140",
+              "160",
+              "180",
+              "200"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.ramona-timeworn.reach-into-yesterday",
+      "name": "Reach into Yesterday",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Obtain 3 stacks of {Negentropy}, ignore the stacks limit. Reduce the Arithmetica Cost of copied cards to 0."
+      }
+    }
+  ],
+  "derivedSkills": [
+    {
+      "id": "derived.ramona-timeworn.ode-to-tomorrow",
+      "name": "Ode to Tomorrow",
+      "fromSkillId": "skill.ramona-timeworn.predetermined-strike",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "desc": {
+        "template": "Deal double DMG and additionally gain 600% Keyflare equal to Ramona: Timeworn's Keyflare Regen, but {Exhaust} after play."
+      }
+    },
+    {
+      "id": "derived.ramona-timeworn.rebirth-tribunal",
+      "name": "Rebirth Tribunal",
+      "fromSkillId": "skill.ramona-timeworn.predetermined-strike",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "desc": {
+        "template": "Gain 3 Arithmetica."
+      }
+    }
+  ],
+  "talents": [
+    {
+      "id": "talent.ramona-timeworn.silverheart-resonance",
+      "name": "Silverheart Resonance",
+      "family": "passive",
+      "desc": {
+        "template": "Ramona: Timeworn obtains an additional 2.5 Keyflare Regen attribute. Each Affinity level additionally grants Ramona: Timeworn 0.5 Keyflare Regen attribute.\nFor each Keyflare Regen Lv. attribute, the {Loop} effect of \"Basic Strike\" grants Ramona: Timeworn 0.2% Crit. Rate, and the {Loop} effect of \"Basic Defense\" grants Ramona: Timeworn 0.2 Aliemus."
+      }
+    },
+    {
+      "id": "talent.ramona-timeworn.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.ramona-timeworn.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nRamona: Timeworn's Keyflare Regen +[Arg3]%. At battle start, obtain Keyflare equal to [Arg4]% of Ramona: Timeworn's Keyflare Regen.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12",
+              "13",
+              "15"
+            ]
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "50",
+              "70",
+              "90",
+              "110",
+              "130",
+              "150",
+              "170",
+              "190",
+              "210",
+              "250"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.ramona-timeworn.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.ramona-timeworn.penrose-pilgrim",
+      "name": "Penrose Pilgrim",
+      "slot": "E1",
+      "desc": {
+        "template": "Gain 1 stack of {Negentropy} at turn end."
+      }
+    },
+    {
+      "id": "enlighten.ramona-timeworn.klein-bottle-voyager",
+      "name": "Klein Bottle Voyager",
+      "slot": "E2",
+      "desc": {
+        "template": "Each time you use a Posse, Ramona: Timeworn gains +25% Temporary Crit. Rate and Temporary Crit. DMG."
+      }
+    },
+    {
+      "id": "enlighten.ramona-timeworn.mobius-captive",
+      "name": "Mobius Captive",
+      "slot": "E3",
+      "desc": {
+        "template": "Exalt {Paradox Converged}: Choose any unlocked Posse to replace the current one. It will be restored after use or at the end of the battle."
+      }
+    },
+    {
+      "id": "enlighten.ramona-timeworn.reach-into-yesterday",
+      "name": "Reach into Yesterday",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Obtain 3 stacks of {Negentropy}, ignore the stacks limit. Reduce the Arithmetica Cost of copied cards to 0."
+      }
+    },
+    {
+      "id": "enlighten.ramona-timeworn.infinite-singularity",
+      "name": "Infinite Singularity",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Entropy Undone} is enhanced: The limit on activations per turn is removed. After Ramona: Timeworn plays a card that triggers {Loop}, gain 50 Keyflare."
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "id": "overlay.ramona-timeworn.loop",
+      "name": "Loop",
+      "type": "mechanic",
+      "desc": {
+        "template": "Ramona: Timeworn's Command Cards will trigger their {Loop} effects when played by consuming 3 stacks of {Negentropy}."
+      }
+    },
+    {
+      "id": "overlay.ramona-timeworn.negentropy",
+      "name": "Negentropy",
+      "type": "mechanic",
+      "desc": {
+        "template": "Ramona: Timeworn can accrue this negative entropy during battle, and utilizes it to power her Command Cards' {Loop} effects. Max 3 stacks. {Negentropy} stacks persist between battles."
+      }
+    }
+  ],
+  "builds": [
+    {
+      "id": "support",
+      "label": "Support",
+      "covenantIds": [
+        "covenant-0013",
+        "covenant-0002"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0001"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0014"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0078"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0104"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "KEYFLARE_REGEN"
+        ],
+        [
+          "ALIEMUS_REGEN"
+        ],
+        [
+          "DMG_AMP"
+        ]
+      ],
+      "wheelMainstats": [
+        "KEYFLARE_REGEN",
+        "ALIEMUS_REGEN"
+      ]
+    },
+    {
+      "id": "dps",
+      "label": "DPS",
+      "covenantIds": [
+        "covenant-0009",
+        "covenant-0014",
+        "covenant-0017"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0040"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0055"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0083"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "KEYFLARE_REGEN",
+          "CRIT_RATE",
+          "CRIT_DMG"
+        ]
+      ],
+      "wheelMainstats": [
+        "KEYFLARE_REGEN",
+        "CRIT_RATE",
+        "CRIT_DMG"
+      ]
+    }
+  ]
+}

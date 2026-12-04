@@ -1,0 +1,543 @@
+{
+  "id": "awakener-0049",
+  "slug": "tinct",
+  "name": "Tinct",
+  "displayName": "Tinct",
+  "realm": "ULTRA",
+  "rarity": "SSR",
+  "type": "CHORUS",
+  "availability": "PERMANENT",
+  "releaseDate": "2023-11-29",
+  "faction": "Among the Stars",
+  "tags": [
+    "str-up",
+    "steal-str",
+    "dispel",
+    "arithmetica",
+    "draw",
+    "strike"
+  ],
+  "lineupToken": "o",
+  "ingameId": "D03",
+  "images": {
+    "card": "assets/game/awakeners/tinct-card.webp",
+    "portrait": "assets/game/awakeners/tinct.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0032"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/tinct",
+  "profile": {
+    "title": "Tinct",
+    "gender": "Female",
+    "birthday": "7-Mar",
+    "voiceActor": "Okamoto Mika"
+  },
+  "stats": {
+    "base": {
+      "CON": 28,
+      "ATK": 26,
+      "DEF": 27
+    },
+    "scaling": {
+      "CON": 1.3,
+      "ATK": 1.2,
+      "DEF": 1.25
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0.4,
+      "KeyflareRegen": 15,
+      "RealmMastery": 0,
+      "SigilYield": 1.2,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 0,
+      "AliemusRegen": 0.4,
+      "KeyflareRegen": 0,
+      "RealmMastery": 0,
+      "SigilYield": 1.2,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.tinct.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Tinct obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.tinct.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Tinct obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.tinct.requiem",
+      "name": "Requiem",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "Dispel self {Fragile}, {Weakness}, and {Vulnerable} states. {Steal} [Arg1] {STR} from all enemies. The next card played this turn is guaranteed to {Leap}. {Leap}: Instead {Steal} [Arg2] {STR}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "7.5",
+              "9",
+              "10.5",
+              "12",
+              "13.5",
+              "15"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "17.5",
+              "21",
+              "24.5",
+              "28",
+              "31.5",
+              "35"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.tinct.distant-melody",
+      "name": "Distant Melody",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield, and Crit. Rate +[Arg2]% in the next turn. {Leap}: Change to Gain [Block:Arg3] Shield, and Crit. Rate +[Arg4]% in the next turn.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "50",
+              "60",
+              "70",
+              "80",
+              "90",
+              "100"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "15",
+            "suffix": "%"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "30",
+              "36",
+              "42",
+              "48",
+              "54",
+              "60"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg4": {
+            "kind": "fixed",
+            "value": "45",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.tinct.voices-from-beyond",
+      "name": "Voices from Beyond",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "1",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Tinct gains [Energy:Arg1] Aliemus. {Rouse}: Tinct's \"Strike\" Base DMG +[Arg2]%, and all of Tinct's cards gain 1 random effect, removed at the end of combat.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "200",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.tinct.starlight-aurora",
+      "name": "Starlight Aurora",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Obtain [Power:Arg1] {STR}. Temporary Crit. Rate +[Arg2]%. For this battle, Tinct's Strike Base DMG +[Arg3]%. Randomly select 5 cards in hand and reduce their Arithmetica Cost by 1 until the turn ends.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "7.5",
+              "9",
+              "10.5",
+              "12",
+              "13.5",
+              "15"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "15",
+            "suffix": "%"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "100",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.tinct.cosmic-symphony",
+      "name": "Cosmic Symphony",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Set the Arithmetica Cost of 5 random cards in hand to 0 until turn end."
+      }
+    }
+  ],
+  "derivedSkills": [],
+  "talents": [
+    {
+      "id": "talent.tinct.planetary-traveler",
+      "name": "Planetary Traveler",
+      "family": "passive",
+      "desc": {
+        "template": "For every 1% Sigil Yield provided by Tinct and her equipped Wheel of Destiny & Covenant,{Starlight Aurora} gains an additional 0.15% Temporary Crit. Rate."
+      }
+    },
+    {
+      "id": "talent.tinct.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.tinct.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nPlaying {Distant Melody} temporarily reduces the DMG dealt by all \"Humanoid\" enemies by [Arg4]%, this effect cannot stack. {Requiem} generates [Arg3] Aliemus, and generates +1 time for each negative state dispelled.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12",
+              "13",
+              "15"
+            ]
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15",
+              "16",
+              "17",
+              "18",
+              "20"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.tinct.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "6",
+              "8",
+              "11",
+              "13"
+            ]
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "5",
+              "8",
+              "10",
+              "12"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "5",
+              "8",
+              "10",
+              "13"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.tinct.stellar-reverberation",
+      "name": "Stellar Reverberation",
+      "slot": "E1",
+      "desc": {
+        "template": "\"Basic Strike\" deals DMG twice and gains {Leap}: Deal DMG for one more time."
+      }
+    },
+    {
+      "id": "enlighten.tinct.midnight-elegy",
+      "name": "Midnight Elegy",
+      "slot": "E2",
+      "desc": {
+        "template": "\"Basic Defense\" grants 2 instances of Shields and gains {Leap}: Gain Aliemus for one more time."
+      }
+    },
+    {
+      "id": "enlighten.tinct.falling-skyward",
+      "name": "Falling Skyward",
+      "slot": "E3",
+      "desc": {
+        "template": "{Distant Melody} and {Starlight Aurora} gain an equivalent amount of Crit. Rate along with Crit. DMG."
+      }
+    },
+    {
+      "id": "enlighten.tinct.cosmic-symphony",
+      "name": "Cosmic Symphony",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Set the Arithmetica Cost of 5 random cards in hand to 0 until turn end."
+      }
+    },
+    {
+      "id": "enlighten.tinct.when-crimson-meets-thorns",
+      "name": "When Crimson Meets Thorns",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Voices from Beyond} is enhanced: The first time Tinct plays a \"Skill\" each turn, generate 1 Temporary \"Strike\" with 0 Arithmetica Cost, the random effects of this \"Strike\" is doubled."
+      }
+    }
+  ],
+  "overlays": [],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0018",
+        "covenant-0013"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0051"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0021"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0091"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0107"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "KEYFLARE_REGEN"
+        ],
+        [
+          "SIGIL_YIELD",
+          "DMG_AMP"
+        ]
+      ],
+      "wheelMainstats": [
+        "KEYFLARE_REGEN",
+        "SIGIL_YIELD",
+        "DMG_AMP"
+      ]
+    }
+  ]
+}

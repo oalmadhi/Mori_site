@@ -1,0 +1,594 @@
+{
+  "id": "awakener-0027",
+  "slug": "kathigu-ra",
+  "name": "Kathigu-Ra",
+  "displayName": "Kathigu-Ra",
+  "realm": "CHAOS",
+  "rarity": "SSR",
+  "type": "ASSAULT",
+  "availability": "LIMITED_ASTRAL_REIGN",
+  "releaseDate": "2025-08-18",
+  "faction": "Among the Stars",
+  "tags": [
+    "str-up",
+    "pierce-dmg",
+    "dispel",
+    "discard",
+    "draw"
+  ],
+  "lineupToken": "Z",
+  "ingameId": "C16",
+  "images": {
+    "card": "assets/game/awakeners/kathigu-ra-card.webp",
+    "portrait": "assets/game/awakeners/kathigu-ra.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0028",
+    "wheel-0116"
+  ],
+  "posseIds": [
+    "posse-0038"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/kathigu-ra",
+  "profile": {
+    "title": "Kathigu-Ra",
+    "gender": "Female",
+    "birthday": "30-Aug",
+    "voiceActor": "Toba Yuko"
+  },
+  "stats": {
+    "base": {
+      "CON": 33,
+      "ATK": 39,
+      "DEF": 30
+    },
+    "scaling": {
+      "CON": 1.55,
+      "ATK": 1.85,
+      "DEF": 1.4
+    },
+    "substats": {
+      "CritRate": 5.8,
+      "CritDamage": 52.4,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 15,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0.8,
+      "CritDamage": 2.4,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 0,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.kathigu-ra.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Kathigu-Ra obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.kathigu-ra.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Kathigu-Ra gains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.kathigu-ra.last-stand-salvo",
+      "name": "Last Stand Salvo",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG twice, gain [Power:Arg2] {STR}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "3.6",
+              "4.2",
+              "4.8",
+              "5.4",
+              "6"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.kathigu-ra.solarflare",
+      "name": "Solarflare",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG to all enemies, which enjoys [Arg2]% {STR} bonus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "50",
+              "60",
+              "70",
+              "80",
+              "90",
+              "100"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "300",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.kathigu-ra.karmic-embers",
+      "name": "Karmic Embers",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Kathigu-Ra gains [Energy:Arg1] Aliemus. {Rouse}: At turn start, additionally grant 1 stack of {Fiamma} to 1 of Kathigu-Ra's Command Cards in hand. After playing a Command Card with 3 stacks of {Fiamma}, return it to hand.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.kathigu-ra.world-ending-inferno",
+      "name": "World-Ending Inferno",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Deal [Damage:Arg1] {Pierce DMG} to all enemies, which enjoys [Arg2]% {STR} bonus. Draw 2 Kathigu-Ra's Command Cards and apply 1 stack of {Fiamma} to 3 Kathigu-Ra's Command Cards in hand.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "100",
+              "120",
+              "140",
+              "160",
+              "180",
+              "200"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "300",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.kathigu-ra.all-melting-truth",
+      "name": "All-Melting Truth",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Deal 2 additional instances of DMG, and instead randomly apply 5 stacks of {Fiamma} to the Kathigu-Ra's Command Cards in hand."
+      }
+    }
+  ],
+  "derivedSkills": [
+    {
+      "id": "derived.kathigu-ra.hyperflare",
+      "name": "Hyperflare",
+      "fromSkillId": "skill.kathigu-ra.solarflare",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "X",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG to all enemies. For each point of Arithmetica consumed, enjoy an additional 150% {STR} bonus. Consume all {Combust}, gain an additional 50% {STR} bonus per stack consumed. After playing, revert all {derived:Hyperflare} back to {Solarflare}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "175",
+              "210",
+              "245",
+              "280",
+              "315",
+              "350"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    }
+  ],
+  "talents": [
+    {
+      "id": "talent.kathigu-ra.the-living-flame",
+      "name": "The Living Flame",
+      "family": "passive",
+      "desc": {
+        "template": "At turn start, randomly apply 1 stack of {Fiamma} to 1 Kathigu-Ra's Command Card in hand.\nFor each stack of {Fiamma} consumed by Kathigu-Ra, gain 1 stack of {Combust}.\nWhen {Combust} reaches 10 stacks, gain 2 Arithmetica and upgrade all {Solarflare} to {Hyperflare}."
+      }
+    },
+    {
+      "id": "talent.kathigu-ra.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.kathigu-ra.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\n{Fiamma}'s buff effects +[Arg3]%. After each turn starts and before the discard cards phase, clear all {Burn} from cards in hand. Kathigu-Ra gains 1 stack of {Combust} for each stack of {Burn} cleared.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15",
+              "16",
+              "17",
+              "18",
+              "20"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.kathigu-ra.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "linear",
+            "base": "4",
+            "gain": "3"
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "8",
+              "12",
+              "15",
+              "19"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "6",
+              "9",
+              "12",
+              "14"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.kathigu-ra.everburning-flame",
+      "name": "Everburning Flame",
+      "slot": "E1",
+      "desc": {
+        "template": "\"Strike\" and \"Defense\" cards' Basic DMG, Shield, and Aliemus generated +50%."
+      }
+    },
+    {
+      "id": "enlighten.kathigu-ra.astral-meltdown",
+      "name": "Astral Meltdown",
+      "slot": "E2",
+      "desc": {
+        "template": "When {Solarflare} has 3 stacks of {Fiamma}, its Base DMG +50%. When {Last Stand Salvo} has 3 stacks of {Fiamma}, gain additional {STR} equal to 3% Kathigu-Ra's ATK."
+      }
+    },
+    {
+      "id": "enlighten.kathigu-ra.endless-purgatory",
+      "name": "Endless Purgatory",
+      "slot": "E3",
+      "desc": {
+        "template": "At battle start, apply 1 stack of {Fiamma} to all Kathigu-Ra's Default Command Cards. For each stack of {Combust} gained, Kathigu-Ra's Base DMG +5% for this battle."
+      }
+    },
+    {
+      "id": "enlighten.kathigu-ra.all-melting-truth",
+      "name": "All-Melting Truth",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Deal 2 additional instances of DMG, and instead randomly apply 5 stacks of {Fiamma} to the Kathigu-Ra's Command Cards in hand."
+      }
+    },
+    {
+      "id": "enlighten.kathigu-ra.ashen-finale",
+      "name": "Ashen Finale",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Karmic Embers} is enhanced: The Final DMG and {STR} effects of each stack of {Fiamma} +30%."
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "id": "overlay.kathigu-ra.combust",
+      "name": "Combust",
+      "type": "mechanic",
+      "desc": {
+        "template": "When {Combust} reaches 10 stacks, gain 2 Arithmetica and upgrade all {Solarflare} to {Hyperflare}."
+      }
+    },
+    {
+      "id": "overlay.kathigu-ra.fiamma",
+      "name": "Fiamma",
+      "type": "mechanic",
+      "desc": {
+        "template": "Each stack of {Fiamma} makes the Final DMG, Shield, Aliemus, and {STR} granted by this card +30%, up to 3 stacks. Gains {Retain}. After playing, consume all {Fiamma} stacks, and transfer 1 stack of {Fiamma} to another Kathigu-Ra's Command Card in hand."
+      }
+    }
+  ],
+  "builds": [
+    {
+      "id": "dps",
+      "label": "DPS",
+      "covenantIds": [
+        "covenant-0014",
+        "covenant-0004"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0055"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0028"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0083"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "CRIT_RATE"
+        ],
+        [
+          "CRIT_DMG"
+        ],
+        [
+          "KEYFLARE_REGEN"
+        ],
+        [
+          "DMG_AMP"
+        ]
+      ],
+      "wheelMainstats": [
+        "CRIT_RATE",
+        "CRIT_DMG"
+      ]
+    },
+    {
+      "id": "tank",
+      "label": "Tank",
+      "covenantIds": [
+        "covenant-0018",
+        "covenant-0009"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0025"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0055"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0091"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0035"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "CRIT_RATE"
+        ],
+        [
+          "CRIT_DMG"
+        ],
+        [
+          "KEYFLARE_REGEN"
+        ],
+        [
+          "DMG_AMP"
+        ]
+      ],
+      "wheelMainstats": [
+        "CRIT_RATE",
+        "CRIT_DMG"
+      ]
+    }
+  ]
+}

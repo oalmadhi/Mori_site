@@ -1,0 +1,620 @@
+{
+  "id": "awakener-0011",
+  "slug": "corposant",
+  "name": "Corposant",
+  "displayName": "Corposant",
+  "realm": "AEQUOR",
+  "rarity": "SSR",
+  "type": "WARDEN",
+  "availability": "LIMITED_ASTRAL_REIGN",
+  "releaseDate": "2025-05-05",
+  "faction": "The Fools",
+  "tags": [
+    "weakness",
+    "vulnerable",
+    "str-up",
+    "tentacle-dmg",
+    "aftershock",
+    "prepare",
+    "death-resistance",
+    "discard",
+    "draw",
+    "tentacles"
+  ],
+  "lineupToken": "5",
+  "ingameId": "O10",
+  "images": {
+    "card": "assets/game/awakeners/corposant-card.webp",
+    "portrait": "assets/game/awakeners/corposant.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0059",
+    "wheel-0114"
+  ],
+  "posseIds": [
+    "posse-0035"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/corposant",
+  "profile": {
+    "title": "Corposant",
+    "gender": "Female",
+    "birthday": "3-Oct",
+    "voiceActor": "Maruna"
+  },
+  "stats": {
+    "base": {
+      "CON": 34,
+      "ATK": 30,
+      "DEF": 35
+    },
+    "scaling": {
+      "CON": 1.6,
+      "ATK": 1.4,
+      "DEF": 1.65
+    },
+    "substats": {
+      "CritRate": 5.8,
+      "CritDamage": 50,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 15,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 5.6
+    },
+    "substatScaling": {
+      "CritRate": 0.8,
+      "CritDamage": 0,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 0,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 5.6
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.corposant.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deals [Damage:Arg1] DMG. Corposant obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.corposant.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Corposant obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.corposant.lightning-retribution",
+      "name": "Lightning Retribution",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "4",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG randomly [Arg2] {plural:[Arg2]|time|times}, with [Arg3]% {Tentacle DMG} Bonus. Each time DMG is dealt, increase the target's Tentacle Damage Taken this turn by [Arg4]%. Add [Arg5] {derived:Pilot} to your hand. {Aftershock}: Return this card to your hand.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "35",
+              "42",
+              "49",
+              "56",
+              "63",
+              "70"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "5"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "75",
+              "80",
+              "85",
+              "90",
+              "95",
+              "100"
+            ],
+            "suffix": "%"
+          },
+          "Arg4": {
+            "kind": "fixed",
+            "value": "5",
+            "suffix": "%"
+          },
+          "Arg5": {
+            "kind": "fixed",
+            "value": "2"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.corposant.ominous-semaphore",
+      "name": "Ominous Semaphore",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "Gain [Energy:Arg1] Aliemus. Put [Arg2] {derived:Pilot} into hand.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "22",
+              "24",
+              "26",
+              "28",
+              "30"
+            ]
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "1"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.corposant.sunken-in-the-profound",
+      "name": "Sunken in the Profound",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "1",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Corposant gains [Energy:Arg1] Aliemus. {Rouse}: Gain 1 Tentacle, add 2 {derived:Pilot} cards into hand. After switching to the {Tranquil Sea} stance, gain [Block:Arg2] Shield, 3-turn cooldown.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "50",
+              "60",
+              "70",
+              "80",
+              "90",
+              "100"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.corposant.to-sail-the-sundered-tides",
+      "name": "To Sail the Sundered Tides",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield and [Arg2] {plural:[Arg2]|Temporary Tentacle|Temporary Tentacles}. Discard all cards in hand and draw the same number of cards.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "40",
+              "48",
+              "56",
+              "64",
+              "72",
+              "80"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "3"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.corposant.face-death-in-fiery-resolve",
+      "name": "Face Death in Fiery Resolve",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Obtain 3 Tentacles. The discarded card {Aftershock} effect triggers an additional time."
+      }
+    }
+  ],
+  "derivedSkills": [
+    {
+      "id": "derived.corposant.pilot",
+      "name": "Pilot",
+      "fromSkillId": "skill.corposant.sunken-in-the-profound",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "0",
+      "keywords": [
+        "exhaust"
+      ],
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. {Aftershock}: Gain [Power:Arg2] {STR} and [TentaclePower:Arg2] {Tentacle DMG}.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "20",
+            "suffix": "%"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "4",
+            "suffix": "%"
+          }
+        }
+      }
+    }
+  ],
+  "talents": [
+    {
+      "id": "talent.corposant.cinders",
+      "name": "Cinders",
+      "family": "passive",
+      "desc": {
+        "template": "Every 1% {Death Resistance} Corposant and her equipped WoD & Covenant have, increase her Base DMG by 0.2% and Shield by 0.05%."
+      }
+    },
+    {
+      "id": "talent.corposant.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.corposant.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nAt battle start, all enemies take [Arg3]% more {Tentacle DMG}. This effect doubles against {Aequor} enemies. The Active DMG dealt by {Lightning Retribution} to {Aequor} enemies +[Arg4]%.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12",
+              "13",
+              "15"
+            ]
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "50",
+              "55",
+              "60",
+              "65",
+              "70",
+              "75",
+              "80",
+              "85",
+              "90",
+              "100"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.corposant.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "linear",
+            "base": "4",
+            "gain": "3"
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "6",
+              "9",
+              "12",
+              "14"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "7",
+              "10",
+              "14",
+              "17"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.corposant.lodestars-whisper",
+      "name": "lodestar's Whisper",
+      "slot": "E1",
+      "desc": {
+        "template": "\"Basic Strike\" and \"Basic Defense\" gain 5 Aliemus, and obtain {Aftershock}: the next Aliemus gained from playing a card +5, stacking up to 2 times."
+      }
+    },
+    {
+      "id": "enlighten.corposant.sextants-calculation",
+      "name": "Sextant's Calculation",
+      "slot": "E2",
+      "desc": {
+        "template": "{Ominous Semaphore} inflicts {Weakness} on all enemies for 1 turn. For each Tentacle present, the Shield, {STR}, and {Tentacle DMG} gained by {derived:Pilot} +5%, up to 50%."
+      }
+    },
+    {
+      "id": "enlighten.corposant.willing-sacrifice",
+      "name": "Willing Sacrifice",
+      "slot": "E3",
+      "desc": {
+        "template": "{To Sail the Sundered Tides} makes all enemies {Vulnerable} for 1 turn, increases Temporary Crit. DMG by 30%, and each time {Death Resistance} is triggered in this battle, it further +15%."
+      }
+    },
+    {
+      "id": "enlighten.corposant.face-death-in-fiery-resolve",
+      "name": "Face Death in Fiery Resolve",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Obtain 3 Tentacles. The discarded card {Aftershock} effect triggers an additional time."
+      }
+    },
+    {
+      "id": "enlighten.corposant.unquenched-unfelled-undimmed",
+      "name": "Unquenched, Unfelled, Undimmed",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Sunken in the Profound} is enhanced: The first {Lightning Retribution} and {Ominous Semaphore} Corposant plays each turn place 1 additional {derived:Pilot} into hand. {derived:Pilot} effect +50%."
+      }
+    }
+  ],
+  "overlays": [],
+  "builds": [
+    {
+      "id": "dps",
+      "label": "DPS",
+      "covenantIds": [
+        "covenant-0017",
+        "covenant-0014"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0035"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0055"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0084"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0005"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "CRIT_RATE"
+        ],
+        [
+          "CRIT_DMG"
+        ],
+        [
+          "KEYFLARE_REGEN"
+        ]
+      ],
+      "wheelMainstats": [
+        "CRIT_RATE",
+        "CRIT_DMG"
+      ]
+    },
+    {
+      "id": "support",
+      "label": "Support",
+      "covenantIds": [
+        "covenant-0006",
+        "covenant-0008",
+        "covenant-0002"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0035"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0005"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0084"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0057"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "KEYFLARE_REGEN"
+        ],
+        [
+          "DEATH_RESISTANCE"
+        ]
+      ],
+      "wheelMainstats": [
+        "KEYFLARE_REGEN",
+        "DEATH_RESISTANCE"
+      ]
+    }
+  ]
+}

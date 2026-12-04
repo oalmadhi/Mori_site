@@ -1,0 +1,614 @@
+{
+  "id": "awakener-0021",
+  "slug": "goliath",
+  "name": "Goliath",
+  "displayName": "Goliath",
+  "realm": "AEQUOR",
+  "rarity": "SSR",
+  "type": "ASSAULT",
+  "availability": "PERMANENT",
+  "releaseDate": "2023-11-29",
+  "faction": "The Fools",
+  "tags": [
+    "str-up",
+    "tentacle-dmg",
+    "prepare",
+    "lemurian",
+    "tentacles"
+  ],
+  "lineupToken": "e",
+  "ingameId": "O06",
+  "images": {
+    "card": "assets/game/awakeners/goliath-card.webp",
+    "portrait": "assets/game/awakeners/goliath.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0055"
+  ],
+  "posseIds": [
+    "posse-0021"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/goliath",
+  "profile": {
+    "title": "Goliath",
+    "gender": "Male",
+    "birthday": "20-May",
+    "voiceActor": "Kinoshita Akitsugu"
+  },
+  "stats": {
+    "base": {
+      "CON": 44,
+      "ATK": 42,
+      "DEF": 35
+    },
+    "scaling": {
+      "CON": 2.05,
+      "ATK": 2,
+      "DEF": 1.65
+    },
+    "substats": {
+      "CritRate": 6.6,
+      "CritDamage": 51.2,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 15,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 1.6,
+      "CritDamage": 1.2,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 0,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.goliath.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Goliath obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.goliath.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Goliath obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.goliath.decapitation-damage",
+      "name": "Decapitation Damage",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. If the target's HP is below 25% or if the target is killed, refund the Arithmetica Cost. {STR} multiplies the effect by [Arg2] on {Decapitation Damage}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "60",
+              "72",
+              "84",
+              "96",
+              "108",
+              "120"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "3"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.goliath.law-of-the-strongest",
+      "name": "Law of the Strongest",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Power:Arg1] {STR}. Temporarily remove all enemies' {STR}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "2",
+              "2.4",
+              "2.8",
+              "3.2",
+              "3.6",
+              "4"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.goliath.preemptive-revenge",
+      "name": "Preemptive Revenge",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "3",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Goliath gains [Energy:Arg1] Aliemus. {Rouse}: Gain 1 Tentacle. When Goliath deals DMG, gain [Power:Arg2] {STR} and [TentaclePower:Arg3] {Tentacle DMG}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "2.5",
+              "3",
+              "3.5",
+              "4",
+              "4.5",
+              "5"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "2.5",
+              "3",
+              "3.5",
+              "4",
+              "4.5",
+              "5"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.goliath.abyssal-depths-power",
+      "name": "Abyssal Depths' Power",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Choose: {Usurp} or {Dormancy}. Place 3 {derived:Blade's Dominion} into hand."
+      }
+    },
+    {
+      "id": "skill.goliath.giants-grip",
+      "name": "Giant's Grip",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "When choosing {derived:Usurp}, the Base DMG of {derived:Blade's Dominion} placed in hand +400%, and its Arithmetica Cost becomes 0. When choosing {derived:Dormancy}, do not place {derived:Blade's Dominion}; instead, add 2 copies of {Decapitation Damage} to your hand, granting them the effects of {Exhaust}, {Prepare 1}, and {Retain}."
+      }
+    }
+  ],
+  "derivedSkills": [
+    {
+      "id": "derived.goliath.blades-dominion-normal",
+      "name": "Blade's Dominion (Normal)",
+      "fromSkillId": "skill.goliath.abyssal-depths-power",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "2",
+      "keywords": [
+        "exhaust",
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG to all enemies. {STR} has [Arg2] {plural:[Arg2]|time|times} the effect on {derived:Blade's Dominion}, this card counts as a \"Strike\".",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "40",
+              "48",
+              "56",
+              "64",
+              "72",
+              "80"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "3"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.goliath.blades-dominion-over-exalt",
+      "name": "Blade's Dominion (Over-Exalt)",
+      "fromSkillId": "skill.goliath.giants-grip",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "cost": "0",
+      "keywords": [
+        "exhaust",
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG to all enemies. {STR} has [Arg2] {plural:[Arg2]|time|times} the effect on {derived:Blade's Dominion}, this card counts as a \"Strike\".",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "200",
+              "240",
+              "280",
+              "320",
+              "360",
+              "400"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "3"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.goliath.blades-dominion",
+      "name": "Blade's Dominion",
+      "fromSkillId": "skill.goliath.abyssal-depths-power",
+      "desc": {
+        "template": "Normal {derived:Usurp} and {derived:Dormancy} generate {derived:Blade's Dominion (Normal)}. {Over-Exalt} {derived:Usurp} generates {derived:Blade's Dominion (Over-Exalt)}."
+      }
+    },
+    {
+      "id": "derived.goliath.dormancy",
+      "name": "Dormancy",
+      "fromSkillId": "skill.goliath.abyssal-depths-power",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "desc": {
+        "template": "Add 3 {derived:Blade's Dominion} to your hand. Increase the Base DMG of {derived:Blade's Dominion} and {Decapitation Damage} by 25% in this battle."
+      }
+    },
+    {
+      "id": "derived.goliath.usurp",
+      "name": "Usurp",
+      "fromSkillId": "skill.goliath.abyssal-depths-power",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "desc": {
+        "template": "Add 3 {derived:Blade's Dominion} to your hand, gain Temporary {STR} equal to [Arg1]% {Tentacle DMG}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "40",
+              "44",
+              "48",
+              "52",
+              "56",
+              "60"
+            ],
+            "suffix": "%"
+          }
+        }
+      }
+    }
+  ],
+  "talents": [
+    {
+      "id": "talent.goliath.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.goliath.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nGoliath's Base DMG +[Arg3]%, and {derived:Blade's Dominion} temporarily increases Goliath's Final DMG by [Arg4]%.\nWhen there are 1/2/3 other {Lemurian} Awakeners in the team, all Awakeners' {STR} Generation +6%/15%/30%.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "23",
+              "26",
+              "29",
+              "32",
+              "35",
+              "38",
+              "41",
+              "44",
+              "50"
+            ]
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15",
+              "16",
+              "17",
+              "18",
+              "20"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.goliath.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "4"
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "linear",
+            "base": "4",
+            "gain": "4"
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "7",
+              "10",
+              "14",
+              "17"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.goliath.death-is-rebirth",
+      "name": "Death is Rebirth",
+      "slot": "E1",
+      "desc": {
+        "template": "{Decapitation Damage} gains a {STR} bonus that doubles for each Tentacle."
+      }
+    },
+    {
+      "id": "enlighten.goliath.rule-by-the-strongest",
+      "name": "Rule by the Strongest",
+      "slot": "E2",
+      "desc": {
+        "template": "{Law of the Strongest}: Aside from removing {STR} from all enemies, gain the same amount Temporary {STR}."
+      }
+    },
+    {
+      "id": "enlighten.goliath.boundless-ambition",
+      "name": "Boundless Ambition",
+      "slot": "E3",
+      "desc": {
+        "template": "{Abyssal Depths' Power} grants Goliath 25% Temporary Crit. Rate when choosing {derived:Usurp}, or 25 Aliemus when choosing {derived:Dormancy}."
+      }
+    },
+    {
+      "id": "enlighten.goliath.giants-grip",
+      "name": "Giant's Grip",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "When choosing {derived:Usurp}, the Base DMG of {derived:Blade's Dominion} placed in hand +400%, and its Arithmetica Cost becomes 0. When choosing {derived:Dormancy}, do not place {derived:Blade's Dominion}; instead, add 2 copies of {Decapitation Damage} to your hand, granting them the effects of {Exhaust}, {Prepare 1}, and {Retain}."
+      }
+    },
+    {
+      "id": "enlighten.goliath.ascent-of-the-tyrant",
+      "name": "Ascent of the Tyrant",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Preemptive Revenge} is enhanced: Goliath gains an additional 300% {STR} Bonus while in {Raging Waves} stance."
+      }
+    }
+  ],
+  "overlays": [],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0002",
+        "covenant-0006"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0050"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0052"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0084"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0095",
+            "wheel-0054",
+            "wheel-0122"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "KEYFLARE_REGEN"
+        ],
+        [
+          "DMG_AMP",
+          "ALIEMUS_REGEN"
+        ]
+      ],
+      "wheelMainstats": [
+        "KEYFLARE_REGEN",
+        "DMG_AMP",
+        "ALIEMUS_REGEN"
+      ]
+    }
+  ]
+}

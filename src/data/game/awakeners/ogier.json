@@ -1,0 +1,546 @@
+{
+  "id": "awakener-0038",
+  "slug": "ogier",
+  "name": "Ogier",
+  "displayName": "Ogier",
+  "realm": "CHAOS",
+  "rarity": "SR",
+  "type": "WARDEN",
+  "availability": "WELFARE",
+  "releaseDate": "2023-11-29",
+  "faction": "The Fools",
+  "tags": [
+    "vulnerable",
+    "str-up",
+    "pierce-dmg",
+    "dispel"
+  ],
+  "lineupToken": "C",
+  "ingameId": "C03",
+  "images": {
+    "card": "assets/game/awakeners/ogier-card.webp",
+    "portrait": "assets/game/awakeners/ogier.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0017"
+  ],
+  "posseIds": [
+    "posse-0009"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/ogier",
+  "profile": {
+    "title": "Ogier",
+    "gender": "Male",
+    "birthday": "5-May",
+    "voiceActor": "Otowa Rina"
+  },
+  "stats": {
+    "base": {
+      "CON": 36,
+      "ATK": 31,
+      "DEF": 39
+    },
+    "scaling": {
+      "CON": 1.7,
+      "ATK": 1.45,
+      "DEF": 1.85
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 15,
+      "RealmMastery": 2,
+      "SigilYield": 1.2,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 0,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 0,
+      "RealmMastery": 2,
+      "SigilYield": 1.2,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.ogier.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Ogier obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.ogier.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Ogier obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.ogier.unstable-barrier",
+      "name": "Unstable Barrier",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "X",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield X+1 times. For each 1 Arithmetica consumed, Gain [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "7",
+              "8.4",
+              "9.8",
+              "11.2",
+              "12.6",
+              "14"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.ogier.piercing-strike",
+      "name": "Piercing Strike",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "Deal [Damage:Arg1] {Pierce DMG}, inflict [Arg2] {plural:[Arg2]|turn|turns} of {Vulnerable}, which enjoys a 200% {STR} bonus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "1"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.ogier.knights-zeal",
+      "name": "Knight's Zeal",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Ogier gains [Energy:Arg1] Aliemus. {Rouse}: Gain [Power:Arg3] {STR}. After Ogier plays a card, gain [Power:Arg2] {STR}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "1.5",
+              "1.8",
+              "2.1",
+              "2.4",
+              "2.7",
+              "3"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "3.75",
+              "4.5",
+              "5.25",
+              "6",
+              "6.75",
+              "7.5"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.ogier.seven-arts-and-virtues",
+      "name": "Seven Arts and Virtues",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Dispel self {Fragile} state. Gain [Block:Arg1] shield. Obtain [Power:Arg2] Temporary {STR}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "30",
+              "36",
+              "42",
+              "48",
+              "54",
+              "60"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "18",
+              "21",
+              "24",
+              "27",
+              "30"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.ogier.resolute-devotion",
+      "name": "Resolute Devotion",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Shield gain increased by 200%, Ogier's DMG instances +1, lasting 3 turns."
+      }
+    }
+  ],
+  "derivedSkills": [],
+  "talents": [
+    {
+      "id": "talent.ogier.formless-refinement",
+      "name": "Formless Refinement",
+      "family": "passive",
+      "desc": {
+        "template": "For every 1% Sigil Yield Ogier has, the Temporary {STR} gained from {Seven Arts and Virtues} +3%."
+      }
+    },
+    {
+      "id": "talent.ogier.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.ogier.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nOgier's Shield Generation +[Arg3]%, {STR} Generation +[Arg4]%, and each time his Exalt is played, his Shield Generation in this battle increases by an additional 1% of his DEF.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12",
+              "13",
+              "15"
+            ]
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20",
+              "22",
+              "24",
+              "26",
+              "30"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.ogier.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "7",
+              "11",
+              "14",
+              "17"
+            ]
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "8",
+              "12",
+              "15",
+              "19"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.ogier.honesty-unto-thyself",
+      "name": "Honesty Unto Thyself",
+      "slot": "E1",
+      "desc": {
+        "template": "{Piercing Strike} inflicts +1 turn of {Vulnerable}; Base DMG by +100%; enjoys +100% {STR} bonus."
+      }
+    },
+    {
+      "id": "enlighten.ogier.mercy-for-the-meek",
+      "name": "Mercy for the Meek",
+      "slot": "E2",
+      "desc": {
+        "template": "{Seven Arts and Virtues} increases Shield and Temp. {STR} by 20%. If the character is in a {Fragile} state,{Seven Arts and Virtues} grants an additional 33% shield."
+      }
+    },
+    {
+      "id": "enlighten.ogier.sacrifice-for-justice",
+      "name": "Sacrifice for Justice",
+      "slot": "E3",
+      "desc": {
+        "template": "{Unstable Barrier} Shield Generation +43% and grants {STR} equal to [Arg1]% of ATK (effect scales with {Unstable Barrier} skill level).",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "4.8",
+              "5.6",
+              "6.4",
+              "7.2",
+              "8"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "enlighten.ogier.resolute-devotion",
+      "name": "Resolute Devotion",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Shield gain increased by 200%, Ogier's DMG instances +1, lasting 3 turns."
+      }
+    },
+    {
+      "id": "enlighten.ogier.deathless-loyalty",
+      "name": "Deathless Loyalty",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Knight's Zeal} is enhanced: The {STR} gained through {Knight's Zeal} +50%. If {Death Resistance} has been triggered this battle, Ogier's Exalt generates 3 times the Temporary {STR} instead."
+      }
+    }
+  ],
+  "overlays": [],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0018",
+        "covenant-0008"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0017"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0122"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0091"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "KEYFLARE_REGEN"
+        ],
+        [
+          "SIGIL_YIELD"
+        ],
+        [
+          "ALIEMUS_REGEN",
+          "DMG_AMP"
+        ]
+      ],
+      "wheelMainstats": [
+        "KEYFLARE_REGEN",
+        "SIGIL_YIELD"
+      ]
+    }
+  ]
+}

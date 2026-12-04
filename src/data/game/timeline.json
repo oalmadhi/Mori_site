@@ -1,0 +1,500 @@
+{
+  "banners": [
+    {
+      "id": "triune-verdant-261005",
+      "title": "Triune Verdant",
+      "type": "rerun",
+      "description": "Three rerun banners featuring Castor, Miryam and Xu.",
+      "start": "2026-10-05T01:00:00.000Z",
+      "end": "2026-11-02T01:00:00.000Z",
+      "rateUps": [
+        {
+          "kind": "awakener",
+          "title": "Obsidian Wings",
+          "name": "Castor"
+        },
+        {
+          "kind": "awakener",
+          "title": "Abyssal Descent",
+          "name": "Miryam"
+        },
+        {
+          "kind": "awakener",
+          "title": "Nocturnal Rapture",
+          "name": "Xu"
+        }
+      ]
+    },
+    {
+      "id": "sylvan-omen-261005",
+      "title": "Sylvan Omen",
+      "type": "rerun",
+      "description": "Three rerun banners featuring the Wheels Unbearable Freedom, Power of the Pious and Vain Regrets.",
+      "start": "2026-10-05T01:00:00.000Z",
+      "end": "2026-11-02T01:00:00.000Z",
+      "rateUps": [
+        {
+          "kind": "wheel",
+          "title": "The Invictus",
+          "name": "Unbearable Freedom"
+        },
+        {
+          "kind": "wheel",
+          "title": "Celestial Decree",
+          "name": "Power of the Pious"
+        },
+        {
+          "kind": "wheel",
+          "title": "Gaze of Sedition",
+          "name": "Vain Regrets"
+        }
+      ]
+    },
+    {
+      "id": "vivian-duo-261019",
+      "title": "Indolent Sorceress / Putrefying Irrigation",
+      "type": "awaken",
+      "description": "Separate rate-up Awakenings for Vivian and The Seer’s Riddle.",
+      "start": "2026-10-19T01:00:00.000Z",
+      "end": "2026-11-16T01:00:00.000Z",
+      "featured": [
+        {
+          "name": "Vivian",
+          "kind": "awakener"
+        },
+        {
+          "name": "The Seer's Riddle",
+          "kind": "wheel"
+        }
+      ],
+      "rateUps": [
+        {
+          "kind": "awakener",
+          "title": "Indolent Sorceress",
+          "name": "Vivian"
+        },
+        {
+          "kind": "wheel",
+          "title": "Putrefying Irrigation",
+          "name": "The Seer's Riddle"
+        }
+      ]
+    },
+    {
+      "id": "triune-verdant-261102",
+      "title": "Triune Verdant",
+      "type": "rerun",
+      "description": "Three rerun banners featuring Pickman, Tulu and Lily.",
+      "start": "2026-11-02T01:00:00.000Z",
+      "end": "2026-11-30T01:00:00.000Z",
+      "rateUps": [
+        {
+          "kind": "awakener",
+          "title": "Daubed in Nightmares",
+          "name": "Pickman"
+        },
+        {
+          "kind": "awakener",
+          "title": "When Stars Align",
+          "name": "Tulu"
+        },
+        {
+          "kind": "awakener",
+          "title": "Unstained Blossom",
+          "name": "Lily"
+        }
+      ]
+    },
+    {
+      "id": "sylvan-omen-261102",
+      "title": "Sylvan Omen",
+      "type": "rerun",
+      "description": "Three rerun banners featuring the Wheels Paradoxical Realism, Hymn of the Sovereign and Grace Through Pain.",
+      "start": "2026-11-02T01:00:00.000Z",
+      "end": "2026-11-30T01:00:00.000Z",
+      "rateUps": [
+        {
+          "kind": "wheel",
+          "title": "Delirious Duality",
+          "name": "Paradoxical Realism"
+        },
+        {
+          "kind": "wheel",
+          "title": "Dark Sea Whispers",
+          "name": "Hymn of the Sovereign"
+        },
+        {
+          "kind": "wheel",
+          "title": "Untainted Hope",
+          "name": "Grace Through Pain"
+        }
+      ]
+    },
+    {
+      "id": "kaleido-fl-261116",
+      "title": "Kaleido Recollections: Faded Legacy",
+      "type": "combo",
+      "description": "Limited Faded Legacy Awakeners and Wheels.",
+      "start": "2026-11-16T01:00:00.000Z",
+      "end": "2026-11-30T01:00:00.000Z",
+      "pools": [
+        {
+          "label": "Awakeners",
+          "names": [
+            "Lily",
+            "24",
+            "Ryker",
+            "Hameln",
+            "Tawil",
+            "Tulu",
+            "Murphy",
+            "Miryam",
+            "Sorel",
+            "Salvador",
+            "Thais",
+            "Helot: Catena",
+            "Daffodil",
+            "Wanda",
+            "Horla"
+          ]
+        },
+        {
+          "label": "Wheels",
+          "names": [
+            "Grace Through Pain",
+            "Aberrant Devour",
+            "Hour of Fortune",
+            "Eternal Requiem",
+            "Wheel Unseen",
+            "Hymn of the Sovereign",
+            "Shrouded Birth",
+            "Power of the Pious",
+            "By Rose Alone",
+            "Tablet of Scriptures",
+            "Merciful Nurturing",
+            "Drowning in Crimson",
+            "Treasured Rarity",
+            "Queen's Edict",
+            "The Last Verse"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "kaleido-ar-261116",
+      "title": "Kaleido Recollections: Astral Reign",
+      "type": "combo",
+      "description": "Limited Astral Reign Awakeners and Wheels.",
+      "start": "2026-11-16T01:00:00.000Z",
+      "end": "2026-11-30T01:00:00.000Z",
+      "pools": [
+        {
+          "label": "Awakeners",
+          "names": [
+            "Doll: Inferno",
+            "Kathigu-Ra",
+            "Mouchette",
+            "Lotan: Cetarchon",
+            "Ogier: Oathbound",
+            "Vivian",
+            "Pickman",
+            "Doresain",
+            "Xu",
+            "Saya",
+            "Caraboo",
+            "Corposant",
+            "Vortice",
+            "Murphy: Fauxborn",
+            "Pontos",
+            "Clementine",
+            "Castor",
+            "Pollux",
+            "Arachne"
+          ]
+        },
+        {
+          "label": "Wheels",
+          "names": [
+            "Manikin of Oblivion",
+            "Amber-Tinted Death",
+            "Doomsday Rampage",
+            "Cetus Occasus",
+            "Ever Sunward",
+            "The Seer's Riddle",
+            "Paradoxical Realism",
+            "Kiss of Repose",
+            "Vain Regrets",
+            "Fragrant Morphogenesis",
+            "Honeyed Deceit",
+            "Flamebound Navigator",
+            "The Faraway Eden",
+            "Uteri Somnia",
+            "Living Cage",
+            "Veiled Anguish",
+            "Unbearable Freedom",
+            "Twisted Knight Ballad",
+            "Eternal Weave"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "galaxy-shines-261130",
+      "title": "When the Galaxy Shines",
+      "type": "daily",
+      "description": "Separate Awakener and Wheel banners rotate daily.\nEach pair is available for 24 hours from the daily reset at 09:00 (UTC+8). Tulu and Hymn of the Sovereign return on the final day.",
+      "start": "2026-11-30T01:00:00.000Z",
+      "end": "2027-01-04T01:00:00.000Z"
+    },
+    {
+      "id": "stars-bloom-faded-261130",
+      "title": "Stars in Full Bloom: Faded Legacy",
+      "type": "premium",
+      "description": "Guaranteed limited SSRs with triple copies.\nOne paid five-pull per realm. It grants two limited SSR Awakeners and three limited SSR Wheels, with three copies of each result.\nDuplicates are possible. Each pull checks your current collection and prioritizes Awakeners below max Psyche Surge and Wheels below max Ascension.",
+      "start": "2026-11-30T01:00:00.000Z",
+      "end": "2027-01-04T01:00:00.000Z"
+    },
+    {
+      "id": "stars-bloom-astral-261130",
+      "title": "Stars in Full Bloom: Astral Reign",
+      "type": "premium",
+      "description": "Guaranteed limited SSRs with triple copies.\nOne paid five-pull per realm. It grants two limited SSR Awakeners and three limited SSR Wheels, with three copies of each result.\nDuplicates are possible. Each pull checks your current collection and prioritizes Awakeners below max Psyche Surge and Wheels below max Ascension.",
+      "start": "2026-11-30T01:00:00.000Z",
+      "end": "2027-01-04T01:00:00.000Z"
+    },
+    {
+      "id": "godking-duo-261130",
+      "title": "The Long Vigil / Celestial Diadem",
+      "type": "awaken",
+      "description": "Separate rate-up Awakenings for Tulu: Godking and A Sleepless Wish.\nThe first clear of Godking's Lord of the Stars trial awards 40 Silver and 1 Luminous Core.",
+      "start": "2026-11-30T01:00:00.000Z",
+      "end": "2027-01-04T01:00:00.000Z",
+      "featured": [
+        {
+          "name": "Tulu: Godking",
+          "kind": "awakener"
+        },
+        {
+          "name": "A Sleepless Wish",
+          "kind": "wheel"
+        }
+      ],
+      "rateUps": [
+        {
+          "kind": "awakener",
+          "title": "The Long Vigil",
+          "name": "Tulu: Godking"
+        },
+        {
+          "kind": "wheel",
+          "title": "Celestial Diadem",
+          "name": "A Sleepless Wish"
+        }
+      ]
+    }
+  ],
+  "events": [
+    {
+      "id": "mirrored-prisoner-261005",
+      "title": "Mirrored Prisoner",
+      "category": "gameplay-event",
+      "description": "SR Wheel copies and a limited Castor avatar.\nClear Skybound Spirit and complete achievements. Shop exchanges and achievement claims stay open until Nov 9.\nClear Beyond the Skies: Part I for the Derision of Destiny Posse.",
+      "start": "2026-10-05T01:00:00.000Z",
+      "end": "2026-11-02T01:00:00.000Z"
+    },
+    {
+      "id": "sneaky-witch-261012",
+      "title": "Sneaky Witch O'Clock",
+      "category": "preorder",
+      "description": "100 Silver free. Preorder to unlock 2,000 Silver on purchase and six later claims.",
+      "start": "2026-10-12T01:00:00.000Z",
+      "end": "2026-11-16T01:00:00.000Z"
+    },
+    {
+      "id": "then-there-were-none-261019",
+      "title": "And Then There Were None",
+      "category": "gameplay-event",
+      "description": "SR Wheel copies and a limited Vivian avatar.\nClear event stages and complete achievements. Each cauldron draw gives five rewards for 750 matching Toad Tokens.\nShop exchanges and achievement claims stay open until Nov 23. Clear Princess Diary for the Nightborn Evil Posse.",
+      "start": "2026-10-19T01:00:00.000Z",
+      "end": "2026-11-16T01:00:00.000Z"
+    },
+    {
+      "id": "soul-anatomist-261019",
+      "title": "Soul Anatomist",
+      "category": "wheel-event",
+      "description": "Earn 4 free copies of Imago's Clinic.\nPremium Archives adds 12 more copies.",
+      "start": "2026-10-19T01:00:00.000Z",
+      "end": "2026-11-16T01:00:00.000Z"
+    },
+    {
+      "id": "mythag-gifts-261019",
+      "title": "Gifts from Mythag",
+      "category": "login",
+      "description": "10 Luminous Cores across the first seven logins.\nLogin days don't have to be consecutive.",
+      "start": "2026-10-19T01:00:00.000Z",
+      "end": "2026-11-16T01:00:00.000Z"
+    },
+    {
+      "id": "curriculum-261019",
+      "title": "Curriculum Honor: Term 39",
+      "category": "curriculum",
+      "description": "Seasonal battle pass.\nDaily and weekly tasks grant Topic EXP. Premium includes Advanced Topics and adds the term's exclusive rewards.",
+      "start": "2026-10-19T01:00:00.000Z",
+      "end": "2026-11-16T01:00:00.000Z"
+    },
+    {
+      "id": "no-candy-no-tricks-261019",
+      "title": "No Candy, No Tricks",
+      "category": "skin",
+      "description": "Murphy's 4☆ outfit rerun.\nThe first draw is free. Candy Snatcher can drop starting on draw 5 (480 Silver Prime total). Prizes don't repeat; ten draws (1,980 Silver Prime total) guarantee every prize. If you already own the outfit, its prize gives a Soul Rewind Core instead.\nUnused Spooky Pumpkin Candy is refunded by mail at its purchase price.",
+      "start": "2026-10-19T01:00:00.000Z",
+      "end": "2026-11-16T01:00:00.000Z"
+    },
+    {
+      "id": "pickman-canvas-261102",
+      "title": "Dark Side of the Canvas",
+      "category": "gameplay-event",
+      "description": "SR Wheel copies and a limited Pickman avatar.\nClear Bizarre Sketch and complete achievements. Each draw at Pickman's Studio gives five rewards for 750 of the matching paint.\nClear Ghastly Canvas for the Void Hues Posse. Story progress carries over.",
+      "start": "2026-11-02T01:00:00.000Z",
+      "end": "2026-11-30T01:00:00.000Z"
+    },
+    {
+      "id": "constellated-memories-261116",
+      "title": "Constellated Memories",
+      "category": "milestone",
+      "description": "Five free pulls daily.\nClaim one daily Awaken ×5 on either Kaleido Recollections banner. Pulls on both banners count toward the same event milestones.",
+      "start": "2026-11-16T01:00:00.000Z",
+      "end": "2026-11-30T01:00:00.000Z"
+    },
+    {
+      "id": "cuckoo-at-seven-261116",
+      "title": "Cuckoo at Seven",
+      "category": "skin",
+      "description": "Free Lily outfit.\nComplete all five missions for the outfit and 10 Pure Cores.",
+      "start": "2026-11-16T01:00:00.000Z",
+      "end": "2026-11-30T01:00:00.000Z"
+    },
+    {
+      "id": "aquamarine-dream-261116",
+      "title": "Aquamarine Dream",
+      "category": "wheel-event",
+      "description": "Earn 4 free copies of Next Time It Rains.\nPremium Archives adds 12 more copies.",
+      "start": "2026-11-16T01:00:00.000Z",
+      "end": "2026-11-30T01:00:00.000Z"
+    },
+    {
+      "id": "mythag-gifts-261116",
+      "title": "Gifts from Mythag",
+      "category": "login",
+      "description": "10 Luminous Cores across the first seven logins.\nLater logins award Rose Scrip and Investigation Badges. Login days don't have to be consecutive.",
+      "start": "2026-11-16T01:00:00.000Z",
+      "end": "2026-11-30T01:00:00.000Z"
+    },
+    {
+      "id": "curriculum-261116",
+      "title": "Curriculum Honor: Term 40",
+      "category": "curriculum",
+      "description": "Battle pass with double Topic EXP.\nComplete daily and weekly tasks to earn Topic EXP and unlock rewards as you level up. Basic Topics is free. Advanced Topics unlocks extra level rewards, including an SSR Wheel selector. Premium includes Advanced and adds exclusive cosmetics and an immediate 20-level boost.",
+      "start": "2026-11-16T01:00:00.000Z",
+      "end": "2026-11-30T01:00:00.000Z"
+    },
+    {
+      "id": "homecoming-stars-261121",
+      "title": "Homecoming Stars",
+      "category": "preorder",
+      "description": "100 Silver free. Preorder to unlock 2,000 Silver on purchase and six later claims.",
+      "start": "2026-11-21T01:00:00.000Z",
+      "end": "2027-01-04T01:00:00.000Z"
+    },
+    {
+      "id": "mythag-gifts-261130",
+      "title": "Gifts from Mythag",
+      "category": "login",
+      "description": "Daily login rewards include 10 Luminous Cores and 10 Ethereal Cores.\nRewards unlock in order as you log in. Login days don't have to be consecutive.",
+      "start": "2026-11-30T01:00:00.000Z",
+      "end": "2027-01-04T01:00:00.000Z"
+    },
+    {
+      "id": "curriculum-261130",
+      "title": "Curriculum Honor: Term 41",
+      "category": "curriculum",
+      "description": "Seasonal battle pass with expanded rewards.\nDaily and weekly tasks grant Topic EXP. Basic Topics is free. Advanced unlocks extra level rewards, including an SSR Wheel selector. Premium includes Advanced and adds exclusive cosmetics.",
+      "start": "2026-11-30T01:00:00.000Z",
+      "end": "2027-01-04T01:00:00.000Z"
+    },
+    {
+      "id": "lucky-winner-261130",
+      "title": "Lucky Winner",
+      "category": "wheel-event",
+      "description": "Earn 4 free copies of Stakes of Wisdom.\nExcess copies convert to one Fate Rewind Shard each.",
+      "start": "2026-11-30T01:00:00.000Z",
+      "end": "2027-01-04T01:00:00.000Z"
+    },
+    {
+      "id": "heure-du-the-261130",
+      "title": "L'Heure du Thé",
+      "category": "wheel-event",
+      "description": "Earn 4 free copies of Private Afternoon.\nExcess copies convert to one Fate Rewind Shard each.",
+      "start": "2026-11-30T01:00:00.000Z",
+      "end": "2027-01-04T01:00:00.000Z"
+    },
+    {
+      "id": "blossom-court-261130",
+      "title": "Blossom Court",
+      "category": "wheel-event",
+      "description": "Earn 4 free copies of Sakura Reveries.\nExcess copies convert to one Fate Rewind Shard each.",
+      "start": "2026-11-30T01:00:00.000Z",
+      "end": "2027-01-04T01:00:00.000Z"
+    },
+    {
+      "id": "sleepless-oath-261130",
+      "title": "The Sleepless Oath",
+      "category": "anniversary",
+      "description": "Up to 300 free Ethereal Cores.\nLog in and clear the Faded Legacy and Astral Reign arcs. Premium Archives adds rewards for the same objectives.",
+      "start": "2026-11-30T01:00:00.000Z",
+      "end": "2027-03-15T01:00:00.000Z"
+    },
+    {
+      "id": "beyond-starry-nights-261130",
+      "title": "Beyond the Starry Nights",
+      "category": "anniversary",
+      "description": "Up to 16 copies of A Shore Unreached.\nEach of your first 16 logins awards one copy. Login days don't have to be consecutive.",
+      "start": "2026-11-30T01:00:00.000Z",
+      "end": "2027-01-04T01:00:00.000Z"
+    },
+    {
+      "id": "other-shore-261130",
+      "title": "To the Other Shore",
+      "category": "gameplay-event",
+      "description": "16 copies of A Deathless Dream and a limited Tulu: Godking avatar.\nFive Nameless Arrival stages open two days apart. Own Tulu: Godking, A Sleepless Wish, or A Deathless Dream to boost Lost Imprint drops; they do not have to be in your lineup.",
+      "start": "2026-11-30T01:00:00.000Z",
+      "end": "2027-01-04T01:00:00.000Z"
+    },
+    {
+      "id": "ex-stellis-261130",
+      "title": "Ex Stellis",
+      "category": "milestone",
+      "description": "Astral Reign selectors and a limited avatar frame from Prime Extraction.\nMilestones count the base Silver Prime purchased, not Prime spent. Regular top-up bonuses and first-purchase matching do not count.",
+      "start": "2026-11-30T01:00:00.000Z",
+      "end": "2027-01-04T01:00:00.000Z"
+    },
+    {
+      "id": "end-astral-sea-261207",
+      "title": "End of the Astral Sea",
+      "category": "raid",
+      "description": "Server-wide raid across two fronts.\nEach front has 50,000 shared wins per Avatar for the first three bosses and 100,000 for its Final Avatar. Each win awards Silver and one random drop while stock lasts. Depleting a boss's stock closes its Avatar stage and opens its Final Battle early. Each Final Battle can be cleared once per Keeper.\nBygone Front opens Dec 7 and Doomsday Front opens Dec 14. Their Final Avatars open Dec 11 and Dec 18 respectively, or earlier if all three other Avatar stocks are depleted on that front. All Final Battles open by Dec 21. Server clears also unlock the latter half of Advent of the Divine Realm.\nAffinity gains are doubled. Support is required; each mutual Keeper can support you once across both fronts. Keeper and Awakener levels are fixed at 70, with Skills, Madness Omen, and Soulforge Aptitude fixed at 6, 12, and 10.",
+      "start": "2026-12-07T01:00:00.000Z",
+      "end": "2027-01-04T01:00:00.000Z"
+    }
+  ],
+  "patches": [
+    {
+      "id": "patch-anniversary-2026",
+      "title": "Anniversary",
+      "kind": "anniversary",
+      "start": "2026-11-30T01:00:00.000Z",
+      "end": "2027-01-04T01:00:00.000Z",
+      "note": "The Astral Reign finale begins; its second half unlocks after server-wide raid clears. First top-up bonuses reset for every Prime Extraction tier."
+    }
+  ]
+}

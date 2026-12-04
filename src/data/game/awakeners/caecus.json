@@ -1,0 +1,629 @@
+{
+  "id": "awakener-0006",
+  "slug": "caecus",
+  "name": "Caecus",
+  "displayName": "Caecus",
+  "realm": "AEQUOR",
+  "rarity": "SSR",
+  "type": "WARDEN",
+  "availability": "PERMANENT",
+  "releaseDate": "2023-11-29",
+  "faction": "Hybrid",
+  "tags": [
+    "vulnerable",
+    "counter",
+    "str-up",
+    "tentacle-dmg",
+    "dispel",
+    "heal",
+    "tentacles"
+  ],
+  "lineupToken": "L",
+  "ingameId": "O04",
+  "images": {
+    "card": "assets/game/awakeners/caecus-card.webp",
+    "portrait": "assets/game/awakeners/caecus.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0053"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/caecus",
+  "profile": {
+    "title": "Caecus",
+    "gender": "Male",
+    "birthday": "11-Nov",
+    "voiceActor": "Hoshino Keigo"
+  },
+  "stats": {
+    "base": {
+      "CON": 41,
+      "ATK": 33,
+      "DEF": 36
+    },
+    "scaling": {
+      "CON": 1.95,
+      "ATK": 1.55,
+      "DEF": 1.7
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 15,
+      "RealmMastery": 2,
+      "SigilYield": 1.2,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 0,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 0,
+      "RealmMastery": 2,
+      "SigilYield": 1.2,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.caecus.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG, which enjoys a [Arg3]% {Counter} bonus. Caecus obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "0",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.caecus.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Caecus obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.caecus.protective-scales",
+      "name": "Protective Scales",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Until the start of next turn, {Counter} and Tentacle {Counter} trigger an additional [Arg2] {plural:[Arg2]|time|times}, dealing 50% DMG. Obtain [Power:Arg3] {STR}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "1"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "4.8",
+              "5.6",
+              "6.4",
+              "7.2",
+              "8"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.caecus.shattered-halberd",
+      "name": "Shattered Halberd",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG and gain an equal amount of {Counter}, enjoying a 50% {Tentacle DMG} bonus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.caecus.metamorphosed-body",
+      "name": "Metamorphosed Body",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Caecus gains [Energy:Arg1] Aliemus. {Rouse}: Gain 1 Tentacle. Whenever Caecus plays 1 card, restore [Heal:Arg2] HP and gain [Counterattack:Arg3] {plural:[Counterattack:Arg3]|stack|stacks} of {Counter}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "7",
+              "8.4",
+              "9.8",
+              "11.2",
+              "12.6",
+              "14"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.caecus.bloodline-of-heresy",
+      "name": "Bloodline of Heresy",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Restore [Heal:Arg3] HP and dispel your own {Weakness} State, inflicting [Arg4] {plural:[Arg4]|stack|stacks} of {Vulnerable} on all enemies. {Tentacle DMG} +[TentaclePower:Arg1]. {Counter} +[Counterattack:Arg2]. Before the start of your next turn, each time you take Active DMG, 1 Tentacle counters by attacking the attacker.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "24",
+              "28",
+              "32",
+              "36",
+              "40"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "30",
+              "36",
+              "42",
+              "48",
+              "54",
+              "60"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "18",
+              "21",
+              "24",
+              "27",
+              "30"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          },
+          "Arg4": {
+            "kind": "fixed",
+            "value": "1"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.caecus.unbending-resolve",
+      "name": "Unbending Resolve",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "One Tentacle attacks 5 times, obtaining a 25% {Counter} to DMG dealt."
+      }
+    }
+  ],
+  "derivedSkills": [],
+  "talents": [
+    {
+      "id": "talent.caecus.rebellious-spikes",
+      "name": "Rebellious Spikes",
+      "family": "passive",
+      "desc": {
+        "template": "For every 1% Sigil Yield that Caecus has, \"Basic Strike\" enjoys a 1% {Counter} bonus."
+      }
+    },
+    {
+      "id": "talent.caecus.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.caecus.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nThe first Caecus Command Card played each turn restores HP equal to [Arg3]% of his CON. The Tentacle attack and {Counter} effect of {Bloodline of Heresy} additionally deal [Arg4]% DMG.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "17",
+              "19",
+              "21",
+              "23",
+              "25",
+              "27",
+              "29",
+              "31",
+              "35"
+            ]
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "100",
+              "110",
+              "120",
+              "130",
+              "140",
+              "150",
+              "160",
+              "170",
+              "180",
+              "200"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.caecus.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "linear",
+            "base": "4",
+            "gain": "4"
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "linear",
+            "base": "4",
+            "gain": "3"
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "7",
+              "11",
+              "14",
+              "17"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.caecus.bloodline-awaken",
+      "name": "Bloodline Awaken",
+      "slot": "E1",
+      "desc": {
+        "template": "{Shattered Halberd} grants [Arg1] Aliemus. (effect scales with {Shattered Halberd} skill level)",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "16",
+              "17",
+              "18",
+              "19",
+              "20"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "enlighten.caecus.spike-amalgamation",
+      "name": "Spike Amalgamation",
+      "slot": "E2",
+      "desc": {
+        "template": "{Protective Scales} Shield Generation 20% and gains {Retain}."
+      }
+    },
+    {
+      "id": "enlighten.caecus.outcasts-anguish",
+      "name": "Outcast's Anguish",
+      "slot": "E3",
+      "desc": {
+        "template": "Restores HP equal to 7.5% of CON at turn end."
+      }
+    },
+    {
+      "id": "enlighten.caecus.unbending-resolve",
+      "name": "Unbending Resolve",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "One Tentacle attacks 5 times, obtaining a 25% {Counter} to DMG dealt."
+      }
+    },
+    {
+      "id": "enlighten.caecus.fury-of-the-inchoate",
+      "name": "Fury of the Inchoate",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Metamorphosed Body} is enhanced: After Caecus plays a card, 1 Tentacle performs an attack and gains {Counter} equal to 50% of DMG dealt."
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "id": "overlay.caecus.outcasts-anguish",
+      "name": "Outcast's Anguish",
+      "type": "mechanic",
+      "desc": {
+        "template": "Restores HP equal to 7.5% of CON at turn end."
+      }
+    }
+  ],
+  "builds": [
+    {
+      "id": "defence",
+      "label": "Defence",
+      "covenantIds": [
+        "covenant-0018",
+        "covenant-0008"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0053"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0122"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0091"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0095",
+            "wheel-0089",
+            "wheel-0081",
+            "wheel-0078"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "KEYFLARE_REGEN"
+        ],
+        [
+          "ALIEMUS_REGEN",
+          "DMG_AMP"
+        ]
+      ],
+      "wheelMainstats": [
+        "KEYFLARE_REGEN",
+        "ALIEMUS_REGEN",
+        "DMG_AMP"
+      ]
+    },
+    {
+      "id": "counter-carry",
+      "label": "Counter Carry",
+      "covenantIds": [
+        "covenant-0014",
+        "covenant-0020"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0121"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0055"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0084"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "CRIT_RATE"
+        ],
+        [
+          "CRIT_DMG"
+        ],
+        [
+          "KEYFLARE_REGEN"
+        ]
+      ],
+      "wheelMainstats": [
+        "CRIT_RATE",
+        "CRIT_DMG"
+      ]
+    }
+  ]
+}

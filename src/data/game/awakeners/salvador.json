@@ -1,0 +1,702 @@
+{
+  "id": "awakener-0044",
+  "slug": "salvador",
+  "name": "Salvador",
+  "displayName": "Salvador",
+  "realm": "CARO",
+  "rarity": "SSR",
+  "type": "WARDEN",
+  "availability": "LIMITED_FADED_LEGACY",
+  "releaseDate": "2024-04-04",
+  "faction": "Out of the Aeon",
+  "tags": [
+    "weakness",
+    "vulnerable",
+    "barrier",
+    "str-up",
+    "prepare",
+    "heal",
+    "self-harm"
+  ],
+  "lineupToken": "Q",
+  "ingameId": "B02",
+  "images": {
+    "card": "assets/game/awakeners/salvador-card.webp",
+    "portrait": "assets/game/awakeners/salvador.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0002",
+    "wheel-0095"
+  ],
+  "posseIds": [
+    "posse-0020"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/salvador",
+  "profile": {
+    "title": "Salvador",
+    "gender": "Male",
+    "birthday": "30-May",
+    "voiceActor": "Kusunoki Taiten"
+  },
+  "stats": {
+    "base": {
+      "CON": 45,
+      "ATK": 29,
+      "DEF": 45
+    },
+    "scaling": {
+      "CON": 2.1,
+      "ATK": 1.35,
+      "DEF": 2.1
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 15,
+      "RealmMastery": 2,
+      "SigilYield": 1.2,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 0,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 0,
+      "RealmMastery": 2,
+      "SigilYield": 1.2,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.salvador.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Salvador obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.salvador.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Salvador obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.salvador.blessed-are-the-bones",
+      "name": "Blessed are the Bones",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "desc": {
+        "template": "{Weakness} all enemies for 1 turn. {Embryo Fusion} +[Arg1]. Accumulate [Heal:Arg2] {plural:[Heal:Arg2]|point|points} of {Crimson Furnace}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "27",
+              "29",
+              "31",
+              "33",
+              "35"
+            ]
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "18",
+              "21.6",
+              "25.2",
+              "28.8",
+              "32.4",
+              "36"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.salvador.end-of-suffering",
+      "name": "End of Suffering",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain"
+      ],
+      "desc": {
+        "template": "Choose: {Dedication}, {Liberation}, or {Redemption}. Gain [Energy:Arg5] Aliemus. Deal [Damage:Arg1] DMG to all enemies; for every 1 healing accumulated from the {Crimson Furnace} during this battle, increase DMG by [Float:Arg2].",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "45",
+              "54",
+              "63",
+              "72",
+              "81",
+              "90"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "0.75",
+              "0.8",
+              "0.85",
+              "0.9",
+              "0.95",
+              "1"
+            ]
+          },
+          "Arg5": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "16",
+              "17",
+              "18",
+              "19",
+              "20"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.salvador.benediction",
+      "name": "Benediction",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "3",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Salvador gains [Energy:Arg1] Aliemus. {Rouse}: Place 1 {Sanctuary of Mercy} into hand. at turn end, gain [Power:Arg2] {STR}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.salvador.he-who-protects",
+      "name": "He Who Protects",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "[{Devour}: Gain [Power:Arg1] Temporary {STR}, +[Arg4]% Temporary Crit. Rate.] Gain [Block:Arg2] Shield. Apply {Vulnerable} to all enemies for 1 turn. Until the start of the next turn, [Arg3]% of the DMG taken will be converted to {Crimson Furnace}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "18",
+              "21",
+              "24",
+              "27",
+              "30"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ],
+            "suffix": "%"
+          },
+          "Arg4": {
+            "kind": "fixed",
+            "value": "25",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.salvador.rite-of-creation",
+      "name": "Rite of Creation",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "DMG Taken → {Crimson Furnace} conversion effect +250%. \"Basic Strike\" and {End of Suffering} enjoy an additional 100% {STR} bonus. Within this exploration, {Crimson Furnace} Limit +2% of Max HP, up to 10%."
+      }
+    }
+  ],
+  "derivedSkills": [
+    {
+      "id": "derived.salvador.dedication",
+      "name": "Dedication",
+      "fromSkillId": "skill.salvador.end-of-suffering",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "desc": {
+        "template": "Heal with blood. After dealing DMG, lose 10% of current HP and gain an equivalent amount of {Crimson Furnace}."
+      }
+    },
+    {
+      "id": "derived.salvador.liberation",
+      "name": "Liberation",
+      "fromSkillId": "skill.salvador.end-of-suffering",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "desc": {
+        "template": "Pain for pain. Consume all remaining {Crimson Furnace}. DMG dealt +3 (+9 during a Boss Battle) for each point consumed. For every 1% Max HP of {Crimson Furnace} consumed, Final DMG +[Arg5]%.",
+        "args": {
+          "Arg5": {
+            "kind": "fixed",
+            "value": "2",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.salvador.redemption",
+      "name": "Redemption",
+      "fromSkillId": "skill.salvador.end-of-suffering",
+      "family": "command",
+      "types": [
+        "derived"
+      ],
+      "desc": {
+        "template": "{derived:Redemption} through faith. Consume all remaining {Crimson Furnace}. Gain Shield equal to 150% of the consumed amount. This Shield is unaffected by Shield Bonuses or Debuffs and ignores Shield Caps."
+      }
+    },
+    {
+      "id": "derived.salvador.sanctuary-of-mercy",
+      "name": "Sanctuary of Mercy",
+      "fromSkillId": "skill.salvador.benediction",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "0",
+      "keywords": [
+        "exhaust",
+        "retain"
+      ],
+      "desc": {
+        "template": "Gain [Arg1] {plural:[Arg1]|stack|stacks} of Temporary {Barrier}, {Embryo Fusion} +[Arg2].",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "1"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "100"
+          }
+        }
+      }
+    }
+  ],
+  "talents": [
+    {
+      "id": "talent.salvador.origin-of-all-life",
+      "name": "Origin of All Life",
+      "family": "passive",
+      "desc": {
+        "template": "For every 1% Sigil Yield attribute Salvador possesses, the maximum of the {Crimson Furnace} +0.15% Max HP."
+      }
+    },
+    {
+      "id": "talent.salvador.shepard-of-the-souls",
+      "name": "Shepard of the Souls",
+      "family": "passive",
+      "desc": {
+        "template": "Salvador's Furnace HP Recovery benefits from the HP Recovery bonus."
+      }
+    },
+    {
+      "id": "talent.salvador.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.salvador.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nAfter selecting {Perception} in {Ashen Ruins}, Max HP +[Arg3]% of original Max HP.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "2.5",
+              "2.75",
+              "3",
+              "3.25",
+              "3.5",
+              "3.75",
+              "4",
+              "4.25",
+              "4.5",
+              "5"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.salvador.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "4"
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "6",
+              "9",
+              "11",
+              "14"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "4"
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.salvador.divine-proxy",
+      "name": "Divine Proxy",
+      "slot": "E1",
+      "desc": {
+        "template": "\"Basic Defense\" accumulates a {Crimson Furnace} recovery amount equivalent to CON [Arg1]% (increases with the level of \"Defense\"). For every 2 {Crimson Furnace} recovery accumulated in this battle, increase the DMG of \"Basic Strike\" by 1.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "3.6",
+              "4.2",
+              "4.8",
+              "5.4",
+              "6"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          }
+        }
+      }
+    },
+    {
+      "id": "enlighten.salvador.book-of-genesis",
+      "name": "Book of Genesis",
+      "slot": "E2",
+      "desc": {
+        "template": "{Blessed are the Bones} {Embryo Fusion} +15; the accumulated healing from the {Crimson Furnace} increases with the number of turns, increasing each turn by an amount equal to [Arg1]% of CON (increases with the level of {Blessed are the Bones}); {End of Suffering} Crit. Rate +25%, and you obtain {Prepare 1}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "0.75",
+              "0.9",
+              "1.05",
+              "1.2",
+              "1.35",
+              "1.5"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          }
+        }
+      }
+    },
+    {
+      "id": "enlighten.salvador.salvation-bestowal",
+      "name": "Salvation Bestowal",
+      "slot": "E3",
+      "desc": {
+        "template": "At turn start, accumulate {Crimson Furnace} equal to 6% of CON. Exalt {He Who Protects} grants Salvador a 35% Temporary Crit. DMG increase."
+      }
+    },
+    {
+      "id": "enlighten.salvador.rite-of-creation",
+      "name": "Rite of Creation",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "DMG Taken → {Crimson Furnace} conversion effect +250%. \"Basic Strike\" and {End of Suffering} enjoy an additional 100% {STR} bonus. Within this exploration, {Crimson Furnace} Limit +2% of Max HP, up to 10%."
+      }
+    },
+    {
+      "id": "enlighten.salvador.bitter-eucharist",
+      "name": "Bitter Eucharist",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Benediction} is enhanced: {Crimson Furnace} accumulated by {He Who Protects} and {Blessed are the Bones} +25%. When {derived:Liberation} is selected for {End of Suffering}, every 1% Max HP consumed from Furnace improves Final DMG from 2% to 5%."
+      }
+    }
+  ],
+  "overlays": [],
+  "builds": [
+    {
+      "id": "support",
+      "label": "Support",
+      "covenantIds": [
+        "covenant-0009",
+        "covenant-0008"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0002"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0014"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0089"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0095",
+            "wheel-0035"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "KEYFLARE_REGEN"
+        ]
+      ],
+      "wheelMainstats": [
+        "KEYFLARE_REGEN"
+      ]
+    },
+    {
+      "id": "dps",
+      "label": "DPS",
+      "covenantIds": [
+        "covenant-0009",
+        "covenant-0014"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0002"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0055"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0083"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0035"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "CRIT_RATE",
+          "CRIT_DMG"
+        ],
+        [
+          "KEYFLARE_REGEN"
+        ]
+      ],
+      "wheelMainstats": [
+        "CRIT_RATE",
+        "CRIT_DMG"
+      ]
+    }
+  ]
+}

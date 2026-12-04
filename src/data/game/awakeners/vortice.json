@@ -1,0 +1,566 @@
+{
+  "id": "awakener-0055",
+  "slug": "vortice",
+  "name": "Vortice",
+  "displayName": "Vortice",
+  "realm": "AEQUOR",
+  "rarity": "SSR",
+  "type": "ASSAULT",
+  "availability": "LIMITED_ASTRAL_REIGN",
+  "releaseDate": "2026-03-09",
+  "faction": "The Fools",
+  "tags": [
+    "tentacle-dmg",
+    "pursuit",
+    "fixed-dmg",
+    "aftershock",
+    "dispel",
+    "divine-realm"
+  ],
+  "isDivine": true,
+  "lineupToken": "xi",
+  "ingameId": "O11",
+  "images": {
+    "card": "assets/game/awakeners/vortice-card.webp",
+    "portrait": "assets/game/awakeners/vortice.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0060",
+    "wheel-0119"
+  ],
+  "posseIds": [
+    "posse-0049"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/vortice",
+  "profile": {
+    "title": "Vortice",
+    "gender": "Female",
+    "birthday": "13-Jul",
+    "voiceActor": "Matsumoto Nanami"
+  },
+  "stats": {
+    "base": {
+      "CON": 35,
+      "ATK": 42,
+      "DEF": 29
+    },
+    "scaling": {
+      "CON": 1.65,
+      "ATK": 2,
+      "DEF": 1.35
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 16.2,
+      "RealmMastery": 4,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 0,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 1.2,
+      "RealmMastery": 4,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.vortice.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Vortice obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.vortice.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Vortice gains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.vortice.charge",
+      "name": "Charge!",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "desc": {
+        "template": "Gain [Energy:Arg1] Aliemus, the next Vortice Exalt Crit. Rate +[Arg2]%. {Aftershock}: other Awakeners gain [Energy:Arg3] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "50",
+              "55",
+              "60",
+              "65",
+              "70",
+              "75"
+            ]
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "27",
+              "29",
+              "31",
+              "33",
+              "35"
+            ],
+            "suffix": "%"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.vortice.reload",
+      "name": "Reload!",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain"
+      ],
+      "desc": {
+        "template": "Gain 1 stack of {Vortex Reload}, {Useable 3 times}."
+      }
+    },
+    {
+      "id": "skill.vortice.here-it-goes",
+      "name": "HERE IT GOES!",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Vortice gains [Arg5]% Base Aliemus. {Rouse}: Draw 1 {Reload!}. After Vortice Unleashes a {Pursuit}, the next Vortice Exalt additionally gains [Arg2]% {Tentacle DMG} Bonus, stacking up to [Arg3] {plural:[Arg3]|time|times}.",
+        "args": {
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "100",
+              "110",
+              "120",
+              "130",
+              "140",
+              "150"
+            ],
+            "suffix": "%"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "5"
+          },
+          "Arg5": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ],
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.vortice.abyssal-vortex-cannon",
+      "name": "Abyssal! Vortex! Cannon!",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "200",
+      "desc": {
+        "template": "Dispel {Burn} from all cards in hand. Deal DMG equal to [Arg7]% {Tentacle DMG} Bonus to all enemies, dealing 2× DMG to the enemy with the highest HP. Sacrifice up to 3 additional Permanent Tentacles, each increasing this Exalt's Crit. DMG by +50%.",
+        "args": {
+          "Arg7": {
+            "kind": "scaling",
+            "values": [
+              "500",
+              "550",
+              "600",
+              "650",
+              "700",
+              "750"
+            ],
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.vortice.moskstraumen-boom",
+      "name": "Moskstraumen! BOOM!",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "The Crit. DMG gained per Tentacle Sacrificed is doubled. The next 5 {derived:Vortex! Shell!} unleashed trigger 2 times."
+      }
+    }
+  ],
+  "derivedSkills": [
+    {
+      "id": "derived.vortice.vortex-shell",
+      "name": "Vortex! Shell!",
+      "fromSkillId": "skill.vortice.moskstraumen-boom",
+      "family": "command",
+      "types": [
+        "derived",
+        "pursuit"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Deal [FixedDamage:Arg1] {Fixed DMG} to the enemy with the highest HP, {Tentacle DMG} +[TentaclePower:Arg2].",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "500",
+              "1000",
+              "1500",
+              "2000",
+              "2500",
+              "3000"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "7.5",
+              "9",
+              "10.5",
+              "12",
+              "13.5",
+              "15"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    }
+  ],
+  "talents": [
+    {
+      "id": "talent.vortice.lightless-bottom",
+      "name": "Lightless Bottom",
+      "family": "passive",
+      "desc": {
+        "template": "When Vortice is on the team, the {Aequor Realm} transforms into {overlay:Benthos: Aequor} Realm."
+      }
+    },
+    {
+      "id": "talent.vortice.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Obtain [Arg1] Aliemus after the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.vortice.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\n{derived:Vortex! Shell!} {Fixed DMG} +[Arg3]%.\nVortice removes the target's {Fortress} and \"Temporary {Fortress}\" effects before unleashing Exalt; if successfully removed, this Exalt's Crit. DMG +[Arg4]%.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "80",
+              "92",
+              "104",
+              "116",
+              "128",
+              "140",
+              "152",
+              "164",
+              "176",
+              "200"
+            ]
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "23",
+              "26",
+              "29",
+              "32",
+              "35",
+              "38",
+              "41",
+              "44",
+              "50"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.vortice.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "7",
+              "10",
+              "14",
+              "17"
+            ]
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "linear",
+            "base": "4",
+            "gain": "4"
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "6",
+              "9",
+              "11",
+              "14"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.vortice.endless-tide",
+      "name": "Endless Tide",
+      "slot": "E1",
+      "desc": {
+        "template": "{derived:Vortex! Shell!} additionally deals {Pure DMG} equal to 0.5% Target's Max HP. Realm Mastery +50 after using {Abyssal! Vortex! Cannon!}.\nFor each point of Realm Mastery that Vortice, her WoDs, and Covenants have: {derived:Vortex! Shell!} deals extra {Pure DMG} equal to 0.005% of Target's Max HP, and the Realm Mastery gained after casting {Abyssal! Vortex! Cannon!} is increased by 0.5."
+      }
+    },
+    {
+      "id": "enlighten.vortice.roaring-abyss",
+      "name": "Roaring Abyss",
+      "slot": "E2",
+      "desc": {
+        "template": "Vortice's \"Strike\" and \"Defense\" increase the next Vortice Exalt's Crit. Rate by +10%, and reduce the next {Reload!} Base Arithmetica Cost by 1."
+      }
+    },
+    {
+      "id": "enlighten.vortice.shackled-impulse",
+      "name": "Shackled Impulse",
+      "slot": "E3",
+      "desc": {
+        "template": "{Abyssal! Vortex! Cannon!} now deals 3× DMG to the enemy with the highest HP instead of 2×. For every 20 Aliemus spent, other Awakeners gain 1 Aliemus."
+      }
+    },
+    {
+      "id": "enlighten.vortice.moskstraumen-boom",
+      "name": "Moskstraumen! BOOM!",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "The Crit. DMG gained per Tentacle Sacrificed is doubled. The next 5 {derived:Vortex! Shell!} unleashed trigger 2 times."
+      }
+    },
+    {
+      "id": "enlighten.vortice.bang-pop-boom",
+      "name": "BANG! POP! BOOM!",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {HERE IT GOES!} is enhanced: After {Pursuit}, the next Exalt's {Tentacle DMG} Bonus increases 50%, and the next Exalt deals {Pure DMG} equal to 1% of Max HP to the highest HP enemy, stacking up to 5 times."
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "id": "overlay.vortice.vortex-reload",
+      "name": "Vortex Reload",
+      "type": "mechanic",
+      "desc": {
+        "template": "After other Awakeners unleash Exalt, consume 1 stack, and Vortice unleashes {Vortex! Shell!} as a {Pursuit}."
+      }
+    }
+  ],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0011",
+        "covenant-0001",
+        "covenant-0017"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0060",
+            "wheel-0021"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0126"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0078"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0119"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "REALM_MASTERY"
+        ],
+        [
+          "CRIT_DMG"
+        ],
+        [
+          "KEYFLARE_REGEN"
+        ]
+      ],
+      "wheelMainstats": [
+        "REALM_MASTERY",
+        "CRIT_DMG",
+        "KEYFLARE_REGEN"
+      ]
+    }
+  ]
+}

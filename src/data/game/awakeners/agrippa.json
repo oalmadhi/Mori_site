@@ -1,0 +1,587 @@
+{
+  "id": "awakener-0002",
+  "slug": "agrippa",
+  "name": "Agrippa",
+  "displayName": "Agrippa",
+  "realm": "CARO",
+  "rarity": "SSR",
+  "type": "WARDEN",
+  "availability": "PERMANENT",
+  "releaseDate": "2023-11-29",
+  "faction": "Outlanders",
+  "tags": [
+    "poison",
+    "alert",
+    "str-up",
+    "draw",
+    "spider"
+  ],
+  "lineupToken": "R",
+  "ingameId": "B06",
+  "images": {
+    "card": "assets/game/awakeners/agrippa-card.webp",
+    "portrait": "assets/game/awakeners/agrippa.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0007"
+  ],
+  "posseIds": [
+    "posse-0015"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/agrippa",
+  "profile": {
+    "title": "Agrippa",
+    "gender": "Female",
+    "birthday": "15-Apr",
+    "voiceActor": "Ishikawa Anna"
+  },
+  "stats": {
+    "base": {
+      "CON": 35,
+      "ATK": 30,
+      "DEF": 36
+    },
+    "scaling": {
+      "CON": 1.65,
+      "ATK": 1.4,
+      "DEF": 1.7
+    },
+    "substats": {
+      "CritRate": 6.6,
+      "CritDamage": 50,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 15,
+      "RealmMastery": 0,
+      "SigilYield": 0.6,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 1.6,
+      "CritDamage": 0,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 0,
+      "RealmMastery": 0,
+      "SigilYield": 0.6,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.agrippa.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG [Arg4] {plural:[Arg4]|time|times}. Agrippa gains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          },
+          "Arg4": {
+            "kind": "fixed",
+            "value": "1"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.agrippa.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Agrippa obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.agrippa.reluctant-alms",
+      "name": "Reluctant Alms",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield [Arg3] {plural:[Arg3]|time|times}. Double current {Embryo Fusion}.\n{overlay:Embryo Fusion Double}",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "12.5",
+              "15",
+              "17.5",
+              "20",
+              "22.5",
+              "25"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "1"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.agrippa.colorless-spiral",
+      "name": "Colorless Spiral",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG [Arg3] {plural:[Arg3]|time|times} and inflict an equal amount of {Poison}. Whenever {Devour} is triggered, put {Colorless Spiral} from the Discard pile into your hand.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "18",
+              "21",
+              "24",
+              "27",
+              "30"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "1"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.agrippa.path-of-the-lost",
+      "name": "Path of the Lost",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "1",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Agrippa gains [Energy:Arg1] Aliemus. {Rouse}: {Poison} applied by Agrippa increases by 50%. at turn end, gain [Block:Arg2] Shield.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "12.5",
+              "15",
+              "17.5",
+              "20",
+              "22.5",
+              "25"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.agrippa.pale-blessing",
+      "name": "Pale Blessing",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "[{Devour}: Obtain [Power:Arg1] {STR} and [Arg4] {Alert}.] Gain [Block:Arg2] Shield. Inflict [{Poison}:Arg3] {plural:[{Poison}:Arg3]|stack|stacks} of {Poison} on all enemies.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "40",
+              "48",
+              "56",
+              "64",
+              "72",
+              "80"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "75",
+              "90",
+              "105",
+              "120",
+              "135",
+              "150"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "2",
+              "2.4",
+              "2.8",
+              "3.2",
+              "3.6",
+              "4"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.agrippa.lady-of-labyrinths",
+      "name": "Lady of Labyrinths",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Draw 2 Command Cards from Agrippa that are not Strike or Defense. Reduce the Arithmetica Cost of 2 such cards by 1 this turn. Agrippa deals 1 additional instance of DMG this turn."
+      }
+    }
+  ],
+  "derivedSkills": [],
+  "talents": [
+    {
+      "id": "talent.agrippa.seal-of-the-pact",
+      "name": "Seal of the Pact",
+      "family": "passive",
+      "desc": {
+        "template": "For every 1% Sigil Yield Agrippa and her equipped WoD & Covenant have, the Base Shield of {Pale Blessing} +0.5%, and Base {Poison} +1%."
+      }
+    },
+    {
+      "id": "talent.agrippa.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.agrippa.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nAfter playing {Colorless Spiral} {Embryo Fusion} +[Arg3], up to 5 times per turn.\nAfter triggering {Devour}, reduce the Arithmetica Cost of 1 {Colorless Spiral} in your hand by 1.\nEach time another Awakener triggers {Devour} your next Exalt additionally grants a Shield equal to 33% 1 time and +100% {Poison}.. Stacks up to 3 times.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15",
+              "16",
+              "17",
+              "18",
+              "20"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.agrippa.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "7",
+              "10",
+              "14",
+              "17"
+            ]
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "6",
+              "9",
+              "12",
+              "14"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "7",
+              "11",
+              "14",
+              "17"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.agrippa.the-usurper",
+      "name": "The Usurper",
+      "slot": "E1",
+      "desc": {
+        "template": "{Reluctant Alms} reduces the Arithmetica Cost of the highest-cost card in hand by 1 for this turn."
+      }
+    },
+    {
+      "id": "enlighten.agrippa.ashes-and-skulls",
+      "name": "Ashes and Skulls",
+      "slot": "E2",
+      "desc": {
+        "template": "\"Basic Strike\" and \"Basic Defense\" triggers 20% {Poison} on all enemies."
+      }
+    },
+    {
+      "id": "enlighten.agrippa.spider-queens-kiss",
+      "name": "Spider Queen's Kiss",
+      "slot": "E3",
+      "desc": {
+        "template": "{Colorless Spiral} increases Base DMG by 50%, and playing it grants {Embryo Fusion} +20."
+      }
+    },
+    {
+      "id": "enlighten.agrippa.lady-of-labyrinths",
+      "name": "Lady of Labyrinths",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Draw 2 Command Cards from Agrippa that are not Strike or Defense. Reduce the Arithmetica Cost of 2 such cards by 1 this turn. Agrippa deals 1 additional instance of DMG this turn."
+      }
+    },
+    {
+      "id": "enlighten.agrippa.covenant-of-no-return",
+      "name": "Covenant of No Return",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Path of the Lost} is enhanced: Each time Agrippa inflicts or triggers {Poison}, Shield Generation at turn end +50%. This effect stacks up to 5. {Poison} effect inflicted by Agrippa +50%."
+      }
+    }
+  ],
+  "overlays": [],
+  "builds": [
+    {
+      "id": "dps",
+      "label": "DPS",
+      "covenantIds": [
+        "covenant-0020",
+        "covenant-0017"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0121"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0055"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0083"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "CRIT_RATE"
+        ],
+        [
+          "CRIT_DMG"
+        ],
+        [
+          "KEYFLARE_REGEN"
+        ]
+      ],
+      "wheelMainstats": [
+        "CRIT_RATE",
+        "CRIT_DMG"
+      ]
+    },
+    {
+      "id": "support",
+      "label": "Support",
+      "covenantIds": [
+        "covenant-0018",
+        "covenant-0008"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0014"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0007"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0091"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0095"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "KEYFLARE_REGEN"
+        ],
+        [
+          "SIGIL_YIELD"
+        ],
+        [
+          "DMG_AMP"
+        ]
+      ],
+      "wheelMainstats": [
+        "KEYFLARE_REGEN",
+        "SIGIL_YIELD"
+      ]
+    }
+  ]
+}

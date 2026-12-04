@@ -1,0 +1,1387 @@
+[
+  {
+    "id": "overlay.global.abyss",
+    "name": "Abyss",
+    "type": "mechanic",
+    "desc": {
+      "template": "Odd-numbered turns: Final DMG, {Fixed DMG}, Shield, and HP Recovery are all reduced by [DescArg1]%.\nEven-numbered turns: Aliemus dealt is reduced by [DescArg2]%.",
+      "args": {
+        "DescArg1": {
+          "kind": "fixed",
+          "value": "50",
+          "suffix": "%"
+        },
+        "DescArg2": {
+          "kind": "fixed",
+          "value": "50",
+          "suffix": "%"
+        }
+      }
+    }
+  },
+  {
+    "id": "overlay.global.abyssal-energy",
+    "name": "Abyssal Energy",
+    "type": "mechanic",
+    "desc": {
+      "template": "{Sovereign's Power} gains 1 at turn start, up to 13. {derived:derived.global.sovereigns-power-slumber|Slumber} grants 1 more. Spend 1, 5, or 10 on {derived:derived.global.sovereigns-power-arouse|Arouse} for progressively stronger assistance from Tulu."
+    }
+  },
+  {
+    "id": "overlay.global.aequor",
+    "name": "Aequor",
+    "type": "realm",
+    "aliases": [
+      "Aequor Realm"
+    ],
+    "desc": {
+      "template": "·Tentacle Dominion: At battle start, generate 1 Tentacle. The Tentacle will automatically attack front-row enemies at the end of each turn.\nTentacle Stance is set to the default {Surging Tides} stance at turn start. You can switch the Tentacle Stance once per turn. Switching to {Tranquil Sea} immediately grants Shield equal to 8% of Max HP. Each time the Tentacle attacks, it gains Shield equal to 0.2% of Max HP, but the {Tentacle DMG} for this turn is reduced to 50%. Switching to {Raging Waves} increases the {Tentacle DMG} for this turn to 125%, and increases the DMG dealt by Tentacles' automatic attacks by 25% for this battle. After dealing Active DMG, 1 Tentacle will attack the target enemy, dealing 50% of the {Tentacle DMG}. At turn end, 1 Tentacle will be lost. If still in {Surging Tides} stance at turn end, generate 1 Tentacle at the start of the next turn.\n{Tentacle Gathering}: After using Exalt, the Awakener gains 1 stack of {Tentacle Gathering}. At the end of each turn, for each stack of {Tentacle Gathering}, 1 Tentacle will attack front-row enemies, then the {Tentacle Gathering} is cleared.\nTentacle Crit: Tentacles can score critical hits. The initial Crit. Rate and Crit. DMG are 50% of the total Crit. Rate and Crit. DMG of all Awakeners entering the stage. For each Awakener in the stage that gains 1% Crit. Rate and Crit. DMG, the Tentacle's Crit. Rate and Crit. DMG increase by 0.25%.\n{Aequor} Mastery: For each point of Realm Mastery in the team, after an Awakener uses Exalt, there is a 0.25% chance to gain an additional stack of {Tentacle Gathering} at turn end (chances exceeding 100% can result in multiple stacks). Switching to {Tranquil Sea} immediately grants Shield that +0.01% of Max HP, and the DMG from Tentacle attacks triggered by Active DMG in {Raging Waves} +0.02%.\nPure {Aequor}: If the team consists only of {Aequor} or {Chaos} Awakeners, the effects of {Aequor} Mastery are doubled, and Tentacle Limit +1 at battle start, generating 1 additional Tentacle.\nTentacle Overflow: When Permanent Tentacles exceed the limit, make 1 Tentacle attack 3 times. Increase the Tentacle Limit by 1. Each time this triggers, raising the limit requires one additional trigger."
+    }
+  },
+  {
+    "id": "overlay.global.aftershock",
+    "name": "Aftershock",
+    "type": "mechanic",
+    "desc": {
+      "template": "A card's {Aftershock} effects will trigger whenever it's discarded."
+    }
+  },
+  {
+    "id": "overlay.global.alert",
+    "name": "Alert",
+    "type": "mechanic",
+    "desc": {
+      "template": "Shield gained from sources with {Alert} is increased by 1 for each stack of {Alert}."
+    }
+  },
+  {
+    "id": "overlay.global.ancient-embers",
+    "name": "Ancient Embers",
+    "type": "mechanic",
+    "aliases": [
+      "Old Embers"
+    ],
+    "desc": {
+      "template": "When taking Active DMG or {Tentacle DMG}, remove an equivalent amount of {Ancient Embers} and lose 300% that much HP. Other types of DMG only removes 50% as much {Ancient Embers}. {Ancient Embers} stacks reset each turn."
+    }
+  },
+  {
+    "id": "overlay.global.annihilation",
+    "name": "Annihilation",
+    "type": "mechanic",
+    "desc": {
+      "template": "{Destroy} the leftmost card in {Ultra Space}, and create 1 {derived:Insight}. {Annihilation} can only be used once per turn."
+    }
+  },
+  {
+    "id": "overlay.global.arithmetica-harmony",
+    "name": "Arithmetica Harmony",
+    "type": "mechanic",
+    "desc": {
+      "template": "After playing [DescArg1] {plural:[DescArg1]|Command Card|Command Cards}, enter the {Arithmetica Harmony} state.",
+      "args": {
+        "DescArg1": {
+          "kind": "fixed",
+          "value": "11"
+        }
+      }
+    }
+  },
+  {
+    "id": "overlay.global.ascension",
+    "name": "Ascension",
+    "type": "mechanic",
+    "desc": {
+      "template": "This Awakener's next Exalt counts as an Over-Exaltation. {Ascension} is consumed by that Exalt or expires at turn end."
+    }
+  },
+  {
+    "id": "overlay.global.ashen-ruins",
+    "name": "Ashen Ruins",
+    "type": "mechanic",
+    "desc": {
+      "template": "Shop node found during exploration.\n\"The sunken ruins of Limoria, where the presence behind them desires to exchange mysterious powers for Black Sigils in your hands.\""
+    }
+  },
+  {
+    "id": "overlay.global.astral-reign",
+    "name": "Astral Reign",
+    "type": "mechanic",
+    "desc": {
+      "template": "Radiant Silver Glow\n\n{Keyflare Rouse}: When Keyflare energy is full, you can additionally choose {Keyflare Rouse} to place the designated Awakener's {Rouse} card into your hand and grant it {Retain} for this battle. {Keyflare Rouse} can only trigger once per turn and has an independent cooldown from \"Posse\".\nKeyflare Overload: When using {Keyflare Rouse}, for each unlocked {Rouse} Awakener, an additional 100% of the Keyflare energy limit is deducted, which may cause the Keyflare energy to become negative.\nArchive Mark: The first 33 owned Posses each increase {Esoteric Research} and {Occult Research} Depth by 1%. Each of the next 33 adds 2%, up to 99% total. All R Wheels of Destiny effects are changed to increase the chance for the wielder's Dimensional Image Relic to appear by 100%.\nDimensional {Gift}: Dimensional Image Relics can appear in shops for 100 Black Sigils. If at least one {Chaos} Awakener is on the team, their appearance chance doubles.\n\nHarmony of the Keyflare\n\n{Arithmetica Harmony}: For every Command Card played after the {ordinal:10th} in a turn, gain 1 {Arithmetica Harmony}. Each stack increases card cost by 1 Arithmetica, which is then converted into 100% of the Awakener's Keyflare Regen.\nArithmetica Overflow: Removes the turn's cost reduction effect upon playing a card. When current Arithmetica exceeds 12, each excess point is converted to 300% of the team's average Keyflare Regen.\nAliemus Harmony: Effect of increased Aliemus % is halved. Each Exalt raises the Base Aliemus by 10. Gain 200% of the team's average Keyflare Regen at turn end for each Awakener who did not Exalt.\n\nTime Distortion\n\nExistence Paradox: At the start of exploration, 75% of {Death Resistance} is converted into Max HP Bonus, up to a maximum of 300% {Death Resistance}, increasing Max HP by up to 10%. Each time {Death Resistance} is triggered, place 1 {Silver Key Gleam} into hand.\nBottomless Scar: In Boss Battle, every time the HP recovered by your team reaches 100% of Max HP, subsequent healing effects are reduced by 25%. This also multiplies the total amount of current {Death Resistance} by 1.25. Only actual healing counts, not overhealing. This triggers up to twice, reducing healing to a minimum of 50%.\nPrismatic Lens: These thresholds use your team's starting Max HP. At turn start, if {Counter} exceeds 2,500% of Max HP, the excess stacks are halved, and Permanent {Counter} can stack up to 7,500% of Max HP; if an enemy's {Poison} exceeds 5,000% of Max HP, the excess stacks are halved, and {Poison} can stack up to 15,000% of Max HP. The DMG increase Awakeners gain from {Counter} is reduced by 50%, but all {Poison} and {Counter} effects dealt increase by 10%. Each time an Awakener is roused: at the end of the turn, gain Temporary {Counter} equal to 25% of the current Permanent {Counter}, and at the end of the enemy's turn, trigger an additional 25% {Poison} on all enemies.\nLight Cone of Fate: The number of turns for normal monsters to unleash \"Gaze\" is changed to 6 turns. At the start of the {ordinal:15th} turn, place 1 {Light Cone Boundary} into hand: gain Keyflare equal to the Keyflare Limit, and all Awakeners gain Aliemus equal to their Aliemus Limit."
+    }
+  },
+  {
+    "id": "overlay.global.barrier",
+    "name": "Barrier",
+    "type": "mechanic",
+    "desc": {
+      "template": "When taking Active or {Tentacle DMG}, Immune to DMG and remove 1 stack."
+    }
+  },
+  {
+    "id": "overlay.global.divine-realm-aequor",
+    "name": "Benthos: Aequor",
+    "type": "realm",
+    "aliases": [
+      "Divine Realm: Aequor"
+    ],
+    "desc": {
+      "template": "Murphy: Fauxborn, Vortice, Pontos, or Tulu: Godking replaces the {Aequor} Realm with {Benthos: Aequor}.\n\nExploration: Gain 50% team DMG Amplification. Base {Tentacle DMG} becomes 5% of the team's Max HP, and {Tentacle Gathering} is removed.\n\n{Benthos: Surging Tides}: This is the default stance at turn start. Switch by selecting a Tentacle. If still in this stance at turn end, generate 1 Tentacle at the start of the next turn.\n\n{Benthos: Tranquil Sea}: Spend {Tranquil Sea Charge} to gain Shield with a base value of 25% of Max HP. Tentacles do not attack at turn end.\n\n{Benthos: Raging Waves}: Spend {Raging Waves Charge} to gain 25% team DMG Amplification for the rest of the battle. This turn, {Tentacle DMG} starts at 125%, 1 Tentacle attacks the target after you deal Active DMG, and 1 Tentacle is lost at turn end. Requires more than 1 permanent Tentacle.\n\n{Benthos: Aequor Mastery}: Each point of Realm Mastery adds 0.025% of Max HP to {Benthos: Tranquil Sea} Shield and 0.025% to {Benthos: Raging Waves} {Tentacle DMG}.\n\nPure {Aequor}: If the team consists only of {Aequor} or classic {Chaos} Awakeners, gain 250 Realm Mastery at exploration start and double the Mastery effect and the realm's DMG Amplification. You do not gain extra Tentacles at battle start."
+    }
+  },
+  {
+    "id": "overlay.global.divine-realm-aequor-mastery",
+    "name": "Benthos: Aequor Mastery",
+    "type": "mechanic",
+    "aliases": [
+      "Divine Realm: Aequor Mastery"
+    ],
+    "desc": {
+      "template": "Each point of Realm Mastery increases {Benthos: Tranquil Sea} Shield Generation by 0.025% Max HP and increases {Benthos: Raging Waves} {Tentacle DMG} by 0.025%. This effect is doubled on teams made up of {Aequor} and/or classic {Chaos} Awakeners."
+    }
+  },
+  {
+    "id": "overlay.global.divine-realm-raging-waves",
+    "name": "Benthos: Raging Waves",
+    "type": "mechanic",
+    "aliases": [
+      "Divine Realm: Raging Waves"
+    ],
+    "desc": {
+      "template": "Spend {Raging Waves Charge} to gain 25% team DMG Amplification for the rest of the battle. This turn, {Tentacle DMG} becomes [Arg2]%, and 1 Tentacle attacks the target after you deal Active DMG. Lose 1 Tentacle at turn end. Requires more than 1 permanent Tentacle.",
+      "args": {
+        "Arg2": {
+          "kind": "fixed",
+          "value": "X"
+        }
+      }
+    }
+  },
+  {
+    "id": "overlay.global.divine-realm-surging-tides",
+    "name": "Benthos: Surging Tides",
+    "type": "mechanic",
+    "aliases": [
+      "Divine Realm: Surging Tides"
+    ],
+    "desc": {
+      "template": "Default Tentacle stance at turn start, with 100% {Tentacle DMG}. If you end the turn in this stance, generate 1 Tentacle at the start of the next turn."
+    }
+  },
+  {
+    "id": "overlay.global.divine-realm-tentacle-stance",
+    "name": "Benthos: Tentacle Stance",
+    "type": "mechanic",
+    "aliases": [
+      "Divine Realm: Tentacle Stance"
+    ],
+    "desc": {
+      "template": "{Benthos: Tentacle Stance} has three selectable forms, with different effects from the standard {Aequor} Realm: {Benthos: Surging Tides}, {Benthos: Tranquil Sea}, and {Benthos: Raging Waves}."
+    }
+  },
+  {
+    "id": "overlay.global.divine-realm-tranquil-sea",
+    "name": "Benthos: Tranquil Sea",
+    "type": "mechanic",
+    "aliases": [
+      "Divine Realm: Tranquil Sea"
+    ],
+    "desc": {
+      "template": "Spend {Tranquil Sea Charge} to gain [Block:Arg3] Shield and prevent Tentacles from attacking at the end of this turn.",
+      "args": {
+        "Arg3": {
+          "kind": "fixed",
+          "value": "X"
+        }
+      }
+    }
+  },
+  {
+    "id": "overlay.global.blackened-flame",
+    "name": "Blackened Flame",
+    "type": "mechanic",
+    "desc": {
+      "template": "Each stack increases all Awakener's Crit. Rate by [DescArg1]%.",
+      "args": {
+        "DescArg1": {
+          "kind": "fixed",
+          "value": "10",
+          "suffix": "%"
+        }
+      }
+    }
+  },
+  {
+    "id": "overlay.global.bleed",
+    "name": "Bleed",
+    "type": "mechanic",
+    "aliases": [
+      "Bleeding"
+    ],
+    "desc": {
+      "template": "At turn end, take {Pure DMG} equal to the number of stacks and remove this status.",
+      "args": {
+        "Layer": {
+          "kind": "fixed",
+          "value": "X"
+        }
+      }
+    }
+  },
+  {
+    "id": "overlay.global.blighten",
+    "name": "Blighten",
+    "type": "mechanic",
+    "desc": {
+      "template": "HP recovery is reduced by 25%. Remove 1 stack at the end of each turn."
+    }
+  },
+  {
+    "id": "overlay.global.burn",
+    "name": "Burn",
+    "type": "mechanic",
+    "aliases": [
+      "Burned"
+    ],
+    "desc": {
+      "template": "Set the card on fire, dealing 5% of Max HP damage upon playing, and if still in hand at turn end, it will be {Exhausted}."
+    }
+  },
+  {
+    "id": "overlay.global.caro",
+    "name": "Caro",
+    "type": "realm",
+    "desc": {
+      "template": "·{Embryo Fusion}: At turn start, {Embryo Fusion} +30. The lower the HP, the higher the effect, up to a maximum increase of 100. Upon reaching 100, place 1 {Embryo} into hand. When a {Caro} Awakener unleashes Exalt, it can consume the {Embryo} to trigger its {Devour} Effect. When used directly, choose 1 Awakener to gain 30 Aliemus and 10 stacks of {Crimson Frenzy}, and temporarily increase the Crit. Rate of all Awakeners by 10%.\n{Crimson Furnace}: At turn start, accumulate {Crimson Furnace} equal to 3% Max HP. After combat ends, accumulate {Crimson Furnace} equal to 5% Max HP. {Crimson Furnace} can be used for HP Recovery, up to 25% Max HP. At the end of combat, for each remaining {Embryo} in hand, accumulate {Crimson Furnace} equal to 5% Max HP.\n{Embryo} {Devour}: The Exalt of {Caro} Awakeners has the {Devour} Effect. When used, it will attempt to consume an {Embryo}. If the consumption is successful, the {Devour} Effect is triggered. The first time {Devour} is triggered each turn, the team gains Shield equal to 4% Max HP and Temporary {STR} equal to 2% Max HP. The lower the HP, the higher the effect, up to a maximum increase of 100%.\n{Caro} Mastery: For every 1 point of Realm Mastery the team has, after the first {Devour} trigger, additionally gain Shield equal to 0.01% Max HP and Temporary {STR} equal to 0.005% Max HP. The lower the HP, the higher the effect, up to a maximum increase of 100%.\nPure {Caro}: If the team consists solely of {Caro} or {Chaos} Awakeners, the {Caro} Mastery effect is doubled, and the accumulated {Crimson Furnace} is doubled."
+    }
+  },
+  {
+    "id": "overlay.global.chaos",
+    "name": "Chaos",
+    "type": "realm",
+    "desc": {
+      "template": "·Silver Key Resonance: At turn end, gain 250 Keyflare. After using a Posse, all Awakeners gain 5 Aliemus. When unleashing the second Posse, instead unleash \"Unforgotten Twilight\": Choose 1 unlocked Posse to unleash and activate it 2 times. Each unlocked Posse can only be chosen once per exploration, and the initially carried Posse cannot be selected.\nOmniscient Relics: If the Keeper's Level reaches 45, {Discover} 1 Silver Relic at the start of exploration.\n{Chaos} Mastery: For every 1 point of Realm Mastery the team has, after using a Posse, all Awakeners gain an additional 0.05 Aliemus.\nDeath Defiance: In any team, if a {Chaos} Awakener is present, {Death Resistance} +100%.\n{Chaos} Symbiosis: When mixed with other Realms, \"Silver Key Resonance\" \"Omniscient Relics\" and {Chaos} Mastery no longer take effect. The Pure Talent effects of other Realms are always triggered, and different Realm Symbiosis effects are gained depending on the Realm.\n{Aequor} Symbiosis: For every 1 {Chaos} Awakener in the team, base {Tentacle DMG} increases by 1% of Max HP. After a {Chaos} Awakener releases Exalt, gain 1 additional stack of {Tentacle Gathering} and all {Aequor} Awakeners gain 10 Aliemus.\n{Caro} Symbiosis: After a {Chaos} Awakener uses Exalt, {Embryo Fusion} +35.\n{Ultra} Symbiosis: At battle start, for every 1 {Chaos} Awakener in the team, permanently increase {STR} by 1% of Max HP and reduce all enemies' {STR} by 0.5% of their own Max HP, while increasing all {Ultra} Awakeners' Crit. DMG by 10%."
+    }
+  },
+  {
+    "id": "overlay.global.charge-unto-glory",
+    "name": "Charge unto Glory",
+    "type": "mechanic",
+    "desc": {
+      "template": "\"Defense\" Shield +64%, and gain Temporary {STR} equal to 32% of current Permanent {STR}."
+    }
+  },
+  {
+    "id": "overlay.global.clear-memory",
+    "name": "Clear Memory",
+    "type": "mechanic",
+    "desc": {
+      "template": "Starts at 5 stacks and changes when marked cards are played. Below 5, each missing stack grants 10% Final DMG and reduces Shield and HP Recovery by 5%. Above 5, each extra stack grants 5% Shield and HP Recovery and reduces Final DMG by 5%."
+    }
+  },
+  {
+    "id": "overlay.global.primary-color",
+    "name": "Color",
+    "type": "mechanic",
+    "desc": {
+      "template": "The primary colors that can be mixed to create other colors, consisting of red, yellow, and blue."
+    }
+  },
+  {
+    "id": "overlay.global.corrosion",
+    "name": "Corrosion",
+    "type": "mechanic",
+    "desc": {
+      "template": "When taking Active DMG or {Tentacle DMG}, remove an equivalent amount of {Corrosion} stacks and suffer HP loss equal to [DescArg1]% of the removed stacks. Other types of DMG removes {Corrosion} stacks at 50% effectiveness.",
+      "args": {
+        "DescArg1": {
+          "kind": "fixed",
+          "value": "300",
+          "suffix": "%"
+        }
+      }
+    }
+  },
+  {
+    "id": "overlay.global.counter",
+    "name": "Counter",
+    "type": "mechanic",
+    "desc": {
+      "template": "When taking Active DMG, deal {Pure DMG} to the DMG Source equal to the number of stacks."
+    }
+  },
+  {
+    "id": "overlay.global.crimson-frenzy",
+    "name": "Crimson Frenzy",
+    "type": "mechanic",
+    "aliases": [
+      "Propagation Fiesta",
+      "Propagation Frenzy",
+      "Breeding Frenzy"
+    ],
+    "desc": {
+      "template": "For each stack, this Awakener's next Exalt this turn deals 1% more DMG, Shield, HP Recovery, {STR}, {STR▼}, {Tentacle DMG}, Fixed {Poison}, and Fixed {Counter}."
+    }
+  },
+  {
+    "id": "overlay.global.crimson-furnace",
+    "name": "Crimson Furnace",
+    "type": "mechanic",
+    "desc": {
+      "template": "Consume all {Crimson Furnace}, restore [Heal:Arg1] HP. Can accumulate up to [Arg2] {Crimson Furnace}.",
+      "args": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "X"
+        },
+        "Arg2": {
+          "kind": "fixed",
+          "value": "X"
+        }
+      }
+    }
+  },
+  {
+    "id": "overlay.global.psyche-analysis-crumble",
+    "name": "Crumble",
+    "type": "mechanic",
+    "desc": {
+      "template": "At turn start, lose 10% of current HP and gain [DescArg1] {STR}. All Awakeners' Aliemus Generation -50%.",
+      "args": {
+        "DescArg1": {
+          "kind": "computed",
+          "formula": "scaled",
+          "base": "esotericResearchDepth",
+          "multiplier": 0.09
+        }
+      }
+    }
+  },
+  {
+    "id": "overlay.global.death-resistance",
+    "name": "Death Resistance",
+    "type": "mechanic",
+    "desc": {
+      "template": "When taking fatal DMG, there is a chance to trigger {Death Resistance} and survive at 1 HP. Each trigger halves your current {Death Resistance} as well as all subsequent {Death Resistance} gains during this investigation."
+    }
+  },
+  {
+    "id": "overlay.global.delayed-sacrifice",
+    "name": "Delayed Sacrifice",
+    "type": "mechanic",
+    "desc": {
+      "template": "This status also counts as {Sacrifice}, gaining [Layer] {plural:[Layer]|stack|stacks} of the {Sacrifice} state at the start of next turn.",
+      "args": {
+        "Layer": {
+          "kind": "fixed",
+          "value": "X"
+        }
+      }
+    }
+  },
+  {
+    "id": "overlay.global.destroy",
+    "name": "Destroy",
+    "type": "mechanic",
+    "aliases": [
+      "Destroyed"
+    ],
+    "desc": {
+      "template": "Stays in the deck after battle, but permanently removed once played or consumed."
+    }
+  },
+  {
+    "id": "overlay.global.devour",
+    "name": "Devour",
+    "type": "mechanic",
+    "aliases": [
+      "Devouring",
+      "Devoured"
+    ],
+    "desc": {
+      "template": "{Caro} Awakeners' Exalts will consume an {Embryo} card in hand to trigger {Devour}, modifying the effects of their Exalt."
+    }
+  },
+  {
+    "id": "overlay.global.diagnosis",
+    "name": "Diagnosis",
+    "type": "mechanic",
+    "desc": {
+      "template": "This turn, each time the wielder takes Active or {Tentacle DMG}, they gain 1 stack of {Diagnostic Records} at the start of next turn. Each stack makes their \"Command Cards\" count as having [DescArg1] {plural:[DescArg1]|stack|stacks} of {Enhance}, stacking up to 5 times. Removed at turn end.",
+      "args": {
+        "DescArg1": {
+          "kind": "scaling",
+          "values": [
+            "4",
+            "6",
+            "8",
+            "10"
+          ]
+        }
+      }
+    }
+  },
+  {
+    "id": "overlay.global.diagnostic-records",
+    "name": "Diagnostic Records",
+    "type": "mechanic",
+    "desc": {
+      "template": "Each stack makes their \"Command Cards\" count as having [DescArg2] {plural:[DescArg2]|stack|stacks} of {Enhance}, stacking up to 5 times.\nWhen a total of 5/10/15/20/25 stacks have been gained in this exploration, generate 1 {derived:Insect Taxidermy} and permanently add it to the deck. (Total gained: [DescArg3])",
+      "args": {
+        "DescArg2": {
+          "kind": "scaling",
+          "values": [
+            "4",
+            "6",
+            "8",
+            "10"
+          ]
+        },
+        "DescArg3": {
+          "kind": "fixed",
+          "value": "X"
+        }
+      }
+    }
+  },
+  {
+    "id": "overlay.global.dimension-shuttle",
+    "name": "Dimension Shuttle",
+    "type": "mechanic",
+    "aliases": [
+      "Singularity Shuttle"
+    ],
+    "desc": {
+      "template": "After playing the first Command Card each turn, move a Temporary Base Copy of it to {Ultra Space}. This cannot trigger during {Ultra Round}."
+    }
+  },
+  {
+    "id": "overlay.global.discover",
+    "name": "Discover",
+    "type": "mechanic",
+    "aliases": [
+      "Discovered",
+      "Discovers"
+    ],
+    "desc": {
+      "template": "Generates random options to choose from."
+    }
+  },
+  {
+    "id": "overlay.global.echo",
+    "name": "Echo",
+    "type": "mechanic",
+    "desc": {
+      "template": "After playing this card, it returns to your hand. The Orison is disabled until turn end."
+    }
+  },
+  {
+    "id": "overlay.global.pallid-egg-elation",
+    "name": "Elation (Pallid Egg)",
+    "type": "mechanic",
+    "desc": {
+      "template": "Each stack of Elation converts 10% of the Active DMG and {Tentacle DMG} dealt into {Bleed} stacks.\nThis adds Bleed; the original damage is still dealt."
+    }
+  },
+  {
+    "id": "overlay.global.embryo-fusion",
+    "name": "Embryo Fusion",
+    "type": "mechanic",
+    "desc": {
+      "template": "When {Embryo Fusion} reaches its limit, place an {Embryo} into hand."
+    }
+  },
+  {
+    "id": "overlay.global.embryo-fusion-double",
+    "name": "Embryo Fusion Double",
+    "type": "mechanic",
+    "desc": {
+      "template": "This effect increases {Embryo Fusion} by at most +100 and is not affected by {Embryo Fusion} enhancement bonuses."
+    }
+  },
+  {
+    "id": "overlay.global.enhance",
+    "name": "Enhance",
+    "type": "mechanic",
+    "desc": {
+      "template": "For each stack, the DMG dealt by this card, Fixed {STR} and {Tentacle DMG} Boost, and the final effect of Fixed {Poison} and Fixed {Counter} +2%; the final effect of Fixed Shield, Fixed HP Recovery, and {STR▼} +1%. Removed after being played."
+    }
+  },
+  {
+    "id": "overlay.global.gauntward-escort",
+    "name": "Escort",
+    "type": "mechanic",
+    "desc": {
+      "template": "Reduce all enemies' damage dealt this turn by 50%. Gain {STR} equal to 10.8% of {Esoteric Research} Depth (rounded up), increased by 5% for each Basic Defense played since the last use of {derived:Gauntward}.",
+      "args": {
+        "DescArg1": {
+          "kind": "fixed",
+          "value": "50",
+          "suffix": "%"
+        },
+        "DescArg2": {
+          "kind": "fixed",
+          "value": "X"
+        }
+      }
+    }
+  },
+  {
+    "id": "overlay.global.exhaust",
+    "name": "Exhaust",
+    "type": "mechanic",
+    "aliases": [
+      "Exhausted"
+    ],
+    "desc": {
+      "template": "After playing, this card is removed from deck instead of discarded."
+    }
+  },
+  {
+    "id": "overlay.global.fainted",
+    "name": "Fainted",
+    "type": "mechanic",
+    "desc": {
+      "template": "Cannot perform any actions until turn end."
+    }
+  },
+  {
+    "id": "overlay.global.fateful-cage",
+    "name": "Fateful Cage",
+    "type": "mechanic",
+    "aliases": [
+      "Fateful Cages"
+    ],
+    "desc": {
+      "template": "Each stack reduces all Awakeners' Aliemus generation by 5%. Each Exalt removes 1 stack. Removing the last stack grants all Awakeners 50 Aliemus and activates {Unyielding Heart}."
+    }
+  },
+  {
+    "id": "overlay.global.final-rule",
+    "name": "Final Rule",
+    "type": "mechanic",
+    "aliases": [
+      "Absolute Axiom"
+    ],
+    "desc": {
+      "template": "When the Psyche Surge of the Awakener reaches +12, the {Absolute Axiom} is activated, granting unique effects."
+    }
+  },
+  {
+    "id": "overlay.global.fixed-dmg",
+    "name": "Fixed DMG",
+    "type": "mechanic",
+    "desc": {
+      "template": "Cannot Critical Hit, not considered Base DMG, and not affected by Final DMG bonuses or similar effects."
+    }
+  },
+  {
+    "id": "overlay.global.fleeting",
+    "name": "Fleeting",
+    "type": "mechanic",
+    "desc": {
+      "template": "If kept in hand during discard phase, {Exhaust}. Won't reappear."
+    }
+  },
+  {
+    "id": "overlay.global.forbidden-lore",
+    "name": "Forbidden Lore",
+    "type": "help",
+    "aliases": [
+      "Forbidden Lore Level",
+      "Somatic Research",
+      "Esoteric Research",
+      "Occult Research"
+    ],
+    "desc": {
+      "template": "The {Forbidden Lore Level} (FL) starts equal to the Keeper Level (KL) and governs the strength of all three research depths. It is overridden and set to the average level of Awakeners and Keeper Level if that average is larger than KL.\n{Somatic Research}: [Arg1]\nDictates how much Team HP is gained for every 100 points of the Awakener's CON stat.\n{Esoteric Research}: [Arg2]\nDictates the power of {STR} Generation, {Tentacle DMG}, Shield Generation, HP Recovery, and {STR▼} Infliction effects caused by Relics, {Orisons}, and Posses.\n{Occult Research}: [Arg3]\nDictates the strength of Fixed {Poison}, Fixed {Counter}, {Fixed DMG}, and Fixed {Bleed} effects of Relics, {Orisons}, and Posses.",
+      "args": {
+        "Arg1": {
+          "kind": "computed",
+          "formula": "scaled",
+          "base": "somaticResearchHpMultiplier",
+          "multiplier": 100
+        },
+        "Arg2": {
+          "kind": "computed",
+          "formula": "scaled",
+          "base": "esotericResearchDepth"
+        },
+        "Arg3": {
+          "kind": "computed",
+          "formula": "scaled",
+          "base": "occultResearchDepth"
+        }
+      }
+    }
+  },
+  {
+    "id": "overlay.global.fortress",
+    "name": "Fortress",
+    "type": "mechanic",
+    "desc": {
+      "template": "Each stack reduces DMG taken by 1%."
+    }
+  },
+  {
+    "id": "overlay.global.fragile",
+    "name": "Fragile",
+    "type": "mechanic",
+    "desc": {
+      "template": "All Shield gained is reduced by 25%. Remove 1 stack at the end of each turn."
+    }
+  },
+  {
+    "id": "overlay.global.freeze",
+    "name": "Freeze",
+    "type": "mechanic",
+    "desc": {
+      "template": "Unplayable. At turn end, if this card is in hand, keep it, grant its Awakener 5 Aliemus, and add 1 stack of Freeze. Thaw at 3 stacks or after its Awakener uses Exalt."
+    }
+  },
+  {
+    "id": "overlay.global.fullness",
+    "name": "Fullness",
+    "type": "mechanic",
+    "desc": {
+      "template": "For each card removed, gain 1 stack of {Fullness}, up to 10 stacks"
+    }
+  },
+  {
+    "id": "overlay.global.gnosis-rouse",
+    "name": "Gnosis Rouse",
+    "type": "mechanic",
+    "desc": {
+      "template": "Play an Awakener's {Rouse} card for its Arithmetica cost."
+    }
+  },
+  {
+    "id": "overlay.global.gauntward-hunt",
+    "name": "Hunt",
+    "type": "mechanic",
+    "desc": {
+      "template": "Gain 50% Temporary Final DMG, plus 5 percentage points for each Basic Defense played since the last use of {derived:Gauntward}. Apply {Corrosion} to all enemies equal to 10% of their Max HP.",
+      "args": {
+        "DescArg1": {
+          "kind": "fixed",
+          "value": "50",
+          "suffix": "%"
+        },
+        "DescArg2": {
+          "kind": "fixed",
+          "value": "10",
+          "suffix": "%"
+        }
+      }
+    }
+  },
+  {
+    "id": "overlay.global.infinite-devour",
+    "name": "Infinite Devour",
+    "type": "mechanic",
+    "desc": {
+      "template": "{Infinite Devour} Exalts will consume all {Embryo} cards in hand and trigger the {Devour} effect once for each {Embryo} consumed."
+    }
+  },
+  {
+    "id": "overlay.global.innate",
+    "name": "Innate",
+    "type": "mechanic",
+    "desc": {
+      "template": "Always appears in the starting hand."
+    }
+  },
+  {
+    "id": "overlay.global.keyflare-rouse",
+    "name": "Keyflare Rouse",
+    "type": "mechanic",
+    "desc": {
+      "template": "In {Astral Reign}, spend Keyflare to add an Awakener's {Rouse} card to your hand with {Retain}."
+    }
+  },
+  {
+    "id": "overlay.global.leap",
+    "name": "Leap",
+    "type": "mechanic",
+    "desc": {
+      "template": "A card's {Leap} effects will trigger when played during an {Ultra Round} or if it triggers {Dimension Shuttle}."
+    }
+  },
+  {
+    "id": "overlay.global.lemurian",
+    "name": "Lemurian",
+    "type": "mechanic"
+  },
+  {
+    "id": "overlay.global.lamp-of-salvation-lost",
+    "name": "Lost",
+    "type": "mechanic",
+    "desc": {
+      "template": "Each stack reduces all Awakeners' Shield and HP Recovery by 10%."
+    }
+  },
+  {
+    "id": "overlay.global.madness",
+    "name": "Madness",
+    "type": "mechanic",
+    "desc": {
+      "template": "Each stack increases instances of DMG dealt by 1."
+    }
+  },
+  {
+    "id": "overlay.global.mental-interference",
+    "name": "Mental Interference",
+    "type": "mechanic",
+    "desc": {
+      "template": "Unable to act. Remove 1 stack of {Mental Interference} at turn end. After all stacks are removed, the next time this Awakener releases an Exalt, it is treated as an {Over-Exalt}. If it is already an {Over-Exalt} when released, instead restore 100% Base Aliemus."
+    }
+  },
+  {
+    "id": "overlay.global.psyche-analysis-mind-barrier",
+    "name": "Mind Barrier (Psyche Analysis)",
+    "type": "mechanic",
+    "desc": {
+      "template": "All Awakeners' Aliemus Generation +50%. Gain Shield equal to 20% of Max HP at turn end."
+    }
+  },
+  {
+    "id": "overlay.global.moored-off",
+    "name": "Moored Off",
+    "type": "mechanic",
+    "desc": {
+      "template": "Can enhance the effect when selecting {Harbored Rest}, up to 10 stacks."
+    }
+  },
+  {
+    "id": "overlay.global.over-exalt",
+    "name": "Over-Exalt",
+    "type": "mechanic",
+    "aliases": [
+      "Over Exalt"
+    ],
+    "desc": {
+      "template": "Once {Over-Exalt} is unlocked, the Aliemus gauge can be filled to twice Base Aliemus. Reaching a second full charge upgrades the Exalt to {Over-Exalt}, adding powerful bonus effects. Releasing a regular Exalt instead will consume 50% of any surplus Aliemus."
+    }
+  },
+  {
+    "id": "overlay.global.paintover",
+    "name": "Paintover",
+    "type": "mechanic",
+    "desc": {
+      "template": "This card has a 10% chance of -2, 25% chance of -1, 30% chance of no change, 25% chance of +1, and 10% chance of +2 to its Arithmetica Cost. Removed when played or discarded"
+    }
+  },
+  {
+    "id": "overlay.global.perception",
+    "name": "Perception",
+    "type": "mechanic",
+    "desc": {
+      "template": "An exploration store option that trades HP for Black Sigils."
+    }
+  },
+  {
+    "id": "overlay.global.perception-warp",
+    "name": "Perception Warp",
+    "type": "mechanic",
+    "desc": {
+      "template": "This card is displayed in Dissolution text and has a 10% chance of -2, 25% chance of -1, 30% chance of no change, 25% chance of +1, and 10% chance of +2 to its Arithmetica Cost. Removed when played or discarded."
+    }
+  },
+  {
+    "id": "overlay.global.pierce-dmg",
+    "name": "Pierce DMG",
+    "type": "mechanic",
+    "desc": {
+      "template": "DMG that reduces both Shield and HP. Cannot be Immuned, and ignores {Barrier}."
+    }
+  },
+  {
+    "id": "overlay.global.pistoles-de-marie",
+    "name": "Pistoles de Marie",
+    "type": "mechanic",
+    "desc": {
+      "template": "May gain or lose Aliemus, HP, Keyflare, Arithmetica, and card Draws. May also gain {STR} or reduce {STR▼}."
+    }
+  },
+  {
+    "id": "overlay.global.poison",
+    "name": "Poison",
+    "type": "mechanic",
+    "desc": {
+      "template": "At turn end, take {Pure DMG} equal to the number of stacks."
+    }
+  },
+  {
+    "id": "overlay.global.prepare",
+    "name": "Prepare",
+    "type": "mechanic",
+    "aliases": [
+      "Prepare 1",
+      "Prepare 2",
+      "Prepare 3",
+      "Prepare 4",
+      "Prepare 5"
+    ],
+    "desc": {
+      "template": "Whenever this card is {Retained} or discarded, its Arithmetica Cost reduces by [Layer] until played.",
+      "args": {
+        "Layer": {
+          "kind": "fixed",
+          "value": "X"
+        }
+      }
+    }
+  },
+  {
+    "id": "overlay.global.primordia-mastery-scaling",
+    "name": "Primordia Mastery Scaling",
+    "type": "help",
+    "aliases": [
+      "Primordia: Chaos Mastery Scaling",
+      "Primordia Posse Scaling"
+    ],
+    "desc": {
+      "template": "<Italic:This scaling applies only while the Primordia realm is in effect.>\n\nPrimordia bonuses scale eligible Posse effects using Final Realm Mastery. The base may include {Forbidden Lore} and the {Astral Reign} Archive Mark bonus.\n\nUtility effects: +0.05% per Realm Mastery for fixed Shield, fixed HP Recovery, {STR} reduction, Crit. Rate, Crit. DMG, DMG Amplification, Realm Mastery, Aliemus, {Embryo Fusion}, and Keyflare.\n\nOffensive effects: +0.1% per Realm Mastery for fixed {Poison}, {Counter}, {STR}, {Tentacle DMG}, and {Ancient Embers}.\n\nPure {Chaos} doubles these rates.\n\nRounding depends on the effect. The shared direct Shield and healing calculation rounds its base up, then applies the Primordia multiplier and rounds down (minimum 1). Effects with their own scaling formula may apply the multiplier before rounding. Hover an amount to see its calculation."
+    }
+  },
+  {
+    "id": "overlay.global.primordia-chaos",
+    "name": "Primordia: Chaos",
+    "type": "realm",
+    "aliases": [
+      "Divine Realm: Chaos",
+      "Primordia Chaos"
+    ],
+    "desc": {
+      "template": "Lotan: Cetarchon, Ogier: Oathbound, or Vivian replaces the {Chaos} Realm with {Primordia: Chaos}.\n\nExploration - Primordial Influx: Base Keyflare becomes 2,000. Gain 50% team DMG Amplification, and all Awakeners gain 10% ATK and DEF. At battle start, gain 2,000 Keyflare.\n\nConfluent Keys: Set every Awakener's Keyflare Regen Lv. to the team average and prevent it from decaying. Instead of gaining Keyflare from Arithmetica spent, each Awakener's first Command Card per turn grants Keyflare equal to their Keyflare Regen times 3, plus 100.\n\nIndivisible Realm: Other Realms' Pure Realm, doubled Realm Mastery, and doubled DMG Amplification effects do not trigger.\n\nPrimordial Echo: The first {Gnosis Rouse} played each turn automatically unleashes the equipped Posse.\n\nMemory Fragments: The regular Posse choice is replaced by Dual Recurrence, Triad Revelation, and Primordia: K-0617. Dual Recurrence lets you {Discover} 3 Posses from those in hand and unleash 1 twice. Triad Revelation lets you {Discover} 3 groups from the Posses in hand, with 3 different Posses in each, and unleash each Posse in the chosen group once, in order. The available Posses include the eight {Primordial Memory} types. Each option counts as unleashing only 1 Posse. If an effect would take place multiple times, only the first Posse to take effect counts.\n\nPrimordia: K-0617: Spend {K-0617 Charge} to unleash the equipped Posse without spending Keyflare. It cannot be used in the same turn as either Memory Fragment option.\n\n{Primordia: Chaos} Mastery: Each point of Realm Mastery increases Posse Potency by 0.05%. Each point of Posse Potency increases fixed {Poison}, fixed {Counter}, fixed {STR}, fixed {Tentacle DMG}, and fixed {Ancient Embers} by 2%. It increases fixed Shield, fixed HP Recovery, {STR▼}, Crit. Rate, Crit. DMG, DMG Amplification, Realm Mastery, Aliemus, {Embryo Fusion}, and Keyflare by 1%.\n\nPure {Chaos}: If the team consists only of {Chaos} Awakeners, gain 250 Realm Mastery at exploration start and double the Mastery effect and the realm's DMG Amplification."
+    }
+  },
+  {
+    "id": "overlay.global.propagation-caro",
+    "name": "Propagation: Caro",
+    "type": "realm",
+    "aliases": [
+      "Propagation Caro",
+      "Divine Caro",
+      "Propagation: Caro Mastery"
+    ],
+    "desc": {
+      "template": "Saya or Caraboo replaces the {Caro} Realm with {Propagation: Caro}.\n\nExploration: Gain 10% Max HP and 50% team DMG Amplification.\n\n{Embryo Fusion}: At turn start, gain 50 Fusion, up to 100 as HP falls. Fusion creates {Propagule Embryo}; unused copies created this way carry over to the next battle.\n\n{Crimson Frenzy}: Each Awakener gains 20 base stacks at turn start and 40 the first time they consume a {Propagule Embryo} each turn. Each stack increases the next Exalt's final DMG, fixed Shield, fixed HP Recovery, fixed {STR}, {STR▼}, {Tentacle DMG}, fixed {Poison}, and fixed {Counter} effects by 1% this turn.\n\n{Crimson Furnace}: At turn start, store 10% of lost HP, up to 50% of Max HP. Spend {Furnace Charge} to inflict {Corrosion} equal to 1% of each enemy's Max HP, up to twice as much depending on how much Furnace was consumed. Empty Shell enemies take five times as much {Corrosion}. The next Exalt this turn gets the {Crimson Frenzy} bonus even if its stacks have been spent.\n\nMastery: Each point of Realm Mastery increases the {Crimson Frenzy} granted by this realm by 0.05%.\n\nPure {Caro}: If the team consists only of {Caro} or classic {Chaos} Awakeners, gain 250 Realm Mastery at exploration start and double the Mastery effect and the realm's DMG Amplification."
+    }
+  },
+  {
+    "id": "overlay.global.pure-aequor",
+    "name": "Pure Aequor",
+    "type": "mechanic",
+    "desc": {
+      "template": "At battle start, increase the Tentacle limit by 1 and double the standard starting Tentacle gain. The Realm Mastery effect is also doubled. Requires an {Aequor} team with no {Caro}, {Ultra}, or {Primordia: Chaos} Awakeners."
+    }
+  },
+  {
+    "id": "overlay.global.pure-dmg",
+    "name": "Pure DMG",
+    "type": "mechanic",
+    "desc": {
+      "template": "Cannot Critical Hit, not considered as DMG dealt by the corresponding Awakener."
+    }
+  },
+  {
+    "id": "overlay.global.pure-ultra",
+    "name": "Pure Ultra",
+    "type": "mechanic",
+    "desc": {
+      "template": "An {Ultra} team can include classic {Chaos} Awakeners and still qualify. {Ultra Mastery} is doubled, and {Dimension Shuttle} can trigger on the first two eligible Command Cards played in the battle."
+    }
+  },
+  {
+    "id": "overlay.global.pursuit",
+    "name": "Pursuit",
+    "type": "mechanic",
+    "desc": {
+      "template": "A follow-up attack that automatically triggers when its condition is met."
+    }
+  },
+  {
+    "id": "overlay.global.quasar",
+    "name": "Quasar",
+    "type": "mechanic",
+    "desc": {
+      "template": "A card's {Quasar} effects will trigger if it triggers {Dimension Shuttle} when played. This card's Arithmetica Cost reduces by 1 when it's pulled from {Ultra Space}."
+    }
+  },
+  {
+    "id": "overlay.global.raging-waves",
+    "name": "Raging Waves",
+    "type": "mechanic",
+    "desc": {
+      "template": "This turn, {Tentacle DMG} becomes [Arg1]%, after dealing Active DMG, causes 1 Tentacle to attack the target enemy, dealing [Arg3]% {Tentacle DMG}, and loses 1 Tentacle at turn end. This stance can only be chosen when the current Permanent Tentacle Count exceeds 1. For this battle, Tentacle Dominion and {Tentacle Gathering} deal [Arg6]% more Final DMG.",
+      "args": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "125",
+          "suffix": "%"
+        },
+        "Arg3": {
+          "kind": "fixed",
+          "value": "X"
+        },
+        "Arg6": {
+          "kind": "fixed",
+          "value": "25",
+          "suffix": "%"
+        }
+      }
+    }
+  },
+  {
+    "id": "overlay.global.realm-charge",
+    "name": "Realm Charge",
+    "type": "mechanic",
+    "aliases": [
+      "Furnace Charge",
+      "Annihilation Charge",
+      "Raging Waves Charge",
+      "Tranquil Sea Charge",
+      "K-0617 Charge"
+    ],
+    "desc": {
+      "template": "Active Realm abilities spend their own Charge. Saving charges lets you use the same ability on consecutive turns. A relic effect marked for one of these abilities triggers when you spend Charge to use that ability."
+    }
+  },
+  {
+    "id": "overlay.global.resonance",
+    "name": "Resonance",
+    "type": "mechanic",
+    "aliases": [
+      "Resonance 1",
+      "Resonance 2",
+      "Resonance 3",
+      "Resonance 4",
+      "Resonance 5"
+    ],
+    "desc": {
+      "template": "If other Awakeners have played a total of X Command Cards, trigger follow-up effects after playing this card. The Awakener whom this card belongs to will have their {Resonance} reset when any of their card is played, or at turn end."
+    }
+  },
+  {
+    "id": "overlay.global.retain",
+    "name": "Retain",
+    "type": "mechanic",
+    "aliases": [
+      "Retained"
+    ],
+    "desc": {
+      "template": "Card will not enter the Discard Pile, but instead remains in your hand."
+    }
+  },
+  {
+    "id": "overlay.global.rouse",
+    "name": "Rouse",
+    "type": "mechanic",
+    "desc": {
+      "template": "Grants the Awakener permanent combat boosts. Repeated {Rouse} uses don't stack."
+    }
+  },
+  {
+    "id": "overlay.global.rush-headlong",
+    "name": "Rush Headlong",
+    "type": "mechanic",
+    "desc": {
+      "template": "Each stack reduces all Awakeners' Shield generation and HP Recovery by 4% and grants all Awakeners 4 Aliemus at turn start. Max 16 stacks."
+    }
+  },
+  {
+    "id": "overlay.global.sacrifice",
+    "name": "Sacrifice",
+    "type": "mechanic",
+    "desc": {
+      "template": "At turn end, take 1 DMG for each stack of {Sacrifice}, then remove 50% of {Sacrifice} stacks. Sacrifice persists between battles."
+    }
+  },
+  {
+    "id": "overlay.global.sealed",
+    "name": "Sealed",
+    "type": "mechanic",
+    "aliases": [
+      "Seal"
+    ],
+    "desc": {
+      "template": "Unable to Exalt. Remove 1 stack at the end of each turn."
+    }
+  },
+  {
+    "id": "overlay.global.argent-return-sealed",
+    "name": "Sealed (Argent Return)",
+    "type": "mechanic",
+    "desc": {
+      "template": "Cannot play cards, cannot unleash Exalt."
+    }
+  },
+  {
+    "id": "overlay.global.set-sail",
+    "name": "Set Sail",
+    "type": "mechanic",
+    "desc": {
+      "template": "Can enhance the effect when selecting {Archor Off}, limit 10 stacks."
+    }
+  },
+  {
+    "id": "overlay.global.singularity-annihilation",
+    "name": "Singularity Annihilation",
+    "type": "mechanic",
+    "desc": {
+      "template": "Spend {Annihilation Charge} to take the leftmost card out of {Ultra Space}. It costs 0 Arithmetica until played. After Arachne's first {Gnosis Rouse} that battle, choose the card instead: it takes effect an additional time when played, and your next Command Card triggers {Dimension Shuttle}. This also enables Arachne's next {overlay:Singularity Warp} this turn."
+    }
+  },
+  {
+    "id": "overlay.global.singularity-beacon",
+    "name": "Singularity Beacon",
+    "type": "mechanic",
+    "desc": {
+      "template": "Each stack increases this card's Final DMG, Fixed {STR} & {Tentacle DMG} gain, Fixed {Poison} & {Counter} by 2%, and its Final Fixed Shield, Fixed HP Recovery, and {STR▼} by 1% this card cannot trigger {Dimension Shuttle}."
+    }
+  },
+  {
+    "id": "overlay.global.singularity-prism",
+    "name": "Singularity Prism",
+    "type": "mechanic",
+    "desc": {
+      "template": "Each stack increases this card's Final DMG, Fixed {STR} & {Tentacle DMG} gain, Fixed {Poison} & {Counter} by 2%, and its Final Fixed Shield, Fixed HP Recovery, and {STR▼} by 1%"
+    }
+  },
+  {
+    "id": "overlay.global.singularity-ultra",
+    "name": "Singularity: Ultra",
+    "type": "realm",
+    "desc": {
+      "template": "Arachne replaces the {Ultra} Realm with {Singularity: Ultra}.\n\nExploration: Gain 50% team DMG Amplification and 15 stacks of {Singularity Prism}. All Command Cards benefit from an equal number of {Singularity Beacon} stacks.\n\n{Dimension Shuttle}: After playing the first Command Card each turn, put a Temporary Base Copy into Ultra Space. Grant the original and the copy 25 base stacks of {Singularity Beacon}. This cannot trigger during an {Ultra Round} or from a card with {Singularity Beacon}.\n\n{Singularity Beacon}: Each stack increases the card's final DMG, fixed {STR}, {Tentacle DMG}, fixed {Poison}, and fixed {Counter} effects by 2%, and its fixed Shield, fixed HP Recovery, and {STR▼} by 1%. Removed after the card is played.\n\nUltra Space: If full when you end the turn, activate Ultra Space immediately instead of taking an extra turn. Discard non-{Retain} cards and trigger their {Fleeting} effects, place all cards from Ultra Space into your hand, and refill Arithmetica. The current turn counts as an {Ultra Round}.\n\n{Singularity Annihilation}: Spend {Annihilation Charge} to take the leftmost card out of Ultra Space. It costs 0 Arithmetica until played. After Arachne's first {Gnosis Rouse} that battle, choose the card instead: it takes effect an additional time when played, and your next Command Card triggers {Dimension Shuttle}. This also enables Arachne's next {overlay:Singularity Warp} this turn.\n\n{Singularity: Ultra} Mastery: Each point of Realm Mastery increases the Beacon stacks provided by {Singularity Prism} and {Dimension Shuttle} by 0.05%.\n\nPure Ultra: If the team consists only of {Ultra} or classic {Chaos} Awakeners, gain 250 Realm Mastery at exploration start and double the Mastery effect and the realm's DMG Amplification."
+    }
+  },
+  {
+    "id": "overlay.global.sprint",
+    "name": "Sprint",
+    "type": "mechanic",
+    "desc": {
+      "template": "Each stack increases {STR} generated by all Awakeners by 4%. Max 8 stacks."
+    }
+  },
+  {
+    "id": "overlay.global.stagnation",
+    "name": "Stagnation",
+    "type": "mechanic",
+    "desc": {
+      "template": "Increase a card's Arithmetica Cost."
+    }
+  },
+  {
+    "id": "overlay.global.steal",
+    "name": "Steal",
+    "type": "mechanic",
+    "aliases": [
+      "Stealing"
+    ],
+    "desc": {
+      "template": "Inflict an amount of Temporary {STR▼} and gain an equivalent amount of Temporary {STR}."
+    }
+  },
+  {
+    "id": "overlay.global.stellar-protection",
+    "name": "Stellar Protection",
+    "type": "mechanic",
+    "desc": {
+      "template": "When using {Arouse}, gain [Layer] Arithmetica. If the current Realm is {Aequor}, an additional [Layer] {plural:[Layer]|Tentacle|Tentacles} are generated temporarily.",
+      "args": {
+        "Layer": {
+          "kind": "fixed",
+          "value": "X"
+        }
+      }
+    }
+  },
+  {
+    "id": "overlay.global.str",
+    "name": "STR",
+    "type": "mechanic",
+    "aliases": [
+      "Strength"
+    ],
+    "desc": {
+      "template": "Active DMG is increased by 1 for each stack of {STR}.\n({Tentacle DMG} benefits from 50% of {STR}.)"
+    }
+  },
+  {
+    "id": "overlay.global.strength",
+    "name": "STR▼",
+    "type": "mechanic",
+    "aliases": [
+      "STR⯆"
+    ],
+    "desc": {
+      "template": "Active DMG is reduced by 1 for each stack of {STR▼}.\n({Tentacle DMG} is reduced by half this amount.)"
+    }
+  },
+  {
+    "id": "overlay.global.stun",
+    "name": "Stun",
+    "type": "mechanic",
+    "desc": {
+      "template": "Stunned. Unable to act."
+    }
+  },
+  {
+    "id": "overlay.global.surging-tides",
+    "name": "Surging Tides",
+    "type": "mechanic",
+    "desc": {
+      "template": "Default Tentacle stance at turn start, with 100% {Tentacle DMG}. If you end the turn in {Surging Tides}, generate 1 Permanent Tentacle at the start of the next turn."
+    }
+  },
+  {
+    "id": "overlay.global.team-unique",
+    "name": "Team Unique",
+    "type": "tag",
+    "desc": {
+      "template": "This effect will only take effect on one Awakener in the team."
+    }
+  },
+  {
+    "id": "overlay.global.temporary-counter",
+    "name": "Temporary Counter",
+    "type": "mechanic",
+    "desc": {
+      "template": "Each time Active DMG is taken in this turn, deal [Layer] {Pure DMG} to the DMG Source.",
+      "args": {
+        "Layer": {
+          "kind": "fixed",
+          "value": "X"
+        }
+      }
+    }
+  },
+  {
+    "id": "overlay.global.temporary-enhance",
+    "name": "Temporary Enhance",
+    "type": "mechanic",
+    "desc": {
+      "template": "Each stack increases this card's Final DMG, Fixed {STR} & {Tentacle DMG} gain, Fixed {Poison} & {Counter} by 2%, and its Final Fixed Shield, Fixed HP Recovery, and {STR▼} by 1%. Clears when played or at end of turn."
+    }
+  },
+  {
+    "id": "overlay.global.temporary-str",
+    "name": "Temporary STR",
+    "type": "mechanic",
+    "desc": {
+      "template": "This turn, DMG dealt +[Layer].",
+      "args": {
+        "Layer": {
+          "kind": "fixed",
+          "value": "X"
+        }
+      }
+    }
+  },
+  {
+    "id": "overlay.global.tentacle-dmg",
+    "name": "Tentacle DMG",
+    "type": "mechanic",
+    "desc": {
+      "template": "Increases {Tentacle DMG}."
+    }
+  },
+  {
+    "id": "overlay.global.tentacle-gathering",
+    "name": "Tentacle Gathering",
+    "type": "mechanic",
+    "desc": {
+      "template": "At turn end, trigger [Layer] {plural:[Layer]|additional Tentacle attack|additional Tentacle attacks}.",
+      "args": {
+        "Layer": {
+          "kind": "fixed",
+          "value": "X"
+        }
+      }
+    }
+  },
+  {
+    "id": "overlay.global.tranquil-sea",
+    "name": "Tranquil Sea",
+    "type": "mechanic",
+    "desc": {
+      "template": "This turn, {Tentacle DMG} -50%, gain [Block:Arg1] Shield. Further gain [Block:Arg2] Shield every time Tentacle attacks.",
+      "args": {
+        "Arg1": {
+          "kind": "fixed",
+          "value": "X"
+        },
+        "Arg2": {
+          "kind": "fixed",
+          "value": "X"
+        }
+      }
+    }
+  },
+  {
+    "id": "overlay.global.transcendence",
+    "name": "Transcendence",
+    "type": "mechanic",
+    "desc": {
+      "template": "Odd-numbered turns: Final DMG, {Fixed DMG}, Shield, and HP Recovery are all increased by [DescArg1]%.\nEven-numbered turns: Aliemus dealt is increased by [DescArg2]%.\nUpon gaining {Transcendence}, removes the holder's {Abyss} and grants other Awakeners {Abyss}.",
+      "args": {
+        "DescArg1": {
+          "kind": "fixed",
+          "value": "50",
+          "suffix": "%"
+        },
+        "DescArg2": {
+          "kind": "fixed",
+          "value": "100",
+          "suffix": "%"
+        }
+      }
+    }
+  },
+  {
+    "id": "overlay.global.turn-unique",
+    "name": "Turn Unique",
+    "type": "tag",
+    "desc": {
+      "template": "This effect can trigger only once per turn."
+    }
+  },
+  {
+    "id": "overlay.global.ultra",
+    "name": "Ultra",
+    "type": "realm",
+    "desc": {
+      "template": "·{Dimension Shuttle}: After playing the first Command Card each turn, a Temporary Basic Copy of it will be put into {Ultra Space}. This cannot trigger during {Ultra} Turns.\n{Ultra} Turn: Upon entering an {Ultra} Turn, place all cards in {Ultra Space} into hand instead of drawing.\n{Annihilation}: Once per turn, remove the leftmost card in {Ultra Space} and place 1 {derived:Insight} into hand.\n{Ultra Mastery}: For each 1 point of Realm Mastery the team has, there is a 0.125% chance at turn start to gain 1 {derived:Insight}. If the chance exceeds 100%, multiple {derived:Insight} may be gained.\n{Pure Ultra}: If the team consists only of {Ultra} or {Chaos} Awakeners, the {Ultra Mastery} effect is doubled, and you gain 1 stack of {Dimension Shuttle} at the start of each battle."
+    }
+  },
+  {
+    "id": "overlay.global.ultra-mastery",
+    "name": "Ultra Mastery",
+    "type": "mechanic",
+    "desc": {
+      "template": "For each 1 point of Realm Mastery, there is a [StateArg1]% probability at turn start to gain 1 {derived:Insight}. If the probability exceeds 100%, multiple copies can be obtained.",
+      "args": {
+        "StateArg1": {
+          "kind": "fixed",
+          "value": "X"
+        }
+      }
+    }
+  },
+  {
+    "id": "overlay.global.ultra-round",
+    "name": "Ultra Round",
+    "type": "mechanic",
+    "aliases": [
+      "Ultra Rounds"
+    ],
+    "desc": {
+      "template": "Upon entering an {Ultra Round}, place all cards in {Ultra Space} into hand instead of drawing."
+    }
+  },
+  {
+    "id": "overlay.global.ultra-space",
+    "name": "Ultra Space",
+    "type": "mechanic",
+    "desc": {
+      "template": "{Dimension Shuttle}: After playing the first Command Card each turn, move a Temporary Base Copy of it to {Ultra Space}. This cannot trigger during {Ultra Round}.\n{Ultra Round}: Upon entering an {Ultra Round}, place all cards in {Ultra Space} into hand instead of drawing.\n{Annihilation}: Once per turn, remove the leftmost card in {Ultra Space} and gain 1 {derived:Insight}.\n{Ultra Mastery}: For each 1 point of Realm Mastery, there is a [StateArg1]% probability at turn start to gain 1 {derived:Insight}. If the probability exceeds 100%, multiple copies can be obtained.\n{Pure Ultra}: Doubles {Ultra Mastery} and allows one extra {Dimension Shuttle} at battle start.",
+      "args": {
+        "StateArg1": {
+          "kind": "fixed",
+          "value": "X"
+        }
+      }
+    }
+  },
+  {
+    "id": "overlay.global.unyielding-heart",
+    "name": "Unyielding Heart",
+    "type": "mechanic",
+    "desc": {
+      "template": "All Awakeners generate 100% more Aliemus and can unleash Exalt 2 times per turn."
+    }
+  },
+  {
+    "id": "overlay.global.usable-x-times",
+    "name": "Usable X times",
+    "type": "mechanic",
+    "aliases": [
+      "Usable 1 times",
+      "Useable 1 times",
+      "Usable 2 times",
+      "Useable 2 times",
+      "Usable 3 times",
+      "Useable 3 times",
+      "Usable 4 times",
+      "Useable 4 times",
+      "Usable 5 times",
+      "Useable 5 times",
+      "Usable 6 times",
+      "Useable 6 times",
+      "Usable 7 times",
+      "Useable 7 times",
+      "Usable 8 times",
+      "Useable 8 times",
+      "Usable 9 times",
+      "Useable 9 times",
+      "Usable 10 times",
+      "Useable 10 times",
+      "Useable X times"
+    ],
+    "desc": {
+      "template": "Only enters the Discard Pile and resets the count after being used [Layer] {plural:[Layer]|time|times}, but \"Orison\" only takes effect the first time it is used.",
+      "args": {
+        "Layer": {
+          "kind": "fixed",
+          "value": "X"
+        }
+      }
+    }
+  },
+  {
+    "id": "overlay.global.vision",
+    "name": "Vision",
+    "type": "mechanic",
+    "desc": {
+      "template": "{Effective Vision} gains 1 stack per Tentacle attack, up to 60. At the start of an {Ultra Round}, consume all stacks to add 1 {Singularity Beacon} to each Command Card drawn from {Ultra Space} per 2 stacks consumed (Silver) or per stack consumed (Gold)."
+    }
+  },
+  {
+    "id": "overlay.global.void",
+    "name": "Void",
+    "type": "mechanic",
+    "desc": {
+      "template": "At turn end, all Awakeners lose Aliemus."
+    }
+  },
+  {
+    "id": "overlay.global.vulnerable",
+    "name": "Vulnerable",
+    "type": "mechanic",
+    "aliases": [
+      "Vulnerability"
+    ],
+    "desc": {
+      "template": "Active and {Tentacle DMG} taken +50%, remove 1 stack at turn end."
+    }
+  },
+  {
+    "id": "overlay.global.warlust",
+    "name": "Warlust",
+    "type": "mechanic",
+    "desc": {
+      "template": "Can be consumed by {derived:Bone of Blades} to gain a buff. This state can accumulate up to 15 stacks."
+    }
+  },
+  {
+    "id": "overlay.global.weakness",
+    "name": "Weakness",
+    "type": "mechanic",
+    "desc": {
+      "template": "Active and {Tentacle DMG} dealt -25%, remove 1 stack at turn end."
+    }
+  }
+]

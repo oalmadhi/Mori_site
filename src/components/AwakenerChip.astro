@@ -1,0 +1,23 @@
+---
+/** Small round portrait with a name, linking to the awakener page. */
+import { asset, href } from '../lib/url';
+import type { AwakenerLite } from '../lib/types';
+
+interface Props {
+  awakener: AwakenerLite;
+  note?: string;
+}
+const { awakener, note } = Astro.props;
+---
+
+<a
+  href={href(`/awakeners/${awakener.slug}/`)}
+  class="group inline-flex items-center gap-2 rounded-full border border-line bg-panel-2 py-1 pl-1 pr-3 transition-colors hover:border-line-strong hover:bg-panel-3"
+  data-realm={awakener.realm}
+>
+  <span class="portrait !h-7 !w-7 !rounded-full">
+    {awakener.images.portrait && <img src={asset(awakener.images.portrait)} alt="" width="28" height="28" loading="lazy" />}
+  </span>
+  <span class="text-[0.8rem] font-semibold leading-none group-hover:text-accent-strong">{awakener.displayName}</span>
+  {note && <span class="text-[0.68rem] leading-none text-faint">{note}</span>}
+</a>

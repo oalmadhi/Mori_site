@@ -1,0 +1,761 @@
+[
+  {
+    "id": "covenant-0001",
+    "slug": "deus-ex-machina",
+    "name": "Deus Ex Machina",
+    "source": "Clear Interlude - Verboten Covenant: City of Big Smoke",
+    "lineupToken": "k",
+    "images": {
+      "icon": "assets/game/covenants/covenant-0001.webp"
+    },
+    "setEffects": [
+      {
+        "pieces": 3,
+        "desc": {
+          "template": "Realm Mastery +[Arg1]",
+          "args": {
+            "Arg1": {
+              "kind": "fixed",
+              "value": "12"
+            }
+          }
+        }
+      },
+      {
+        "pieces": 6,
+        "desc": {
+          "template": "Gain 1 Arithmetica in the first turn of each battle, and gain an additional 1 Arithmetica every 4 turns during boss battles."
+        }
+      }
+    ],
+    "skeydbUrl": "https://skeydb.com/database/covenants/deus-ex-machina"
+  },
+  {
+    "id": "covenant-0002",
+    "slug": "re-evolution",
+    "name": "Re-evolution",
+    "source": "Purchase from Mythag Shop - D-Jewel Exchange. Unlocks at Keeper level 25.",
+    "lineupToken": "m",
+    "images": {
+      "icon": "assets/game/covenants/covenant-0002.webp"
+    },
+    "setEffects": [
+      {
+        "pieces": 3,
+        "desc": {
+          "template": "Aliemus Regen Lv. +[Arg1]",
+          "args": {
+            "Arg1": {
+              "kind": "fixed",
+              "value": "2.4"
+            }
+          }
+        }
+      },
+      {
+        "pieces": 6,
+        "desc": {
+          "template": "{Team Unique}: Gain 35 Aliemus at the start of exploration. After the wielder releases Exalt, gain 2 Aliemus at the end of each turn for the rest of the battle. This effect can stack up to 3 times."
+        }
+      }
+    ],
+    "skeydbUrl": "https://skeydb.com/database/covenants/re-evolution"
+  },
+  {
+    "id": "covenant-0003",
+    "slug": "scarlet-embrace",
+    "name": "Scarlet Embrace",
+    "source": "Purchase from Mythag Shop - Sediment Exchange. Unlocks at Keeper level 25.",
+    "lineupToken": "t",
+    "images": {
+      "icon": "assets/game/covenants/covenant-0003.webp"
+    },
+    "setEffects": [
+      {
+        "pieces": 3,
+        "desc": {
+          "template": "Crit. Rate +[Arg1]%",
+          "args": {
+            "Arg1": {
+              "kind": "fixed",
+              "value": "4.8",
+              "suffix": "%"
+            }
+          }
+        }
+      },
+      {
+        "pieces": 6,
+        "desc": {
+          "template": "When the wielder deals Active DMG, gain 70 Keyflare, up to 3 times per turn."
+        }
+      }
+    ],
+    "skeydbUrl": "https://skeydb.com/database/covenants/scarlet-embrace"
+  },
+  {
+    "id": "covenant-0004",
+    "slug": "crimson-pulse",
+    "name": "Crimson Pulse",
+    "source": "Purchase from Mythag Shop - Investigation Exchange. Unlocks at Keeper level 25.",
+    "lineupToken": "h",
+    "images": {
+      "icon": "assets/game/covenants/covenant-0004.webp"
+    },
+    "setEffects": [
+      {
+        "pieces": 3,
+        "desc": {
+          "template": "Crit. DMG +[Arg1]%",
+          "args": {
+            "Arg1": {
+              "kind": "fixed",
+              "value": "7.2",
+              "suffix": "%"
+            }
+          }
+        }
+      },
+      {
+        "pieces": 6,
+        "desc": {
+          "template": "After unleashing Posse, the wielder gains 30% Temporary Crit. Rate."
+        }
+      }
+    ],
+    "skeydbUrl": "https://skeydb.com/database/covenants/crimson-pulse"
+  },
+  {
+    "id": "covenant-0005",
+    "slug": "twisted-twins-black",
+    "name": "Twisted Twins: Black",
+    "source": "Clear Interlude - Verboten Covenant: Town of Madness",
+    "lineupToken": "B",
+    "images": {
+      "icon": "assets/game/covenants/covenant-0005.webp"
+    },
+    "setEffects": [
+      {
+        "pieces": 3,
+        "desc": {
+          "template": "Crit. Rate +[Arg1]%",
+          "args": {
+            "Arg1": {
+              "kind": "fixed",
+              "value": "4.8",
+              "suffix": "%"
+            }
+          }
+        }
+      },
+      {
+        "pieces": 6,
+        "desc": {
+          "template": "At the start of odd turns, add the wielder's \"Strike\" with {Fleeting} and {Exhaust} to your hand."
+        }
+      }
+    ],
+    "skeydbUrl": "https://skeydb.com/database/covenants/twisted-twins-black"
+  },
+  {
+    "id": "covenant-0006",
+    "slug": "burial-grounds-sighs",
+    "name": "Burial Ground's Sighs",
+    "source": "Clear Interlude - Verboten Covenant: Distorted Mountains",
+    "lineupToken": "D",
+    "images": {
+      "icon": "assets/game/covenants/covenant-0006.webp"
+    },
+    "setEffects": [
+      {
+        "pieces": 3,
+        "desc": {
+          "template": "{Death Resistance} +[Arg1]%",
+          "args": {
+            "Arg1": {
+              "kind": "fixed",
+              "value": "16.8",
+              "suffix": "%"
+            }
+          }
+        }
+      },
+      {
+        "pieces": 6,
+        "desc": {
+          "template": "At the start of the level, {Death Resistance} +25%. After triggering {Death Resistance}, the wielder gains 50 Aliemus."
+        }
+      }
+    ],
+    "skeydbUrl": "https://skeydb.com/database/covenants/burial-grounds-sighs"
+  },
+  {
+    "id": "covenant-0007",
+    "slug": "twisted-twins-white",
+    "name": "Twisted Twins: White",
+    "source": "Clear Interlude - Verboten Covenant: Frenzied Wax Museum",
+    "lineupToken": "s",
+    "images": {
+      "icon": "assets/game/covenants/covenant-0007.webp"
+    },
+    "setEffects": [
+      {
+        "pieces": 3,
+        "desc": {
+          "template": "{Death Resistance} +[Arg1]%",
+          "args": {
+            "Arg1": {
+              "kind": "fixed",
+              "value": "16.8",
+              "suffix": "%"
+            }
+          }
+        }
+      },
+      {
+        "pieces": 6,
+        "desc": {
+          "template": "Even-numbered turn starts: Add the wielder's \"Defense\" with {Fleeting} and {Exhaust} to your hand."
+        }
+      }
+    ],
+    "skeydbUrl": "https://skeydb.com/database/covenants/twisted-twins-white"
+  },
+  {
+    "id": "covenant-0008",
+    "slug": "cursed-rabbit",
+    "name": "Cursed Rabbit",
+    "source": "Purchase from Mythag Shop - D-Jewel Exchange. Unlocks at Keeper level 25.",
+    "lineupToken": "e",
+    "images": {
+      "icon": "assets/game/covenants/covenant-0008.webp"
+    },
+    "setEffects": [
+      {
+        "pieces": 3,
+        "desc": {
+          "template": "Realm Mastery +[Arg1]",
+          "args": {
+            "Arg1": {
+              "kind": "fixed",
+              "value": "12"
+            }
+          }
+        }
+      },
+      {
+        "pieces": 6,
+        "desc": {
+          "template": "The wielder's Shield Generation and HP Recovery +12%."
+        }
+      }
+    ],
+    "skeydbUrl": "https://skeydb.com/database/covenants/cursed-rabbit"
+  },
+  {
+    "id": "covenant-0009",
+    "slug": "paradox",
+    "name": "Paradox",
+    "source": "Purchase from Mythag Shop - Sediment Exchange. Unlocks at Keeper level 25.",
+    "lineupToken": "f",
+    "images": {
+      "icon": "assets/game/covenants/covenant-0009.webp"
+    },
+    "setEffects": [
+      {
+        "pieces": 3,
+        "desc": {
+          "template": "Keyflare Regen Lv. +[Arg1]",
+          "args": {
+            "Arg1": {
+              "kind": "fixed",
+              "value": "7.2"
+            }
+          }
+        }
+      },
+      {
+        "pieces": 6,
+        "desc": {
+          "template": "{Team Unique}: Increases the wielder's Base Aliemus by 20. Increases Crit. Rate, Crit. DMG, Shield, and HP Recovery of the wielder's Command Cards by 20%."
+        }
+      }
+    ],
+    "skeydbUrl": "https://skeydb.com/database/covenants/paradox"
+  },
+  {
+    "id": "covenant-0010",
+    "slug": "photosynthesis-ritual",
+    "name": "Photosynthesis Ritual",
+    "source": "Purchase from Mythag Shop - Investigation Exchange. Clear Astral Reign Ch. 1 to unlock.",
+    "lineupToken": "l",
+    "images": {
+      "icon": "assets/game/covenants/covenant-0010.webp"
+    },
+    "setEffects": [
+      {
+        "pieces": 3,
+        "desc": {
+          "template": "DMG Amplification +[Arg1]%",
+          "args": {
+            "Arg1": {
+              "kind": "fixed",
+              "value": "7.2",
+              "suffix": "%"
+            }
+          }
+        }
+      },
+      {
+        "pieces": 6,
+        "desc": {
+          "template": "{Team Unique}: After one of the wielder's Command Cards enters {Ultra Space}, {Embryo Fusion} +25~50. The lower your current HP, the more {Embryo Fusion} is gained."
+        }
+      }
+    ],
+    "skeydbUrl": "https://skeydb.com/database/covenants/photosynthesis-ritual"
+  },
+  {
+    "id": "covenant-0011",
+    "slug": "returnal-line",
+    "name": "Returnal Line",
+    "source": "Clear Interlude - Verboten Covenant: The Outer Sea",
+    "lineupToken": "d",
+    "images": {
+      "icon": "assets/game/covenants/covenant-0011.webp"
+    },
+    "setEffects": [
+      {
+        "pieces": 3,
+        "desc": {
+          "template": "Realm Mastery +[Arg1]",
+          "args": {
+            "Arg1": {
+              "kind": "fixed",
+              "value": "12"
+            }
+          }
+        }
+      },
+      {
+        "pieces": 6,
+        "desc": {
+          "template": "{Team Unique}: At battle start, the wielder gains {STR} equal to 12% of their own ATK. If the current Realm is {Aequor}, instead gain the following effect: \"At the start of each turn, there is a (100 + 0.5 × the team's Realm Mastery)% chance to gain 1 stack of {Tentacle Gathering}. If this chance exceeds 100%, multiple stacks can be gained.\""
+        }
+      }
+    ],
+    "skeydbUrl": "https://skeydb.com/database/covenants/returnal-line"
+  },
+  {
+    "id": "covenant-0012",
+    "slug": "ring-of-chamber-36",
+    "name": "Ring of Chamber 36",
+    "source": "Purchase from Mythag Shop - Lightless Exchange. Unlocks at Keeper level 25.",
+    "lineupToken": "r",
+    "images": {
+      "icon": "assets/game/covenants/covenant-0012.webp"
+    },
+    "setEffects": [
+      {
+        "pieces": 3,
+        "desc": {
+          "template": "Aliemus Regen Lv. +[Arg1]",
+          "args": {
+            "Arg1": {
+              "kind": "fixed",
+              "value": "2.4"
+            }
+          }
+        }
+      },
+      {
+        "pieces": 6,
+        "desc": {
+          "template": "{Team Unique}. Keyflare Limit and Posse Keyflare Cost +200. Exalt Crit. Rate, Crit. DMG, Shield, and HP Recovery +30%."
+        }
+      }
+    ],
+    "skeydbUrl": "https://skeydb.com/database/covenants/ring-of-chamber-36"
+  },
+  {
+    "id": "covenant-0013",
+    "slug": "life-drain",
+    "name": "Life Drain",
+    "source": "Clear Interlude - Verboten Covenant: Wall of Desert Sands",
+    "lineupToken": "n",
+    "images": {
+      "icon": "assets/game/covenants/covenant-0013.webp"
+    },
+    "setEffects": [
+      {
+        "pieces": 3,
+        "desc": {
+          "template": "Keyflare Regen Lv. +[Arg1]",
+          "args": {
+            "Arg1": {
+              "kind": "fixed",
+              "value": "7.2"
+            }
+          }
+        }
+      },
+      {
+        "pieces": 6,
+        "desc": {
+          "template": "{Team Unique}: at turn end, gain Keyflare equal to 200% of the wielder's Keyflare Regen. If the current Realm is {Caro}, the effect changes to: for every 5 points of Keyflare Regen, {Embryo Fusion} +1. {Embryo Fusion} gained increases as HP falls, up to a 100% increase."
+        }
+      }
+    ],
+    "skeydbUrl": "https://skeydb.com/database/covenants/life-drain"
+  },
+  {
+    "id": "covenant-0014",
+    "slug": "april-tribute",
+    "name": "April Tribute",
+    "source": "Clear Interlude - Verboten Covenant: Prime Fissure",
+    "lineupToken": "b",
+    "images": {
+      "icon": "assets/game/covenants/covenant-0014.webp"
+    },
+    "setEffects": [
+      {
+        "pieces": 3,
+        "desc": {
+          "template": "Crit. DMG +[Arg1]%",
+          "args": {
+            "Arg1": {
+              "kind": "fixed",
+              "value": "7.2",
+              "suffix": "%"
+            }
+          }
+        }
+      },
+      {
+        "pieces": 6,
+        "desc": {
+          "template": "{Team Unique}: At turn start, if the enemies' total HP is above 75%, the wielder's Temporary Crit. Rate and Crit. DMG increase by 35%."
+        }
+      }
+    ],
+    "skeydbUrl": "https://skeydb.com/database/covenants/april-tribute"
+  },
+  {
+    "id": "covenant-0015",
+    "slug": "organic-form",
+    "name": "Organic Form",
+    "source": "Purchase from Mythag Shop - Rose Scrip Exchange. Unlocks at Keeper level 25.",
+    "lineupToken": "g",
+    "images": {
+      "icon": "assets/game/covenants/covenant-0015.webp"
+    },
+    "setEffects": [
+      {
+        "pieces": 3,
+        "desc": {
+          "template": "Sigil Yield +[Arg1]%",
+          "args": {
+            "Arg1": {
+              "kind": "fixed",
+              "value": "3.6",
+              "suffix": "%"
+            }
+          }
+        }
+      },
+      {
+        "pieces": 6,
+        "desc": {
+          "template": "{Team Unique}. At the start of exploration, reduce up to 100% {Death Resistance}. For every 1% of {Death Resistance} reduced, the wielder's Aliemus Generation +0.2%."
+        }
+      }
+    ],
+    "skeydbUrl": "https://skeydb.com/database/covenants/organic-form"
+  },
+  {
+    "id": "covenant-0016",
+    "slug": "sweet-slug",
+    "name": "Sweet Slug",
+    "source": "Purchase from Mythag Shop - Investigation Exchange. Clear Astral Reign Ch. 3 to unlock.",
+    "lineupToken": "p",
+    "images": {
+      "icon": "assets/game/covenants/covenant-0016.webp"
+    },
+    "setEffects": [
+      {
+        "pieces": 3,
+        "desc": {
+          "template": "{Death Resistance} +[Arg1]%",
+          "args": {
+            "Arg1": {
+              "kind": "fixed",
+              "value": "25.2",
+              "suffix": "%"
+            }
+          }
+        }
+      },
+      {
+        "pieces": 6,
+        "desc": {
+          "template": "{Team Unique}: If you use {Annihilation} and switch Tentacle Stance in the same turn, the wielder gains +25% Shield and HP Recovery and +35% Final DMG this turn. 3-turn cooldown."
+        }
+      }
+    ],
+    "skeydbUrl": "https://skeydb.com/database/covenants/sweet-slug"
+  },
+  {
+    "id": "covenant-0017",
+    "slug": "dream-of-medicine",
+    "name": "Dream of Medicine",
+    "source": "Purchase from Mythag Shop - Investigation Exchange. Unlocks at Keeper level 25.",
+    "lineupToken": "o",
+    "images": {
+      "icon": "assets/game/covenants/covenant-0017.webp"
+    },
+    "setEffects": [
+      {
+        "pieces": 3,
+        "desc": {
+          "template": "DMG Amplification +[Arg1]%",
+          "args": {
+            "Arg1": {
+              "kind": "fixed",
+              "value": "4.8",
+              "suffix": "%"
+            }
+          }
+        }
+      },
+      {
+        "pieces": 6,
+        "desc": {
+          "template": "{Team Unique}: Lose 8 Black Sigils after the battle ends. At battle start, shuffle 1 Basic Copy of each of the wielder's Command Cards, except Strike and Defense, into the Draw Pile."
+        }
+      }
+    ],
+    "skeydbUrl": "https://skeydb.com/database/covenants/dream-of-medicine"
+  },
+  {
+    "id": "covenant-0018",
+    "slug": "feast-from-afar",
+    "name": "Feast from Afar",
+    "source": "Purchase from Mythag Shop - Lightless Exchange. Unlocks at Keeper level 25.",
+    "lineupToken": "A",
+    "images": {
+      "icon": "assets/game/covenants/covenant-0018.webp"
+    },
+    "setEffects": [
+      {
+        "pieces": 3,
+        "desc": {
+          "template": "Sigil Yield +[Arg1]%",
+          "args": {
+            "Arg1": {
+              "kind": "fixed",
+              "value": "3.6",
+              "suffix": "%"
+            }
+          }
+        }
+      },
+      {
+        "pieces": 6,
+        "desc": {
+          "template": "At exploration start, gain 10 Black Sigils. The wielder's \"Defense\" Shield Generation +60%."
+        }
+      }
+    ],
+    "skeydbUrl": "https://skeydb.com/database/covenants/feast-from-afar"
+  },
+  {
+    "id": "covenant-0019",
+    "slug": "unstained-chronicle",
+    "name": "Unstained Chronicle",
+    "source": "Clear Interlude - Verboten Covenant: Ship of the Dark Sea",
+    "lineupToken": "v",
+    "images": {
+      "icon": "assets/game/covenants/covenant-0019.webp"
+    },
+    "setEffects": [
+      {
+        "pieces": 3,
+        "desc": {
+          "template": "Keyflare Regen Lv. +[Arg1]",
+          "args": {
+            "Arg1": {
+              "kind": "fixed",
+              "value": "7.2"
+            }
+          }
+        }
+      },
+      {
+        "pieces": 6,
+        "desc": {
+          "template": "{Team Unique}: After using a Posse, recover HP equal to 24% of the wielder's CON."
+        }
+      }
+    ],
+    "skeydbUrl": "https://skeydb.com/database/covenants/unstained-chronicle"
+  },
+  {
+    "id": "covenant-0020",
+    "slug": "steppenwolf",
+    "name": "Steppenwolf",
+    "source": "Purchase from Mythag Shop - Rose Scrip Exchange. Unlocks at Keeper level 25.",
+    "lineupToken": "w",
+    "images": {
+      "icon": "assets/game/covenants/covenant-0020.webp"
+    },
+    "setEffects": [
+      {
+        "pieces": 3,
+        "desc": {
+          "template": "DMG Amplification +[Arg1]%",
+          "args": {
+            "Arg1": {
+              "kind": "fixed",
+              "value": "4.8",
+              "suffix": "%"
+            }
+          }
+        }
+      },
+      {
+        "pieces": 6,
+        "desc": {
+          "template": "The wielder's Base DMG +20%, and {Poison} Infliction and {Counter} Generation +10%."
+        }
+      }
+    ],
+    "skeydbUrl": "https://skeydb.com/database/covenants/steppenwolf"
+  },
+  {
+    "id": "covenant-0021",
+    "slug": "cocoon-of-the-maiden",
+    "name": "Cocoon of the Maiden",
+    "source": "Purchase from Mythag Shop - Investigation Exchange. Clear Astral Reign Ch. 2 to unlock.",
+    "lineupToken": "C",
+    "images": {
+      "icon": "assets/game/covenants/covenant-0021.webp"
+    },
+    "setEffects": [
+      {
+        "pieces": 3,
+        "desc": {
+          "template": "Crit. Rate +[Arg1]%",
+          "args": {
+            "Arg1": {
+              "kind": "fixed",
+              "value": "7.2",
+              "suffix": "%"
+            }
+          }
+        }
+      },
+      {
+        "pieces": 6,
+        "desc": {
+          "template": "{Team Unique}. The wielder gains 10% Temporary Crit. DMG for each Tentacle after consuming an {Embryo} for the first time each turn, up to 100%."
+        }
+      }
+    ],
+    "skeydbUrl": "https://skeydb.com/database/covenants/cocoon-of-the-maiden"
+  },
+  {
+    "id": "covenant-0022",
+    "slug": "lunawright",
+    "name": "Lunawright",
+    "source": "Purchase from Mythag Shop - Sediment Exchange. Clear Astral Reign Ch. 4 to unlock.",
+    "lineupToken": "H",
+    "images": {
+      "icon": "assets/game/covenants/covenant-0022.webp"
+    },
+    "setEffects": [
+      {
+        "pieces": 3,
+        "desc": {
+          "template": "Aliemus Regen Lv. +[Arg1]",
+          "args": {
+            "Arg1": {
+              "kind": "fixed",
+              "value": "2.4"
+            }
+          }
+        }
+      },
+      {
+        "pieces": 6,
+        "desc": {
+          "template": "{Team Unique}. {Turn Unique}: After the wielder triggers {Resonance} grant 5 Aliemus to other Awakeners."
+        }
+      }
+    ],
+    "skeydbUrl": "https://skeydb.com/database/covenants/lunawright"
+  },
+  {
+    "id": "covenant-0023",
+    "slug": "doom-recurring",
+    "name": "Doom Recurring",
+    "source": "Purchase from Mythag Shop - Lightless Exchange. Clear Astral Reign Ch. 5 to unlock.",
+    "lineupToken": "I",
+    "images": {
+      "icon": "assets/game/covenants/covenant-0023.webp"
+    },
+    "setEffects": [
+      {
+        "pieces": 3,
+        "desc": {
+          "template": "{Death Resistance} +[Arg1]%",
+          "args": {
+            "Arg1": {
+              "kind": "fixed",
+              "value": "16.8",
+              "suffix": "%"
+            }
+          }
+        }
+      },
+      {
+        "pieces": 6,
+        "desc": {
+          "template": "{Team Unique}. The wielder's {Pursuit} Base DMG is increased by 25%. Each time the wielder performs {Pursuit}, Temporary DMG Amplification increases by +10%, stacking up to 5 times."
+        }
+      }
+    ],
+    "skeydbUrl": "https://skeydb.com/database/covenants/doom-recurring"
+  },
+  {
+    "id": "covenant-0024",
+    "slug": "mare-cogitans",
+    "name": "Mare Cogitans",
+    "source": "Purchase from Mythag Shop - D-Jewel Exchange. Clear Astral Reign Ch. 6 to unlock.",
+    "lineupToken": "J",
+    "images": {
+      "icon": "assets/game/covenants/covenant-0024.webp"
+    },
+    "setEffects": [
+      {
+        "pieces": 3,
+        "desc": {
+          "template": "Crit. Rate +[Arg1]%",
+          "args": {
+            "Arg1": {
+              "kind": "fixed",
+              "value": "4.8",
+              "suffix": "%"
+            }
+          }
+        }
+      },
+      {
+        "pieces": 6,
+        "desc": {
+          "template": "{Team Unique}. The wielder's fixed {Corrosion} +25%. {Turn Unique}: After the wielder inflicts {Corrosion}, inflict Temp. {STR▼} equal to 12% of the wielder's DEF on all enemies."
+        }
+      }
+    ],
+    "skeydbUrl": "https://skeydb.com/database/covenants/mare-cogitans"
+  }
+]

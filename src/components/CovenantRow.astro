@@ -1,0 +1,26 @@
+---
+/** Compact covenant reference linking to the covenant list. */
+import { asset, href } from '../lib/url';
+import type { Covenant } from '../lib/types';
+
+interface Props {
+  covenant: Covenant;
+  note?: string;
+}
+const { covenant, note } = Astro.props;
+---
+
+<a
+  href={href(`/covenants/#${covenant.slug}`)}
+  class="group flex items-center gap-2.5 rounded-lg border border-line bg-panel-2 p-1.5 pr-3 transition-colors hover:border-line-strong hover:bg-panel-3"
+>
+  {
+    covenant.images.icon && (
+      <img src={asset(covenant.images.icon)} alt="" width="40" height="40" loading="lazy" class="h-10 w-10 flex-none rounded-md object-contain" />
+    )
+  }
+  <span class="min-w-0">
+    <span class="block truncate text-[0.86rem] font-semibold leading-tight group-hover:text-accent-strong">{covenant.name}</span>
+    <span class="block truncate text-[0.7rem] text-faint">{note ?? 'Covenant set'}</span>
+  </span>
+</a>

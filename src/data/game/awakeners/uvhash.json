@@ -1,0 +1,517 @@
+{
+  "id": "awakener-0051",
+  "slug": "uvhash",
+  "name": "Uvhash",
+  "displayName": "Uvhash",
+  "realm": "CARO",
+  "rarity": "SSR",
+  "type": "ASSAULT",
+  "availability": "PERMANENT",
+  "releaseDate": "2023-11-29",
+  "faction": "Outlanders",
+  "tags": [
+    "str-up",
+    "self-harm"
+  ],
+  "lineupToken": "P",
+  "ingameId": "B07",
+  "images": {
+    "card": "assets/game/awakeners/uvhash-card.webp",
+    "portrait": "assets/game/awakeners/uvhash.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0008"
+  ],
+  "posseIds": [
+    "posse-0011"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/uvhash",
+  "profile": {
+    "title": "Uvhash",
+    "gender": "Male",
+    "birthday": "4-Apr",
+    "voiceActor": "Morita Kaito"
+  },
+  "stats": {
+    "base": {
+      "CON": 38,
+      "ATK": 36,
+      "DEF": 32
+    },
+    "scaling": {
+      "CON": 1.8,
+      "ATK": 1.7,
+      "DEF": 1.5
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 52.4,
+      "AliemusRegen": 0.4,
+      "KeyflareRegen": 15,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 2.4,
+      "AliemusRegen": 0.4,
+      "KeyflareRegen": 0,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.uvhash.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Uvhash obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.uvhash.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Uvhash obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.uvhash.boil-blood",
+      "name": "Boil, Blood!",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG three times. Uvhash obtains [Energy:Arg2] Aliemus, doubled if HP is below 25%.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "12",
+              "14.4",
+              "16.8",
+              "19.2",
+              "21.6",
+              "24"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.uvhash.screech-blood",
+      "name": "Screech, Blood!",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Lose [Arg1]% Current HP. Deal [Damage:Arg2] DMG to all enemies. Obtain [Power:Arg3] {STR}.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "10",
+            "suffix": "%"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "18",
+              "21",
+              "24",
+              "27",
+              "30"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "2",
+              "2.4",
+              "2.8",
+              "3.2",
+              "3.6",
+              "4"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.uvhash.vermilion-rite",
+      "name": "Vermilion Rite",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "1",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Uvhash gains [Energy:Arg1] Aliemus. {Rouse}: Uvhash is immune to {Sealed}; Crit. Rate and Crit. DMG +[Arg2]%, doubling when HP is below 25%.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "15",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.uvhash.hymn-of-blood-and-sand",
+      "name": "Hymn of Blood and Sand",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "[{Devour}: Subsequent {Hymn of Blood and Sand} released in this battle deals +[Arg4] DMG and [Arg3]x {STR} multiplier.] Deal [Damage:Arg1] DMG to all enemies. {STR} takes [Arg2]x effect on {Hymn of Blood and Sand}. Gain Aliemus equal to 2× Uvhash's Aliemus Regen.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "80",
+              "96",
+              "112",
+              "128",
+              "144",
+              "160"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "5"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "1"
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "80",
+              "96",
+              "112",
+              "128",
+              "144",
+              "160"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.uvhash.gift-of-surging-blood",
+      "name": "Gift of Surging Blood",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Fill your hand with {Screech, Blood!} with {Exhaust} and {Fleeting}. Uvhash deals 1 more instance of DMG this turn."
+      }
+    }
+  ],
+  "derivedSkills": [],
+  "talents": [
+    {
+      "id": "talent.uvhash.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.uvhash.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nThe first [Arg3] {plural:[Arg3]|“Screech, Blood!” card|“Screech, Blood!” cards} played each turn do not add {Arithmetica Harmony}. Uvhash's Base DMG +[Arg4]%, and the effect doubles when HP is below 25%.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "10"
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "14",
+              "18",
+              "22",
+              "26",
+              "30",
+              "34",
+              "38",
+              "42",
+              "50"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.uvhash.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "8",
+              "11",
+              "15",
+              "18"
+            ]
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "7",
+              "11",
+              "14",
+              "17"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.uvhash.the-gladiator",
+      "name": "The Gladiator",
+      "slot": "E1",
+      "desc": {
+        "template": "{Screech, Blood!} Base DMG and {STR} increase by 30%."
+      }
+    },
+    {
+      "id": "enlighten.uvhash.roman-elegy",
+      "name": "Roman Elegy",
+      "slot": "E2",
+      "desc": {
+        "template": "{Boil, Blood!} Base DMG +33%, and deals 2 additional instances of DMG when HP is below 25%."
+      }
+    },
+    {
+      "id": "enlighten.uvhash.sorcerers-end",
+      "name": "Sorcerer's End",
+      "slot": "E3",
+      "desc": {
+        "template": "{Hymn of Blood and Sand} enjoys an additional 1× {STR} multiplier with each {Devour}."
+      }
+    },
+    {
+      "id": "enlighten.uvhash.gift-of-surging-blood",
+      "name": "Gift of Surging Blood",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Fill your hand with {Screech, Blood!} with {Exhaust} and {Fleeting}. Uvhash deals 1 more instance of DMG this turn."
+      }
+    },
+    {
+      "id": "enlighten.uvhash.paean-of-twisted-fury",
+      "name": "Paean of Twisted Fury",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Vermilion Rite} is enhanced: Uvhash's Exalt Final DMG +35%. This effect doubles when HP is below 25%."
+      }
+    }
+  ],
+  "overlays": [],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0014",
+        "covenant-0004"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0008"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0055"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0083"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "CRIT_RATE"
+        ],
+        [
+          "CRIT_DMG"
+        ],
+        [
+          "KEYFLARE_REGEN"
+        ]
+      ],
+      "wheelMainstats": [
+        "CRIT_RATE",
+        "CRIT_DMG"
+      ]
+    }
+  ]
+}

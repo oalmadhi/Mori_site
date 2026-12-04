@@ -1,0 +1,579 @@
+{
+  "id": "awakener-0015",
+  "slug": "erica",
+  "name": "Erica",
+  "displayName": "Erica",
+  "realm": "ULTRA",
+  "rarity": "SSR",
+  "type": "WARDEN",
+  "availability": "WELFARE",
+  "releaseDate": "2023-11-29",
+  "faction": "Hybrid",
+  "tags": [
+    "weakness",
+    "vulnerable",
+    "alert",
+    "str-up",
+    "dispel",
+    "keyflare"
+  ],
+  "lineupToken": "U",
+  "ingameId": "D08",
+  "images": {
+    "card": "assets/game/awakeners/erica-card.webp",
+    "portrait": "assets/game/awakeners/erica.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0037"
+  ],
+  "posseIds": [
+    "posse-0012"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/erica",
+  "profile": {
+    "title": "Erica",
+    "gender": "Female",
+    "birthday": "29-Sep",
+    "voiceActor": "Miura Saki"
+  },
+  "stats": {
+    "base": {
+      "CON": 39,
+      "ATK": 38,
+      "DEF": 38
+    },
+    "scaling": {
+      "CON": 1.85,
+      "ATK": 1.8,
+      "DEF": 1.8
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 17.4,
+      "RealmMastery": 2,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 0,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 2.4,
+      "RealmMastery": 2,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.erica.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Erica obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.erica.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Erica obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.erica.unleash-mecha",
+      "name": "Unleash: Mecha",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Obtain [Power:Arg1] Temporary {STR}. Obtain Keyflare equal to Erica's Keyflare Regen. Dispel self {Weakness} state. Whenever 1 card enters {overlay:Ultra Space}, transform to {derived:Retract: Mecha}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "18",
+              "21",
+              "24",
+              "27",
+              "30"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.erica.function-overload",
+      "name": "Function Overload",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "X",
+      "desc": {
+        "template": "If the consumed Arithmetica is even, deal [Damage:Arg2] DMG X+2 times. Otherwise, Gain [Block:Arg3] Shield X+1 times.",
+        "args": {
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "22.5",
+              "27",
+              "31.5",
+              "36",
+              "40.5",
+              "45"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "7.5",
+              "9",
+              "10.5",
+              "12",
+              "13.5",
+              "15"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.erica.parameter-fitting",
+      "name": "Parameter Fitting",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Erica gains [Energy:Arg1] Aliemus. {Rouse}: When Erica deals DMG, she Gains [Power:Arg2] Temporary {STR}; when Erica generates Shield, she Gains [Arg3] Temporary {Alert}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "7.5",
+              "9",
+              "10.5",
+              "12",
+              "13.5",
+              "15"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "1.25",
+              "1.5",
+              "1.75",
+              "2",
+              "2.25",
+              "2.5"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.erica.electromagnetic-blast",
+      "name": "Electromagnetic Blast",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Erica gains [Arg4]% Temporary Crit. Rate and Crit. DMG. Gain [Block:Arg2] Shield. Deal [Damage:Arg1] DMG to all enemies and apply [Arg3] {plural:[Arg3]|stack|stacks} of {Weakness} and {Vulnerable}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "50",
+              "60",
+              "70",
+              "80",
+              "90",
+              "100"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "35",
+              "42",
+              "49",
+              "56",
+              "63",
+              "70"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "1"
+          },
+          "Arg4": {
+            "kind": "fixed",
+            "value": "0",
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.erica.multiple-calculations",
+      "name": "Multiple Calculations",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "{Electromagnetic Blast} Base DMG and Shield Generation +100%. Erica's \"Basic Strike\" deals DMG +1 time, and \"Basic Defense\" grants Shield +1 time, lasting for 3 turns."
+      }
+    }
+  ],
+  "derivedSkills": [
+    {
+      "id": "derived.erica.retract-mecha",
+      "name": "Retract: Mecha",
+      "fromSkillId": "skill.erica.unleash-mecha",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "0",
+      "desc": {
+        "template": "Gain [Arg1] Temporary {Alert}. Obtain Keyflare equal to Erica's Keyflare Regen. Dispel self {Fragile} state. Whenever a card enters {overlay:Ultra Space}, transform into {Unleash: Mecha}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "2.5",
+              "3",
+              "3.5",
+              "4",
+              "4.5",
+              "5"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    }
+  ],
+  "talents": [
+    {
+      "id": "talent.erica.external-power-source",
+      "name": "External Power Source",
+      "family": "passive",
+      "desc": {
+        "template": "For every 1 Keyflare Regen Lv. provided by Erica and her equipped Wheel of Destiny & Covenant,{Electromagnetic Blast} grants Erica 0.5% Temporary Crit. Rate and Crit. DMG."
+      }
+    },
+    {
+      "id": "talent.erica.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.erica.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nAt battle start, gain {STR} equal to [Arg3]% of Erica's ATK and {Alert} equal to [Arg4]% of Erica's DEF.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12",
+              "13",
+              "15"
+            ]
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "1",
+              "1.2",
+              "1.4",
+              "1.6",
+              "1.8",
+              "2",
+              "2.2",
+              "2.4",
+              "2.6",
+              "3"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.erica.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "8",
+              "12",
+              "15",
+              "19"
+            ]
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "8",
+              "11",
+              "15",
+              "18"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "8",
+              "11",
+              "15",
+              "18"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.erica.auto-rectification",
+      "name": "Auto-Rectification",
+      "slot": "E1",
+      "desc": {
+        "template": "{Unleash: Mecha} places 1 \"Basic Strike\" with {Exhaust} into hand, and {derived:Retract: Mecha} places 1 \"Basic Defense\" with {Exhaust} into hand."
+      }
+    },
+    {
+      "id": "enlighten.erica.force-circuit",
+      "name": "Force Circuit",
+      "slot": "E2",
+      "desc": {
+        "template": "{Electromagnetic Blast} enjoys an additional 1× {STR} and {Alert} Buff."
+      }
+    },
+    {
+      "id": "enlighten.erica.system-reboot",
+      "name": "System Reboot",
+      "slot": "E3",
+      "desc": {
+        "template": "{Function Overload} {Leap}: Has both DMG and Shield effects."
+      }
+    },
+    {
+      "id": "enlighten.erica.multiple-calculations",
+      "name": "Multiple Calculations",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "{Electromagnetic Blast} Base DMG and Shield Generation +100%. Erica's \"Basic Strike\" deals DMG +1 time, and \"Basic Defense\" grants Shield +1 time, lasting for 3 turns."
+      }
+    },
+    {
+      "id": "enlighten.erica.final-decree",
+      "name": "Final Decree",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Parameter Fitting} is enhanced: After Erica unleashes Exalt, her Exalt additionaly enjoys a 1× {STR} and {Alert} bonuses."
+      }
+    }
+  ],
+  "overlays": [],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0013",
+        "covenant-0008"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0124"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0037"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0078"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0104"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "KEYFLARE_REGEN"
+        ]
+      ],
+      "wheelMainstats": [
+        "KEYFLARE_REGEN"
+      ]
+    }
+  ]
+}

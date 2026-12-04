@@ -1,0 +1,626 @@
+{
+  "id": "awakener-0043",
+  "slug": "ryker",
+  "name": "Ryker",
+  "displayName": "Ryker",
+  "realm": "CHAOS",
+  "rarity": "SSR",
+  "type": "CHORUS",
+  "availability": "LIMITED_FADED_LEGACY",
+  "releaseDate": "2024-08-12",
+  "faction": "The Fools",
+  "tags": [
+    "weakness",
+    "vulnerable",
+    "str-up",
+    "arithmetica",
+    "draw",
+    "keyflare"
+  ],
+  "lineupToken": "V",
+  "ingameId": "C05",
+  "images": {
+    "card": "assets/game/awakeners/ryker-card.webp",
+    "portrait": "assets/game/awakeners/ryker.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0019",
+    "wheel-0103"
+  ],
+  "posseIds": [
+    "posse-0027"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/ryker",
+  "profile": {
+    "title": "Ryker",
+    "gender": "Male",
+    "birthday": "6-Jun",
+    "voiceActor": "Takanaka Yusei"
+  },
+  "stats": {
+    "base": {
+      "CON": 42,
+      "ATK": 35,
+      "DEF": 34
+    },
+    "scaling": {
+      "CON": 2,
+      "ATK": 1.65,
+      "DEF": 1.6
+    },
+    "substats": {
+      "CritRate": 5.8,
+      "CritDamage": 50,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 15,
+      "RealmMastery": 0,
+      "SigilYield": 1.2,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0.8,
+      "CritDamage": 0,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 0,
+      "RealmMastery": 0,
+      "SigilYield": 1.2,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.ryker.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Ryker obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.ryker.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Ryker obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.ryker.unexpected-gain",
+      "name": "Unexpected Gain",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Choose 1 card from the Draw Pile and add it to your hand. If it's a critical hit, the selected card's Arithmetica Cost -1.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "24",
+              "28",
+              "32",
+              "36",
+              "40"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.ryker.showdown",
+      "name": "Showdown",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG [Arg5] ~ [Arg4] {plural:[Arg4]|time|times} and gain [Energy:Arg2] Aliemus. If damage is dealt 6 or more times, gain 1 {Unexpected Gain} with 0 Arithmetica Cost and {Exhaust}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "24",
+              "28",
+              "32",
+              "36",
+              "40"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15"
+            ]
+          },
+          "Arg4": {
+            "kind": "fixed",
+            "value": "6"
+          },
+          "Arg5": {
+            "kind": "fixed",
+            "value": "1"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.ryker.exceptional-luck",
+      "name": "Exceptional Luck",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "2",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Ryker gains [Energy:Arg1] Aliemus. {Rouse}: Gain [Power:Arg2] {STR}. In this battle, Gain a selected {Chaotic Legacy} Relic, or upgrade an already owned {Chaotic Legacy}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "9",
+              "10.8",
+              "12.6",
+              "14.4",
+              "16.2",
+              "18"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.ryker.all-in",
+      "name": "All-in!",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG to all enemies [Arg5] {plural:[Arg5]|time|times}. Draw [Arg4] ~ [Arg3] {plural:[Arg3]|card|cards} at random; gain [Power:Arg2] {STR} for each card drawn.\n{overlay:Winner Takes All}",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "75",
+              "90",
+              "105",
+              "120",
+              "135",
+              "150"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "2.25",
+              "2.7",
+              "3.15",
+              "3.6",
+              "4.05",
+              "4.5"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "6"
+          },
+          "Arg4": {
+            "kind": "fixed",
+            "value": "1"
+          },
+          "Arg5": {
+            "kind": "fixed",
+            "value": "1"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.ryker.jackpot",
+      "name": "Jackpot!",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "{All-in!} deals 3 instances DMG and reduces the Arithmetica Cost of drawn cards by 1."
+      }
+    }
+  ],
+  "derivedSkills": [
+    {
+      "id": "derived.ryker.octahedron-dice",
+      "name": "Octahedron Dice",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "0",
+      "keywords": [
+        "exhaust",
+        "retain"
+      ],
+      "desc": {
+        "template": "Roll a [Arg2]-sided die, gain Temporary {STR} equal to the die roll*[Arg1]. If the roll is 4 or higher, {Vulnerable} all enemies for 1 turn. If the roll is 6 or higher, the gained Temporary {STR} is doubled.",
+        "args": {
+          "Arg1": {
+            "kind": "computed",
+            "formula": "scaled",
+            "base": "esotericResearchDepth",
+            "multiplier": 0.0065
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "6"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.ryker.shining-octahedron-dice",
+      "name": "Shining Octahedron Dice",
+      "family": "buff",
+      "types": [
+        "buff"
+      ],
+      "cost": "0",
+      "keywords": [
+        "exhaust",
+        "retain"
+      ],
+      "desc": {
+        "template": "Roll a [Arg2]-sided die, gain Temporary {STR} equal to the die roll*[Arg1]. If the roll is 4 or higher, Inflict {Weakness} and {Vulnerable} on all enemies for 1 turn. If the roll is 6 or higher, double the gained Temporary {STR} and obtain 1 Arithmetica.",
+        "args": {
+          "Arg1": {
+            "kind": "computed",
+            "formula": "scaled",
+            "base": "esotericResearchDepth",
+            "multiplier": 0.0104
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "6"
+          }
+        }
+      }
+    }
+  ],
+  "talents": [
+    {
+      "id": "talent.ryker.winner-takes-all",
+      "name": "Winner Takes All",
+      "family": "passive",
+      "desc": {
+        "template": "Ryker obtains 5 Black Sigils upon killing an enemy. For every 1% Sigil Yield Ryker has, the amount obtained +1%, up to 5 times per exploration.\nAfter obtaining 50/125/250 Black Sigils through battle, relic capacity +1, and at the end of the battle, choose a {Chaotic Legacy} to add to the relic list."
+      }
+    },
+    {
+      "id": "talent.ryker.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.ryker.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nRyker gains +[Arg3]% Crit. Rate and +[Arg4]% Black Sigil Yield. If at least 400 Black Sigils have been obtained through battle, upgrade 1 {Chaotic Legacy} at the start of next battle.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "11",
+              "12",
+              "13",
+              "14",
+              "15",
+              "16",
+              "17",
+              "18",
+              "20"
+            ]
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "40",
+              "44",
+              "48",
+              "52",
+              "56",
+              "60",
+              "64",
+              "68",
+              "72",
+              "80"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.ryker.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "linear",
+            "base": "4",
+            "gain": "4"
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "7",
+              "10",
+              "14",
+              "17"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "linear",
+            "base": "4",
+            "gain": "3"
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.ryker.fortunes-boon",
+      "name": "Fortune's Boon",
+      "slot": "E1",
+      "desc": {
+        "template": "{Unexpected Gain} will also reduce the Arithmetica Cost of the chosen card by an additional 1 if a critical hit occurs. {Showdown} grants Ryker an additional 3 Aliemus for every critical hit."
+      }
+    },
+    {
+      "id": "enlighten.ryker.honest-return",
+      "name": "Honest Return",
+      "slot": "E2",
+      "desc": {
+        "template": "Obtain 15 Black Sigils at the start of the exploration. For every 1% of Sigil Yield attribute Ryker has, the amount of Black Sigil obtained in this way +1%, and it will also increase the progress of \"Winner Takes All\"."
+      }
+    },
+    {
+      "id": "enlighten.ryker.certain-gain",
+      "name": "Certain Gain",
+      "slot": "E3",
+      "desc": {
+        "template": "For every 1 Black Sigil consumed, increase the Base DMG of {All-in!} by 0.5% for this exploration. Ryker's \"Basic Strike\" and \"Basic Defense\" can consume 3 Black Sigils and activate twice when Arithmetica is insufficient."
+      }
+    },
+    {
+      "id": "enlighten.ryker.jackpot",
+      "name": "Jackpot!",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "{All-in!} deals 3 instances DMG and reduces the Arithmetica Cost of drawn cards by 1."
+      }
+    },
+    {
+      "id": "enlighten.ryker.fortune-favors-the-damned",
+      "name": "Fortune Favors the Damned",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Exceptional Luck} is enhanced: Immediately gain a {Chaotic Legacy} or upgrade it once. All of Ryker's d6 dice become d8 dice."
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "id": "overlay.ryker.certain-gain",
+      "name": "Certain Gain",
+      "type": "mechanic",
+      "desc": {
+        "template": "For every 1 point of Black Sigil consumed during exploration, the Base DMG of \"All-In\" +0.5%."
+      }
+    },
+    {
+      "id": "overlay.ryker.chaotic-legacy",
+      "name": "Chaotic Legacy",
+      "type": "mechanic",
+      "desc": {
+        "template": "Includes the following three relics:\n{Lucky Windcoat}: Increases all Awakener Crit. Rates by 10%. All Ryker and dice rolls will never result in the minimum value.\nUpgrade: The Crit. Rate increase changes to 15%, and the maximum value of random results +1.\n{relic:Octahedron Dice}: Each time a Posse is activated, add 1 {derived:Octahedron Dice} to your hand.\nUpgrade: Change to add 1 {derived:Shining Octahedron Dice} to your hand.\n{Big Mouth Button}: At turn start and when Ryker or dice's random effect triggers, gain 50 Keyflare and 2% Crit. DMG, up to 30% Crit. DMG.\nUpgrade: Change to gain 100 Keyflare and 4% Crit. DMG, up to 50% Crit. DMG."
+      }
+    },
+    {
+      "id": "overlay.ryker.winner-takes-all",
+      "name": "Winner Takes All",
+      "type": "mechanic",
+      "desc": {
+        "template": "When Ryker kills an enemy, he gains 5 Black Sigils. For every 1% of Ryker's Sigil Yield, the amount gained +1%, up to 5 times per expedition.\nAfter obtaining 50/125/250 Black Sigils through combat, Relic Capacity +1, and at the end of combat, choose one {Chaotic Legacy} to add to the Relic list."
+      }
+    }
+  ],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0003",
+        "covenant-0004"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0019"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0036"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0083"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0103"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "CRIT_RATE"
+        ],
+        [
+          "SIGIL_YIELD"
+        ],
+        [
+          "KEYFLARE_REGEN"
+        ]
+      ],
+      "wheelMainstats": [
+        "CRIT_RATE",
+        "SIGIL_YIELD"
+      ]
+    }
+  ]
+}

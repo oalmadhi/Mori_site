@@ -1,0 +1,528 @@
+{
+  "id": "awakener-0031",
+  "slug": "lotan",
+  "name": "Lotan",
+  "displayName": "Lotan",
+  "realm": "CHAOS",
+  "rarity": "SR",
+  "type": "ASSAULT",
+  "availability": "WELFARE",
+  "releaseDate": "2023-11-29",
+  "faction": "Out of the Aeon",
+  "tags": [
+    "str-up",
+    "dispel",
+    "max-hp-dmg",
+    "strike"
+  ],
+  "lineupToken": "j",
+  "ingameId": "C04",
+  "images": {
+    "card": "assets/game/awakeners/lotan-card.webp",
+    "portrait": "assets/game/awakeners/lotan.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0018"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/lotan",
+  "profile": {
+    "title": "Lotan",
+    "gender": "Female",
+    "birthday": "21-Mar",
+    "voiceActor": "Miyazono Miumi"
+  },
+  "stats": {
+    "base": {
+      "CON": 34,
+      "ATK": 35,
+      "DEF": 30
+    },
+    "scaling": {
+      "CON": 1.6,
+      "ATK": 1.65,
+      "DEF": 1.4
+    },
+    "substats": {
+      "CritRate": 6.6,
+      "CritDamage": 51.2,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 15,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 1.6,
+      "CritDamage": 1.2,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 0,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.lotan.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Lotan obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.lotan.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Lotan obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.lotan.blade-of-defiance",
+      "name": "Blade of Defiance",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG to a random enemy, repeat [Arg3] {plural:[Arg3]|time|times}. Each \"Strike\" played this turn reduces its Arithmetica Cost by 1.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "7.5",
+              "9",
+              "10.5",
+              "12",
+              "13.5",
+              "15"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "3"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.lotan.tides-of-hubris",
+      "name": "Tides of Hubris",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG to all enemies, obtain [Power:Arg2] {STR}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "7.5",
+              "9",
+              "10.5",
+              "12",
+              "13.5",
+              "15"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "2.5",
+              "3",
+              "3.5",
+              "4",
+              "4.5",
+              "5"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.lotan.battle-thirst",
+      "name": "Battle Thirst",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "3",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Lotan gains [Energy:Arg1] Aliemus. {Rouse}: Lotan's hit count +[Arg2] {plural:[Arg2]|time|times}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "1"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.lotan.beast-of-chaos",
+      "name": "Beast of Chaos",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Dispel self {Weakness} state. Deal [Damage:Arg1] DMG to all enemies. For each \"Strike\" played in this battle, increase the DMG by [Arg2].",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "40",
+              "48",
+              "56",
+              "64",
+              "72",
+              "80"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "8",
+              "9.6",
+              "11.2",
+              "12.8",
+              "14.4",
+              "16"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.lotan.until-the-planets-end",
+      "name": "Until the Planet's End",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Deal an additional {Pure DMG} equal to 15% of the target's Max HP to all enemies. The Base DMG of {Beast of Chaos} +100% for this battle."
+      }
+    }
+  ],
+  "derivedSkills": [],
+  "talents": [
+    {
+      "id": "talent.lotan.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.lotan.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nLotan's Command Card Base DMG +[Arg3]%.\nEach time Lotan deals DMG, the Final DMG dealt this turn increases by 5%, up to [Arg4]%.\nThe DMG Boost effect of {Beast of Chaos} when playing \"Strike\" increases by [Arg5]%.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "50",
+              "55",
+              "60",
+              "65",
+              "70",
+              "75",
+              "80",
+              "85",
+              "90",
+              "100"
+            ]
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "20",
+              "23",
+              "26",
+              "29",
+              "32",
+              "35",
+              "38",
+              "41",
+              "44",
+              "50"
+            ]
+          },
+          "Arg5": {
+            "kind": "scaling",
+            "values": [
+              "100",
+              "110",
+              "120",
+              "130",
+              "140",
+              "150",
+              "160",
+              "170",
+              "180",
+              "200"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.lotan.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "linear",
+            "base": "4",
+            "gain": "3"
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "7",
+              "10",
+              "14",
+              "17"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "6",
+              "9",
+              "12",
+              "14"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.lotan.swords-unleashed",
+      "name": "Swords Unleashed",
+      "slot": "E1",
+      "desc": {
+        "template": "{Blade of Defiance} is considered as a \"Strike.\" Lotan's Base Strike DMG +30%."
+      }
+    },
+    {
+      "id": "enlighten.lotan.surging-warlust",
+      "name": "Surging Warlust",
+      "slot": "E2",
+      "desc": {
+        "template": "{Tides of Hubris} is considered as a \"Strike,\" and the {STR} obtained is doubled."
+      }
+    },
+    {
+      "id": "enlighten.lotan.timeless-solitude",
+      "name": "Timeless Solitude",
+      "slot": "E3",
+      "desc": {
+        "template": "{Beast of Chaos} increases the number of DMG instances by 1, and additionally places 2 \"Basic Strike\" cards with an Arithmetica Cost of 0, {Exhaust}, and Illusion into hand."
+      }
+    },
+    {
+      "id": "enlighten.lotan.until-the-planets-end",
+      "name": "Until the Planet's End",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Deal an additional {Pure DMG} equal to 15% of the target's Max HP to all enemies. The Base DMG of {Beast of Chaos} +100% for this battle."
+      }
+    },
+    {
+      "id": "enlighten.lotan.primal-leviathan",
+      "name": "Primal Leviathan",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Battle Thirst} is enhanced. After Lotan plays \"Defense\", the next {Tides of Hubris} and the next {Blade of Defiance} each activate one additional time."
+      }
+    }
+  ],
+  "overlays": [],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0017",
+        "covenant-0004"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0024"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0018"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0092"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0005",
+            "wheel-0055"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "CRIT_RATE"
+        ],
+        [
+          "CRIT_DMG"
+        ],
+        [
+          "KEYFLARE_REGEN"
+        ]
+      ],
+      "wheelMainstats": [
+        "CRIT_RATE",
+        "CRIT_DMG"
+      ]
+    }
+  ]
+}

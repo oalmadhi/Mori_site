@@ -1,0 +1,547 @@
+{
+  "id": "awakener-0013",
+  "slug": "doll",
+  "name": "Doll",
+  "displayName": "Doll",
+  "realm": "CHAOS",
+  "rarity": "SR",
+  "type": "CHORUS",
+  "availability": "WELFARE",
+  "releaseDate": "2023-11-29",
+  "faction": "Among the Stars",
+  "tags": [
+    "weakness",
+    "dispel",
+    "discard",
+    "heal"
+  ],
+  "lineupToken": "k",
+  "ingameId": "C02",
+  "images": {
+    "card": "assets/game/awakeners/doll-card.webp",
+    "portrait": "assets/game/awakeners/doll.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0015"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/doll",
+  "profile": {
+    "title": "Doll",
+    "gender": "Female",
+    "birthday": "11-Jan",
+    "voiceActor": "Uotani Kayo"
+  },
+  "stats": {
+    "base": {
+      "CON": 24,
+      "ATK": 19,
+      "DEF": 26
+    },
+    "scaling": {
+      "CON": 1.1,
+      "ATK": 0.9,
+      "DEF": 1.2
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0.8,
+      "KeyflareRegen": 16.2,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 0,
+      "AliemusRegen": 0.8,
+      "KeyflareRegen": 1.2,
+      "RealmMastery": 0,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.doll.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Doll obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.doll.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Grant [Block:Arg1] Shield. Doll obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.doll.outer-surgery",
+      "name": "Outer Surgery",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "Restore [Heal:Arg1] HP. Inflict all enemies with [Arg2] {plural:[Arg2]|stack|stacks} of {Weakness}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "18",
+              "21",
+              "24",
+              "27",
+              "30"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "1"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.doll.equivalent-exchange",
+      "name": "Equivalent Exchange",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "desc": {
+        "template": "Heal [Heal:Arg1] HP. Discard all cards in hand. For each card discarded, heal an additional [Heal:Arg2] HP.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.doll.flesh-detached",
+      "name": "Flesh Detached",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "1",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Doll gains [Energy:Arg1] Aliemus. {Rouse}: When Doll performs Healing, gain [Block:Arg2] Shield.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "18",
+              "21",
+              "24",
+              "27",
+              "30"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.doll.rationality-truth-and-reality",
+      "name": "Rationality, Truth, and Reality",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Dispel self {Vulnerable} state. Restore [Heal:Arg1] HP, and other Awakeners Gain [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "32",
+              "38.4",
+              "44.8",
+              "51.2",
+              "57.6",
+              "64"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.doll.psyche-dissection",
+      "name": "Psyche Dissection",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "At turn start, restore HP equal to [Arg1]% of Doll's CON, lasting for 3 turns. (effect scales with {Rationality, Truth, and Reality} skill level).",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "40",
+              "48",
+              "56",
+              "64",
+              "72",
+              "80"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          }
+        }
+      }
+    }
+  ],
+  "derivedSkills": [],
+  "talents": [
+    {
+      "id": "talent.doll.gnosis-deconstruction",
+      "name": "Gnosis Deconstruction",
+      "family": "passive",
+      "desc": {
+        "template": "For every 1 Aliemus Regen Lv. attribute Doll has, increase the HP Recovery effects of {Outer Surgery} and {Equivalent Exchange} by 0.5%."
+      }
+    },
+    {
+      "id": "talent.doll.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.doll.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nDoll's Aliemus Generation and Exalt Healing effect +[Arg3]%, and for each other {Chaos} Realm Awakener in the team, this effect is further increased by [Arg4]%.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "7",
+              "9",
+              "11",
+              "13",
+              "15",
+              "17",
+              "19",
+              "21",
+              "25"
+            ]
+          },
+          "Arg4": {
+            "kind": "fixed",
+            "value": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.doll.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "2",
+              "4",
+              "6",
+              "8",
+              "9"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "5",
+              "8",
+              "10",
+              "12"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.doll.pure-rationality",
+      "name": "Pure Rationality",
+      "slot": "E1",
+      "desc": {
+        "template": "{Outer Surgery} increases the number of {Weakness} turns by 1 and increases Heal amount by 33%."
+      }
+    },
+    {
+      "id": "enlighten.doll.beyond-death",
+      "name": "Beyond Death",
+      "slot": "E2",
+      "desc": {
+        "template": "{Equivalent Exchange} increases Base HP Recovery and discard HP Recovery effects by 20%. For each card discarded, an additional amount of HP is recovered and an equal amount of shield is obtained."
+      }
+    },
+    {
+      "id": "enlighten.doll.flesh-transcended",
+      "name": "Flesh Transcended",
+      "slot": "E3",
+      "desc": {
+        "template": "{Rationality, Truth, and Reality} Healing +25%, and the Aliemus Regen also benefits Doll."
+      }
+    },
+    {
+      "id": "enlighten.doll.psyche-dissection",
+      "name": "Psyche Dissection",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "At turn start, restore HP equal to [Arg1]% of Doll's CON, lasting for 3 turns. (effect scales with {Rationality, Truth, and Reality} skill level).",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "40",
+              "48",
+              "56",
+              "64",
+              "72",
+              "80"
+            ],
+            "suffix": "%",
+            "stat": "CON"
+          }
+        }
+      }
+    },
+    {
+      "id": "enlighten.doll.ego-restructured",
+      "name": "Ego Restructured",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Flesh Detached} is enhanced: Shield generated +50%; Doll's \"Strike\" and \"Defense\" now also generate Shield."
+      }
+    }
+  ],
+  "overlays": [],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0002",
+        "covenant-0013",
+        "covenant-0006"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0015"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0016"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0078"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0077"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "ALIEMUS_REGEN"
+        ],
+        [
+          "KEYFLARE_REGEN"
+        ],
+        [
+          "DMG_AMP"
+        ]
+      ],
+      "wheelMainstats": [
+        "ALIEMUS_REGEN",
+        "KEYFLARE_REGEN"
+      ]
+    }
+  ]
+}

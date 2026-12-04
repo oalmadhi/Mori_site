@@ -1,0 +1,508 @@
+{
+  "id": "awakener-0042",
+  "slug": "ramona",
+  "name": "Ramona",
+  "displayName": "Ramona",
+  "realm": "CHAOS",
+  "rarity": "SR",
+  "type": "CHORUS",
+  "availability": "WELFARE",
+  "releaseDate": "2023-11-29",
+  "faction": "The Unknowable",
+  "tags": [
+    "weakness",
+    "vulnerable",
+    "str-up",
+    "str-down",
+    "arithmetica",
+    "discard",
+    "draw",
+    "keyflare"
+  ],
+  "lineupToken": "M",
+  "ingameId": "C01",
+  "images": {
+    "card": "assets/game/awakeners/ramona-card.webp",
+    "portrait": "assets/game/awakeners/ramona.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0014"
+  ],
+  "posseIds": [
+    "posse-0045"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/ramona",
+  "profile": {
+    "title": "Ramona",
+    "gender": "Female",
+    "birthday": "12-Dec",
+    "voiceActor": "Yamamoto Ai"
+  },
+  "stats": {
+    "base": {
+      "CON": 32,
+      "ATK": 32,
+      "DEF": 32
+    },
+    "scaling": {
+      "CON": 1.5,
+      "ATK": 1.5,
+      "DEF": 1.5
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 17.4,
+      "RealmMastery": 2,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 0,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 2.4,
+      "RealmMastery": 2,
+      "SigilYield": 0,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.ramona.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Ramona obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.ramona.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Ramona obtains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.ramona.queens-sword",
+      "name": "Queen's Sword",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "3",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG [Arg2] {plural:[Arg2]|time|times}. After playing, increase the DMG count of {Queen's Sword} by 1, up to [Arg3] {plural:[Arg3]|time|times}. Gain [Arg7] Temporary Realm Mastery.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "15",
+              "18",
+              "21",
+              "24",
+              "27",
+              "30"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "fixed",
+            "value": "2"
+          },
+          "Arg3": {
+            "kind": "fixed",
+            "value": "5"
+          },
+          "Arg7": {
+            "kind": "fixed",
+            "value": "0"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.ramona.assault-thesis",
+      "name": "Assault Thesis",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "Temporarily reduce all enemies' {STR▼} by [Exhaustion:Arg1]. Draw 1 card.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "7.5",
+              "9",
+              "10.5",
+              "12",
+              "13.5",
+              "15"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.ramona.first-doctrine",
+      "name": "First Doctrine",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "3",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Ramona gains [Energy:Arg1] Aliemus. {Rouse}: After Ramona plays a card, she gains 1 Arithmetica, up to 3 times per turn.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.ramona.mundus-decree",
+      "name": "Mundus Decree",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "100",
+      "desc": {
+        "template": "Gain [Arg1] Keyflare. Choose 1 card from the Draw Pile or Discard Pile, add it to your hand, and reduce its Arithmetica Cost to 0.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "100",
+              "120",
+              "140",
+              "160",
+              "180",
+              "200"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.ramona.labyrinth-of-thought",
+      "name": "Labyrinth of Thought",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "Apply {Weakness} and {Vulnerable} to all enemies for 1 turn. The next released Posse will take effect 2 times."
+      }
+    }
+  ],
+  "derivedSkills": [],
+  "talents": [
+    {
+      "id": "talent.ramona.silverheart-resonance",
+      "name": "Silverheart Resonance",
+      "family": "passive",
+      "desc": {
+        "template": "Ramona gains an additional 2.5 Keyflare Regen attribute. Each Affinity level additionally grants Ramona 0.5 Keyflare Regen attribute.\nFor each point of Keyflare Regen Lv., increase the Base DMG of {Queen's Sword} by 1%, and after playing, gain 0.75 temporary Realm Mastery."
+      }
+    },
+    {
+      "id": "talent.ramona.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Gain [Arg1] Aliemus at the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.ramona.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nRamona's Keyflare Regen +[Arg3]%. At battle start, obtain Keyflare equal to [Arg4]% of Ramona's Keyflare Regen.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10",
+              "11",
+              "12",
+              "13",
+              "15"
+            ]
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "50",
+              "70",
+              "90",
+              "110",
+              "130",
+              "150",
+              "170",
+              "190",
+              "210",
+              "250"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.ramona.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.ramona.innocent-departure",
+      "name": "Innocent Departure",
+      "slot": "E1",
+      "desc": {
+        "template": "{Queen's Sword} deals +1 instance of DMG and gains Temporary {STR} equal to [Arg1]% of ATK with each DMG dealt. (effect scales with {Queen's Sword} skill level). When discarded, obtain Keyflare equal to 300% Ramona's Keyflare Regen.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "2.5",
+              "3",
+              "3.5",
+              "4",
+              "4.5",
+              "5"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "enlighten.ramona.omen-of-unknowns",
+      "name": "Omen of Unknowns",
+      "slot": "E2",
+      "desc": {
+        "template": "{Assault Thesis} grants an additional 35 Keyflare Regen for every 1 Arithmetica Cost of each drawn card"
+      }
+    },
+    {
+      "id": "enlighten.ramona.precious-ties",
+      "name": "Precious Ties",
+      "slot": "E3",
+      "desc": {
+        "template": "After releasing the Posse, Ramona's Temporary Crit. Rate +50%. {Mundus Decree} shuffles 1 {derived:Insight} into the Draw Pile."
+      }
+    },
+    {
+      "id": "enlighten.ramona.labyrinth-of-thought",
+      "name": "Labyrinth of Thought",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "Apply {Weakness} and {Vulnerable} to all enemies for 1 turn. The next released Posse will take effect 2 times."
+      }
+    },
+    {
+      "id": "enlighten.ramona.sublime-tempering",
+      "name": "Sublime Tempering",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {First Doctrine} is enhanced: Each activation increases Ramona's Base DMG by an additional 10%."
+      }
+    }
+  ],
+  "overlays": [],
+  "builds": [
+    {
+      "id": "standard",
+      "label": "Core",
+      "covenantIds": [
+        "covenant-0013",
+        "covenant-0001"
+      ],
+      "wheels": [
+        {
+          "tier": "BIS_SSR",
+          "wheelIds": [
+            "wheel-0001"
+          ]
+        },
+        {
+          "tier": "ALT_SSR",
+          "wheelIds": [
+            "wheel-0014"
+          ]
+        },
+        {
+          "tier": "BIS_SR",
+          "wheelIds": [
+            "wheel-0078"
+          ]
+        },
+        {
+          "tier": "GOOD",
+          "wheelIds": [
+            "wheel-0104",
+            "wheel-0003"
+          ]
+        }
+      ],
+      "substatPriority": [
+        [
+          "KEYFLARE_REGEN"
+        ],
+        [
+          "DMG_AMP",
+          "ALIEMUS_REGEN"
+        ]
+      ],
+      "wheelMainstats": [
+        "KEYFLARE_REGEN",
+        "DMG_AMP",
+        "ALIEMUS_REGEN"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,463 @@
+{
+  "id": "awakener-0057",
+  "slug": "saya",
+  "name": "Saya",
+  "displayName": "Saya",
+  "realm": "CARO",
+  "rarity": "SSR",
+  "type": "CHORUS",
+  "availability": "LIMITED_ASTRAL_REIGN",
+  "releaseDate": "2026-05-30",
+  "faction": "Among the Stars",
+  "tags": [
+    "discard",
+    "corrosion",
+    "divine-realm",
+    "self-harm"
+  ],
+  "isDivine": true,
+  "lineupToken": "xh",
+  "ingameId": "B15",
+  "images": {
+    "card": "assets/game/awakeners/saya-card.webp",
+    "portrait": "assets/game/awakeners/saya.webp"
+  },
+  "signatureWheelIds": [
+    "wheel-0167",
+    "wheel-0168"
+  ],
+  "posseIds": [
+    "posse-0051"
+  ],
+  "skeydbUrl": "https://skeydb.com/database/awakeners/saya",
+  "profile": {
+    "title": "Saya",
+    "gender": "Female",
+    "birthday": "???",
+    "voiceActor": "Kawamura Midori"
+  },
+  "stats": {
+    "base": {
+      "CON": 25,
+      "ATK": 25,
+      "DEF": 24
+    },
+    "scaling": {
+      "CON": 1.15,
+      "ATK": 1.15,
+      "DEF": 1.1
+    },
+    "substats": {
+      "CritRate": 5,
+      "CritDamage": 50,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 15,
+      "RealmMastery": 2,
+      "SigilYield": 1.2,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "substatScaling": {
+      "CritRate": 0,
+      "CritDamage": 0,
+      "AliemusRegen": 0,
+      "KeyflareRegen": 0,
+      "RealmMastery": 2,
+      "SigilYield": 1.2,
+      "DamageAmplification": 0,
+      "DeathResistance": 0
+    },
+    "primaryScalingBase": 20
+  },
+  "skills": [
+    {
+      "id": "skill.saya.strike",
+      "name": "Strike",
+      "slot": "Strike",
+      "family": "command",
+      "types": [
+        "strike"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Deal [Damage:Arg1] DMG. Saya gains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.saya.defense",
+      "name": "Defense",
+      "slot": "Defense",
+      "family": "command",
+      "types": [
+        "defense"
+      ],
+      "cost": "1",
+      "desc": {
+        "template": "Gain [Block:Arg1] Shield. Saya gains [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          },
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "5",
+              "6",
+              "7",
+              "8",
+              "9",
+              "10"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.saya.viscera-blossoms",
+      "name": "Viscera Blossoms",
+      "slot": "Skill1",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "0",
+      "keywords": [
+        "retain"
+      ],
+      "desc": {
+        "template": "Lose 10% of current HP, inflict [Corrosion:Arg1] {Corrosion} on all enemies. Discard all Command Cards and draw the same number of cards.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "5500",
+              "6600",
+              "7700",
+              "8800",
+              "9900",
+              "11000"
+            ],
+            "suffix": "%",
+            "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.saya.biomimicry",
+      "name": "Biomimicry",
+      "slot": "Skill2",
+      "family": "command",
+      "types": [
+        "skill"
+      ],
+      "cost": "2",
+      "desc": {
+        "template": "{Embryo Fusion} +[Blood:Arg1]. The lower the current HP, the stronger the effect, up to +100%. Gain 1 stack of {Gynoecium}.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "30",
+              "32",
+              "34",
+              "36",
+              "38",
+              "40"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.saya.cognitive-alteration",
+      "name": "Cognitive Alteration",
+      "slot": "Rouse",
+      "family": "rouse",
+      "types": [
+        "rouse"
+      ],
+      "cost": "3",
+      "keywords": [
+        "retain",
+        "prepare"
+      ],
+      "desc": {
+        "template": "Saya gains Aliemus equal to [Arg3]% of her Base Aliemus. {Rouse}: Upon using {Crimson Furnace}, grant {Perception Warp} to Command Cards of other Awakeners in hand, Draw Pile, and Discard Pile that do not have {Destroy}. The first 3 times per turn a Command Card with {Perception Warp} is played, Saya and the Awakener who owns that card each gain [Energy:Arg2] Aliemus.",
+        "args": {
+          "Arg2": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "12",
+              "14",
+              "16",
+              "18",
+              "20"
+            ]
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40",
+              "45",
+              "50"
+            ],
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.saya.song-of-saya",
+      "name": "Song of Saya",
+      "slot": "Exalt",
+      "family": "exalt",
+      "types": [
+        "exalt"
+      ],
+      "cost": "200",
+      "desc": {
+        "template": "[{Devour}: Randomly grant 2 copied \"Basic Strike\" or \"Basic Defense\" Enhance, set their Arithmetica Cost to 0, and make them take effect +1 time.] Gain [Block:Arg1] Shield. Choose another Awakener. Generate a Basic Copy of each of their Basic Command Cards with {Fleeting} and {Destroy}, placing one set into the Draw Pile and another into the Discard Pile. Consume all {Gynoecium} stacks, each stack consumed randomly sets the Arithmetica Cost of 1 copied \"Skill\" card to 0.",
+        "args": {
+          "Arg1": {
+            "kind": "scaling",
+            "values": [
+              "130",
+              "156",
+              "182",
+              "208",
+              "234",
+              "260"
+            ],
+            "suffix": "%",
+            "stat": "DEF"
+          }
+        }
+      }
+    },
+    {
+      "id": "skill.saya.paradise-just-for-you",
+      "name": "Paradise Just For You",
+      "slot": "OverExalt",
+      "family": "exalt",
+      "types": [
+        "over_exalt"
+      ],
+      "desc": {
+        "template": "All copied \"Skill\" cards take effect 1 additional time."
+      }
+    }
+  ],
+  "derivedSkills": [],
+  "talents": [
+    {
+      "id": "talent.saya.eden-of-propagation",
+      "name": "Eden of Propagation",
+      "family": "passive",
+      "desc": {
+        "template": "·When Saya is in the party, replace the {Caro} Realm with the {overlay:Propagation: Caro} Realm."
+      }
+    },
+    {
+      "id": "talent.saya.madness-omen",
+      "name": "Madness Omen",
+      "family": "madness_omen",
+      "maxLevel": 12,
+      "desc": {
+        "template": "Obtain [Arg1] Aliemus after the start of exploration.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "5",
+            "gain": "5"
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.saya.soulforge-aptitude",
+      "name": "Soulforge Aptitude",
+      "family": "soulforge_aptitude",
+      "maxLevel": 10,
+      "desc": {
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nThe Awakener selected by {Song of Saya} gains [Arg3] {plural:[Arg3]|stack|stacks} of {Crimson Frenzy}, and the next Posse triggers twice.\nSaya inflicts +[Arg4]% {Corrosion} stacks on {Caro} enemies.",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "3"
+          },
+          "Arg2": {
+            "kind": "linear",
+            "base": "50",
+            "gain": "50"
+          },
+          "Arg3": {
+            "kind": "scaling",
+            "values": [
+              "10",
+              "13",
+              "16",
+              "19",
+              "22",
+              "25",
+              "28",
+              "31",
+              "34",
+              "40"
+            ]
+          },
+          "Arg4": {
+            "kind": "scaling",
+            "values": [
+              "50",
+              "55",
+              "60",
+              "65",
+              "70",
+              "75",
+              "80",
+              "85",
+              "90",
+              "100"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "talent.saya.gnostic-potential",
+      "name": "Gnostic Potential",
+      "family": "gnostic_potential",
+      "maxLevel": 5,
+      "desc": {
+        "template": "This Awakener gains [Arg1] {plural:[Arg1]|Level|Levels} of Base Attributes.\n·CON +[Talent_Attr_Lv_physique]\n·ATK +[Talent_Attr_Lv_atk]\n·DEF +[Talent_Attr_Lv_def]",
+        "args": {
+          "Arg1": {
+            "kind": "linear",
+            "base": "2",
+            "gain": "2"
+          },
+          "Talent_Attr_Lv_physique": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "5",
+              "7",
+              "10",
+              "12"
+            ]
+          },
+          "Talent_Attr_Lv_atk": {
+            "kind": "scaling",
+            "values": [
+              "3",
+              "5",
+              "7",
+              "10",
+              "12"
+            ]
+          },
+          "Talent_Attr_Lv_def": {
+            "kind": "linear",
+            "base": "3",
+            "gain": "2"
+          }
+        }
+      }
+    }
+  ],
+  "enlightens": [
+    {
+      "id": "enlighten.saya.ill-be-your-very-own-monster",
+      "name": "I'll be Your Very Own Monster",
+      "slot": "E1",
+      "desc": {
+        "template": "Saya's Exalt Base Shield generation +5%, and the Base {Corrosion} inflicted by {Viscera Blossoms} +10%. For every 1% Sigil Yield provided by Saya herself, her equipped Wheel of Destiny, and Covenants, Saya's Exalt Base Shield generation additionally +0.25%, and the Base {Corrosion} inflicted by {Viscera Blossoms} additionally +0.5%."
+      }
+    },
+    {
+      "id": "enlighten.saya.will-you-stay-with-me-always",
+      "name": "Will You Stay with Me, Always?",
+      "slot": "E2",
+      "desc": {
+        "template": "Saya's \"Basic Strike\" and \"Basic Defense\" additionally increase {Embryo Fusion} by 15. The lower the current HP, the stronger the effect, up to +100%."
+      }
+    },
+    {
+      "id": "enlighten.saya.must-be-what-they-call-love",
+      "name": "Must be What They Call Love",
+      "slot": "E3",
+      "desc": {
+        "template": "{Viscera Blossoms} additionally inflicts {Corrosion} equal to 0.5% of the target's Max HP. For each {Gynoecium} stack consumed by {Song of Saya}, draw 1 additional card upon playing {Viscera Blossoms} next time."
+      }
+    },
+    {
+      "id": "enlighten.saya.paradise-just-for-you",
+      "name": "Paradise Just For You",
+      "slot": "OverExalt",
+      "desc": {
+        "template": "All copied \"Skill\" cards take effect 1 additional time."
+      }
+    },
+    {
+      "id": "enlighten.saya.here-my-one-last-gift",
+      "name": "Here, My One Last Gift...",
+      "slot": "AbsoluteAxiom",
+      "desc": {
+        "template": "{Rouse} {Cognitive Alteration} is enhanced. After using {Crimson Furnace}, Saya gains 50 Aliemus and 1 stack of {Gynoecium}."
+      }
+    }
+  ],
+  "overlays": [
+    {
+      "id": "overlay.saya.gynoecium",
+      "name": "Gynoecium",
+      "type": "mechanic",
+      "desc": {
+        "template": "<Italic:Life, radiant and unbound, rises in a triumphant hymn to freedom.> Can be consumed by Saya's Exalt to enhance its effect. Stacks up to 4, persists between battles."
+      }
+    }
+  ],
+  "builds": []
+}

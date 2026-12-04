@@ -1,0 +1,175 @@
+---
+import '../styles/global.css';
+import { SITE, NAV } from '../site.config';
+import { asset, href, isActive } from '../lib/url';
+import { meta } from '../lib/game';
+import Icon from '../components/Icon.astro';
+
+interface Props {
+  title?: string;
+  description?: string;
+  /** Path under public/ for the social preview image. */
+  image?: string;
+}
+
+const { title, description = SITE.description, image } = Astro.props;
+const pageTitle = title ? `${title} | ${SITE.name}` : `${SITE.name}: ${SITE.tagline}`;
+const canonical = new URL(Astro.url.pathname, Astro.site).toString();
+const current = Astro.url.pathname;
+const ogImage = image ? new URL(asset(image) ?? '', Astro.site).toString() : undefined;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{pageTitle}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/svg+xml" href={asset('favicon.svg')} />
+    <meta name="theme-color" content="#0b0d12" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    {ogImage && <meta property="og:image" content={ogImage} />}
+    <meta name="twitter:card" content="summary" />
+    <meta name="generator" content={Astro.generator} />
+  </head>
+  <body data-base={href('/')}>
+    <a
+      href="#main"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-3 focus:top-3 focus:z-[100] focus:rounded-md focus:bg-accent focus:px-3 focus:py-2 focus:font-semibold focus:text-accent-ink"
+      >Skip to content</a
+    >
+
+    <div class="lg:grid lg:grid-cols-[15.5rem_minmax(0,1fr)]">
+      <div id="nav-backdrop" class="fixed inset-0 z-40 hidden bg-black/60 lg:hidden" aria-hidden="true"></div>
+
+      <aside
+        id="sidebar"
+        class="fixed inset-y-0 left-0 z-50 flex w-[15.5rem] -translate-x-full flex-col border-r border-line bg-panel transition-transform duration-200 data-[open]:translate-x-0 lg:sticky lg:top-0 lg:h-screen lg:translate-x-0"
+        aria-label="Site navigation"
+      >
+        <a href={href('/')} class="flex items-center gap-3 border-b border-line px-4 py-4">
+          <img src={asset('favicon.svg')} alt="" width="34" height="34" class="rounded-lg" />
+          <span class="leading-tight">
+            <span class="block font-display text-[1.05rem] font-semibold tracking-wide text-accent-strong">{SITE.name}</span>
+            <span class="block text-[0.7rem] font-medium uppercase tracking-[0.14em] text-faint">Morimens guide</span>
+          </span>
+        </a>
+
+        <nav class="flex-1 overflow-y-auto px-2.5 py-3" aria-label="Main">
+          {
+            NAV.map((group) => (
+              <div class="mb-4">
+                <p class="eyebrow px-2.5 pb-1.5">{group.label}</p>
+                <ul class="grid gap-0.5">
+                  {group.items.map((item) => {
+                    const active = isActive(current, item.path) && !(item.path === '/comps/' && isActive(current, '/comps/auto/'));
+                    return (
+                      <li>
+                        <a
+                          href={href(item.path)}
+                          aria-current={active ? 'page' : undefined}
+                          class:list={[
+                            'flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-[0.9rem] font-medium transition-colors',
+                            active ? 'bg-accent/15 text-accent-strong' : 'text-muted hover:bg-panel-2 hover:text-text',
+                          ]}
+                        >
+                          <Icon name={item.icon} size={17} class="flex-none opacity-90" />
+                          <span>{item.label}</span>
+                        </a>
+                      </li>
+                    );
+                  })}
+                </ul>
+              </div>
+            ))
+          }
+        </nav>
+
+        <div class="border-t border-line px-4 py-3 text-[0.72rem] leading-relaxed text-faint">
+          Game data <span class="font-semibold text-muted">v{meta.gameDataVersion}</span><br />
+          Unofficial fan site. Not affiliated with Qookka.
+        </div>
+      </aside>
+
+      <div class="flex min-h-screen min-w-0 flex-col">
+        <header class="sticky top-0 z-30 border-b border-line bg-bg/85 backdrop-blur">
+          <div class="container-page flex h-14 items-center gap-3">
+            <button id="nav-toggle" type="button" class="btn btn-sm lg:hidden" aria-controls="sidebar" aria-expanded="false">
+              <Icon name="menu" size={18} />
+              <span class="sr-only">Open menu</span>
+            </button>
+            <a href={href('/')} class="font-display font-semibold tracking-wide text-accent-strong lg:hidden">{SITE.name}</a>
+
+            <button
+              id="search-open"
+              type="button"
+              class="ml-auto flex h-9 w-full max-w-[22rem] items-center gap-2 rounded-lg border border-line-strong bg-panel px-3 text-left text-sm text-faint transition-colors hover:border-faint hover:text-muted lg:ml-0"
+              aria-haspopup="dialog"
+            >
+              <Icon name="search" size={16} />
+              <span class="flex-1 truncate">Search awakeners, wheels, comps…</span>
+              <kbd class="hidden rounded border border-line-strong px-1.5 py-0.5 text-[0.68rem] font-semibold sm:block">/</kbd>
+            </button>
+
+            <a href={href('/builder/')} class="btn btn-primary btn-sm ml-auto hidden sm:inline-flex">
+              <Icon name="builder" size={15} />
+              Line-up builder
+            </a>
+          </div>
+        </header>
+
+        <main id="main" class="container-page flex-1 py-6 sm:py-8">
+          <slot />
+        </main>
+
+        <footer class="border-t border-line bg-panel/60">
+          <div class="container-page grid gap-4 py-6 text-[0.8rem] leading-relaxed text-faint md:grid-cols-[1fr_auto]">
+            <p class="max-w-3xl">
+              {SITE.name} is an unofficial, non-commercial fan project. Morimens, its characters, art and text belong to Qookka
+              Games. Game data is adapted from
+              <a class="link" href="https://github.com/dansa/SKeyDB" rel="noopener">SKeyDB</a> community data by dansa and SKeyDB
+              contributors, shared under CC BY-NC-SA 4.0. Ratings and team advice are our own synthesis. See
+              <a class="link" href={href('/about/')}>sources and method</a>.
+            </p>
+            <p class="md:text-right">
+              Game data v{meta.gameDataVersion}<br />
+              <a class="link" href={SITE.repo} rel="noopener">Source on GitHub</a>
+            </p>
+          </div>
+        </footer>
+      </div>
+    </div>
+
+    <dialog
+      id="search-dialog"
+      class="m-0 mx-auto mt-[10vh] w-[min(40rem,calc(100vw-1.5rem))] max-w-none rounded-xl border border-line-strong bg-panel p-0 text-text shadow-2xl backdrop:bg-black/70"
+      aria-label="Search"
+    >
+      <div class="flex items-center gap-2.5 border-b border-line px-4">
+        <Icon name="search" size={18} class="text-faint" />
+        <input
+          id="search-input"
+          type="search"
+          class="h-12 w-full bg-transparent text-[0.95rem] outline-none placeholder:text-faint"
+          placeholder="Type a name: awakener, wheel, covenant, posse, comp, term"
+          autocomplete="off"
+          spellcheck="false"
+          aria-controls="search-results"
+        />
+        <button type="button" id="search-close" class="btn btn-sm">Esc</button>
+      </div>
+      <ul id="search-results" class="max-h-[60vh] overflow-y-auto p-2" role="listbox"></ul>
+      <p id="search-empty" class="px-4 py-6 text-sm text-faint">Start typing to search the whole site.</p>
+    </dialog>
+
+    <script>
+      import '../scripts/site.ts';
+    </script>
+  </body>
+</html>
