@@ -1,0 +1,39 @@
+{
+  "gameDataVersion": "2.7.0.3",
+  "nominal": {
+    "story|manual|low": 148.3,
+    "story|manual|high": 150.3,
+    "story|auto|low": 149.9,
+    "story|auto|high": 150.5,
+    "farm|manual|low": 137.7,
+    "farm|manual|high": 137.9,
+    "farm|auto|low": 138.9,
+    "farm|auto|high": 139,
+    "endgame|manual|low": 153.2,
+    "endgame|manual|high": 161.4,
+    "endgame|auto|low": 153.9,
+    "endgame|auto|high": 160.8,
+    "boss|manual|low": 149.2,
+    "boss|manual|high": 157.4,
+    "boss|auto|low": 149.9,
+    "boss|auto|high": 157.6
+  },
+  "best": {
+    "story|manual|low": "ramona + tulu + vivian + tulu-godking (lead: tulu-godking)",
+    "story|manual|high": "salvador + thais + saya + caraboo (lead: salvador)",
+    "story|auto|low": "ramona + tulu + vivian + tulu-godking (lead: tulu-godking)",
+    "story|auto|high": "doll-inferno + mouchette + ryker + caraboo (lead: mouchette)",
+    "farm|manual|low": "doll + miryam + ramona + tulu-godking (lead: tulu-godking)",
+    "farm|manual|high": "doll + miryam + ramona + tulu-godking (lead: tulu-godking)",
+    "farm|auto|low": "ramona + tulu + vivian + tulu-godking (lead: tulu-godking)",
+    "farm|auto|high": "doll-inferno + mouchette + ryker + caraboo (lead: mouchette)",
+    "endgame|manual|low": "doll-inferno + thais + xu + saya (lead: xu)",
+    "endgame|manual|high": "salvador + thais + saya + caraboo (lead: salvador)",
+    "endgame|auto|low": "doll-inferno + ramona + salvador + caraboo (lead: salvador)",
+    "endgame|auto|high": "doll-inferno + ramona + salvador + caraboo (lead: salvador)",
+    "boss|manual|low": "doll-inferno + thais + xu + saya (lead: xu)",
+    "boss|manual|high": "salvador + thais + saya + caraboo (lead: salvador)",
+    "boss|auto|low": "doll-inferno + ramona + salvador + caraboo (lead: salvador)",
+    "boss|auto|high": "doll-inferno + mouchette + ryker + caraboo (lead: mouchette)"
+  }
+}

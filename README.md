@@ -46,7 +46,7 @@ npm run sync
 - Code: MIT (`LICENSE`).
 - Data: CC BY-NC-SA 4.0 (`DATA-LICENSE.md`). Contains SKeyDB community data/content for Morimens, created by dansa and
   SKeyDB contributors: https://github.com/dansa/SKeyDB
-- Game art and text: owned by Qookka Games and its licensors (`ASSET-NOTICE.md`).
+- Game art and text: owned by B.I.A.V. Studio, Qookka Games and their licensors (`ASSET-NOTICE.md`).
 - Ratings and team advice are our own synthesis. The sources we read are credited on the site's "Sources & method" page.
 
 This project is non-commercial: no ads, no paywalls, no tracking.

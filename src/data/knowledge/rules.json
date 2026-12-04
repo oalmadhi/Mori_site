@@ -1,0 +1,51 @@
+{
+  "exclusive": [
+    [
+      "ramona",
+      "ramona-timeworn"
+    ]
+  ],
+  "pairs": [],
+  "explorationWheels": [
+    {
+      "slug": "aged",
+      "why": "Gives Keyflare after every battle, so the next Rouse comes sooner."
+    },
+    {
+      "slug": "epiphany",
+      "why": "Starts every stage with extra Keyflare and every boss fight with 2 more Arithmetica."
+    },
+    {
+      "slug": "favor",
+      "why": "All four awakeners start each stage with Aliemus, and boss fights open with 2 extra cards."
+    },
+    {
+      "slug": "whisper",
+      "why": "After each battle it tops up whoever is furthest from an Exalt."
+    },
+    {
+      "slug": "insight",
+      "why": "Shows more of the map and opens boss fights with Weakness and Vulnerable on every enemy."
+    },
+    {
+      "slug": "hope",
+      "why": "Heals part of your lost HP on every new tile, which keeps long runs alive."
+    },
+    {
+      "slug": "gluttony",
+      "why": "Swap up to two Orisons for a large Max HP boost when survival is the problem."
+    },
+    {
+      "slug": "greed",
+      "why": "Black Sigils at the start of every stage and room for 2 more relics."
+    },
+    {
+      "slug": "frenzy",
+      "why": "Adds a third relic slot to the store. Cursed relics pay you Black Sigils."
+    },
+    {
+      "slug": "emerge",
+      "why": "One more store refresh, at a lower price."
+    }
+  ]
+}

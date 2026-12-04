@@ -1,1 +1,3727 @@
-[]
+[
+  {
+    "slug": "24",
+    "summary": "Exalt-focused attacker whose Rouse and Exalt effects depend on the team's Realm. Twisted Carrion Revel swaps her between Depressed and Manic Personas, alternating utility and damage. In Chaos teams the Depressed cast adds 1000 Keyflare and doubles the next Posse.",
+    "playstyle": [
+      "Play Mediating Personalities early. Its Rouse bonus changes with the team's Realm.",
+      "Build Aliemus with Strike, Defense and Symbiotic Aberration, then use Twisted Carrion Revel whenever it is ready.",
+      "In Chaos teams, use the Posse often. Each use adds 50% Exalt Final DMG."
+    ],
+    "strengths": [
+      "Works in every Realm with different effects",
+      "Exalt Base DMG grows with each cast",
+      "Chaos Exalt grants 1000 Keyflare"
+    ],
+    "weaknesses": [
+      "Persona effects alternate, so utility is uneven",
+      "Weakness and Vulnerable need E2"
+    ],
+    "teamNote": "Wants Aliemus feeding and Exalt buffs. Chaos teams should use the Posse often. Her debuffs last 1 turn, so add steadier Vulnerable and Weakness sources.",
+    "investment": "E3 adds 10 Aliemus at every turn end and grows with each Exalt, so she Exalts more often. E2 adds Weakness or Vulnerable to Symbiotic Aberration.",
+    "roles": [
+      "carry",
+      "keyflare",
+      "support"
+    ],
+    "damage": {
+      "source": "exalt",
+      "profile": [
+        "exalt",
+        "single-target",
+        "multihit",
+        "crit"
+      ]
+    },
+    "provides": {
+      "keyflare": 2,
+      "posse": 2,
+      "aliemus": 1,
+      "vulnerable": 1,
+      "weakness": 1
+    },
+    "wants": {
+      "aliemus": 3,
+      "exalt-buff": 3,
+      "posse": 2,
+      "keyflare": 2,
+      "vulnerable": 2,
+      "crit": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "Exalt and Persona swaps need no input",
+        "Persona bonuses land on arbitrary cards",
+        "Posse use is not timed around Exalts"
+      ]
+    },
+    "keyCards": [
+      "Twisted Carrion Revel",
+      "Mediating Personalities",
+      "Symbiotic Aberration"
+    ]
+  },
+  {
+    "slug": "agrippa",
+    "summary": "Caro Warden for Shield and Poison. Pale Blessing gives a large Shield and Poisons all enemies, Path of the Lost adds Shield every turn end, and Reluctant Alms doubles Embryo Fusion. A sturdy pick for Poison teams.",
+    "playstyle": [
+      "Play Path of the Lost early for stronger Poison and a Shield at every turn end.",
+      "Use Reluctant Alms once Embryo Fusion is high, since it doubles the current amount.",
+      "Exalt with an Embryo in hand so Devour adds STR and Alert."
+    ],
+    "strengths": [
+      "Shield from Exalt, Rouse and Reluctant Alms",
+      "Poison on all enemies",
+      "Fast Embryo Fusion through Reluctant Alms"
+    ],
+    "weaknesses": [
+      "Low direct damage",
+      "No Vulnerable or Weakness"
+    ],
+    "teamNote": "Fits Poison teams and Caro teams that Devour often. Give her Aliemus for Pale Blessing and a way to trigger Poison.",
+    "investment": "AA changes the most. Her Poison rises 50% and each Poison she inflicts or triggers adds 50% to turn end Shield, up to 5 times. E2 adds a Poison trigger.",
+    "roles": [
+      "sustain",
+      "support"
+    ],
+    "damage": {
+      "source": "passive",
+      "profile": [
+        "poison",
+        "aoe"
+      ]
+    },
+    "provides": {
+      "shield": 3,
+      "poison": 2,
+      "embryo": 2,
+      "str": 1,
+      "poison-trigger": 1
+    },
+    "wants": {
+      "aliemus": 2,
+      "poison-trigger": 2,
+      "embryo": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 4,
+      "reasons": [
+        "Shield and Poison need no targeting",
+        "Rouse gives Shield at every turn end",
+        "Reluctant Alms may be played at low Fusion"
+      ]
+    },
+    "keyCards": [
+      "Pale Blessing",
+      "Reluctant Alms",
+      "Colorless Spiral"
+    ]
+  },
+  {
+    "slug": "aigis",
+    "summary": "Free Caro support who keeps Vulnerable on every enemy. After Stagnant Curse, each card she plays applies it again. Eye of Eternity adds 2 turns of Vulnerable and, with Devour, Petrifies all enemies for 1 turn.",
+    "playstyle": [
+      "Play Stagnant Curse early. Every card she plays afterwards applies Vulnerable to all enemies.",
+      "Play Decomposition on a Vulnerable target so its cost is refunded and it draws a card.",
+      "Hold an Embryo for Eye of Eternity when a turn of Petrify is needed."
+    ],
+    "strengths": [
+      "Near constant Vulnerable on all enemies",
+      "Petrify stops all enemies for 1 turn",
+      "Decomposition is free against Vulnerable targets"
+    ],
+    "weaknesses": [
+      "Petrify works once per enemy",
+      "Low damage of her own"
+    ],
+    "teamNote": "Fits any team that deals active or Tentacle damage. Embryos and Aliemus let her Exalt for Petrify at the right moment.",
+    "investment": "OE adds the most with 25% Final DMG for all Awakeners on the Exalt turn. E3 returns A Small Wish at 0 cost after every Devour.",
+    "roles": [
+      "support",
+      "control"
+    ],
+    "damage": {
+      "source": "mixed",
+      "profile": [
+        "aoe",
+        "single-target"
+      ]
+    },
+    "provides": {
+      "vulnerable": 3,
+      "stun": 1,
+      "final-dmg": 1,
+      "keyflare": 1,
+      "embryo": 1
+    },
+    "wants": {
+      "aliemus": 2,
+      "embryo": 2
+    },
+    "avoids": [],
+    "auto": {
+      "score": 4,
+      "reasons": [
+        "Rouse applies Vulnerable after every card she plays",
+        "Exalt hits all enemies with no targeting",
+        "Petrify timing is left to chance"
+      ]
+    },
+    "keyCards": [
+      "Stagnant Curse",
+      "Eye of Eternity",
+      "A Small Wish"
+    ]
+  },
+  {
+    "slug": "alva",
+    "summary": "Warden who turns Shield into damage. Defense and Combat Stance build Shield, then Precision Slash hits harder for every point held. Endless Justice adds a large Shield, clears Symptom and State cards and makes all enemies Vulnerable for 1 turn.",
+    "playstyle": [
+      "Play Outstanding Veteran first so all her Command Cards gain damage from current Shield.",
+      "Stack Shield with Defense and Combat Stance, then end the turn with a discounted Precision Slash.",
+      "Use Endless Justice when the hand holds Symptom or State cards, or before a burst turn."
+    ],
+    "strengths": [
+      "Shield and damage from one kit",
+      "Clears Sealed plus Symptom and State cards",
+      "AoE Vulnerable on Exalt"
+    ],
+    "weaknesses": [
+      "Damage falls when Shield is lost",
+      "Vulnerable lasts only 1 turn"
+    ],
+    "teamNote": "Fits teams that stack Shield or buff Strike cards. Allied Shield raises her damage. Add a longer Vulnerable source.",
+    "investment": "E1 makes Combat Stance count as Defense, so it discounts Precision Slash for free. AA adds an 80% DEF Shield on her first damaging card each turn.",
+    "roles": [
+      "sustain",
+      "subdps",
+      "support"
+    ],
+    "damage": {
+      "source": "command",
+      "profile": [
+        "strike",
+        "single-target",
+        "crit"
+      ]
+    },
+    "provides": {
+      "shield": 2,
+      "dispel": 2,
+      "vulnerable": 1,
+      "draw": 1
+    },
+    "wants": {
+      "shield": 3,
+      "strike-buff": 2,
+      "vulnerable": 2,
+      "arithmetica": 1,
+      "death-resistance": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "Shields and Exalt work without planning",
+        "Precision Slash loses damage if played before Shield",
+        "Combat Stance is never held for its bonus"
+      ]
+    },
+    "keyCards": [
+      "Precision Slash",
+      "Combat Stance",
+      "Endless Justice"
+    ]
+  },
+  {
+    "slug": "arachne",
+    "summary": "Divine Ultra support who turns the realm into Singularity: Ultra. Her 150-cost Exalt gives 100% Temporary DMG Amplification and a 200% DEF Shield, while Eternal Weave and Infinite Threads stack Final Verdict to execute enemies.",
+    "playstyle": [
+      "Play Eternal Weave each turn. Play Guiding Strings for Weaver, or let it expire for Aliemus.",
+      "Annihilate a card from Ultra Space, Exalt, then play teammates' Command Cards to trigger Infinite Threads.",
+      "After Puppet Stage Unveiled, use Annihilation to pull the carry's best card for a double trigger."
+    ],
+    "strengths": [
+      "Very large DMG Amplification on Exalt",
+      "Final Verdict executes at a threshold",
+      "Big Shield and Aliemus for allies"
+    ],
+    "weaknesses": [
+      "Exalt needs 150 Aliemus",
+      "Guiding Strings costs Max HP each play"
+    ],
+    "teamNote": "Built for Ultra teams. Wants Aliemus for her 150-cost Exalt and teammates with cheap Command Cards to trigger Pursuits during it.",
+    "investment": "E1 adds 25% Temporary DMG Amplification to her Exalt plus Realm Mastery scaling. E3 raises the Weaver cap from 3 to 5 for more Pursuits.",
+    "roles": [
+      "support",
+      "subdps",
+      "sustain"
+    ],
+    "damage": {
+      "source": "mixed",
+      "profile": [
+        "aoe",
+        "pursuit",
+        "fixed"
+      ]
+    },
+    "provides": {
+      "dmg-amp": 3,
+      "shield": 2,
+      "card-copy": 2,
+      "aliemus": 1,
+      "dispel": 1
+    },
+    "wants": {
+      "aliemus": 2,
+      "arithmetica": 1,
+      "heal": 1,
+      "draw": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 2,
+      "reasons": [
+        "Exalt timing and Annihilation need planning",
+        "Pursuits need allies' cards after her Exalt",
+        "Guiding Strings self-damage is played blindly"
+      ]
+    },
+    "keyCards": [
+      "Eternal Weave",
+      "Fate-Binding Web",
+      "Guiding Strings"
+    ]
+  },
+  {
+    "slug": "aurita",
+    "summary": "Welfare Aequor attacker built on Gland Division, a cost 0 hit that shuffles another copy into the Discard Pile. After Rouse every hit she deals commands a Tentacle, and Clamorous Ocean spends stored copies for extra hits.",
+    "playstyle": [
+      "Play Self-Proliferation early. After it, each hit from Aurita commands 1 Tentacle to attack.",
+      "Spam Gland Division. Use Power of Friendship to redraw and trigger Aftershock for Aliemus.",
+      "Fire Clamorous Ocean when many Gland Division copies sit in the Draw and Discard Piles."
+    ],
+    "strengths": [
+      "Free unit with cheap multi-hit damage",
+      "Cost 0 attack that copies itself",
+      "Each Exalt raises her damage for the battle"
+    ],
+    "weaknesses": [
+      "Small hits lean on STR and Tentacle DMG",
+      "Gland Division copies dilute the shared deck"
+    ],
+    "teamNote": "Fits Aequor Tentacle teams that add STR, Tentacle DMG and crit. Allies with Aftershock cards gain from her full hand discard.",
+    "investment": "E2 matters most. Basic Strike, Gland Division and Clamorous Ocean gain 100% Base DMG and deal Pierce DMG. AA adds 3 hits to Basic Strike and Clamorous Ocean.",
+    "roles": [
+      "carry"
+    ],
+    "damage": {
+      "source": "mixed",
+      "profile": [
+        "multihit",
+        "tentacle",
+        "exalt",
+        "single-target",
+        "crit"
+      ]
+    },
+    "provides": {
+      "discard": 2,
+      "tentacle": 1,
+      "draw": 1
+    },
+    "wants": {
+      "str": 3,
+      "tentacle": 2,
+      "vulnerable": 2,
+      "aliemus": 2,
+      "crit": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 4,
+      "reasons": [
+        "Cost 0 Gland Division is always played",
+        "Tentacle follow-ups trigger on their own",
+        "Exalt may fire with few Gland Division stored"
+      ]
+    },
+    "keyCards": [
+      "Gland Division",
+      "Clamorous Ocean",
+      "Self-Proliferation"
+    ]
+  },
+  {
+    "slug": "caecus",
+    "summary": "Warden who heals the team each time he plays a card after Rouse and stacks Counter so attackers hurt themselves. Bloodline of Heresy adds healing, Vulnerable on all enemies, Tentacle DMG and Tentacle counterattacks.",
+    "playstyle": [
+      "Play Metamorphosed Body first. After it, each Caecus card restores 14% CON HP and adds Counter.",
+      "Use Protective Scales before heavy enemy turns so Counter triggers 1 additional time.",
+      "Exalt whenever ready for healing, Vulnerable on all enemies and more Counter."
+    ],
+    "strengths": [
+      "Heals on every card he plays",
+      "Steady Counter stacking",
+      "Exalt applies Vulnerable to all enemies"
+    ],
+    "weaknesses": [
+      "Counter only works when enemies attack",
+      "Vulnerable comes only from his Exalt"
+    ],
+    "teamNote": "Sustain pick for Counter or Tentacle teams. Bring a second Vulnerable source and Aliemus help for his Exalt.",
+    "investment": "E1 adds 20 Aliemus to Shattered Halberd for faster Exalts. E3 heals at turn end. AA makes each card he plays launch a Tentacle attack that adds Counter.",
+    "roles": [
+      "sustain",
+      "support"
+    ],
+    "damage": {
+      "source": "passive",
+      "profile": [
+        "counter",
+        "tentacle"
+      ]
+    },
+    "provides": {
+      "counter": 3,
+      "heal": 3,
+      "tentacle": 2,
+      "shield": 1,
+      "vulnerable": 1,
+      "str": 1,
+      "dispel": 1
+    },
+    "wants": {
+      "aliemus": 2,
+      "counter": 2,
+      "tentacle": 1,
+      "arithmetica": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 5,
+      "reasons": [
+        "Heals and Counter trigger on any card played",
+        "Exalt needs no targeting or setup"
+      ]
+    },
+    "keyCards": [
+      "Metamorphosed Body",
+      "Bloodline of Heresy",
+      "Protective Scales"
+    ]
+  },
+  {
+    "slug": "caraboo",
+    "summary": "Divine realm Warden who brings Propagation: Caro. Miracle Blessing gives a large Shield plus Blessing cards with random Gifts. Snowy Hex deals heavy Fixed DMG and applies Weakness. Her Exalt shields the team and raises Max HP.",
+    "playstyle": [
+      "Play Miracle Blessing for Shield, then play the Blessing cards it adds to build Offering.",
+      "Use Snowy Hex whenever drawn for Fixed DMG and 2 turns of Weakness.",
+      "Exalt with Offering stacked and an Embryo in hand for extra hits, Satiety and Corrosion."
+    ],
+    "strengths": [
+      "Large Shield from card and Exalt",
+      "Raises team Max HP through Satiety",
+      "Heavy Fixed DMG for 2 Arithmetica"
+    ],
+    "weaknesses": [
+      "Gifts are random and carry a Price",
+      "Weakness reaches only the highest HP enemy"
+    ],
+    "teamNote": "Slots into most teams as the defensive unit. Draw effects find her Blessing cards faster and dispels clean up Veiled Malice.",
+    "investment": "Works at base. E3 changes the most. The Exalt gains 2 hits and each Satiety stack gives 50% more Max HP, Exalt Base DMG and Shield.",
+    "roles": [
+      "sustain",
+      "support",
+      "subdps"
+    ],
+    "damage": {
+      "source": "mixed",
+      "profile": [
+        "fixed",
+        "single-target",
+        "aoe",
+        "multihit",
+        "exalt",
+        "corrosion"
+      ]
+    },
+    "provides": {
+      "shield": 3,
+      "dmg-amp": 1,
+      "max-hp": 2,
+      "weakness": 2,
+      "corrosion": 2,
+      "aliemus": 1,
+      "str": 1
+    },
+    "wants": {
+      "aliemus": 2,
+      "draw": 2,
+      "embryo": 1,
+      "dispel": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 4,
+      "reasons": [
+        "Snowy Hex targets the highest HP enemy itself",
+        "Shield and Exalt need no decisions",
+        "Blessing picks and Gift timing are random"
+      ]
+    },
+    "keyCards": [
+      "Snowy Hex",
+      "Miracle Blessing",
+      "Ta-da★It's the Fairy!"
+    ]
+  },
+  {
+    "slug": "casiah",
+    "summary": "Ultra support who feeds the team Temporary STR and cycles the hand. Telekinesis adds a chosen Ultra Space card to hand at 2 less Arithmetica, and Poof! swaps a weak hand for fresh draws.",
+    "playstyle": [
+      "Play Opening Act early so each card played afterwards adds Temporary STR.",
+      "Use Telekinesis to fetch the carry's best card from Ultra Space before the big attacks.",
+      "Play Poof! when the hand is clogged with Symptom or State cards, ideally as a Leap."
+    ],
+    "strengths": [
+      "Stacks Temporary STR as cards are played",
+      "Reuses cards stored in Ultra Space",
+      "Clears Symptom and State cards"
+    ],
+    "weaknesses": [
+      "STR is temporary without Over-Exalt",
+      "Low personal damage"
+    ],
+    "teamNote": "Fits Ultra teams with a multi-hit or Strike carry whose key card sits in Ultra Space for Telekinesis to fetch.",
+    "investment": "E1 makes Poof! grant 3 Aliemus per card shuffled. AA matters most in Strike teams because any Awakener's Strike then triggers Opening Act.",
+    "roles": [
+      "support"
+    ],
+    "damage": {
+      "source": "mixed",
+      "profile": [
+        "strike",
+        "multihit",
+        "aoe"
+      ]
+    },
+    "provides": {
+      "str": 2,
+      "draw": 2,
+      "card-copy": 2,
+      "arithmetica": 1,
+      "discard": 1
+    },
+    "wants": {
+      "vulnerable": 1,
+      "strike-buff": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "Temporary STR per card played is automatic",
+        "Telekinesis pick from Ultra Space is arbitrary",
+        "Poof! may reshuffle a good hand"
+      ]
+    },
+    "keyCards": [
+      "Telekinesis",
+      "Poof!",
+      "Opening Act"
+    ]
+  },
+  {
+    "slug": "castor",
+    "summary": "Warden who shuffles 0-cost Onyx Plume cards into the Draw Pile. The first Onyx Plume each turn puts 840% ATK Corrosion on all enemies, while his cards add Shield, Weakness and card draw.",
+    "playstyle": [
+      "Play one Onyx Plume every turn to trigger Cleansing Feathers Corrosion on all enemies.",
+      "Rouse with Skybound Oath early so every Onyx Plume adds Corrosion and Castor always crits.",
+      "Hold a spare Onyx Plume at turn end for Shield and a sure trigger next turn."
+    ],
+    "strengths": [
+      "Heavy Corrosion on all enemies each turn",
+      "Shield on nearly every card",
+      "Onyx Plume costs 0 and draws"
+    ],
+    "weaknesses": [
+      "Needs Onyx Plume draws to function",
+      "His own damage never removes Corrosion"
+    ],
+    "teamNote": "Wants teammates who hit Corroded enemies, since his own damage does not remove Corrosion. DMG Amplification raises the Corrosion he inflicts.",
+    "investment": "E1 starts each battle with an Onyx Plume in hand, so Corrosion lands on turn one. AA raises Corrosion removal DMG from 300% to 500%.",
+    "roles": [
+      "support",
+      "sustain",
+      "subdps"
+    ],
+    "damage": {
+      "source": "passive",
+      "profile": [
+        "corrosion",
+        "aoe",
+        "crit"
+      ]
+    },
+    "provides": {
+      "corrosion": 3,
+      "shield": 2,
+      "weakness": 2,
+      "draw": 1,
+      "crit": 1
+    },
+    "wants": {
+      "dmg-amp": 2,
+      "draw": 2,
+      "crit": 1,
+      "vulnerable": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 4,
+      "reasons": [
+        "0-cost Onyx Plume gets played every turn",
+        "Corrosion and Shield need no targeting",
+        "Loses Retain Shield from held Onyx Plume"
+      ]
+    },
+    "keyCards": [
+      "Onyx Plume",
+      "Stygian Wings",
+      "Skybound Oath"
+    ]
+  },
+  {
+    "slug": "celeste",
+    "summary": "Aequor healer whose Exalt restores 100% CON HP and lets the team revive once at 25% HP. Her cards also apply Weakness, grant Arithmetica and command a Tentacle attack each time she plays one.",
+    "playstyle": [
+      "Rouse early. Power of Blessing costs 1 and turns each heal into Temporary Tentacle DMG.",
+      "Play Tintless Dream for a free heal and 1 Arithmetica. Time Everlasting Phantasm for dangerous turns.",
+      "Exalt as soon as possible so the revive is armed for the rest of the battle."
+    ],
+    "strengths": [
+      "Large heals and a one-time revive",
+      "Weakness on all enemies",
+      "Cost 0 heal that grants Arithmetica"
+    ],
+    "weaknesses": [
+      "Very little damage of her own",
+      "Revive triggers only once before E3"
+    ],
+    "teamNote": "Fits any team that needs healing in long fights. Aequor Tentacle teams gain more, since each card commands a Tentacle.",
+    "investment": "E1 gives Everlasting Phantasm Retain and 25% more healing, so Weakness can be timed. E3 lets Revival apply again after 6 turns and grants all Awakeners 25 Aliemus.",
+    "roles": [
+      "sustain",
+      "support"
+    ],
+    "damage": {
+      "source": "passive",
+      "profile": [
+        "tentacle"
+      ]
+    },
+    "provides": {
+      "heal": 3,
+      "revive": 2,
+      "weakness": 2,
+      "tentacle": 2,
+      "arithmetica": 1,
+      "dispel": 1
+    },
+    "wants": {
+      "aliemus": 2,
+      "tentacle": 2
+    },
+    "avoids": [],
+    "auto": {
+      "score": 4,
+      "reasons": [
+        "Heals and Tentacle commands need no targeting",
+        "Revive arms itself once she Exalts",
+        "Heals can be wasted at full HP"
+      ]
+    },
+    "keyCards": [
+      "Everlasting Phantasm",
+      "Undying Bird of Paradise",
+      "Tintless Dream"
+    ]
+  },
+  {
+    "slug": "clementine",
+    "summary": "Keyflare engine and debuffer. Her damage builds Symbiosis, and Lifeform Reconstruction converts it into Psychic Trauma or Phobic Fixation on all enemies. Also brings STR, healing and enemy STR reduction.",
+    "playstyle": [
+      "After Call of Shaggai, make Pain Extraction or Soulsalve her first card each turn for triple effect.",
+      "Deal damage with her cards to stack Symbiosis, then Exalt at high stacks.",
+      "Pick Psychic Trauma for burst turns and Phobic Fixation when the enemy hits hard."
+    ],
+    "strengths": [
+      "Large Keyflare income",
+      "Stacking damage-taken debuff on all enemies",
+      "Heals and lowers enemy STR"
+    ],
+    "weaknesses": [
+      "Debuffs are removed when the Ultra Round starts",
+      "Needs her own damage cards for Symbiosis"
+    ],
+    "teamNote": "Fits teams that spend Keyflare on the Posse and field a carry using active or Tentacle damage. Aliemus support speeds up her Exalt.",
+    "investment": "E3 adds 2 Symbiosis at every turn end and raises the stack limit to 15. OE applies Psychic Trauma and Phobic Fixation together.",
+    "roles": [
+      "support",
+      "keyflare",
+      "subdps"
+    ],
+    "damage": {
+      "source": "mixed",
+      "profile": [
+        "aoe",
+        "multihit",
+        "exalt",
+        "crit"
+      ]
+    },
+    "provides": {
+      "keyflare": 3,
+      "dmg-amp": 2,
+      "str": 2,
+      "heal": 2,
+      "str-down": 1,
+      "mitigation": 1,
+      "dispel": 1
+    },
+    "wants": {
+      "aliemus": 2,
+      "arithmetica": 1,
+      "vulnerable": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "Rouse bonus lands on whichever card is played first",
+        "Trauma or Fixation choice is arbitrary",
+        "Keyflare and Symbiosis gains are automatic"
+      ]
+    },
+    "keyCards": [
+      "Pain Extraction",
+      "Soulsalve",
+      "Call of Shaggai"
+    ]
+  },
+  {
+    "slug": "corposant",
+    "summary": "Warden who shields with Pilot cards and turns discards into team STR and Tentacle DMG. Her Exalt adds a large Shield, 3 Temporary Tentacles and a full hand redraw. Lightning Retribution hits 5 times.",
+    "playstyle": [
+      "Rouse first for a Tentacle and 2 Pilot. Ominous Semaphore and Lightning Retribution add more Pilot.",
+      "Hold Pilot cards, then Exalt. The discard triggers each Aftershock for STR and Tentacle DMG.",
+      "Play Lightning Retribution once Prepare lowers its cost. If discarded, it returns to hand."
+    ],
+    "strengths": [
+      "Shield, STR and Tentacle DMG together",
+      "Exalt adds 3 Temporary Tentacles",
+      "Lightning Retribution returns when discarded"
+    ],
+    "weaknesses": [
+      "Best value needs Pilot cards held",
+      "Weakness and Vulnerable need E2 and E3"
+    ],
+    "teamNote": "Best in Aequor Tentacle teams whose carry uses STR and Tentacle DMG. Allied Aftershock cards also gain from her Exalt discard.",
+    "investment": "E2 changes the most. Ominous Semaphore inflicts Weakness on all enemies and Pilot effects grow 5% per Tentacle, up to 50%. E3 adds Vulnerable to her Exalt.",
+    "roles": [
+      "support",
+      "sustain",
+      "subdps"
+    ],
+    "damage": {
+      "source": "command",
+      "profile": [
+        "multihit",
+        "tentacle",
+        "crit"
+      ]
+    },
+    "provides": {
+      "tentacle": 3,
+      "shield": 2,
+      "str": 2,
+      "discard": 2,
+      "draw": 1,
+      "weakness": 1,
+      "vulnerable": 1
+    },
+    "wants": {
+      "discard": 2,
+      "tentacle": 2,
+      "vulnerable": 2,
+      "aliemus": 2,
+      "arithmetica": 1,
+      "crit": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "Auto plays Pilot for Shield and skips Aftershock",
+        "Exalt Shield and Temporary Tentacles still work",
+        "Lightning Retribution targets are random anyway"
+      ]
+    },
+    "keyCards": [
+      "Lightning Retribution",
+      "To Sail the Sundered Tides",
+      "Pilot"
+    ]
+  },
+  {
+    "slug": "daffodil",
+    "summary": "STR-scaling attacker. Skull Reaver hits the lowest HP enemy with a 5× STR bonus and grows 25% per kill. Heterogeneous Tides applies Vulnerable to all enemies, and her Exalt builds a custom Thousand Mirage card.",
+    "playstyle": [
+      "Open with Heterogeneous Tides for Vulnerable and STR, then swing Skull Reaver.",
+      "Play Dimensional Projection for a 0-cost Skull Reaver and Insight when her cards enter Ultra Space.",
+      "Exalt for a Thousand Mirage. Pick Scythe for bosses or Miasma when Arithmetica is short."
+    ],
+    "strengths": [
+      "Multiplied STR scaling on big hits",
+      "Own Vulnerable on all enemies",
+      "Snowballs on kills"
+    ],
+    "weaknesses": [
+      "Needs a team STR source",
+      "Expensive cards at 3 and 4 Arithmetica"
+    ],
+    "teamNote": "Wants heavy STR generation above all, plus Arithmetica and crit support. Kill-based scaling suits stages with many enemies.",
+    "investment": "OE adds 2 more Thousand Mirage copies per Exalt and 50% Skull Reaver Base DMG. E1 gives basic Strike a 2× STR bonus.",
+    "roles": [
+      "carry",
+      "support"
+    ],
+    "damage": {
+      "source": "command",
+      "profile": [
+        "single-target",
+        "aoe",
+        "crit"
+      ]
+    },
+    "provides": {
+      "vulnerable": 2,
+      "str": 1,
+      "draw": 1
+    },
+    "wants": {
+      "str": 3,
+      "crit": 2,
+      "arithmetica": 2,
+      "aliemus": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "Thousand Mirage customising is picked arbitrarily",
+        "Skull Reaver auto-targets by HP",
+        "Vulnerable may come after the big hit"
+      ]
+    },
+    "keyCards": [
+      "Skull Reaver",
+      "Heterogeneous Tides",
+      "Thousand Mirage"
+    ]
+  },
+  {
+    "slug": "doll",
+    "summary": "Welfare healer. Every skill restores team HP. Outer Surgery adds Weakness to all enemies, Equivalent Exchange discards the hand for a larger heal, and the Exalt heals, removes Vulnerable from the team and gives other Awakeners 10 Aliemus.",
+    "playstyle": [
+      "Play Flesh Detached early so every heal also grants 30% DEF Shield.",
+      "Use Outer Surgery whenever it is drawn to keep Weakness on all enemies.",
+      "Play Equivalent Exchange last in the turn because it discards the rest of the hand."
+    ],
+    "strengths": [
+      "Healing on every skill and Exalt",
+      "AoE Weakness on a 2 cost card",
+      "Cheap Rouse adds Shield to heals"
+    ],
+    "weaknesses": [
+      "Deals no meaningful damage",
+      "Equivalent Exchange discards the whole hand"
+    ],
+    "teamNote": "Fits any team that needs healing and Weakness. Works well with Aftershock cards that want to be discarded. The Aliemus gift is small.",
+    "investment": "E1 gives Outer Surgery 1 more turn of Weakness and 33% more healing. E2 makes Equivalent Exchange heal more and add Shield for each discarded card.",
+    "roles": [
+      "sustain",
+      "support"
+    ],
+    "damage": {
+      "source": "none",
+      "profile": []
+    },
+    "provides": {
+      "heal": 3,
+      "weakness": 2,
+      "shield": 2,
+      "discard": 2,
+      "aliemus": 1,
+      "dispel": 1
+    },
+    "wants": {
+      "aliemus": 1,
+      "arithmetica": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "Heals and Weakness need no planning",
+        "Equivalent Exchange may discard a full hand early"
+      ]
+    },
+    "keyCards": [
+      "Outer Surgery",
+      "Equivalent Exchange",
+      "Rationality, Truth, and Reality"
+    ]
+  },
+  {
+    "slug": "doll-inferno",
+    "summary": "Aliemus and DMG Amplification support with Poison. The Exalt gives other Awakeners 15 Aliemus, Poisons all enemies and adds 50% Temporary DMG Amplification. In Boss Battles, Finale stacks lead to Illusion's End, a one-time hit based on enemy Max HP.",
+    "playstyle": [
+      "Play Soulblight early for healing and Aliemus at every turn end.",
+      "Use Fate's Descent for 50 Aliemus, then Exalt before the carry attacks.",
+      "Pick Elation on burst turns and Curse against heavy hits. Play Illusion's End once it appears."
+    ],
+    "strengths": [
+      "Frequent Exalts feed Aliemus to allies",
+      "Large team DMG Amplification",
+      "Max HP damage in Boss Battles"
+    ],
+    "weaknesses": [
+      "Finale only builds in Boss Battles",
+      "Finale Form replaces healing with Poison"
+    ],
+    "teamNote": "Fits almost any carry as an Aliemus and DMG Amplification source. Poison teams gain the most. Add another healer for long boss fights.",
+    "investment": "E1 adds 1 turn of Vulnerable to Elation and Weakness to Curse. E2 raises Exalt and Fate's Descent Poison by 50%, plus 15% per Finale stack.",
+    "roles": [
+      "support",
+      "battery",
+      "sustain"
+    ],
+    "damage": {
+      "source": "passive",
+      "profile": [
+        "poison",
+        "aoe",
+        "hp-percent",
+        "fixed"
+      ]
+    },
+    "provides": {
+      "dmg-amp": 3,
+      "aliemus": 2,
+      "poison": 2,
+      "heal": 2,
+      "poison-trigger": 1,
+      "vulnerable": 1,
+      "weakness": 1
+    },
+    "wants": {
+      "heal": 2,
+      "shield": 1,
+      "poison-trigger": 1,
+      "aliemus": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "Turn-end healing and Aliemus are automatic",
+        "Elation and Exalt buffs may come after damage",
+        "Finale Self-Destruct keeps lowering Max HP"
+      ]
+    },
+    "keyCards": [
+      "Terminal of Truth and Abyss",
+      "Fate's Descent",
+      "Self-Destruct"
+    ]
+  },
+  {
+    "slug": "doresain",
+    "summary": "Caro carry who scales strongly with STR and finishes wounded enemies. Necrotic Gala hits the lowest HP enemy and gains Final DMG for every 1% HP it has lost. Netherward Path adds cheap Vulnerable on all enemies.",
+    "playstyle": [
+      "Play Crimson Invite first for STR and an extra 200% STR Bonus on his damage.",
+      "Use Netherward Path for Vulnerable, then Dirge of the Fallen to add more STR.",
+      "Save Necrotic Gala for a wounded target, ideally with an Embryo and 3 Corpse."
+    ],
+    "strengths": [
+      "Very high STR multipliers",
+      "Exalt finishes low HP enemies",
+      "Cheap Vulnerable on all enemies"
+    ],
+    "weaknesses": [
+      "Single target attacks pick the lowest HP enemy",
+      "Exalt is weaker against full HP targets"
+    ],
+    "teamNote": "Wants STR generators, Aliemus and Exalt buffs. He brings his own Vulnerable and adds STR for the whole team.",
+    "investment": "OE is the largest jump. That Exalt gains 25% Crit. Rate, 50% Base DMG and 100% Final DMG. E3 turns Evernight's Revel into a real attack.",
+    "roles": [
+      "carry",
+      "subdps"
+    ],
+    "damage": {
+      "source": "mixed",
+      "profile": [
+        "single-target",
+        "aoe",
+        "exalt",
+        "crit"
+      ]
+    },
+    "provides": {
+      "vulnerable": 2,
+      "str": 2,
+      "heal": 1
+    },
+    "wants": {
+      "str": 3,
+      "aliemus": 2,
+      "exalt-buff": 2,
+      "crit": 2,
+      "embryo": 1,
+      "vulnerable": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "Attacks choose the lowest HP enemy themselves",
+        "Exalt fires before the target is wounded",
+        "STR is not built before big hits"
+      ]
+    },
+    "keyCards": [
+      "Necrotic Gala",
+      "Netherward Path",
+      "Crimson Invite"
+    ]
+  },
+  {
+    "slug": "erica",
+    "summary": "Welfare Warden who mixes Temporary STR, Temporary Alert, Shield and Keyflare. Her Mecha card costs 0 and flips form whenever a card enters Ultra Space. Electromagnetic Blast adds Weakness and Vulnerable to all enemies.",
+    "playstyle": [
+      "Play the 0-cost Mecha card every turn for Keyflare plus Temporary STR or Alert.",
+      "Spend an even amount on Function Overload for hits, or an odd amount for Shield.",
+      "Exalt for Shield, Weakness and Vulnerable when the team is about to attack."
+    ],
+    "strengths": [
+      "Keyflare and buffs from a 0-cost card",
+      "Flexible damage or Shield card",
+      "Weakness and Vulnerable on Exalt"
+    ],
+    "weaknesses": [
+      "Debuffs only come from her Exalt",
+      "Buffs are temporary"
+    ],
+    "teamNote": "A budget Ultra support. Give her Aliemus so Electromagnetic Blast comes back often, and spare Arithmetica for Function Overload.",
+    "investment": "E1 makes each Mecha card add an Exhaust basic Strike or Defense to hand. E3 lets a Leap Function Overload give both damage and Shield.",
+    "roles": [
+      "support",
+      "sustain"
+    ],
+    "damage": {
+      "source": "mixed",
+      "profile": [
+        "multihit",
+        "aoe"
+      ]
+    },
+    "provides": {
+      "str": 2,
+      "shield": 2,
+      "keyflare": 2,
+      "vulnerable": 1,
+      "weakness": 1,
+      "dispel": 1
+    },
+    "wants": {
+      "aliemus": 2,
+      "arithmetica": 2
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "0-cost Mecha card is always played",
+        "Function Overload parity is left to chance",
+        "Exalt debuffs need no targeting"
+      ]
+    },
+    "keyCards": [
+      "Unleash: Mecha",
+      "Function Overload",
+      "Parameter Fitting"
+    ]
+  },
+  {
+    "slug": "faint",
+    "summary": "Caro Warden built around Death Resistance. Cradle of Stars adds Death Resistance and Counter, and with Devour it applies Weakness to all enemies for 2 turns. Field her to survive hits that would otherwise be fatal.",
+    "playstyle": [
+      "Play Boundless Starlight early so each of her cards Steals STR from all enemies.",
+      "Exalt as often as possible to add Counter and refill Death Resistance.",
+      "Keep an Embryo for the Exalt to add Weakness and a free Sprouting Bud."
+    ],
+    "strengths": [
+      "Stacks Death Resistance for the team",
+      "Weakness plus STR reduction on all enemies",
+      "Counter triggers at turn end"
+    ],
+    "weaknesses": [
+      "Very low direct damage",
+      "Weakness needs Devour"
+    ],
+    "teamNote": "Fits any team that must outlast heavy hits. Feed her Aliemus and Embryos so Cradle of Stars is cast repeatedly.",
+    "investment": "OE changes the most. It temporarily cuts all enemies' STR by 80% of her DEF. E3 triggers Counter on front row enemies whenever Death Resistance triggers.",
+    "roles": [
+      "sustain",
+      "support"
+    ],
+    "damage": {
+      "source": "passive",
+      "profile": [
+        "counter"
+      ]
+    },
+    "provides": {
+      "death-resistance": 3,
+      "weakness": 2,
+      "str-down": 2,
+      "counter": 2,
+      "heal": 1,
+      "shield": 1,
+      "str": 1
+    },
+    "wants": {
+      "aliemus": 3,
+      "embryo": 2,
+      "counter": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 5,
+      "reasons": [
+        "Exalt needs no targets or setup",
+        "Counter and STR Steal trigger on their own",
+        "Sprouting Bud may be used at full HP"
+      ]
+    },
+    "keyCards": [
+      "Cradle of Stars",
+      "Boundless Starlight",
+      "Sprouting Bud"
+    ]
+  },
+  {
+    "slug": "faros",
+    "summary": "Lemurian card engine. After Rouse each Faros card draws a card and triggers Poison, and his Exalt pulls up to 3 chosen cards from the Draw Pile. Deep Currents turns Tentacle hits into Poison on all enemies.",
+    "playstyle": [
+      "Rouse early. Each Faros card then draws 1 card and triggers Poison, up to 3 times per turn.",
+      "Play Deep Currents before Tentacle attacks so Tentacle DMG adds Poison to all enemies.",
+      "Use Lost City of Lemuria to fetch the cards the team needs this turn."
+    ],
+    "strengths": [
+      "Draws and searches cards for the team",
+      "Poison grows with Tentacle attacks",
+      "Exalt gives a solid Shield"
+    ],
+    "weaknesses": [
+      "Low direct damage",
+      "Poison plan needs many Tentacle attacks"
+    ],
+    "teamNote": "Works in Aequor teams with many Tentacle attacks, ideally with Poison trigger effects. Other Lemurians raise his DMG Amplification in Astral Reign.",
+    "investment": "E3 rewards a full hand. Each card held at turn end triggers 3% Poison and gives 3 Aliemus. E1 adds another Temporary Tentacle to Ocean of Elation.",
+    "roles": [
+      "support",
+      "subdps"
+    ],
+    "damage": {
+      "source": "passive",
+      "profile": [
+        "poison",
+        "tentacle"
+      ]
+    },
+    "provides": {
+      "draw": 3,
+      "poison": 2,
+      "tentacle": 2,
+      "lemurian": 2,
+      "poison-trigger": 1,
+      "shield": 1,
+      "dispel": 1
+    },
+    "wants": {
+      "tentacle": 3,
+      "poison-trigger": 2,
+      "aliemus": 1,
+      "lemurian": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "Rouse draws and Poison triggers are automatic",
+        "Deep Currents must precede Tentacle attacks",
+        "Exalt card picks are arbitrary"
+      ]
+    },
+    "keyCards": [
+      "Abyssal Obsession",
+      "Deep Currents",
+      "Lost City of Lemuria"
+    ]
+  },
+  {
+    "slug": "goliath",
+    "summary": "Lemurian bruiser who builds team STR. After Rouse he gains STR and Tentacle DMG whenever he deals damage, and his attacks use STR at triple value. His Exalt adds 3 Blade's Dominion, AoE cards that count as Strikes.",
+    "playstyle": [
+      "Rouse first. Every later hit from Goliath adds 5% ATK STR and Tentacle DMG.",
+      "Exalt for 3 Blade's Dominion. Usurp gives Temporary STR, Dormancy gives lasting Base DMG.",
+      "Play Law of the Strongest before attacking. Keep Decapitation Damage for targets below 25% HP."
+    ],
+    "strengths": [
+      "Permanent STR ramp for the whole team",
+      "Attacks use STR at triple value",
+      "AoE Strike cards from his Exalt"
+    ],
+    "weaknesses": [
+      "Expensive cards strain Arithmetica",
+      "Slow before Rouse and first Exalt"
+    ],
+    "teamNote": "Pairs with multi-hit carries that use his STR. Wants Arithmetica and Aliemus help. Other Lemurians raise team STR Generation in Astral Reign.",
+    "investment": "OE is the largest jump. Usurp makes Blade's Dominion cost 0 with 400% more Base DMG. Earlier, E1 doubles the STR bonus of Decapitation Damage for each Tentacle.",
+    "roles": [
+      "subdps",
+      "support"
+    ],
+    "damage": {
+      "source": "command",
+      "profile": [
+        "strike",
+        "aoe",
+        "single-target"
+      ]
+    },
+    "provides": {
+      "str": 3,
+      "tentacle": 2,
+      "lemurian": 2,
+      "str-down": 1
+    },
+    "wants": {
+      "str": 2,
+      "strike-buff": 2,
+      "vulnerable": 2,
+      "arithmetica": 2,
+      "aliemus": 2,
+      "lemurian": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "Rouse builds STR whenever he deals damage",
+        "Usurp or Dormancy is chosen arbitrarily",
+        "Decapitation Damage refund needs planned targets"
+      ]
+    },
+    "keyCards": [
+      "Preemptive Revenge",
+      "Blade's Dominion",
+      "Decapitation Damage"
+    ]
+  },
+  {
+    "slug": "hameln",
+    "summary": "Support that doubles cards. After Laudable Masterpiece, Symphony of Harmony arrives every turn and makes the next Command Card take effect twice or cost 2 less. Primal Chord steals STR and adds Rondino to a card in hand.",
+    "playstyle": [
+      "Play Laudable Masterpiece as early as possible to get Symphony of Harmony each turn.",
+      "Use Ascending Scale on the carry's best card. Use Descending Scale to help Soul Overture reach 0 cost.",
+      "On Exalt, add Rondino to a strong Command Card so it takes effect one more time."
+    ],
+    "strengths": [
+      "Doubles any Awakener's Command Card",
+      "Can cut a card's cost each turn",
+      "Steals STR with each Exalt hit"
+    ],
+    "weaknesses": [
+      "Skills and Rouse all cost 3",
+      "Soul Overture debuffs are random"
+    ],
+    "teamNote": "Best with a carry that has one strong non-Derived Command Card to double. Wants spare Arithmetica for Ascending Scale turns.",
+    "investment": "E2 makes Rondino cut the chosen card's Arithmetica Cost by 2, so the doubled card is cheap. E1 adds Temporary STR to Basic Strike and Basic Defense.",
+    "roles": [
+      "support",
+      "subdps"
+    ],
+    "damage": {
+      "source": "mixed",
+      "profile": [
+        "multihit",
+        "exalt"
+      ]
+    },
+    "provides": {
+      "card-copy": 3,
+      "arithmetica": 2,
+      "str": 2,
+      "str-down": 1,
+      "draw": 1,
+      "vulnerable": 1,
+      "weakness": 1
+    },
+    "wants": {
+      "arithmetica": 2,
+      "aliemus": 2,
+      "str": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 2,
+      "reasons": [
+        "Scale choice and its target are arbitrary",
+        "Soul Overture is not held for 0 cost",
+        "Rondino may land on a weak card"
+      ]
+    },
+    "keyCards": [
+      "Laudable Masterpiece",
+      "Primal Chord",
+      "Soul Overture"
+    ]
+  },
+  {
+    "slug": "helot",
+    "summary": "Strike specialist used mainly as a buffer. Surviving Impasse adds 100% Final DMG to Strike cards for 1 turn and dispels Weakness. Shattering Strike gives her own burst when the hand holds many Strikes.",
+    "playstyle": [
+      "Exalt at the start of the turn in which the carry plays Strike cards.",
+      "Play Lasting Loathe to add Strikes to hand, then Shattering Strike last because it discards them.",
+      "After Vengeance Upon Thee her cards have Retain, so hold Shattering Strike for the Exalt turn."
+    ],
+    "strengths": [
+      "100% Final DMG for Strike cards",
+      "Dispels Weakness and temporary STR reduction",
+      "Works as support without dupes"
+    ],
+    "weaknesses": [
+      "Buff lasts a single turn",
+      "Shattering Strike discards every Strike in hand"
+    ],
+    "teamNote": "Pair with carries whose main attacks are or count as Strike, such as Helot: Catena. Aliemus support keeps the Exalt ready.",
+    "investment": "Works as a buffer without dupes. For damage, OE matters most. It adds 2 Irregular Form cards, 2 Hand Limit and 25% Crit. DMG for a larger Shattering Strike.",
+    "roles": [
+      "support",
+      "subdps"
+    ],
+    "damage": {
+      "source": "command",
+      "profile": [
+        "strike",
+        "single-target",
+        "aoe",
+        "crit"
+      ]
+    },
+    "provides": {
+      "strike-buff": 3,
+      "dispel": 1,
+      "draw": 1,
+      "discard": 1
+    },
+    "wants": {
+      "aliemus": 3,
+      "str": 1,
+      "embryo": 1,
+      "dmg-amp": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 2,
+      "reasons": [
+        "Exalt buff lasts one turn and needs timing",
+        "Shattering Strike may discard useful Strikes",
+        "Lasting Loathe costs HP on each play"
+      ]
+    },
+    "keyCards": [
+      "Surviving Impasse",
+      "Shattering Strike",
+      "Lasting Loathe"
+    ]
+  },
+  {
+    "slug": "helot-catena",
+    "summary": "Caro carry who spends HP to build Bleed and one heavy Strike. After 3 plays Crimson Shackles becomes Bloodthirsty Flail, which hits with a 5x STR bonus and triggers Bleed. Field her as the main damage dealer.",
+    "playstyle": [
+      "Play Reaper's Declaration first. Her cards gain Retain and her Base DMG rises every turn.",
+      "Play Crimson Shackles 3 times, then hold Bloodthirsty Flail until STR and Strike buffs are active.",
+      "Exalt before attacking so her hits that turn apply extra Bleed."
+    ],
+    "strengths": [
+      "Bloodthirsty Flail has a 5x STR bonus",
+      "Base DMG grows every turn after Rouse",
+      "Bleed on all enemies"
+    ],
+    "weaknesses": [
+      "Crimson Shackles costs HP on every play",
+      "Full loop is expensive in Arithmetica"
+    ],
+    "teamNote": "Wants supports with STR, Arithmetica, Vulnerable and Strike buffs. Card copy effects add more Crimson Shackles and more Bloodthirsty Flail hits.",
+    "investment": "OE changes the most. It adds Hatred Unleashed and a second Crimson Shackles at reduced cost plus 35% Crit. DMG. E3 lets Sanguine Fetters break Shield.",
+    "roles": [
+      "carry"
+    ],
+    "damage": {
+      "source": "command",
+      "profile": [
+        "strike",
+        "bleed",
+        "aoe",
+        "single-target",
+        "crit"
+      ]
+    },
+    "provides": {
+      "bleed": 2,
+      "str": 1,
+      "shield-break": 1
+    },
+    "wants": {
+      "arithmetica": 3,
+      "str": 3,
+      "strike-buff": 2,
+      "card-copy": 2,
+      "vulnerable": 2,
+      "embryo": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 2,
+      "reasons": [
+        "Shackles into Flail loop needs planned Arithmetica",
+        "Crimson Shackles drains HP on every play",
+        "Flail should wait for STR and buffs"
+      ]
+    },
+    "keyCards": [
+      "Bloodthirsty Flail",
+      "Crimson Shackles",
+      "Reaper's Declaration"
+    ]
+  },
+  {
+    "slug": "horla",
+    "summary": "Buffer who swaps between four Emotion states by triggering Psalm Leaps. Each Emotion gives the whole team a 20% bonus, such as Final DMG in Anger. Carol Psalm passes Aliemus and Dirge Psalm adds STR.",
+    "playstyle": [
+      "Leap the Psalm whose Emotion the team needs, usually Snarl Psalm for Anger.",
+      "After Prelude Verse, Leap Psalms with stored Metaphor for much larger effects.",
+      "Play 0-cost Carol Psalm on the carry, then Exalt for healing, STR and crit."
+    ],
+    "strengths": [
+      "Team-wide 20% Emotion bonuses",
+      "0-cost Aliemus transfer",
+      "Permanent STR from Dirge Psalm"
+    ],
+    "weaknesses": [
+      "Needs Leap triggers to set Emotion",
+      "Vulnerable and Weakness locked behind E1"
+    ],
+    "teamNote": "Slots beside most carries as a buffer and Aliemus feeder. Her value depends on her Psalms getting the Leap trigger each turn.",
+    "investment": "E1 adds Vulnerable to Snarl Psalm and Weakness to Elegy Psalm. E2 gives every Psalm Retain, which makes picking the Leap card much easier.",
+    "roles": [
+      "support",
+      "battery"
+    ],
+    "damage": {
+      "source": "none",
+      "profile": []
+    },
+    "provides": {
+      "final-dmg": 2,
+      "aliemus": 2,
+      "str": 2,
+      "crit": 1,
+      "heal": 1,
+      "vulnerable": 1,
+      "weakness": 1
+    },
+    "wants": {
+      "draw": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "Emotion changes with whichever Psalm Leaps",
+        "Carol Psalm target is arbitrary",
+        "Every Emotion and the Exalt still help"
+      ]
+    },
+    "keyCards": [
+      "Carol Psalm",
+      "Dirge Psalm",
+      "Snarl Psalm"
+    ]
+  },
+  {
+    "slug": "jenkin",
+    "summary": "Multi-hit crit attacker. Mice Assemble turns spare Arithmetica into a Swarm Impact of X+4 hits. Get 'em! Brown! hits all enemies and grows each use. Her Rouse and Exalt add Crit. Rate and Crit. DMG.",
+    "playstyle": [
+      "Rouse with Spatial Fold first for Crit. Rate and stacking Crit. DMG.",
+      "Pour leftover Arithmetica into Mice Assemble, then draw and play Swarm Impact.",
+      "Exalt for 3 free Get 'em! Brown! cards and 75% Temporary Crit. DMG."
+    ],
+    "strengths": [
+      "Many hits that love STR",
+      "Self-made Crit. Rate and Crit. DMG",
+      "All-enemy damage that grows over time"
+    ],
+    "weaknesses": [
+      "Swarm Impact must be drawn again",
+      "Slow to ramp in short fights"
+    ],
+    "teamNote": "Wants STR above all because of her hit count, plus Vulnerable, Arithmetica for Mice Assemble and draw to find Swarm Impact.",
+    "investment": "E3 adds a fourth Get 'em! Brown! to each Exalt. AA doubles her Crit. DMG gains and raises the per-turn stack cap from 5 to 10.",
+    "roles": [
+      "carry",
+      "subdps"
+    ],
+    "damage": {
+      "source": "command",
+      "profile": [
+        "multihit",
+        "aoe",
+        "crit"
+      ]
+    },
+    "provides": {
+      "crit": 2
+    },
+    "wants": {
+      "str": 3,
+      "vulnerable": 2,
+      "arithmetica": 2,
+      "draw": 2,
+      "crit": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "Mice Assemble gets whatever Arithmetica is left",
+        "0-cost Exalt cards are played at once",
+        "Crit stacks build without planning"
+      ]
+    },
+    "keyCards": [
+      "Mice Assemble",
+      "Get 'em! Brown!",
+      "Swarm Impact"
+    ]
+  },
+  {
+    "slug": "karen",
+    "summary": "Healer who also supplies Arithmetica. After her Rouse every card she plays heals the team and gives her 5 Aliemus. Here's Your Meal! heals, Poisons all enemies and adds Marvelous Cuisine, which gives 1 Arithmetica up to 3 times.",
+    "playstyle": [
+      "Play Dance of the Gibbous Moon first so each of her cards heals 18% CON.",
+      "Keep Silent Fealty in hand over turn ends to grow its heal and Shield.",
+      "Exalt often and spend Marvelous Cuisine on turns that need more Arithmetica."
+    ],
+    "strengths": [
+      "Heals on every card after Rouse",
+      "Marvelous Cuisine adds Arithmetica",
+      "Toad Stew adds AoE Weakness and Poison"
+    ],
+    "weaknesses": [
+      "Low Poison numbers",
+      "Weakness lasts only 1 turn"
+    ],
+    "teamNote": "Fits teams that need steady healing and extra Arithmetica. Poison carries get a little extra. Add a longer Weakness source.",
+    "investment": "E3 gives Marvelous Cuisine a 50% chance for a bonus such as Vulnerable, Weakness, Aliemus, a draw or 200 Keyflare. E2 raises Toad Stew's Poison and healing by 50%.",
+    "roles": [
+      "sustain",
+      "support"
+    ],
+    "damage": {
+      "source": "passive",
+      "profile": [
+        "poison",
+        "aoe"
+      ]
+    },
+    "provides": {
+      "heal": 3,
+      "arithmetica": 2,
+      "poison": 2,
+      "weakness": 1,
+      "shield": 1,
+      "dispel": 1
+    },
+    "wants": {
+      "aliemus": 2,
+      "poison-trigger": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 4,
+      "reasons": [
+        "Healing triggers on every card she plays",
+        "Silent Fealty is never held to grow",
+        "Marvelous Cuisine may be used at random times"
+      ]
+    },
+    "keyCards": [
+      "Dance of the Gibbous Moon",
+      "Here's Your Meal!",
+      "Toad Stew"
+    ]
+  },
+  {
+    "slug": "kathigu-ra",
+    "summary": "AoE carry that scales with STR. Fiamma stacks on her Command Cards raise their Final DMG and STR gain. Spent Fiamma becomes Combust, and 10 Combust upgrades Solarflare into Hyperflare, a cost X attack on all enemies.",
+    "playstyle": [
+      "Play Karmic Embers early. It adds Fiamma each turn and returns 3 stack cards to hand.",
+      "Hold her Command Cards until 3 Fiamma. Play Last Stand Salvo for STR before Solarflare.",
+      "At 10 Combust, keep Arithmetica and spend all of it on Hyperflare."
+    ],
+    "strengths": [
+      "AoE damage with high STR scaling",
+      "Last Stand Salvo builds team STR",
+      "Hyperflare bursts all enemies"
+    ],
+    "weaknesses": [
+      "Needs turns to stack Fiamma and Combust",
+      "Damage depends heavily on STR"
+    ],
+    "teamNote": "Wants STR sources, spare Arithmetica for Hyperflare and Vulnerable on all enemies. Hand discard effects disrupt the cards she holds for Fiamma.",
+    "investment": "E3 starts battles with 1 Fiamma on all her default Command Cards and adds 5% Base DMG per Combust gained. E2 rewards 3 stack Solarflare and Last Stand Salvo.",
+    "roles": [
+      "carry"
+    ],
+    "damage": {
+      "source": "command",
+      "profile": [
+        "aoe",
+        "exalt"
+      ]
+    },
+    "provides": {
+      "str": 2
+    },
+    "wants": {
+      "str": 3,
+      "arithmetica": 2,
+      "vulnerable": 2,
+      "dmg-amp": 2,
+      "aliemus": 1,
+      "draw": 1
+    },
+    "avoids": [
+      "discard"
+    ],
+    "auto": {
+      "score": 2,
+      "reasons": [
+        "Cards are played before Fiamma reaches 3",
+        "Hyperflare may be cast with little Arithmetica",
+        "Solarflare and the Exalt still hit everything"
+      ]
+    },
+    "keyCards": [
+      "Solarflare",
+      "Last Stand Salvo",
+      "Karmic Embers"
+    ]
+  },
+  {
+    "slug": "leigh",
+    "summary": "Caro healer and Embryo Fusion engine. Pain of Unfulfilled Desires costs 0 and adds Embryo Fusion and Temporary STR, Sanguivore adds more Fusion on every card she plays, and Flatterer's Embrace restores a large amount of HP.",
+    "playstyle": [
+      "Play Sanguivore first so each of her cards adds 25 Embryo Fusion.",
+      "Play Pain of Unfulfilled Desires before attacks to use its Temporary STR.",
+      "Save Flatterer's Embrace for low HP. Devour adds healing based on lost HP."
+    ],
+    "strengths": [
+      "Fast Embryo Fusion at low cost",
+      "Large heal on Exalt",
+      "Adds STR for the team"
+    ],
+    "weaknesses": [
+      "Very low base stats",
+      "No Vulnerable or Weakness"
+    ],
+    "teamNote": "Good with Caro carries that Devour often or lose HP on purpose. She supplies Embryos, healing and STR and mainly needs Aliemus.",
+    "investment": "OE changes the most. The Exalt grants 100% more STR and gives all Awakeners 10% Crit. Rate and Crit. DMG. E2 adds 10 Aliemus to Pain of Unfulfilled Desires.",
+    "roles": [
+      "sustain",
+      "support"
+    ],
+    "damage": {
+      "source": "none",
+      "profile": []
+    },
+    "provides": {
+      "embryo": 3,
+      "heal": 2,
+      "str": 2,
+      "shield": 1,
+      "dispel": 1
+    },
+    "wants": {
+      "aliemus": 2
+    },
+    "avoids": [],
+    "auto": {
+      "score": 4,
+      "reasons": [
+        "Embryo Fusion comes from simply playing her cards",
+        "Heal and buffs need no targeting",
+        "Exalt heal may fire at full HP"
+      ]
+    },
+    "keyCards": [
+      "Pain of Unfulfilled Desires",
+      "Sanguivore",
+      "Flatterer's Embrace"
+    ]
+  },
+  {
+    "slug": "lily",
+    "summary": "Warden who shields the team while spreading Poison. Lost HP becomes Endure, which powers Strike to Protect, a heavy Strike that also triggers the target's Poison. Her Exalt gives a large Shield and Poisons anyone who attacks.",
+    "playstyle": [
+      "Play Slime Convergence first. Every Shield she grants then Poisons all enemies.",
+      "Use Forbidden Swamp and Defense each turn to keep Shield up and stack Poison.",
+      "Hold Strike to Protect until Endure and Poison are high. Exalt after it, since both remove Endure."
+    ],
+    "strengths": [
+      "Shield and AoE Poison together",
+      "Strike to Protect triggers Poison at once",
+      "Endure carries over between battles"
+    ],
+    "weaknesses": [
+      "Strike to Protect costs 4",
+      "Exalt and Strike to Protect share Endure"
+    ],
+    "teamNote": "Anchor for Poison teams and a solid shielder elsewhere. More Poison sources raise Strike to Protect's burst. Death Resistance gear boosts her Shield.",
+    "investment": "E3 adds 10% Max HP as Endure each turn start and makes her Exalt and Strike to Protect remove only half the Endure. E2 gives Strike to Protect Prepare 2.",
+    "roles": [
+      "sustain",
+      "support",
+      "subdps"
+    ],
+    "damage": {
+      "source": "mixed",
+      "profile": [
+        "strike",
+        "single-target",
+        "poison"
+      ]
+    },
+    "provides": {
+      "poison": 3,
+      "shield": 2,
+      "poison-trigger": 2,
+      "heal": 1
+    },
+    "wants": {
+      "poison": 2,
+      "strike-buff": 2,
+      "arithmetica": 2,
+      "max-hp": 1,
+      "vulnerable": 1,
+      "heal": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "Shield and Poison apply without planning",
+        "Exalt can wipe Endure before Strike to Protect",
+        "Strike to Protect is not held for Poison"
+      ]
+    },
+    "keyCards": [
+      "Strike to Protect",
+      "Forbidden Swamp",
+      "Slime Convergence"
+    ]
+  },
+  {
+    "slug": "liz",
+    "summary": "Poison attacker built on Green Flames. Flames kept in hand upgrade at turn end into Corrupted Flames and then Deadly Flames, hitting up to 3 times with Pierce DMG. Her Exalt fires every Liz card in hand.",
+    "playstyle": [
+      "Hold Green Flames in hand for two turn ends so they become Deadly Flames.",
+      "Use Moth-Trapping Fire and Emerald Reflection to keep adding Green Flames to hand.",
+      "Exalt with a hand full of upgraded flames to trigger them all at no cost."
+    ],
+    "strengths": [
+      "Pierce DMG that also stacks Poison",
+      "Exalt triggers her whole hand at once",
+      "Flames can be cashed for Aliemus"
+    ],
+    "weaknesses": [
+      "Slow setup over several turns",
+      "Flames cost 2 Arithmetica each"
+    ],
+    "teamNote": "Works with Poison partners and Poison triggers. STR helps her many small hits, and Vulnerable raises the Pierce DMG that sets her Poison.",
+    "investment": "E1 matters most. Once per turn a Green Flames card or its upgrades doubles its DMG instances and hits all enemies.",
+    "roles": [
+      "carry"
+    ],
+    "damage": {
+      "source": "command",
+      "profile": [
+        "multihit",
+        "poison",
+        "crit"
+      ]
+    },
+    "provides": {
+      "poison": 2,
+      "shield": 1
+    },
+    "wants": {
+      "str": 2,
+      "vulnerable": 2,
+      "poison-trigger": 2,
+      "crit": 1,
+      "arithmetica": 1
+    },
+    "avoids": [
+      "discard"
+    ],
+    "auto": {
+      "score": 2,
+      "reasons": [
+        "Flames need holding to upgrade",
+        "AI may burn flames for Aliemus",
+        "Exalt wants a prepared hand"
+      ]
+    },
+    "keyCards": [
+      "Green Flames",
+      "Deadly Flames",
+      "Moth-Trapping Fire"
+    ]
+  },
+  {
+    "slug": "lotan",
+    "summary": "Welfare attacker whose Exalt grows all battle. Beast of Chaos hits all enemies and gains 16% ATK for every Strike played. The multi-hit cards have low multipliers, so they rely on STR and the extra hit from Battle Thirst.",
+    "playstyle": [
+      "Play Battle Thirst early for +1 hit on every attack.",
+      "Play Strike cards first each turn. They discount Blade of Defiance and feed Beast of Chaos.",
+      "Use Tides of Hubris for STR and fire Beast of Chaos whenever it is ready."
+    ],
+    "strengths": [
+      "Exalt damage ramps all battle",
+      "Multi-hit cards scale with STR",
+      "Free welfare unit"
+    ],
+    "weaknesses": [
+      "Low base multipliers",
+      "Weak early in short fights"
+    ],
+    "teamNote": "Fits Strike teams that play many Strike cards and add STR. Wants Strike buffs, Vulnerable and Aliemus for more Exalts.",
+    "investment": "E1 and E2 make Blade of Defiance and Tides of Hubris count as Strike, so both feed Beast of Chaos. E3 adds a hit and 2 free Basic Strike cards.",
+    "roles": [
+      "carry"
+    ],
+    "damage": {
+      "source": "mixed",
+      "profile": [
+        "strike",
+        "multihit",
+        "aoe",
+        "exalt"
+      ]
+    },
+    "provides": {
+      "str": 1
+    },
+    "wants": {
+      "strike-buff": 3,
+      "str": 3,
+      "vulnerable": 2,
+      "aliemus": 2,
+      "exalt-buff": 2,
+      "draw": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 4,
+      "reasons": [
+        "Exalt grows from Strikes with no setup",
+        "Cards are simple attacks",
+        "Blade of Defiance discount depends on play order"
+      ]
+    },
+    "keyCards": [
+      "Beast of Chaos",
+      "Blade of Defiance",
+      "Battle Thirst"
+    ]
+  },
+  {
+    "slug": "lotan-cetarchon",
+    "summary": "Strike carry whose talent swaps Chaos for Primordia: Chaos. Long Blade: Perish hits all enemies with a 500% STR Bonus. Every third Short Blade: Devour lets her forge Great Blade: Whalefall, which unlocks Mundus Severance, an 800% ATK guaranteed crit.",
+    "playstyle": [
+      "Play Primeval Return first, then open turns with Strikes to discount Long Blade: Perish.",
+      "After the third Short Blade: Devour, play Long Blade: Perish the same turn to forge Great Blade: Whalefall.",
+      "With Great Blade: Whalefall in hand, play Deadly Duel to steal Aliemus, then fire Mundus Severance at 200."
+    ],
+    "strengths": [
+      "Mundus Severance carries a 1500% STR Bonus",
+      "AoE and STR gain on her Strike cards",
+      "No Keyflare support needed in Primordia: Chaos"
+    ],
+    "weaknesses": [
+      "Whalefall makes enemies deal 25% more DMG",
+      "Exalt costs 200 Aliemus, partly stolen from allies"
+    ],
+    "teamNote": "Wants STR and Strike buffs, card draw to cycle Short Blade: Devour, and allies with spare Aliemus for Deadly Duel to steal. Bring sturdy sustain.",
+    "investment": "E2 changes most: once per turn basic Strike draws Short Blade: Devour and basic Defense draws Long Blade: Perish, so Great Blade: Whalefall comes much sooner.",
+    "roles": [
+      "carry"
+    ],
+    "damage": {
+      "source": "mixed",
+      "profile": [
+        "strike",
+        "multihit",
+        "aoe",
+        "single-target",
+        "crit",
+        "exalt",
+        "pursuit",
+        "basedmg"
+      ]
+    },
+    "provides": {
+      "posse": 2,
+      "str": 2
+    },
+    "wants": {
+      "str": 3,
+      "aliemus": 3,
+      "strike-buff": 3,
+      "vulnerable": 2,
+      "draw": 2,
+      "arithmetica": 2
+    },
+    "avoids": [
+      "weakness",
+      "str-down"
+    ],
+    "auto": {
+      "score": 2,
+      "reasons": [
+        "Whalefall needs third Short Blade before Long Blade",
+        "Strike order decides Long Blade cost",
+        "Blade cards still deal solid damage unplanned"
+      ]
+    },
+    "keyCards": [
+      "Short Blade: Devour",
+      "Long Blade: Perish",
+      "Mundus Severance"
+    ]
+  },
+  {
+    "slug": "miryam",
+    "summary": "Lemurian Aliemus battery. The Chosen One gives another Awakener 50 Aliemus, and Ritual adds up to 50 more. Her Rouse chain adds Tentacles, Weakness and Vulnerable, and her Exalt spreads Poison plus a stance-based buff.",
+    "playstyle": [
+      "Keep Obsession in hand at turn end so it becomes Sacrament for the next Ritual.",
+      "Play The Chosen One on the carry with up to 3 Sacrament in hand.",
+      "Rouse early for a Tentacle, Weakness and Vulnerable. Exalt in the stance whose buff is needed."
+    ],
+    "strengths": [
+      "Fills an ally's Aliemus quickly",
+      "Raises the Tentacle Limit with each Rouse",
+      "Weakness, Vulnerable, STR and Poison in one kit"
+    ],
+    "weaknesses": [
+      "Ritual needs careful hand management",
+      "Later Rouse cards cost 6 and 9"
+    ],
+    "teamNote": "Feeds a carry that depends on Exalt. Wants Arithmetica and draw support. Other Lemurians raise team Tentacle DMG Generation in Astral Reign.",
+    "investment": "E2 is the key step. The Chosen One gains Retain and Prepare 1, so it can wait for a full Ritual. E3 adds 30% to Ritual effects.",
+    "roles": [
+      "battery",
+      "support"
+    ],
+    "damage": {
+      "source": "command",
+      "profile": [
+        "poison",
+        "strike",
+        "crit"
+      ]
+    },
+    "provides": {
+      "aliemus": 3,
+      "tentacle": 3,
+      "str": 2,
+      "poison": 2,
+      "lemurian": 2,
+      "vulnerable": 1,
+      "weakness": 1
+    },
+    "wants": {
+      "arithmetica": 2,
+      "draw": 2,
+      "lemurian": 2,
+      "poison-trigger": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 2,
+      "reasons": [
+        "Ritual needs Obsession held, auto plays it at once",
+        "The Chosen One target is picked arbitrarily",
+        "Rouse debuffs and Tentacles still apply"
+      ]
+    },
+    "keyCards": [
+      "The Chosen One",
+      "Testament of Faith",
+      "Pray to the Abyss"
+    ]
+  },
+  {
+    "slug": "mouchette",
+    "summary": "Strike carry with many hits. Every 2 Strike cards trigger a Dramatic Encounter Pursuit, and her Rouse makes each Pursuit raise her Strike Final DMG. Shining☆Tornado hits all enemies and adds 250% ATK to every Awakener's Strike that turn.",
+    "playstyle": [
+      "Play Mist Realm Vestige early. It adds 2 hits to Dramatic Encounter and an extra Mortal Blast.",
+      "Fire Shining☆Tornado at the start of a turn, then play every Strike card in hand.",
+      "Keep Mortal Blast with Retain for the Exalt turn. Shining☆Crush gives 30 Aliemus back."
+    ],
+    "strengths": [
+      "Very high Strike burst on Exalt turns",
+      "Pursuits add extra hits each turn",
+      "Exalt buffs every Awakener's Strike"
+    ],
+    "weaknesses": [
+      "Needs many Strike cards in hand",
+      "Little utility besides Strike buffs"
+    ],
+    "teamNote": "Build a Strike team around her. Wants STR, Strike buffs, Vulnerable and ways to draw Strike cards. Death Resistance feeds her crit at E1.",
+    "investment": "E1 turns Death Resistance into Crit. Rate and Crit. DMG, with a large Crit. DMG gain each time Death Resistance triggers. E2 lets Mortal Blast copy the last other Strike.",
+    "roles": [
+      "carry"
+    ],
+    "damage": {
+      "source": "command",
+      "profile": [
+        "strike",
+        "multihit",
+        "aoe",
+        "pursuit",
+        "crit"
+      ]
+    },
+    "provides": {
+      "strike-buff": 2,
+      "stun": 1
+    },
+    "wants": {
+      "strike-buff": 3,
+      "str": 3,
+      "vulnerable": 2,
+      "death-resistance": 2,
+      "aliemus": 2,
+      "draw": 2
+    },
+    "avoids": [],
+    "auto": {
+      "score": 4,
+      "reasons": [
+        "Pursuits trigger on their own",
+        "Strike cards need no targeting",
+        "Exalt buff loses value if fired late"
+      ]
+    },
+    "keyCards": [
+      "Shining☆Crush",
+      "Mortal Blast",
+      "Shining☆Tornado"
+    ]
+  },
+  {
+    "slug": "murphy",
+    "summary": "Warden support who covers both key debuffs. Vortex Reversed applies Weakness and Vulnerable to all enemies, her Rouse adds Temporary Tentacles and Keyflare as she plays cards, and Delusion's Heir halves enemy damage for 1 turn, delaying part as Sacrifice.",
+    "playstyle": [
+      "Rouse early. Each Murphy card then adds a Temporary Tentacle and Keyflare, up to 3 times per turn.",
+      "Open damage turns with Vortex Reversed so the team hits Vulnerable enemies.",
+      "Divine Maiden's Birth is free but adds Sacrifice. Exalt before heavy enemy turns."
+    ],
+    "strengths": [
+      "Weakness and Vulnerable on one card",
+      "Exalt halves enemy damage for a turn",
+      "Adds Keyflare, Arithmetica and Temporary Tentacles"
+    ],
+    "weaknesses": [
+      "Sacrifice costs HP on later turns",
+      "Debuffs last only 1 turn"
+    ],
+    "teamNote": "Fills the debuff and Keyflare slot in most Aequor teams. A healer helps offset the Sacrifice her cards create.",
+    "investment": "E1 matters most. Vortex Reversed gains Retain, so Weakness and Vulnerable can be timed, and it deals an extra hit for every 2 Tentacles.",
+    "roles": [
+      "support",
+      "sustain",
+      "keyflare"
+    ],
+    "damage": {
+      "source": "passive",
+      "profile": [
+        "tentacle",
+        "aoe"
+      ]
+    },
+    "provides": {
+      "vulnerable": 2,
+      "weakness": 2,
+      "mitigation": 2,
+      "shield": 2,
+      "keyflare": 2,
+      "tentacle": 2,
+      "arithmetica": 1
+    },
+    "wants": {
+      "heal": 2,
+      "tentacle": 2,
+      "discard": 1,
+      "aliemus": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 4,
+      "reasons": [
+        "Rouse Tentacles and Keyflare trigger on any card",
+        "Vortex Reversed may come after damage cards",
+        "Exalt mitigation turn is not chosen"
+      ]
+    },
+    "keyCards": [
+      "Vortex Reversed",
+      "Made into Being",
+      "Delusion's Heir"
+    ]
+  },
+  {
+    "slug": "murphy-fauxborn",
+    "summary": "Genesis Lemurian who turns Aequor into Benthos: Aequor. Abyss Hymns gives 2 Arithmetica and 2 cards at cost 0, Waltz of Lemuria adds Keyflare plus a stance effect, and her Exalt applies Birth Ritual and hits 5 times.",
+    "playstyle": [
+      "Play Abyss Hymns whenever drawn, then spend the Arithmetica. Track the Sacrifice it adds.",
+      "Set the stance before Waltz of Lemuria. Tranquil Sea shields, Raging Waves attacks, Surging Tides adds a Tentacle.",
+      "Rouse early to build Life Seal. At 5 stacks the next Exalt doubles its hits."
+    ],
+    "strengths": [
+      "Free Arithmetica and card draw",
+      "Birth Ritual adds Sacrifice to team damage",
+      "Shield, Keyflare and multi-hit damage"
+    ],
+    "weaknesses": [
+      "Sacrifice costs the team HP",
+      "Waltz of Lemuria depends on stance"
+    ],
+    "teamNote": "Core of Benthos: Aequor teams, best with other Lemurians. Bring healing for her Sacrifice and a carry dealing Active or Tentacle damage.",
+    "investment": "E3 stands out. Once per turn, playing Strike or Defense draws Abyss Hymns for 2 more Arithmetica and 2 cards. E2 adds Crit. Rate per Tentacle.",
+    "roles": [
+      "support",
+      "subdps",
+      "keyflare"
+    ],
+    "damage": {
+      "source": "mixed",
+      "profile": [
+        "multihit",
+        "single-target",
+        "tentacle",
+        "exalt",
+        "crit"
+      ]
+    },
+    "provides": {
+      "dmg-amp": 2,
+      "arithmetica": 2,
+      "draw": 2,
+      "keyflare": 2,
+      "shield": 2,
+      "lemurian": 2,
+      "tentacle": 1
+    },
+    "wants": {
+      "tentacle": 2,
+      "vulnerable": 2,
+      "heal": 2,
+      "lemurian": 2,
+      "crit": 1,
+      "discard": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "Abyss Hymns gives Arithmetica and cards without setup",
+        "Waltz of Lemuria depends on unmanaged stance",
+        "Exalt fires before Life Seal reaches 5 stacks"
+      ]
+    },
+    "keyCards": [
+      "Waltz of Lemuria",
+      "Abyss Hymns",
+      "Princess of Delusions"
+    ]
+  },
+  {
+    "slug": "nautila",
+    "summary": "Shield Warden who stacks Counter. No Trespassing adds Shield and Temporary Counter, the Counter tripled in Boss Battles. Ready and Set grows the current Shield by 50% and triggers Counter on all enemies. Short-Term Memory hands an ally 20 Aliemus.",
+    "playstyle": [
+      "Play Maintenance Expert early. It raises all Shield and Counter Nautila applies by 50%.",
+      "Play Shield cards and No Trespassing first, then Ready and Set to grow the Shield and trigger Counter.",
+      "Give Short-Term Memory's 20 Aliemus to the Awakener whose Exalt matters most."
+    ],
+    "strengths": [
+      "Shield from three cards and the Exalt",
+      "Temporary Counter tripled in Boss Battles",
+      "Cheap 20 Aliemus feed for an ally"
+    ],
+    "weaknesses": [
+      "No Trespassing costs 3 Arithmetica",
+      "Counter scales with ATK, the lowest base stat"
+    ],
+    "teamNote": "Fits Counter teams such as Pandia's and any team that needs a Shield anchor. Nautila's skills give no self Aliemus, so outside feeds help.",
+    "investment": "OE changes most: Ready and Set triggers Counter at 500% and its Shield ignores the Shield Limit. E2 gives No Trespassing Prepare 1, easing its 3 cost.",
+    "roles": [
+      "sustain",
+      "support",
+      "battery"
+    ],
+    "damage": {
+      "source": "passive",
+      "profile": [
+        "counter",
+        "exalt",
+        "aoe"
+      ]
+    },
+    "provides": {
+      "shield": 3,
+      "counter": 3,
+      "aliemus": 2
+    },
+    "wants": {
+      "counter": 2,
+      "aliemus": 2,
+      "arithmetica": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 4,
+      "reasons": [
+        "Shield cards work in any order",
+        "Counter punishes attackers without input",
+        "Aliemus target and Exalt timing are left to chance"
+      ]
+    },
+    "keyCards": [
+      "No Trespassing",
+      "Ready and Set",
+      "Short-Term Memory"
+    ]
+  },
+  {
+    "slug": "nymphaea",
+    "summary": "Poison dealer who also debuffs. Knell of Death poisons all enemies and applies 1 turn of Weakness and Vulnerable. Passage of the Ego adds more Poison and triggers 120% of it. Her Rouse grows her Poison each turn.",
+    "playstyle": [
+      "Play Drowning in Sorrow first for 10 Aliemus per card and 15% more Poison each turn end.",
+      "Play Knell of Death before teammates attack so its 1 turn of Vulnerable is used.",
+      "Stack Poison with both skills, then fire Passage of the Ego to trigger 120% of it."
+    ],
+    "strengths": [
+      "Weakness and Vulnerable on one AoE card",
+      "Exalt triggers all Poison at once",
+      "Poison output ramps every turn"
+    ],
+    "weaknesses": [
+      "Debuffs last 1 turn and cost 3",
+      "Astral Reign caps Poison stacks"
+    ],
+    "teamNote": "Best with other Poison sources and extra Poison triggers. Any team can borrow her for Weakness and Vulnerable if it has spare Arithmetica.",
+    "investment": "E3 changes most: after the first Passage of the Ego, each later one inflicts 180% ATK more Poison. E1 doubles Knell of Death Poison and adds a Shield.",
+    "roles": [
+      "carry",
+      "support"
+    ],
+    "damage": {
+      "source": "passive",
+      "profile": [
+        "poison",
+        "aoe",
+        "exalt"
+      ]
+    },
+    "provides": {
+      "poison": 3,
+      "poison-trigger": 2,
+      "vulnerable": 2,
+      "weakness": 2,
+      "str": 1
+    },
+    "wants": {
+      "poison": 2,
+      "poison-trigger": 2,
+      "aliemus": 2,
+      "str": 2,
+      "arithmetica": 2
+    },
+    "avoids": [],
+    "auto": {
+      "score": 4,
+      "reasons": [
+        "Poison ticks without any planning",
+        "No holding or combo order needed",
+        "Knell of Death debuffs may land after attacks"
+      ]
+    },
+    "keyCards": [
+      "Knell of Death",
+      "Passage of the Ego",
+      "Drowning in Sorrow"
+    ]
+  },
+  {
+    "slug": "ogier",
+    "summary": "Welfare Warden who mixes Shield, STR and Vulnerable. Unstable Barrier turns any spare Arithmetica into Shield. Knight's Zeal adds STR with every card he plays. Seven Arts and Virtues gives a big Shield and Temporary STR.",
+    "playstyle": [
+      "Play Knight's Zeal early. Every Ogier card after it adds 3% ATK STR for the team.",
+      "Use Piercing Strike before the carry attacks to apply Vulnerable.",
+      "Spend leftover Arithmetica on Unstable Barrier last. Fire Seven Arts and Virtues before the carry's big hits."
+    ],
+    "strengths": [
+      "Flexible X cost Shield",
+      "STR that grows all battle",
+      "Vulnerable on a 2 cost card"
+    ],
+    "weaknesses": [
+      "Little damage of his own",
+      "Vulnerable hits one target for 1 turn"
+    ],
+    "teamNote": "Pairs with multi-hit carries that use team STR and Vulnerable. Spare Arithmetica makes Unstable Barrier and his Aliemus gain much better.",
+    "investment": "E1 changes most: Piercing Strike gives 2 turns of Vulnerable with doubled Base DMG. E3 adds 43% Shield and 8% ATK STR to Unstable Barrier.",
+    "roles": [
+      "sustain",
+      "support"
+    ],
+    "damage": {
+      "source": "none",
+      "profile": []
+    },
+    "provides": {
+      "shield": 2,
+      "str": 2,
+      "vulnerable": 2,
+      "dispel": 1
+    },
+    "wants": {
+      "arithmetica": 2,
+      "aliemus": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "X cost Unstable Barrier can drain all Arithmetica",
+        "Vulnerable and Temporary STR may come after attacks",
+        "Rouse STR builds without planning"
+      ]
+    },
+    "keyCards": [
+      "Unstable Barrier",
+      "Piercing Strike",
+      "Knight's Zeal"
+    ]
+  },
+  {
+    "slug": "ogier-oathbound",
+    "summary": "Warden who shields and hits hard. Sin-Stained Spear deals 200% ATK with a 300% STR bonus and builds Undertow for more Final DMG. Unfallen Heart converts Undertow into Shield and STR. Endless Shadow cuts enemy STR. Brings Primordia: Chaos.",
+    "playstyle": [
+      "Play Flesh as Fortress early, then Sin-Stained Spear each turn to stack Undertow and Corrosion.",
+      "Attack first, then fire Unfallen Heart to turn Undertow into Shield, STR and Guilt.",
+      "Put spare Arithmetica into Endless Shadow before a heavy enemy turn or a big Spear."
+    ],
+    "strengths": [
+      "Shield, STR and STR down together",
+      "Spear scales hard with STR",
+      "Brings Primordia: Chaos realm bonuses"
+    ],
+    "weaknesses": [
+      "Undertow cuts turn-start draws",
+      "Relies on drawing Sin-Stained Spear"
+    ],
+    "teamNote": "Wants more STR, since Sin-Stained Spear multiplies it, plus card draw to offset Undertow. Covers Shield and STR for a Primordia: Chaos team.",
+    "investment": "E2 changes most: Strike takes effect twice and draws Sin-Stained Spear once per turn, so Undertow builds every turn. E3 raises Undertow to 50% Final DMG per stack.",
+    "roles": [
+      "subdps",
+      "sustain",
+      "carry"
+    ],
+    "damage": {
+      "source": "command",
+      "profile": [
+        "single-target",
+        "corrosion"
+      ]
+    },
+    "provides": {
+      "shield": 2,
+      "str": 2,
+      "str-down": 2,
+      "corrosion": 2,
+      "posse": 2
+    },
+    "wants": {
+      "str": 3,
+      "draw": 2,
+      "vulnerable": 2,
+      "arithmetica": 2,
+      "aliemus": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "X cost Endless Shadow can drain all Arithmetica",
+        "Exalt may spend Undertow before the Spear hits",
+        "Shield and STR still arrive unplanned"
+      ]
+    },
+    "keyCards": [
+      "Sin-Stained Spear",
+      "Unfallen Heart",
+      "Endless Shadow"
+    ]
+  },
+  {
+    "slug": "pandia",
+    "summary": "Counter carry. Give and Take grants Counter and adds more with every hit she lands. Enemies that attack take that Counter as damage, and Honey-Colored Tragedy adds each stack to its two AoE hits. Wax-Hot Desire steals enemy STR.",
+    "playstyle": [
+      "Play Give and Take first. It grants Counter and adds more each time Pandia deals DMG.",
+      "Use Whip of Madness on turns when enemies intend to attack, so its Temporary Counter triggers.",
+      "Play Wax-Hot Desire to steal STR and strip enemy Counter. Exalt after Counter has stacked."
+    ],
+    "strengths": [
+      "Counter builds itself as she attacks",
+      "Exalt damage scales with Counter stacks",
+      "Steals STR and removes enemy Counter"
+    ],
+    "weaknesses": [
+      "Needs enemies to attack into Counter",
+      "Astral Reign caps Counter stacks"
+    ],
+    "teamNote": "Wants strong Shield or healing so the team can absorb hits, plus extra Counter from allies like Nautila. Stuns waste her Counter.",
+    "investment": "OE changes most: Honey-Colored Tragedy applies Vulnerable to all enemies before its hits and grants 200% ATK Counter. E3 doubles its Base DMG and adds 30% ATK Counter.",
+    "roles": [
+      "carry",
+      "subdps"
+    ],
+    "damage": {
+      "source": "mixed",
+      "profile": [
+        "counter",
+        "exalt",
+        "aoe",
+        "multihit",
+        "crit"
+      ]
+    },
+    "provides": {
+      "counter": 3,
+      "str": 2,
+      "str-down": 2,
+      "shield-break": 1
+    },
+    "wants": {
+      "counter": 2,
+      "aliemus": 2,
+      "shield": 2,
+      "vulnerable": 1,
+      "arithmetica": 1
+    },
+    "avoids": [
+      "stun"
+    ],
+    "auto": {
+      "score": 4,
+      "reasons": [
+        "Counter triggers on enemy attacks without input",
+        "Her cards work in any order",
+        "Exalt may fire before Counter is stacked"
+      ]
+    },
+    "keyCards": [
+      "Give and Take",
+      "Whip of Madness",
+      "Honey-Colored Tragedy"
+    ]
+  },
+  {
+    "slug": "pickman",
+    "summary": "Caro support who strengthens other Awakeners' Exalts. Truth in Delusion raises their Exalt Final DMG, Shield and Healing by 15% for the turn and Discovers a teammate's Skill. Chromaphage hits all enemies with guaranteed critical hits and Steals STR.",
+    "playstyle": [
+      "Hold Chromaphage with Retain. Each Discover that turn lowers its cost by 1.",
+      "Exalt just before the carry's Exalt so the 15% bonus applies to it.",
+      "Use Inspiration! to take every Discover option, then play Chromaphage for 2 more hits."
+    ],
+    "strengths": [
+      "Buffs Exalt damage, Shield and Healing",
+      "Adds copies of teammates' Skill cards",
+      "Steals STR with guaranteed critical hits"
+    ],
+    "weaknesses": [
+      "Needs careful sequencing each turn",
+      "Discover results vary"
+    ],
+    "teamNote": "Best beside a carry whose damage comes from Exalt. Wants Aliemus so both Exalts land in the same turn.",
+    "investment": "E2 upgrades every Painted Orison and Relic he Discovers, which lifts the whole kit. E3 adds 50 Aliemus and a second Exalt after he consumes Creativity.",
+    "roles": [
+      "support",
+      "subdps"
+    ],
+    "damage": {
+      "source": "command",
+      "profile": [
+        "aoe",
+        "multihit",
+        "crit"
+      ]
+    },
+    "provides": {
+      "exalt-buff": 3,
+      "card-copy": 2,
+      "embryo": 2,
+      "str": 2,
+      "str-down": 1,
+      "arithmetica": 1,
+      "aliemus": 1
+    },
+    "wants": {
+      "aliemus": 2,
+      "embryo": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 2,
+      "reasons": [
+        "Exalt buff must come before the carry's Exalt",
+        "Discover picks are made at random",
+        "Chromaphage wants Discover and Inspiration! first"
+      ]
+    },
+    "keyCards": [
+      "Truth in Delusion",
+      "Chromaphage",
+      "Lifelike Rendition"
+    ]
+  },
+  {
+    "slug": "pollux",
+    "summary": "Burst attacker whose first Command Card each turn gains Atonement by Pain, adding 200% of his ATK to its damage. Sacred Heart returns to the Draw Pile after each play and builds Sin Mark, which adds Bleed to his damage.",
+    "playstyle": [
+      "Open each turn with Cleansing Judgement or Soulsearing Light so Atonement by Pain lands on a real attack.",
+      "Play Sacred Heart each time it returns. Its third play gives another Atonement by Pain.",
+      "After Path of Ablution, keep Retain cards in hand at turn end for extra Sin Mark."
+    ],
+    "strengths": [
+      "Big flat bonus on first card",
+      "All-enemy Exalt at 300% ATK",
+      "Retain skills wait for the right turn"
+    ],
+    "weaknesses": [
+      "One boosted card per turn",
+      "Costly Rouse and skills"
+    ],
+    "teamNote": "Wants Vulnerable, crit and Arithmetica for his 3-cost cards. Draw keeps Sacred Heart cycling and Aliemus brings back his Exalt.",
+    "investment": "E1 puts a Sacred Heart in hand at battle start. E3 makes the third Sacred Heart play repeat his next Command Card once more.",
+    "roles": [
+      "carry"
+    ],
+    "damage": {
+      "source": "mixed",
+      "profile": [
+        "aoe",
+        "multihit",
+        "bleed",
+        "crit"
+      ]
+    },
+    "provides": {
+      "bleed": 2,
+      "draw": 1
+    },
+    "wants": {
+      "vulnerable": 2,
+      "crit": 2,
+      "draw": 2,
+      "arithmetica": 2,
+      "aliemus": 2,
+      "dmg-amp": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "First-card bonus may land on a basic card",
+        "Does not hold cards for Sin Mark",
+        "Exalt and Retain attacks still work"
+      ]
+    },
+    "keyCards": [
+      "Sacred Heart",
+      "Cleansing Judgement",
+      "Soulsearing Light"
+    ]
+  },
+  {
+    "slug": "pontos",
+    "summary": "Warden who turns Aequor into Benthos: Aequor and fills the deck with Gaunt cards. Relentless Hunt cuts all enemies' STR and deals Fixed DMG based on Tentacle DMG to the lowest HP enemy. Gaunt Ravage is a guaranteed crit AoE.",
+    "playstyle": [
+      "Play Gauntwards' Call early for 3 Gaunts and a Shield. Later plays draw 3 Gaunt cards.",
+      "After Rouse, play Pontos cards before Relentless Hunt. Each adds 25% to its STR reduction.",
+      "Put spare Arithmetica into Gaunt Ravage. Aim Relentless Hunt at a kill for a Permanent Gaunt."
+    ],
+    "strengths": [
+      "Heavy STR reduction on all enemies",
+      "Fixed DMG that scales with Tentacle DMG",
+      "Gaunts add Aliemus and Tentacle DMG"
+    ],
+    "weaknesses": [
+      "Exalt costs 150 Aliemus",
+      "Gaunt engine takes turns to build"
+    ],
+    "teamNote": "Fits Benthos: Aequor teams with high Tentacle DMG, which sets his Fixed DMG. Extra Arithmetica and Aliemus speed up his engine.",
+    "investment": "E3 keeps Gaunts coming. The first Strike and first Defense each turn draw a Gaunt. E2 gives Gaunt Ravage 25% Base DMG and one more trigger.",
+    "roles": [
+      "support",
+      "subdps"
+    ],
+    "damage": {
+      "source": "mixed",
+      "profile": [
+        "fixed",
+        "exalt",
+        "aoe",
+        "multihit",
+        "crit",
+        "tentacle"
+      ]
+    },
+    "provides": {
+      "str-down": 3,
+      "tentacle": 2,
+      "aliemus": 1,
+      "crit": 1,
+      "shield": 1,
+      "dispel": 1
+    },
+    "wants": {
+      "tentacle": 3,
+      "arithmetica": 2,
+      "aliemus": 2,
+      "crit": 1,
+      "vulnerable": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "Gaunts and Exalt pick their own targets",
+        "Gaunt Ravage X cost is spent at random",
+        "Exalt kill bonus needs planned timing"
+      ]
+    },
+    "keyCards": [
+      "Relentless Hunt",
+      "Gauntwards' Call",
+      "Gaunt Ravage"
+    ]
+  },
+  {
+    "slug": "ramona",
+    "summary": "Welfare resource support. First Doctrine returns 1 Arithmetica after each card she plays, up to 3 per turn. Mundus Decree gives 200 Keyflare and fetches any card at 0 cost. Assault Thesis lowers enemy STR and draws.",
+    "playstyle": [
+      "Play First Doctrine early. Her first three cards each turn then give 1 Arithmetica each.",
+      "Use Mundus Decree to pull the team's best card from Draw Pile or Discard Pile at 0 cost.",
+      "Play Assault Thesis on turns when enemies attack. Replay Queen's Sword to grow its hit count."
+    ],
+    "strengths": [
+      "Up to 3 extra Arithmetica each turn",
+      "Free replay of any key card",
+      "Steady Keyflare for the Posse"
+    ],
+    "weaknesses": [
+      "First Doctrine costs 3 to set up",
+      "Little damage until Queen's Sword ramps"
+    ],
+    "teamNote": "Fits almost any team. Best with carries whose costly key cards she can fetch for free, and with a Posse worth firing often.",
+    "investment": "OE changes most: Mundus Decree applies 1 turn of Weakness and Vulnerable to all enemies and doubles the next Posse. E1 adds a hit and Temporary STR to Queen's Sword.",
+    "roles": [
+      "support",
+      "keyflare"
+    ],
+    "damage": {
+      "source": "command",
+      "profile": [
+        "multihit",
+        "single-target"
+      ]
+    },
+    "provides": {
+      "arithmetica": 3,
+      "keyflare": 2,
+      "draw": 2,
+      "str-down": 1
+    },
+    "wants": {
+      "aliemus": 2
+    },
+    "avoids": [],
+    "auto": {
+      "score": 4,
+      "reasons": [
+        "Arithmetica refund and Keyflare are automatic",
+        "Mundus Decree card pick is left to chance",
+        "No holding or combo order needed"
+      ]
+    },
+    "keyCards": [
+      "First Doctrine",
+      "Mundus Decree",
+      "Assault Thesis"
+    ]
+  },
+  {
+    "slug": "ramona-timeworn",
+    "summary": "Keyflare engine and card tutor. After Entropy Undone her cards give 50 Keyflare and Negentropy up to 3 times per turn, and 3 stacks power a stronger Loop effect. Paradox Converged adds 200 Keyflare and copies last turn's Command Cards.",
+    "playstyle": [
+      "Play Entropy Undone first. Without it she builds almost no Negentropy.",
+      "Play three of her cards for 3 Negentropy, then spend Loop on Sight Unbound or Predetermined Strike.",
+      "Exalt the turn after strong Command Cards were played. Paradox Converged copies the last 3 different ones."
+    ],
+    "strengths": [
+      "Very high Keyflare generation",
+      "Searches any card and cuts its cost",
+      "Copies last turn's Command Cards"
+    ],
+    "weaknesses": [
+      "Needs her 3 cost Rouse first",
+      "Loop needs planning to land well"
+    ],
+    "teamNote": "Fits teams that use the Posse often and need Keyflare. Adds card search and Arithmetica. STR sources make Predetermined Strike hit hard.",
+    "investment": "E3 lets Paradox Converged swap in any unlocked Posse for one use. E1 adds 1 Negentropy at turn end, so Loop comes around sooner.",
+    "roles": [
+      "keyflare",
+      "support",
+      "subdps"
+    ],
+    "damage": {
+      "source": "command",
+      "profile": [
+        "multihit",
+        "single-target",
+        "crit"
+      ]
+    },
+    "provides": {
+      "keyflare": 3,
+      "draw": 2,
+      "card-copy": 2,
+      "arithmetica": 2,
+      "str": 1,
+      "str-down": 1,
+      "posse": 1
+    },
+    "wants": {
+      "str": 2,
+      "posse": 2,
+      "aliemus": 2,
+      "vulnerable": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "Keyflare from Rouse and Exalt is automatic",
+        "Loop lands on whichever card is played",
+        "Search and Loop choices are picked arbitrarily"
+      ]
+    },
+    "keyCards": [
+      "Entropy Undone",
+      "Paradox Converged",
+      "Sight Unbound"
+    ]
+  },
+  {
+    "slug": "ryker",
+    "summary": "Dice-driven support. Unexpected Gain pulls any card from the Draw Pile. All-in! hits all enemies and draws 1 to 6 cards, with STR per card. The Rouse adds STR and one Chaotic Legacy: team Crit. Rate, buff dice or Keyflare.",
+    "playstyle": [
+      "Play Exceptional Luck first and pick the Chaotic Legacy the team lacks: Crit. Rate, dice or Keyflare.",
+      "Use Unexpected Gain to fetch the card the turn needs. A critical hit makes it cheaper.",
+      "Play dice cards before attacking. Fire All-in! early in the turn to use the drawn cards."
+    ],
+    "strengths": [
+      "Picks any card from the Draw Pile",
+      "Flexible relic choice each battle",
+      "Permanent STR from Rouse and Exalt"
+    ],
+    "weaknesses": [
+      "Random rolls make output uneven",
+      "Dice need Posse uses to appear"
+    ],
+    "teamNote": "Good in teams that fire the Posse often and build Crit. Rate. Unexpected Gain finds the carry's key card every time it is played.",
+    "investment": "OE changes most: All-in! hits 3 times and its drawn cards cost 1 less. AA turns every d6 into a d8 and adds a Chaotic Legacy gain or upgrade.",
+    "roles": [
+      "support",
+      "keyflare"
+    ],
+    "damage": {
+      "source": "mixed",
+      "profile": [
+        "multihit",
+        "aoe",
+        "crit",
+        "exalt"
+      ]
+    },
+    "provides": {
+      "draw": 3,
+      "str": 2,
+      "keyflare": 2,
+      "crit": 1,
+      "vulnerable": 1,
+      "arithmetica": 1
+    },
+    "wants": {
+      "crit": 2,
+      "posse": 2,
+      "aliemus": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "Card and relic choices are made arbitrarily",
+        "Dice buffs may land after the attacks",
+        "Draws, STR and random rolls need no planning"
+      ]
+    },
+    "keyCards": [
+      "Unexpected Gain",
+      "All-in!",
+      "Exceptional Luck"
+    ]
+  },
+  {
+    "slug": "salvador",
+    "summary": "Caro Warden who turns Crimson Furnace into healing, Shield or damage. Blessed are the Bones stores Furnace and applies Weakness, End of Suffering spends it, and He Who Protects adds Shield and Vulnerable. A strong defensive pick.",
+    "playstyle": [
+      "Play Blessed are the Bones whenever affordable to store Crimson Furnace and apply Weakness.",
+      "On End of Suffering pick Redemption for Shield or Liberation to turn Furnace into damage.",
+      "Rouse adds Sanctuary of Mercy. Hold it for a dangerous hit, since it grants Temporary Barrier."
+    ],
+    "strengths": [
+      "Large Crimson Furnace pool for healing",
+      "Redemption Shield ignores Shield Caps",
+      "Weakness and Vulnerable in one unit"
+    ],
+    "weaknesses": [
+      "Weakness and Vulnerable last only 1 turn",
+      "Key cards cost 2 to 3 Arithmetica"
+    ],
+    "teamNote": "Fits any team that needs to survive long fights. Extra Max HP raises the value of his Crimson Furnace.",
+    "investment": "Works at base as a defender. E2 is the main step. End of Suffering gains Prepare 1 and 25% Crit. Rate, and Furnace gains grow each turn.",
+    "roles": [
+      "sustain",
+      "support",
+      "subdps"
+    ],
+    "damage": {
+      "source": "command",
+      "profile": [
+        "aoe",
+        "crit"
+      ]
+    },
+    "provides": {
+      "heal": 3,
+      "shield": 2,
+      "embryo": 2,
+      "weakness": 1,
+      "vulnerable": 1,
+      "mitigation": 1,
+      "str": 1
+    },
+    "wants": {
+      "aliemus": 2,
+      "max-hp": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "End of Suffering option is picked at random",
+        "Furnace can be spent at the wrong time",
+        "Weakness, Shield and Vulnerable need no targeting"
+      ]
+    },
+    "keyCards": [
+      "End of Suffering",
+      "Blessed are the Bones",
+      "He Who Protects"
+    ]
+  },
+  {
+    "slug": "sanga",
+    "summary": "Shield Warden whose skills all add Shield. After Rouse each Shield she generates also raises Tentacle DMG. Her Exalt, The Lost Art, hits all enemies and deals more damage the more Shield the team holds.",
+    "playstyle": [
+      "Rouse first so each Shield she generates also adds 8% ATK Tentacle DMG.",
+      "Stack Shield with Beauty's Mercy and Opus of Isolation before enemy attacks.",
+      "Fire The Lost Art while Shield is high, because its damage grows with Shield."
+    ],
+    "strengths": [
+      "Steady Shield from every skill",
+      "AoE Exalt that scales with Shield",
+      "Adds Tentacles and Tentacle DMG"
+    ],
+    "weaknesses": [
+      "No healing, Weakness or Vulnerable",
+      "Beauty's Mercy costs 4 Arithmetica"
+    ],
+    "teamNote": "Shield slot for Aequor Tentacle teams. Extra Shield from allies raises her Exalt damage. She needs Aliemus help to Exalt often.",
+    "investment": "E3 lifts damage most. The Lost Art gains 25% Base DMG and Shield Generation plus 25% Crit. Rate and Crit. DMG. E1 adds an instant Shield to Opus of Isolation.",
+    "roles": [
+      "sustain",
+      "subdps"
+    ],
+    "damage": {
+      "source": "exalt",
+      "profile": [
+        "exalt",
+        "aoe",
+        "crit"
+      ]
+    },
+    "provides": {
+      "shield": 3,
+      "tentacle": 2,
+      "dispel": 1
+    },
+    "wants": {
+      "shield": 2,
+      "aliemus": 2,
+      "arithmetica": 2,
+      "vulnerable": 1,
+      "crit": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 4,
+      "reasons": [
+        "Shield cards need no targets",
+        "AoE Exalt needs no targeting",
+        "Exalt may fire before Shield is stacked"
+      ]
+    },
+    "keyCards": [
+      "The Lost Art",
+      "Realm of Oblivion",
+      "Beauty's Mercy"
+    ]
+  },
+  {
+    "slug": "saya",
+    "summary": "Divine realm support who brings Propagation: Caro. Viscera Blossoms costs 0, puts heavy Corrosion on all enemies and cycles the hand. Song of Saya grants a large Shield and adds copies of one teammate's cards to the deck.",
+    "playstyle": [
+      "Play Viscera Blossoms whenever it is in hand. It applies Corrosion and swaps the hand for new cards.",
+      "Use wanted cards before it, then deal active damage to consume the Corrosion.",
+      "Build Gynoecium with Biomimicry, then Exalt on the carry so copied Skill cards cost 0."
+    ],
+    "strengths": [
+      "Heavy Corrosion on all enemies for 0 cost",
+      "Copies a teammate's whole card set",
+      "Divine realm bonuses for the team"
+    ],
+    "weaknesses": [
+      "Exalt costs 200 Aliemus",
+      "Viscera Blossoms discards cards you may need"
+    ],
+    "teamNote": "Fits most teams with a strong active damage dealer to consume Corrosion. Best with carries whose cards are worth copying.",
+    "investment": "Complete at base. E3 adds the most. Viscera Blossoms also inflicts Corrosion equal to 0.5% of each target's Max HP and draws extra cards after an Exalt.",
+    "roles": [
+      "support",
+      "battery"
+    ],
+    "damage": {
+      "source": "passive",
+      "profile": [
+        "corrosion",
+        "aoe"
+      ]
+    },
+    "provides": {
+      "corrosion": 3,
+      "card-copy": 3,
+      "aliemus": 2,
+      "shield": 2,
+      "discard": 2,
+      "draw": 2,
+      "embryo": 2
+    },
+    "wants": {
+      "aliemus": 2,
+      "embryo": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "Corrosion on all enemies needs no targeting",
+        "Exalt may copy the wrong Awakener",
+        "Furnace use for Perception Warp is not managed"
+      ]
+    },
+    "keyCards": [
+      "Viscera Blossoms",
+      "Song of Saya",
+      "Cognitive Alteration"
+    ]
+  },
+  {
+    "slug": "sorel",
+    "summary": "Caro carry built on an Exalt with many hits. Carousel of Ambition hits 6 times and consumes every Embryo in hand for 3 more hits each. After her Rouse each hit adds Temporary STR. Stored Embryos decide her damage.",
+    "playstyle": [
+      "Play Host Lady's Privilege first so every hit adds Temporary STR.",
+      "Keep Embryos in hand instead of using them. The Exalt gains 3 hits per Embryo.",
+      "On the burst turn play Diamond in the Rough, add STR, then Exalt."
+    ],
+    "strengths": [
+      "Many hits that multiply STR",
+      "Infinite Devour uses every Embryo in hand",
+      "Heals at turn end after attacking"
+    ],
+    "weaknesses": [
+      "Damage depends on stored Embryos",
+      "Hits land on random targets"
+    ],
+    "teamNote": "Wants Embryo generators, STR sources, Exalt buffs and Vulnerable. Other Caro Exalts also consume Embryos, so plan their order.",
+    "investment": "E3 is the biggest step. Battles start with 50% Embryo Fusion and every hit adds 6% of her ATK to her damage that turn. AA adds stacking Final DMG.",
+    "roles": [
+      "carry"
+    ],
+    "damage": {
+      "source": "exalt",
+      "profile": [
+        "multihit",
+        "exalt",
+        "crit"
+      ]
+    },
+    "provides": {
+      "heal": 1,
+      "embryo": 1,
+      "str": 1
+    },
+    "wants": {
+      "embryo": 3,
+      "str": 3,
+      "exalt-buff": 2,
+      "aliemus": 2,
+      "crit": 2,
+      "vulnerable": 2
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "Random multihit attacks need no targeting",
+        "Embryos are not saved up before Exalt",
+        "STR is not stacked before Exalt"
+      ]
+    },
+    "keyCards": [
+      "Carousel of Ambition",
+      "Diamond in the Rough",
+      "Host Lady's Privilege"
+    ]
+  },
+  {
+    "slug": "tawil",
+    "summary": "Flexible Chorus unit. Omniscient Verity copies the top Command Card of the Draw Pile. Pinions of Time builds toward the multi-hit Six Wings. Omnifex Convergence gives 200 Keyflare, Discovers up to 3 Skill Cards and repeats the next Tawil card.",
+    "playstyle": [
+      "Play The Silver Key Gate early. It gives Silver Key Dawn and turns Arithmetica Tawil spends into Keyflare.",
+      "Chain Pinions of Time into the Wings. Pay 500 Keyflare for Wings when Arithmetica runs out.",
+      "After Omnifex Convergence, play the best Tawil card next. It takes effect 1 additional time."
+    ],
+    "strengths": [
+      "Copies Command Cards off the Draw Pile",
+      "Free doubled Posse from the Rouse",
+      "Six Wings chain hits many times"
+    ],
+    "weaknesses": [
+      "Many choices, hard to play well",
+      "Copies depend on Draw Pile order"
+    ],
+    "teamNote": "Works as a second damage dealer or as the carry. Wants STR for the Wings and a Draw Pile full of strong Command Cards.",
+    "investment": "E1 makes every Omniscient Verity copy cost 1 less. AA changes most: after the Exalt, another Awakener's next Command Card takes effect 1 additional time.",
+    "roles": [
+      "carry",
+      "support",
+      "keyflare"
+    ],
+    "damage": {
+      "source": "command",
+      "profile": [
+        "multihit",
+        "single-target",
+        "crit",
+        "hp-percent"
+      ]
+    },
+    "provides": {
+      "card-copy": 3,
+      "posse": 2,
+      "keyflare": 2,
+      "draw": 2,
+      "str": 1,
+      "str-down": 1,
+      "final-dmg": 1
+    },
+    "wants": {
+      "str": 2,
+      "draw": 2,
+      "keyflare": 2,
+      "vulnerable": 2,
+      "aliemus": 2,
+      "crit": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 2,
+      "reasons": [
+        "Discover, Memory and Posse picks are arbitrary",
+        "Omniscient Verity copies need good timing",
+        "Doubled next card may be wasted"
+      ]
+    },
+    "keyCards": [
+      "Omniscient Verity",
+      "Omnifex Convergence",
+      "Six Wings"
+    ]
+  },
+  {
+    "slug": "thais",
+    "summary": "Caro support that fuels the whole team. She hands out Aliemus, generates Keyflare and Embryo Fusion, chooses Weakness or Vulnerable as needed, and her Exalt places 2 cheaper copies of a chosen card into hand.",
+    "playstyle": [
+      "Play Ad Matrem Vocatus early. Each Posse use then turns an Embryo into Scion of Purity.",
+      "Give Ancient Caress and Scion of Purity to the Awakener who should Exalt next.",
+      "Exalt with the carry's best card in hand and play both copies that turn."
+    ],
+    "strengths": [
+      "Aliemus for any chosen teammate",
+      "Copies a key card twice per Exalt",
+      "Keyflare, Embryo Fusion and debuffs in one unit"
+    ],
+    "weaknesses": [
+      "Little damage of her own",
+      "Value depends on manual choices"
+    ],
+    "teamNote": "Fits nearly any Caro team. Best with a carry that has one strong non-derived card to copy and with frequent Posse use.",
+    "investment": "E2 is the key step. Copies from Ritual of Abundance cost a further 1 less, so expensive cards become cheap to repeat. E1 doubles Sacred Blood's Instinct.",
+    "roles": [
+      "support",
+      "battery",
+      "keyflare"
+    ],
+    "damage": {
+      "source": "exalt",
+      "profile": [
+        "aoe",
+        "exalt",
+        "bleed"
+      ]
+    },
+    "provides": {
+      "aliemus": 3,
+      "card-copy": 3,
+      "keyflare": 2,
+      "embryo": 2,
+      "vulnerable": 1,
+      "weakness": 1,
+      "crit": 1
+    },
+    "wants": {
+      "embryo": 2,
+      "posse": 2,
+      "keyflare": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 2,
+      "reasons": [
+        "Aliemus targets are chosen arbitrarily",
+        "Exalt may copy a weak card",
+        "Keyflare and Embryo Fusion gains still work"
+      ]
+    },
+    "keyCards": [
+      "Ritual of Abundance",
+      "Sacred Blood's Instinct",
+      "Scion of Purity"
+    ]
+  },
+  {
+    "slug": "tinct",
+    "summary": "Utility support. Requiem steals STR from all enemies, cleanses Fragile, Weakness and Vulnerable, and forces the next card to Leap. Distant Melody gives a large Shield plus Crit. Rate, and her Exalt cuts card costs.",
+    "playstyle": [
+      "Play Requiem right before a teammate's card with a strong Leap effect.",
+      "Use Distant Melody the turn before a burst so the Crit. Rate is active.",
+      "Exalt with a full hand of costly cards to get the most from the discount."
+    ],
+    "strengths": [
+      "Guaranteed Leap for the next card",
+      "Steals STR from all enemies",
+      "Cuts the cost of 5 cards"
+    ],
+    "weaknesses": [
+      "Skills cost 2 and 3 Arithmetica",
+      "Crit. Rate buff arrives a turn late"
+    ],
+    "teamNote": "Best with Ultra teammates that have strong Leap effects and expensive cards. Aliemus support brings her cost reduction back sooner.",
+    "investment": "E3 adds Crit. DMG equal to the Crit. Rate that Distant Melody and Starlight Aurora grant. OE sets 5 random cards in hand to 0 cost.",
+    "roles": [
+      "support"
+    ],
+    "damage": {
+      "source": "command",
+      "profile": [
+        "strike"
+      ]
+    },
+    "provides": {
+      "str": 2,
+      "str-down": 2,
+      "crit": 2,
+      "shield": 2,
+      "arithmetica": 2,
+      "dispel": 1
+    },
+    "wants": {
+      "aliemus": 2,
+      "strike-buff": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "Guaranteed Leap goes to a random next card",
+        "Exalt discount may hit cheap cards",
+        "Shield and STR steal work unaided"
+      ]
+    },
+    "keyCards": [
+      "Requiem",
+      "Distant Melody",
+      "Voices from Beyond"
+    ]
+  },
+  {
+    "slug": "tulu",
+    "summary": "Lemurian commander who ramps team STR and Tentacle DMG. After Rouse he gains both for each Arithmetica consumed. Abyss Order hits all enemies and commands every Tentacle to attack, and his Exalt triggers each Aftershock in hand.",
+    "playstyle": [
+      "Rouse as early as possible. Each Arithmetica consumed afterwards adds 4% ATK STR and Tentacle DMG.",
+      "Play When Lemuria Returns first, then Abyss Order so every Tentacle attacks with the buffs.",
+      "Exalt with Tulu cards still in hand. Each Aftershock commands a Tentacle to attack all enemies."
+    ],
+    "strengths": [
+      "Permanent team STR and Tentacle DMG ramp",
+      "AoE Pierce DMG with Tentacle commands",
+      "Raises the Tentacle Limit"
+    ],
+    "weaknesses": [
+      "Cards cost 3 and 4 Arithmetica",
+      "Needs Rouse and Tentacles before paying off"
+    ],
+    "teamNote": "Anchor for Tentacle teams with other Lemurians. Likes extra Arithmetica, discard effects for his Aftershock cards and team crit.",
+    "investment": "E1 comes first. Abyss Order commands Tentacles against all enemies and costs 2 less in Tranquil Sea. E3 adds turn end Aliemus for more Exalts.",
+    "roles": [
+      "support",
+      "subdps"
+    ],
+    "damage": {
+      "source": "command",
+      "profile": [
+        "aoe",
+        "tentacle",
+        "crit"
+      ]
+    },
+    "provides": {
+      "str": 3,
+      "tentacle": 3,
+      "lemurian": 2,
+      "crit": 1,
+      "str-down": 1,
+      "dispel": 1
+    },
+    "wants": {
+      "arithmetica": 2,
+      "discard": 2,
+      "lemurian": 2,
+      "vulnerable": 2,
+      "crit": 1,
+      "aliemus": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "Rouse ramp works with any Arithmetica spent",
+        "Temporary buffs may come after the attacks",
+        "Exalt wants Aftershock cards kept in hand"
+      ]
+    },
+    "keyCards": [
+      "Immortal Majesty",
+      "Abyss Order",
+      "When the Stars Are Right"
+    ]
+  },
+  {
+    "slug": "tulu-godking",
+    "summary": "Genesis Lemurian who turns Aequor into Benthos: Aequor. Axis Mundis raises the Tentacle Limit and count by 3. His Retain and Prepare cards bring Vulnerable, Weakness, Shield and Keyflare, and World-Drowning Tide hits the highest HP enemy 3 times.",
+    "playstyle": [
+      "Let Prepare lower his card costs, then play Axis Mundis as early as affordable.",
+      "Use Strike and Defense with Resonance 3 to apply Vulnerable and Weakness to all enemies.",
+      "In boss battles Erosion damages the team each turn until he becomes Tulu: Theophany."
+    ],
+    "strengths": [
+      "Adds 3 Tentacles and raises the limit",
+      "Vulnerable, Weakness, Shield and Keyflare in one kit",
+      "Strong single-target Exalt"
+    ],
+    "weaknesses": [
+      "Cards cost 2 to 5 Arithmetica",
+      "Erosion damages the team in boss battles"
+    ],
+    "teamNote": "Centerpiece for Benthos: Aequor Tentacle teams. Wants Tentacle DMG sources, Arithmetica, healing against Erosion and other Lemurians for opening Aliemus.",
+    "investment": "AA changes his pacing most. Axis Mundis grants another 50% Base Aliemus. E3 makes the third World-Drowning Tide hit triple and triggers Prepare on every card in hand.",
+    "roles": [
+      "support",
+      "subdps",
+      "keyflare"
+    ],
+    "damage": {
+      "source": "mixed",
+      "profile": [
+        "exalt",
+        "tentacle",
+        "single-target",
+        "aoe",
+        "crit"
+      ]
+    },
+    "provides": {
+      "tentacle": 3,
+      "keyflare": 3,
+      "vulnerable": 2,
+      "weakness": 2,
+      "shield": 2,
+      "lemurian": 2
+    },
+    "wants": {
+      "tentacle": 3,
+      "arithmetica": 3,
+      "heal": 2,
+      "aliemus": 2,
+      "lemurian": 2,
+      "crit": 2
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "Tentacles and Exalt targeting work without input",
+        "Expensive Prepare cards get played inefficiently",
+        "Resonance and Theophany phase likely need planning"
+      ]
+    },
+    "keyCards": [
+      "Axis Mundis",
+      "World-Drowning Tide",
+      "Undying Epitaph"
+    ]
+  },
+  {
+    "slug": "uvhash",
+    "summary": "Caro carry built around an Exalt that hits all enemies and takes 5x effect from STR. Each Devour makes later casts of Hymn of Blood and Sand stronger. Several of his bonuses double below 25% HP.",
+    "playstyle": [
+      "Play Vermilion Rite early for Crit. Rate and Crit. DMG, then Screech, Blood! for STR.",
+      "Keep an Embryo for every Hymn of Blood and Sand. Each Devour upgrades later casts.",
+      "Stack STR before the Exalt because it counts 5 times."
+    ],
+    "strengths": [
+      "Exalt takes 5x effect from STR",
+      "Devour upgrades last the whole battle",
+      "Screech, Blood! costs 0 and adds STR"
+    ],
+    "weaknesses": [
+      "Best bonuses need HP below 25%",
+      "Weak command card damage"
+    ],
+    "teamNote": "Needs STR sources, Embryos and Aliemus to chain Exalts. Shield or Death Resistance lets him stay at low HP more safely.",
+    "investment": "OE changes the most. It fills the hand with Screech, Blood! copies that each add STR and hit all enemies. E3 adds another STR multiplier per Devour.",
+    "roles": [
+      "carry"
+    ],
+    "damage": {
+      "source": "exalt",
+      "profile": [
+        "aoe",
+        "exalt",
+        "crit"
+      ]
+    },
+    "provides": {
+      "str": 1
+    },
+    "wants": {
+      "str": 3,
+      "embryo": 3,
+      "aliemus": 2,
+      "exalt-buff": 2,
+      "vulnerable": 2,
+      "shield": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "Exalt hits all enemies with no targeting",
+        "Screech, Blood! is spammed and drains HP",
+        "Embryos and STR are not lined up for Exalt"
+      ]
+    },
+    "keyCards": [
+      "Hymn of Blood and Sand",
+      "Screech, Blood!",
+      "Vermilion Rite"
+    ]
+  },
+  {
+    "slug": "vivian",
+    "summary": "Support who brings Primordia: Chaos. Whatever's at Hand gives an ally 30 Aliemus. The Sleeper of Heaths heals and grants large STR. Soup Rains from Above inflicts heavy Corrosion on all enemies. Potions add draw, Arithmetica or Aliemus.",
+    "playstyle": [
+      "Play Parchment Scroll first. Naps then discard her other cards for 15% ATK STR each.",
+      "Take one Skill or the Exalt per turn. Quality Nap blocks the rest unless Boiling Anger is spent.",
+      "Concoct with Whatever's at Hand. Play Cauldron at 0 for a Potion and Boiling Anger."
+    ],
+    "strengths": [
+      "Large permanent and Temporary STR",
+      "Regular 30 Aliemus feed",
+      "Heal and heavy Corrosion in one kit"
+    ],
+    "weaknesses": [
+      "Quality Nap stops her after one Skill",
+      "Exalt costs 150 Aliemus"
+    ],
+    "teamNote": "Fits any team that can run Primordia: Chaos. Best with multi-hit or STR-scaling carries and allies that add permanent STR.",
+    "investment": "E2 changes most: once per turn a basic Strike or Defense draws one of her Skills, so Aliemus feeds and Concoct come more often. E3 adds 50% to Exalt STR.",
+    "roles": [
+      "support",
+      "battery"
+    ],
+    "damage": {
+      "source": "none",
+      "profile": []
+    },
+    "provides": {
+      "str": 3,
+      "aliemus": 3,
+      "corrosion": 3,
+      "heal": 2,
+      "posse": 2
+    },
+    "wants": {
+      "aliemus": 2,
+      "str": 2,
+      "draw": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "Quality Nap order is left to chance",
+        "Aliemus target and Potion picks are arbitrary",
+        "Exalt heal and STR still land"
+      ]
+    },
+    "keyCards": [
+      "Whatever's at Hand",
+      "The Sleeper of Heaths",
+      "Soup Rains from Above"
+    ]
+  },
+  {
+    "slug": "vortice",
+    "summary": "Exalt carry who turns Aequor into Benthos: Aequor. Abyssal! Vortex! Cannon! hits all enemies based on Tentacle DMG. With Vortex Reload she fires a Fixed DMG Pursuit whenever another Awakener Exalts, which also strengthens her next Exalt.",
+    "playstyle": [
+      "Rouse early and keep Vortex Reload stacked with Reload! so ally Exalts trigger her Pursuit.",
+      "Let allies Exalt first. Each Pursuit adds 150% Tentacle DMG Bonus to her next Exalt.",
+      "Play Charge! for 75 Aliemus and Crit. Rate, then Exalt once Pursuit stacks are built."
+    ],
+    "strengths": [
+      "AoE Exalt that scales with Tentacle DMG",
+      "Fixed DMG Pursuit on ally Exalts",
+      "Removes Fortress in Astral Reign"
+    ],
+    "weaknesses": [
+      "Exalt costs 200 Aliemus",
+      "Exalt sacrifices up to 3 Permanent Tentacles"
+    ],
+    "teamNote": "Wants allies who Exalt often, feed Aliemus and add Tentacles and Tentacle DMG. Fits Benthos: Aequor teams built around her Exalt.",
+    "investment": "E3 raises the Exalt hit on the highest HP enemy from 2x to 3x and returns Aliemus to allies. E1 adds Max HP based Pure DMG to her Pursuit.",
+    "roles": [
+      "carry"
+    ],
+    "damage": {
+      "source": "exalt",
+      "profile": [
+        "exalt",
+        "aoe",
+        "tentacle",
+        "pursuit",
+        "fixed",
+        "crit"
+      ]
+    },
+    "provides": {
+      "shield-break": 2,
+      "aliemus": 1,
+      "tentacle": 1,
+      "dispel": 1
+    },
+    "wants": {
+      "tentacle": 3,
+      "aliemus": 3,
+      "exalt-buff": 2,
+      "crit": 2,
+      "vulnerable": 2,
+      "keyflare": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "Pursuit fires on ally Exalts automatically",
+        "Exalt fires before Pursuit stacks build",
+        "AoE Exalt needs no targeting"
+      ]
+    },
+    "keyCards": [
+      "Abyssal! Vortex! Cannon!",
+      "Reload!",
+      "Charge!"
+    ]
+  },
+  {
+    "slug": "wanda",
+    "summary": "Counter tank. Keeper of the Lost and Necropolis of Dreams stack Counter, and her skills cut enemy STR. She banks Dreamlure each turn and spends it on stronger Leap effects, Temporary Counter or the Murmur state.",
+    "playstyle": [
+      "Rouse with Living Dead's Delirium first for 5 Dreamlure and a steady gain each turn.",
+      "Leap Keeper of the Lost or Spine Needle Chains only with 5 Dreamlure ready.",
+      "Exalt guarantees the next Leap. Spend 10 Dreamlure on Echoes of Whispers or 5 on Slumber Counter."
+    ],
+    "strengths": [
+      "Large, growing Counter stacks",
+      "Strong STR reduction on all enemies",
+      "Murmur state doubles enemy attack count"
+    ],
+    "weaknesses": [
+      "Skills cost 4 and 3 Arithmetica",
+      "Damage waits on enemy attacks"
+    ],
+    "teamNote": "Anchors Counter teams and long fights against enemies that attack often. Needs Arithmetica help for her expensive skills.",
+    "investment": "E2 upgrades every Dreamlure payoff, with 50% more bonus Counter and doubled STR reduction. E3 adds Dreamlure after her cards, up to 2 per turn.",
+    "roles": [
+      "support",
+      "sustain",
+      "subdps"
+    ],
+    "damage": {
+      "source": "passive",
+      "profile": [
+        "counter",
+        "multihit"
+      ]
+    },
+    "provides": {
+      "counter": 3,
+      "str-down": 3,
+      "shield": 1,
+      "mitigation": 1
+    },
+    "wants": {
+      "arithmetica": 2,
+      "counter": 2,
+      "aliemus": 1
+    },
+    "avoids": [
+      "stun"
+    ],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "Counter damage triggers by itself",
+        "Dreamlure is spent without planning",
+        "Exalt choice is arbitrary"
+      ]
+    },
+    "keyCards": [
+      "Keeper of the Lost",
+      "Spine Needle Chains",
+      "Living Dead's Delirium"
+    ]
+  },
+  {
+    "slug": "winkle",
+    "summary": "Aliemus battery with Shield and Counter. Formless Shifting hands 50 Aliemus to a chosen ally, and Self-Imprisonment adds 5 Aliemus and Counter after each card played. Energy Beam removes enemy Barrier, applies Weakness and gains 250 Keyflare.",
+    "playstyle": [
+      "Rouse with Self-Imprisonment early, then play cards freely to refill Aliemus and stack Counter.",
+      "Exalt as soon as it is ready and give the 50 Aliemus to the carry.",
+      "Play Psyche Reforged last in the turn, because it discards the whole hand."
+    ],
+    "strengths": [
+      "50 Aliemus to an ally per Exalt",
+      "Removes all enemy Barrier",
+      "Shield, Counter and Keyflare in one slot"
+    ],
+    "weaknesses": [
+      "Psyche Reforged discards the shared hand",
+      "Weakness lasts only 1 turn"
+    ],
+    "teamNote": "Fits teams built around one Exalt-reliant Awakener. Also enables Aftershock cards through the Psyche Reforged discard.",
+    "investment": "E3 lets the Awakener chosen by Formless Shifting Exalt twice in that turn. AA gives 80 Aliemus to the ally with the lowest Aliemus when Self-Imprisonment is played.",
+    "roles": [
+      "battery",
+      "support",
+      "sustain"
+    ],
+    "damage": {
+      "source": "passive",
+      "profile": [
+        "counter"
+      ]
+    },
+    "provides": {
+      "aliemus": 3,
+      "keyflare": 2,
+      "shield": 2,
+      "counter": 2,
+      "shield-break": 2,
+      "discard": 2,
+      "weakness": 1
+    },
+    "wants": {
+      "draw": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 2,
+      "reasons": [
+        "Psyche Reforged may discard a full hand",
+        "Aliemus gift goes to an arbitrary ally",
+        "Counter and Aliemus per card are automatic"
+      ]
+    },
+    "keyCards": [
+      "Energy Beam",
+      "Psyche Reforged",
+      "Self-Imprisonment"
+    ]
+  },
+  {
+    "slug": "xu",
+    "summary": "Poison support with real damage. She Poisons all enemies, triggers that Poison with Bonesick Longing, lowers enemy STR and stacks Spellbound. Her Exalt grants 3 Arithmetica and can remove Spellbound for Pure DMG based on enemy Max HP.",
+    "playstyle": [
+      "Play 3 cards from other Awakeners first so her next card triggers Resonance.",
+      "Apply Poison with Fan-Sealed Kiss before Bonesick Longing, which triggers 80% of it.",
+      "Pick Betroth on Exalt until Spellbound is capped, then Enthrall to cash it in."
+    ],
+    "strengths": [
+      "Applies and triggers Poison on all enemies",
+      "Lowers enemy STR and damage dealt",
+      "Exalt grants 3 Arithmetica"
+    ],
+    "weaknesses": [
+      "Resonance needs 3 other cards played first",
+      "Spellbound payoff takes several Exalts"
+    ],
+    "teamNote": "Core of Poison teams. Other Poison appliers raise her trigger damage, and cheap teammate cards help reach Resonance.",
+    "investment": "AA changes the most. Her first Command Card each turn takes effect 1 additional time and Spellbound can reach 15. E3 already raises the cap from 5 to 10.",
+    "roles": [
+      "support",
+      "subdps"
+    ],
+    "damage": {
+      "source": "mixed",
+      "profile": [
+        "poison",
+        "aoe",
+        "crit",
+        "hp-percent"
+      ]
+    },
+    "provides": {
+      "poison": 3,
+      "poison-trigger": 3,
+      "str-down": 2,
+      "arithmetica": 2,
+      "embryo": 1,
+      "mitigation": 1
+    },
+    "wants": {
+      "poison": 2,
+      "aliemus": 2,
+      "embryo": 1
+    },
+    "avoids": [],
+    "auto": {
+      "score": 3,
+      "reasons": [
+        "Poison and STR reduction hit all enemies",
+        "Resonance needs 3 other cards played first",
+        "Betroth or Enthrall is picked at random"
+      ]
+    },
+    "keyCards": [
+      "Bonesick Longing",
+      "Fan-Sealed Kiss",
+      "Mist-Bound Vow"
+    ]
+  }
+]

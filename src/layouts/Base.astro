@@ -93,7 +93,7 @@ const ogImage = image ? new URL(asset(image) ?? '', Astro.site).toString() : und
 
         <div class="border-t border-line px-4 py-3 text-[0.72rem] leading-relaxed text-faint">
           Game data <span class="font-semibold text-muted">v{meta.gameDataVersion}</span><br />
-          Unofficial fan site. Not affiliated with Qookka.
+          Unofficial fan site. Not affiliated with the game's developer or publisher.
         </div>
       </aside>
 
@@ -131,8 +131,8 @@ const ogImage = image ? new URL(asset(image) ?? '', Astro.site).toString() : und
         <footer class="border-t border-line bg-panel/60">
           <div class="container-page grid gap-4 py-6 text-[0.8rem] leading-relaxed text-faint md:grid-cols-[1fr_auto]">
             <p class="max-w-3xl">
-              {SITE.name} is an unofficial, non-commercial fan project. Morimens, its characters, art and text belong to Qookka
-              Games. Game data is adapted from
+              {SITE.name} is an unofficial, non-commercial fan project. Morimens, its characters, art and text belong to B.I.A.V.
+              Studio, Qookka Games and their licensors. Game data is adapted from
               <a class="link" href="https://github.com/dansa/SKeyDB" rel="noopener">SKeyDB</a> community data by dansa and SKeyDB
               contributors, shared under CC BY-NC-SA 4.0. Ratings and team advice are our own synthesis. See
               <a class="link" href={href('/about/')}>sources and method</a>.

@@ -23,7 +23,8 @@ import {
   formatDate,
   statLabel,
 } from '../../lib/labels';
-import { AUTO_LABEL, ROLE_LABEL, profileBySlug, ratings } from '../../lib/knowledge';
+import { AUTO_LABEL, INVEST_LABEL, ROLE_LABEL, profileBySlug, ratings } from '../../lib/knowledge';
+import { ratingEntries } from '../../lib/tiers';
 
 export function getStaticPaths() {
   return awakeners.map((awakener) => ({ params: { slug: awakener.slug } }));
@@ -33,6 +34,7 @@ const { slug } = Astro.params;
 const a = awakenerDetail(slug as string);
 const profile = profileBySlug.get(a.slug);
 const rating = ratings[a.slug];
+const ratingCells = ratingEntries(a.slug);
 
 const commandSkills = a.skills.filter((skill) => skill.family === 'command');
 const rouse = a.skills.find((skill) => skill.slot === 'Rouse');
@@ -46,14 +48,14 @@ const signatureWheels = (a.signatureWheelIds ?? []).map((id) => wheelById.get(id
 const ownPosses = (a.posseIds ?? []).map((id) => posseById.get(id)).filter((posse) => posse !== undefined);
 const tags = a.tags.map((id) => tagById.get(id)).filter((tag) => tag !== undefined);
 
-const sections = [
-  profile && { id: 'overview', label: 'Overview' },
+const sections: { id: string; label: string }[] = [
+  ...(profile ? [{ id: 'overview', label: 'Overview' }] : []),
   { id: 'skills', label: 'Skills' },
   { id: 'talents', label: 'Talents' },
   { id: 'enlightens', label: 'Enlightens' },
   { id: 'build', label: 'Build' },
   { id: 'teams', label: 'Teams' },
-].filter((section) => section !== undefined && section !== false) as { id: string; label: string }[];
+];
 
 const baseStats = Object.entries(a.stats?.base ?? {});
 const keyflareRegen = a.stats?.substats?.KeyflareRegen;
@@ -101,19 +103,19 @@ const description = profile?.summary ?? `${a.displayName} is a ${REALM_LABEL[a.r
         {
           rating && (
             <div class="grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
-              {[
-                { label: 'Story · main damage', tier: rating.story.carry },
-                { label: 'Story · support', tier: rating.story.support },
-                { label: 'Endgame · main damage', tier: rating.endgame.carry },
-                { label: 'Endgame · support', tier: rating.endgame.support },
-              ]
-                .filter((entry) => entry.tier)
-                .map((entry) => (
-                  <div class="flex items-center gap-2.5 rounded-lg border border-line bg-panel-2 px-3 py-2">
-                    <span class="tier" data-tier={entry.tier}>{entry.tier}</span>
-                    <span class="text-[0.78rem] font-medium leading-tight text-muted">{entry.label}</span>
-                  </div>
-                ))}
+              {ratingCells.map((entry) => (
+                <div class="flex items-center gap-2.5 rounded-lg border border-line bg-panel-2 px-3 py-2">
+                  <span class="tier" data-tier={entry.cell.tier}>{entry.cell.tier}</span>
+                  <span class="text-[0.78rem] font-medium leading-tight text-muted">
+                    {entry.label}
+                    {entry.cell.at && (
+                      <span class="block text-[0.68rem] font-normal text-faint" title={`This rating assumes ${INVEST_LABEL[entry.cell.at]}`}>
+                        at {entry.cell.at}
+                      </span>
+                    )}
+                  </span>
+                </div>
+              ))}
               {profile && (
                 <div class="flex items-center gap-2.5 rounded-lg border border-line bg-panel-2 px-3 py-2">
                   <span class="flex h-[1.6rem] min-w-[1.6rem] items-center justify-center rounded-md bg-panel-3 px-1 text-[0.85rem] font-extrabold text-info">
@@ -128,8 +130,8 @@ const description = profile?.summary ?? `${a.displayName} is a ${REALM_LABEL[a.r
         {
           rating && (
             <p class="-mt-2 text-[0.75rem] text-faint">
-              {rating.assumes ? `Ratings assume ${rating.assumes}. ` : ''}
-              Confidence: {rating.confidence}. <a class="link" href={href('/about/#ratings')}>How we rate</a>
+              Our sources agree: {rating.confidence === 'high' ? 'closely' : rating.confidence === 'medium' ? 'mostly' : 'loosely'}. See the{' '}
+              <a class="link" href={href('/tier-list/')}>tier list</a> and <a class="link" href={href('/about/#ratings')}>how we rate</a>.
             </p>
           )
         }

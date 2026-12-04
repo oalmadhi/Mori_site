@@ -16,7 +16,9 @@
     "test": "vitest run",
     "sync": "node scripts/sync-skeydb.mjs",
     "validate": "node scripts/validate-data.mjs",
-    "verify": "npm run validate && npm run test && npm run check && npm run build"
+    "verify": "npm run validate && npm run test && npm run check && npm run build",
+    "calibrate": "node scripts/calibrate.mjs",
+    "recommend": "node scripts/recommend.mjs"
   },
   "dependencies": {
     "@astrojs/react": "^7.1.9",

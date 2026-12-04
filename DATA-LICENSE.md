@@ -17,7 +17,7 @@ grouping, image paths) and drops fields this site does not use. Required attribu
 `src/data/knowledge/` is this project's own editorial layer (profiles, ratings, team comps, mode notes). It builds on the
 game data above, so it is shared under the same license.
 
-This project is not endorsed by SKeyDB, dansa, SKeyDB contributors, Qookka Games or Morimens.
+This project is not endorsed by SKeyDB, dansa, SKeyDB contributors, B.I.A.V. Studio, Qookka Games or Morimens.
 
 ## What you may do
 
@@ -27,5 +27,5 @@ sponsorship or paid access, is not permitted by this license.
 
 ## What is not covered
 
-Morimens, its logos, art and exact in-game text belong to Qookka Games and its licensors. They are not licensed by this
+Morimens, its logos, art and exact in-game text belong to B.I.A.V. Studio, Qookka Games and their licensors. They are not licensed by this
 project. See ASSET-NOTICE.md.

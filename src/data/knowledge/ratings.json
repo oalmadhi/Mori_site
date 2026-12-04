@@ -1,1 +1,1090 @@
-{}
+{
+  "24": {
+    "story": {
+      "carry": {
+        "tier": "B"
+      },
+      "support": {
+        "tier": "B"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "A"
+      }
+    },
+    "confidence": "low"
+  },
+  "agrippa": {
+    "story": {
+      "carry": {
+        "tier": "C",
+        "at": "E3"
+      },
+      "support": {
+        "tier": "B"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "C"
+      }
+    },
+    "confidence": "high"
+  },
+  "aigis": {
+    "story": {
+      "support": {
+        "tier": "A"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "A"
+      }
+    },
+    "confidence": "high"
+  },
+  "alva": {
+    "story": {
+      "carry": {
+        "tier": "B",
+        "at": "E3"
+      },
+      "support": {
+        "tier": "B"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "A",
+        "at": "AA"
+      },
+      "support": {
+        "tier": "C"
+      }
+    },
+    "confidence": "high"
+  },
+  "arachne": {
+    "story": {
+      "carry": {
+        "tier": "A"
+      },
+      "support": {
+        "tier": "S"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "S",
+        "at": "E3"
+      }
+    },
+    "confidence": "high"
+  },
+  "aurita": {
+    "story": {
+      "carry": {
+        "tier": "B"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "C",
+        "at": "AA"
+      }
+    },
+    "confidence": "high"
+  },
+  "caecus": {
+    "story": {
+      "carry": {
+        "tier": "B"
+      },
+      "support": {
+        "tier": "B"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "B"
+      }
+    },
+    "confidence": "high"
+  },
+  "caraboo": {
+    "story": {
+      "carry": {
+        "tier": "A",
+        "at": "E1"
+      },
+      "support": {
+        "tier": "S"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "S",
+        "at": "E3"
+      }
+    },
+    "confidence": "high"
+  },
+  "casiah": {
+    "story": {
+      "support": {
+        "tier": "B"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "B"
+      }
+    },
+    "confidence": "high"
+  },
+  "castor": {
+    "story": {
+      "carry": {
+        "tier": "A",
+        "at": "E3"
+      },
+      "support": {
+        "tier": "A"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "A",
+        "at": "E3"
+      }
+    },
+    "confidence": "high"
+  },
+  "celeste": {
+    "story": {
+      "support": {
+        "tier": "B"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "A"
+      }
+    },
+    "confidence": "high"
+  },
+  "clementine": {
+    "story": {
+      "carry": {
+        "tier": "C",
+        "at": "E2"
+      },
+      "support": {
+        "tier": "A"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "A",
+        "at": "AA"
+      },
+      "support": {
+        "tier": "S",
+        "at": "E3"
+      }
+    },
+    "confidence": "low"
+  },
+  "corposant": {
+    "story": {
+      "carry": {
+        "tier": "B",
+        "at": "E3"
+      },
+      "support": {
+        "tier": "B",
+        "at": "E3"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "A",
+        "at": "AA"
+      },
+      "support": {
+        "tier": "B",
+        "at": "E2"
+      }
+    },
+    "confidence": "low"
+  },
+  "daffodil": {
+    "story": {
+      "carry": {
+        "tier": "B",
+        "at": "E2"
+      },
+      "support": {
+        "tier": "B"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "C",
+        "at": "OE"
+      },
+      "support": {
+        "tier": "B"
+      }
+    },
+    "confidence": "low"
+  },
+  "doll": {
+    "story": {
+      "support": {
+        "tier": "B",
+        "at": "E1"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "B",
+        "at": "AA"
+      }
+    },
+    "confidence": "high"
+  },
+  "doll-inferno": {
+    "story": {
+      "support": {
+        "tier": "A",
+        "at": "E1"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "S"
+      }
+    },
+    "confidence": "high"
+  },
+  "doresain": {
+    "story": {
+      "carry": {
+        "tier": "A"
+      },
+      "support": {
+        "tier": "B"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "C",
+        "at": "AA"
+      },
+      "support": {
+        "tier": "A",
+        "at": "AA"
+      }
+    },
+    "confidence": "high"
+  },
+  "erica": {
+    "story": {
+      "support": {
+        "tier": "B"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "C"
+      }
+    },
+    "confidence": "high"
+  },
+  "faint": {
+    "story": {
+      "support": {
+        "tier": "B"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "A"
+      }
+    },
+    "confidence": "high"
+  },
+  "faros": {
+    "story": {
+      "carry": {
+        "tier": "B",
+        "at": "E2"
+      },
+      "support": {
+        "tier": "B"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "C"
+      }
+    },
+    "confidence": "high"
+  },
+  "goliath": {
+    "story": {
+      "carry": {
+        "tier": "B"
+      },
+      "support": {
+        "tier": "B"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "A"
+      },
+      "support": {
+        "tier": "B"
+      }
+    },
+    "confidence": "high"
+  },
+  "hameln": {
+    "story": {
+      "carry": {
+        "tier": "C",
+        "at": "E3"
+      },
+      "support": {
+        "tier": "A"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "B",
+        "at": "AA"
+      },
+      "support": {
+        "tier": "B",
+        "at": "E2"
+      }
+    },
+    "confidence": "high"
+  },
+  "helot": {
+    "story": {
+      "carry": {
+        "tier": "C"
+      },
+      "support": {
+        "tier": "B"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "B",
+        "at": "AA"
+      },
+      "support": {
+        "tier": "B"
+      }
+    },
+    "confidence": "high"
+  },
+  "helot-catena": {
+    "story": {
+      "carry": {
+        "tier": "A",
+        "at": "E3"
+      },
+      "support": {
+        "tier": "B",
+        "at": "E3"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "B",
+        "at": "E3"
+      },
+      "support": {
+        "tier": "C",
+        "at": "E3"
+      }
+    },
+    "confidence": "high"
+  },
+  "horla": {
+    "story": {
+      "support": {
+        "tier": "A",
+        "at": "E1"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "A",
+        "at": "E1"
+      }
+    },
+    "confidence": "high"
+  },
+  "jenkin": {
+    "story": {
+      "carry": {
+        "tier": "B",
+        "at": "E1"
+      },
+      "support": {
+        "tier": "B"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "C",
+        "at": "AA"
+      },
+      "support": {
+        "tier": "B"
+      }
+    },
+    "confidence": "low"
+  },
+  "karen": {
+    "story": {
+      "support": {
+        "tier": "B"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "B",
+        "at": "OE"
+      }
+    },
+    "confidence": "high"
+  },
+  "kathigu-ra": {
+    "story": {
+      "carry": {
+        "tier": "A",
+        "at": "E3"
+      },
+      "support": {
+        "tier": "C"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "B",
+        "at": "OE"
+      }
+    },
+    "confidence": "high"
+  },
+  "leigh": {
+    "story": {
+      "support": {
+        "tier": "C"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "B",
+        "at": "OE"
+      }
+    },
+    "confidence": "low"
+  },
+  "lily": {
+    "story": {
+      "carry": {
+        "tier": "A",
+        "at": "E3"
+      },
+      "support": {
+        "tier": "A",
+        "at": "E3"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "B"
+      }
+    },
+    "confidence": "high"
+  },
+  "liz": {
+    "story": {
+      "carry": {
+        "tier": "C",
+        "at": "E1"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "C",
+        "at": "AA"
+      }
+    },
+    "confidence": "low"
+  },
+  "lotan": {
+    "story": {
+      "carry": {
+        "tier": "C",
+        "at": "E3"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "B",
+        "at": "OE"
+      },
+      "support": {
+        "tier": "A",
+        "at": "OE"
+      }
+    },
+    "confidence": "low"
+  },
+  "lotan-cetarchon": {
+    "story": {
+      "carry": {
+        "tier": "S",
+        "at": "E2"
+      },
+      "support": {
+        "tier": "B"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "A",
+        "at": "AA"
+      }
+    },
+    "confidence": "high"
+  },
+  "miryam": {
+    "story": {
+      "carry": {
+        "tier": "C"
+      },
+      "support": {
+        "tier": "B"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "B",
+        "at": "E2"
+      }
+    },
+    "confidence": "low"
+  },
+  "mouchette": {
+    "story": {
+      "carry": {
+        "tier": "S",
+        "at": "E2"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "S",
+        "at": "OE"
+      },
+      "support": {
+        "tier": "B",
+        "at": "OE"
+      }
+    },
+    "confidence": "high"
+  },
+  "murphy": {
+    "story": {
+      "support": {
+        "tier": "A",
+        "at": "E1"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "A",
+        "at": "E1"
+      }
+    },
+    "confidence": "high"
+  },
+  "murphy-fauxborn": {
+    "story": {
+      "carry": {
+        "tier": "A",
+        "at": "E2"
+      },
+      "support": {
+        "tier": "B"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "A",
+        "at": "OE"
+      },
+      "support": {
+        "tier": "A",
+        "at": "OE"
+      }
+    },
+    "confidence": "low"
+  },
+  "nautila": {
+    "story": {
+      "support": {
+        "tier": "B"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "B"
+      }
+    },
+    "confidence": "high"
+  },
+  "nymphaea": {
+    "story": {
+      "carry": {
+        "tier": "C",
+        "at": "E3"
+      },
+      "support": {
+        "tier": "B"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "B",
+        "at": "AA"
+      },
+      "support": {
+        "tier": "B"
+      }
+    },
+    "confidence": "low"
+  },
+  "ogier": {
+    "story": {
+      "support": {
+        "tier": "B",
+        "at": "E2"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "B",
+        "at": "AA"
+      }
+    },
+    "confidence": "high"
+  },
+  "ogier-oathbound": {
+    "story": {
+      "carry": {
+        "tier": "C",
+        "at": "E3"
+      },
+      "support": {
+        "tier": "B"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "A",
+        "at": "AA"
+      },
+      "support": {
+        "tier": "B"
+      }
+    },
+    "confidence": "high"
+  },
+  "pandia": {
+    "story": {
+      "carry": {
+        "tier": "B"
+      },
+      "support": {
+        "tier": "B"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "C",
+        "at": "AA"
+      }
+    },
+    "confidence": "medium"
+  },
+  "pickman": {
+    "story": {
+      "carry": {
+        "tier": "C"
+      },
+      "support": {
+        "tier": "A",
+        "at": "E2"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "B",
+        "at": "E2"
+      }
+    },
+    "confidence": "high"
+  },
+  "pollux": {
+    "story": {
+      "carry": {
+        "tier": "A",
+        "at": "E3"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "B",
+        "at": "AA"
+      }
+    },
+    "confidence": "high"
+  },
+  "pontos": {
+    "story": {
+      "carry": {
+        "tier": "A",
+        "at": "E3"
+      },
+      "support": {
+        "tier": "A",
+        "at": "E3"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "A",
+        "at": "AA"
+      },
+      "support": {
+        "tier": "A",
+        "at": "E3"
+      }
+    },
+    "confidence": "high"
+  },
+  "ramona": {
+    "story": {
+      "support": {
+        "tier": "A"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "B"
+      }
+    },
+    "confidence": "low"
+  },
+  "ramona-timeworn": {
+    "story": {
+      "carry": {
+        "tier": "C",
+        "at": "E2"
+      },
+      "support": {
+        "tier": "B"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "A",
+        "at": "E2"
+      },
+      "support": {
+        "tier": "B"
+      }
+    },
+    "confidence": "high"
+  },
+  "ryker": {
+    "story": {
+      "support": {
+        "tier": "A"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "B",
+        "at": "E2"
+      }
+    },
+    "confidence": "high"
+  },
+  "salvador": {
+    "story": {
+      "carry": {
+        "tier": "A",
+        "at": "E2"
+      },
+      "support": {
+        "tier": "A"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "A",
+        "at": "AA"
+      },
+      "support": {
+        "tier": "A",
+        "at": "E2"
+      }
+    },
+    "confidence": "high"
+  },
+  "sanga": {
+    "story": {
+      "carry": {
+        "tier": "B"
+      },
+      "support": {
+        "tier": "B"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "C"
+      }
+    },
+    "confidence": "high"
+  },
+  "saya": {
+    "story": {
+      "support": {
+        "tier": "S"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "S",
+        "at": "E1"
+      }
+    },
+    "confidence": "high"
+  },
+  "sorel": {
+    "story": {
+      "carry": {
+        "tier": "B"
+      },
+      "support": {
+        "tier": "C"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "C",
+        "at": "AA"
+      }
+    },
+    "confidence": "low"
+  },
+  "tawil": {
+    "story": {
+      "carry": {
+        "tier": "A",
+        "at": "E2"
+      },
+      "support": {
+        "tier": "A",
+        "at": "E2"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "A",
+        "at": "OE"
+      }
+    },
+    "confidence": "high"
+  },
+  "thais": {
+    "story": {
+      "support": {
+        "tier": "S"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "S",
+        "at": "E2"
+      }
+    },
+    "confidence": "high"
+  },
+  "tinct": {
+    "story": {
+      "support": {
+        "tier": "B"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "D"
+      }
+    },
+    "confidence": "high"
+  },
+  "tulu": {
+    "story": {
+      "carry": {
+        "tier": "C"
+      },
+      "support": {
+        "tier": "B"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "C"
+      },
+      "support": {
+        "tier": "B"
+      }
+    },
+    "confidence": "high"
+  },
+  "tulu-godking": {
+    "story": {
+      "carry": {
+        "tier": "S"
+      },
+      "support": {
+        "tier": "S"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "A",
+        "at": "OE"
+      },
+      "support": {
+        "tier": "S",
+        "at": "OE"
+      }
+    },
+    "confidence": "medium"
+  },
+  "uvhash": {
+    "story": {
+      "carry": {
+        "tier": "C"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "C",
+        "at": "AA"
+      }
+    },
+    "confidence": "medium"
+  },
+  "vivian": {
+    "story": {
+      "support": {
+        "tier": "S"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "A",
+        "at": "E3"
+      }
+    },
+    "confidence": "low"
+  },
+  "vortice": {
+    "story": {
+      "carry": {
+        "tier": "A"
+      },
+      "support": {
+        "tier": "B"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "A",
+        "at": "OE"
+      },
+      "support": {
+        "tier": "B",
+        "at": "E1"
+      }
+    },
+    "confidence": "high"
+  },
+  "wanda": {
+    "story": {
+      "carry": {
+        "tier": "C"
+      },
+      "support": {
+        "tier": "B"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "C"
+      }
+    },
+    "confidence": "high"
+  },
+  "winkle": {
+    "story": {
+      "support": {
+        "tier": "B"
+      }
+    },
+    "endgame": {
+      "support": {
+        "tier": "B"
+      }
+    },
+    "confidence": "high"
+  },
+  "xu": {
+    "story": {
+      "carry": {
+        "tier": "A"
+      },
+      "support": {
+        "tier": "A"
+      }
+    },
+    "endgame": {
+      "carry": {
+        "tier": "A",
+        "at": "AA"
+      },
+      "support": {
+        "tier": "A"
+      }
+    },
+    "confidence": "high"
+  }
+}
