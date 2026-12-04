@@ -75,17 +75,19 @@ const autoAnchor = preset === 'farm' ? 'farming' : preset === 'story' ? 'story' 
         ))
       }
     </dl>
-    <dl class="card grid grid-cols-2 gap-x-4 p-4">
-      <div>
-        <dt class="eyebrow">Auto Battle</dt>
-        <dd class:list={['mt-0.5 text-[1rem] font-bold', AVAILABILITY_TONE[mode.auto.battle]]}>{AVAILABILITY_WORD[mode.auto.battle]}</dd>
-      </div>
-      <div>
-        <dt class="eyebrow">Sweep (Reenact)</dt>
-        <dd class:list={['mt-0.5 text-[1rem] font-bold', AVAILABILITY_TONE[mode.auto.sweep]]}>{AVAILABILITY_WORD[mode.auto.sweep]}</dd>
-      </div>
-      <p class="col-span-2 mt-2 text-[0.82rem] leading-snug text-muted">{mode.auto.note}</p>
-    </dl>
+    <div class="card p-4">
+      <dl class="grid grid-cols-2 gap-x-4">
+        <div>
+          <dt class="eyebrow">Auto Battle</dt>
+          <dd class:list={['mt-0.5 text-[1rem] font-bold', AVAILABILITY_TONE[mode.auto.battle]]}>{AVAILABILITY_WORD[mode.auto.battle]}</dd>
+        </div>
+        <div>
+          <dt class="eyebrow">Sweep (Reenact)</dt>
+          <dd class:list={['mt-0.5 text-[1rem] font-bold', AVAILABILITY_TONE[mode.auto.sweep]]}>{AVAILABILITY_WORD[mode.auto.sweep]}</dd>
+        </div>
+      </dl>
+      <p class="mt-2 text-[0.82rem] leading-snug text-muted">{mode.auto.note}</p>
+    </div>
   </div>
 
   {mode.id === 'd-tide' && (

@@ -49,5 +49,5 @@ const lead = awakenerBySlug.get(team.carry);
       })
     }
   </ul>
-  <a class="btn btn-sm" href={href(builderLink(team, mode, auto))} aria-label={`Open ${lead?.name ?? 'this team'} team in the builder`}>Gear</a>
+  <a class="btn btn-sm" href={href(builderLink(team, mode, auto))} aria-label={`Gear: open ${lead ? `the ${lead.name} team` : 'this team'} in the builder`}>Gear</a>
 </article>
