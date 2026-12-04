@@ -1,0 +1,37 @@
+---
+/** Shown by GitHub Pages for any address that does not exist, for example after an Awakener was renamed. */
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import { href } from '../lib/url';
+
+const links = [
+  { label: 'Find an Awakener', path: '/awakeners/', icon: 'awakener' },
+  { label: 'Tier list', path: '/tier-list/', icon: 'tiers' },
+  { label: 'Meta comps', path: '/comps/', icon: 'team' },
+  { label: 'Line-up builder', path: '/builder/', icon: 'builder' },
+];
+---
+
+<Base title="Page not found" description="This page does not exist. Find an Awakener, the tier list, meta comps or the line-up builder." noindex>
+  <div class="mx-auto max-w-xl py-10 text-center">
+    <p class="eyebrow">Error 404</p>
+    <h1 class="page-title mt-1">This page does not exist</h1>
+    <p class="prose-guide mx-auto mt-3">
+      The link may be old, or the game renamed something. Press <kbd class="rounded border border-line bg-panel-2 px-1.5 py-0.5 text-[0.8rem]">/</kbd> to
+      search, or pick up from here:
+    </p>
+    <ul class="mt-6 grid gap-2 sm:grid-cols-2">
+      {
+        links.map((link) => (
+          <li>
+            <a class="btn w-full justify-center" href={href(link.path)}>
+              <Icon name={link.icon} size={16} />
+              {link.label}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+    <p class="mt-6 text-sm text-faint"><a class="link" href={href('/')}>Back to the home page</a></p>
+  </div>
+</Base>

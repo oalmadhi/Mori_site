@@ -10,9 +10,11 @@ interface Props {
   description?: string;
   /** Path under public/ for the social preview image. */
   image?: string;
+  /** Keep the page out of search engines (the "page not found" page). */
+  noindex?: boolean;
 }
 
-const { title, description = SITE.description, image } = Astro.props;
+const { title, description = SITE.description, image, noindex = false } = Astro.props;
 const pageTitle = title ? `${title} | ${SITE.name}` : `${SITE.name}: ${SITE.tagline}`;
 const canonical = new URL(Astro.url.pathname, Astro.site).toString();
 const current = Astro.url.pathname;
@@ -26,7 +28,8 @@ const ogImage = image ? new URL(asset(image) ?? '', Astro.site).toString() : und
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{pageTitle}</title>
     <meta name="description" content={description} />
-    <link rel="canonical" href={canonical} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
+    <link rel="sitemap" href={href('/sitemap-index.xml')} />
     <link rel="icon" type="image/svg+xml" href={asset('favicon.svg')} />
     <meta name="theme-color" content="#0b0d12" />
     <meta property="og:type" content="website" />

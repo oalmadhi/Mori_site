@@ -1,5 +1,6 @@
 import { defineConfig } from 'astro/config';
 import react from '@astrojs/react';
+import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
 
 import { BASE_PATH, SITE_URL } from './scripts/lib/site-address.mjs';
@@ -12,7 +13,7 @@ export default defineConfig({
   trailingSlash: 'always',
   // Keep whitespace as written: the compressor drops the line break between text and an inline link.
   compressHTML: false,
-  integrations: [react()],
+  integrations: [react(), sitemap()],
   vite: {
     plugins: [tailwindcss()],
   },
