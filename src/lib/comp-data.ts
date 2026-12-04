@@ -17,13 +17,13 @@ export interface CompView {
   slugs: string[];
   /** Engine verdict for each mode the comp lists, in the comp's order. */
   ratings: CompRating[];
-  /** Verdict and gear for the comp's best mode. */
+  /** Verdict and gear for the comp's main mode, the first one it lists. */
   primary: { mode: ModeId; ctx: Context; result: TeamResult; gear: TeamGear };
   /** Verdict with auto-battle on, for each mode the comp is flagged for. */
   auto: CompRating[];
   /** Members that only come from limited banners. */
   limited: number;
-  /** Dupe level our rating of the lead assumes in the comp's best mode. */
+  /** Dupe level our rating of the lead assumes in the comp's main mode. */
   leadAt?: Invest;
   group: 'endgame' | 'story' | 'starter';
   /** Builder link with this team loaded. */
