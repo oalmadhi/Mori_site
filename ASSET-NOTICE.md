@@ -1,7 +1,7 @@
 # Asset and third-party IP notice
 
 Mori Guide is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by, sponsored by or approved
-by B.I.A.V. Studio (developer) or Qookka Games (publisher).
+by B.I.A.V. Studio or Qookka Games, the companies that make and publish the game.
 
 Morimens, its logos, character art, portraits, card art, wheel art, icons, in-game text and other game-owned material are
 the property of B.I.A.V. Studio, Qookka Games and/or their licensors. The images under `public/assets/game/` and the in-game text inside

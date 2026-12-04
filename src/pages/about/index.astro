@@ -8,6 +8,7 @@ import { MODE_LIST, TUNING } from '../../engine/score.ts';
 import { formatDate } from '../../lib/labels';
 import { SITE } from '../../site.config';
 import { href } from '../../lib/url';
+import { reviewedOn } from '../../lib/review';
 
 const KIND_LABEL = { data: 'Game data', official: 'Official', reference: 'Reference' } as const;
 const rated = Object.keys(ratings).length;
@@ -76,15 +77,15 @@ const sections = [
       <div class="card p-4">
         <p class="eyebrow">Facts: automatic</p>
         <p class="mt-2 text-[0.9rem] text-muted">
-          Every day the site pulls the latest open game data, checks it for errors and republishes. New Awakeners, wheels and balance
-          changes appear without anyone touching the site.
+          Four times a day the site pulls the latest open game data, checks it for errors and republishes. New Awakeners, wheels and
+          balance changes appear without anyone touching the site.
         </p>
       </div>
       <div class="card p-4">
         <p class="eyebrow">Opinions: reviewed</p>
         <p class="mt-2 text-[0.9rem] text-muted">
-          Tier ratings, comps and written advice never change by themselves. When game data changes, the affected pages are flagged
-          and a person approves the update.
+          Tier ratings, comps and written advice never change by themselves. When the game changes a kit, its page says our rating
+          is being re-checked until a person approves the update. Last full review: {reviewedOn}.
         </p>
       </div>
       <div class="card p-4">
@@ -94,6 +95,8 @@ const sections = [
           <dd class="font-semibold">{meta.gameDataVersion}</dd>
           <dt class="text-faint">Data built</dt>
           <dd>{formatDate(meta.upstream.generatedAt)}</dd>
+          <dt class="text-faint">Reviewed</dt>
+          <dd>{reviewedOn}</dd>
           <dt class="text-faint">Awakeners</dt>
           <dd>{meta.counts.awakeners}</dd>
           <dt class="text-faint">Wheels</dt>

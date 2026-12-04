@@ -25,6 +25,7 @@ import {
 } from '../../lib/labels';
 import { AUTO_LABEL, INVEST_LABEL, ROLE_LABEL, profileBySlug, ratings } from '../../lib/knowledge';
 import { ratingEntries } from '../../lib/tiers';
+import { reviewState, reviewedOn } from '../../lib/review';
 import { teamsFor } from '../../lib/best-teams';
 import { compsWith } from '../../lib/comp-data';
 import { MODES } from '../../engine/score.ts';
@@ -40,6 +41,7 @@ const a = awakenerDetail(slug as string);
 const profile = profileBySlug.get(a.slug);
 const rating = ratings[a.slug];
 const ratingCells = ratingEntries(a.slug);
+const review = reviewState(a.slug);
 
 const commandSkills = a.skills.filter((skill) => skill.family === 'command');
 const rouse = a.skills.find((skill) => skill.slot === 'Rouse');
@@ -133,6 +135,22 @@ const description = profile?.summary ?? `${a.displayName} is a ${REALM_LABEL[a.r
                 </div>
               )}
             </div>
+          )
+        }
+        {
+          review === 'changed' && (
+            <p class="callout" data-tone="accent">
+              <strong>This kit changed after our last review on {reviewedOn}.</strong> The cards and numbers on this page are current. Our
+              rating and write-up are being re-checked.
+            </p>
+          )
+        }
+        {
+          review === 'new' && (
+            <p class="callout" data-tone="accent">
+              <strong>New Awakener: our review is on its way.</strong> Cards, numbers and gear on this page are complete. Until we publish a
+              rating, the <a class="link" href={href(`/builder/?a=${a.slug}`)}>line-up builder</a> estimates this Awakener's role from their cards.
+            </p>
           )
         }
         {

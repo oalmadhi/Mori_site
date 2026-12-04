@@ -1,0 +1,94 @@
+# Checks the whole site on every push. On the default branch it also publishes to GitHub Pages.
+# The data update workflow calls this file after it commits new facts.
+name: Check and publish
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+
+env:
+  ASTRO_TELEMETRY_DISABLED: 1
+
+jobs:
+  build:
+    name: Validate, test and build
+    # A pull request from a branch of this repository is already covered by its push.
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name != github.repository
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      pages: read
+    outputs:
+      publish: ${{ steps.target.outputs.publish }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # Take the tip of the branch, so a data commit made earlier in the same run is included.
+          ref: ${{ github.event_name != 'pull_request' && github.ref || '' }}
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Decide whether this run publishes
+        id: target
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          publish=false
+          if [ "$GITHUB_EVENT_NAME" != "pull_request" ]; then
+            default_branch=$(gh api "repos/$GITHUB_REPOSITORY" --jq .default_branch)
+            if [ "$GITHUB_REF_NAME" = "$default_branch" ]; then
+              if [ "$(gh api "repos/$GITHUB_REPOSITORY/pages" --jq .build_type 2>/dev/null)" = "workflow" ]; then
+                publish=true
+              else
+                echo "::notice title=Not published::GitHub Pages is not switched on for this repository. The site was built and checked only. To publish it, open Settings > Pages and set Source to GitHub Actions."
+              fi
+            fi
+          fi
+          echo "publish=$publish" >> "$GITHUB_OUTPUT"
+
+      - name: Read the address GitHub Pages serves the site from
+        id: pages
+        if: steps.target.outputs.publish == 'true'
+        uses: actions/configure-pages@v5
+
+      - name: Validate data, run tests, type-check, build and check links
+        run: npm run verify
+        env:
+          SITE_URL: ${{ steps.pages.outputs.origin }}
+          BASE_PATH: ${{ steps.pages.outputs.base_path }}
+
+      - name: Hand the built site to the publish job
+        if: steps.target.outputs.publish == 'true'
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  publish:
+    name: Publish to GitHub Pages
+    needs: build
+    if: needs.build.outputs.publish == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

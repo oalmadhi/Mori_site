@@ -1,0 +1,55 @@
+# The weekly summary. Facts publish on their own. Opinions (ratings, write-ups, meta comps) wait for a person.
+# Once a week this compares the current game data with the snapshot taken at the last review. When something
+# deserves a look it opens one short issue, or refreshes the open one. When nothing does, it stays silent.
+name: Weekly review
+
+on:
+  schedule:
+    # Wednesdays 05:17 UTC. The game updates on Mondays, and the open data usually follows within a day or two.
+    - cron: '17 5 * * 3'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+env:
+  ASTRO_TELEMETRY_DISABLED: 1
+
+jobs:
+  review:
+    name: Write the review list
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Compare today's data with the last review
+        id: report
+        run: |
+          node scripts/review.mjs --out "$RUNNER_TEMP/review.md"
+          cat "$RUNNER_TEMP/review.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Open or refresh the review issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NEEDS_REVIEW: ${{ steps.report.outputs.needs_review }}
+          TITLE: ${{ steps.report.outputs.title }}
+        run: |
+          number=$(gh issue list --state open --search 'in:title "Weekly review"' --json number,title --jq '[.[] | select(.title | startswith("Weekly review"))][0].number // empty')
+          if [ "$NEEDS_REVIEW" = "true" ]; then
+            if [ -n "$number" ]; then
+              gh issue edit "$number" --title "$TITLE" --body-file "$RUNNER_TEMP/review.md"
+            else
+              gh issue create --title "$TITLE" --body-file "$RUNNER_TEMP/review.md"
+            fi
+          elif [ -n "$number" ]; then
+            gh issue close "$number" --comment "Nothing is left to review: ratings, write-ups and comps match the game data again."
+          fi

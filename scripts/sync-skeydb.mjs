@@ -30,13 +30,51 @@ const SKILL_SLOT_ORDER = ['Strike', 'Defense', 'Skill1', 'Skill2', 'Rouse', 'Exa
 const ENLIGHTEN_SLOT_ORDER = ['E1', 'E2', 'E3', 'OverExalt', 'AbsoluteAxiom'];
 const TALENT_FAMILY_ORDER = ['passive', 'madness_omen', 'soulforge_aptitude', 'gnostic_potential'];
 
+/** A scheduled run refuses to publish when upstream suddenly loses more than this share of its records. */
+const MAX_SHRINK = 0.1;
+const MAX_IMAGE_BYTES = 8 * 1024 * 1024;
+const SAFE_SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
+const SAFE_ID = /^[a-z0-9]+(?:[.-][a-z0-9]+)*$/;
+
 function parseArgs(argv) {
-  const args = { source: process.env.SKEYDB_DIR ?? path.join(ROOT, '.cache/skeydb'), force: false };
+  const args = { source: process.env.SKEYDB_DIR ?? path.join(ROOT, '.cache/skeydb'), force: false, allowShrink: false };
   for (let i = 2; i < argv.length; i += 1) {
     if (argv[i] === '--source') args.source = argv[(i += 1)];
     else if (argv[i] === '--force') args.force = true;
+    else if (argv[i] === '--allow-shrink') args.allowShrink = true;
   }
   return args;
+}
+
+/**
+ * Upstream files are input we do not control. Ids and slugs become file names and URLs here,
+ * so anything that is not a plain lowercase token stops the sync before a single file is written.
+ */
+function safe(value, pattern, what) {
+  if (typeof value !== 'string' || value.length > 80 || !pattern.test(value)) {
+    throw new Error(`Unsafe ${what} in upstream data: ${JSON.stringify(value)}`);
+  }
+  return value;
+}
+const safeSlug = (record) => safe(record.route?.slug, SAFE_SLUG, `slug for ${record.id}`);
+const safeId = (record) => safe(record.id, SAFE_ID, 'id');
+/** SKeyDB page for a record. The path comes from upstream, so only a plain site path is accepted. */
+function skeydbUrl(record) {
+  const route = record.route?.canonicalPath;
+  if (typeof route !== 'string' || !/^\/[a-z0-9\-/]*$/.test(route)) throw new Error(`Unsafe route for ${record.id}: ${JSON.stringify(route)}`);
+  return `${SKEYDB_SITE}${route}`;
+}
+
+/** Resolves a path named by upstream data and refuses anything outside the checkout, symlinks included. */
+function within(root, ...parts) {
+  const target = path.resolve(root, ...parts);
+  if (!fs.existsSync(target)) return undefined;
+  const base = fs.realpathSync(root);
+  const real = fs.realpathSync(target);
+  if (real !== base && !real.startsWith(base + path.sep)) {
+    throw new Error(`Upstream path leaves the checkout: ${parts.join('/')}`);
+  }
+  return real;
 }
 
 function readJson(file) {
@@ -119,16 +157,16 @@ function normalizeDescription(record) {
 
 class Source {
   constructor(dir) {
-    this.dir = dir;
-    this.dataDir = path.join(dir, 'src/data');
+    this.dir = fs.realpathSync(dir);
+    this.dataDir = path.join(this.dir, 'src/data');
     this.v3 = path.join(this.dataDir, 'public-v3');
     if (!fs.existsSync(path.join(this.v3, 'manifest.json'))) {
       throw new Error(`No SKeyDB public-v3 manifest under ${dir}. Pass --source <checkout>.`);
     }
-    this.manifest = readJson(path.join(this.v3, 'manifest.json'));
-    this.assets = readJson(path.join(this.v3, 'indexes/assets.json')).assets;
-    this.relationships = readJson(path.join(this.v3, 'indexes/relationships.json')).forward;
-    this.searchTags = readJson(path.join(this.v3, 'indexes/search-tags.json')).tags;
+    this.manifest = this.read(path.join(this.v3, 'manifest.json'));
+    this.assets = this.read(path.join(this.v3, 'indexes/assets.json')).assets;
+    this.relationships = this.read(path.join(this.v3, 'indexes/relationships.json')).forward;
+    this.searchTags = this.read(path.join(this.v3, 'indexes/search-tags.json')).tags;
   }
 
   records(scope) {
@@ -137,15 +175,21 @@ class Source {
       .readdirSync(dir)
       .filter((name) => name.endsWith('.json'))
       .sort()
-      .map((name) => readJson(path.join(dir, name)));
+      .map((name) => this.read(path.join(dir, name)));
+  }
+
+  /** Reads a JSON file that must sit inside the checkout. */
+  read(file) {
+    const real = within(this.dir, file);
+    if (!real) throw new Error(`Missing upstream file: ${path.relative(this.dir, file)}`);
+    return readJson(real);
   }
 
   assetPath(assetId) {
     const entry = assetId ? this.assets[assetId] : undefined;
     const relative = entry?.availability?.status === 'available' ? entry.availability.path : undefined;
     if (!relative) return undefined;
-    const absolute = path.join(this.dir, relative);
-    return fs.existsSync(absolute) ? absolute : undefined;
+    return within(this.dir, relative);
   }
 
   commit() {
@@ -160,14 +204,16 @@ class Source {
 
 /** Collects image jobs so they can be deduplicated and skipped when unchanged. */
 class ImagePlan {
-  constructor() {
+  constructor(root) {
+    this.root = root;
     this.jobs = new Map();
   }
 
   /** @returns public URL path (relative to the site base) or undefined when the source is missing */
   add(sourceFile, destRelative, resize) {
-    if (!sourceFile || !fs.existsSync(sourceFile)) return undefined;
-    this.jobs.set(destRelative, { sourceFile, resize });
+    const real = sourceFile ? within(this.root, sourceFile) : undefined;
+    if (!real) return undefined;
+    this.jobs.set(destRelative, { sourceFile: real, resize });
     return `assets/game/${destRelative}`;
   }
 
@@ -182,11 +228,18 @@ class ImagePlan {
       next[destRelative] = signature;
       const destFile = path.join(OUT_ASSETS, destRelative);
       if (previous[destRelative] === signature && fs.existsSync(destFile)) continue;
+      // Only real pictures are published: every file is decoded first, whatever its name says.
+      const info = buffer.length <= MAX_IMAGE_BYTES ? await sharp(buffer).metadata().catch(() => undefined) : undefined;
+      if (!info || !['webp', 'png', 'jpeg'].includes(info.format ?? '')) {
+        throw new Error(`Upstream asset is not a usable image: ${path.relative(this.root, job.sourceFile)}`);
+      }
       fs.mkdirSync(path.dirname(destFile), { recursive: true });
       if (job.resize) {
         await sharp(buffer).resize({ width: job.resize.width }).webp({ quality: 82 }).toFile(destFile);
-      } else {
+      } else if (info.format === 'webp') {
         fs.writeFileSync(destFile, buffer);
+      } else {
+        await sharp(buffer).webp({ quality: 90 }).toFile(destFile);
       }
       written += 1;
     }
@@ -225,7 +278,8 @@ function buildAwakeners(source, images, toTagIds) {
   const list = [];
   const details = [];
   for (const record of source.records('awakeners')) {
-    const slug = record.route.slug;
+    safeId(record);
+    const slug = safeSlug(record);
     const related = source.relationships[record.id] ?? {};
     const cardSource = source.assetPath(record.assets?.icon);
     const portraitSource = cardSource
@@ -259,7 +313,7 @@ function buildAwakeners(source, images, toTagIds) {
     const buildRecord = builds.get(record.id);
     details.push({
       ...lite,
-      skeydbUrl: `${SKEYDB_SITE}${record.route.canonicalPath}`,
+      skeydbUrl: skeydbUrl(record),
       profile: clean({
         title: record.profile?.title,
         gender: record.profile?.gender,
@@ -340,6 +394,8 @@ function buildWheels(source, images, toTagIds) {
     for (const wheelId of related.ownedWheels ?? []) ownerByWheel.set(wheelId, awakenerId);
   }
   return source.records('wheels').map((record) => {
+    safeId(record);
+    safeSlug(record);
     const fullSource = source.assetPath(record.assets?.icon);
     const miniSource = fullSource
       ? path.join(path.dirname(fullSource), 'Mini', path.basename(fullSource).replace('Weapon_Full_', 'Weapon_Mini_'))
@@ -360,31 +416,33 @@ function buildWheels(source, images, toTagIds) {
       lineupToken: record.lineupToken,
       images: clean({ art, mini }),
       desc: normalizeDescription(record),
-      skeydbUrl: `${SKEYDB_SITE}${record.route.canonicalPath}`,
+      skeydbUrl: skeydbUrl(record),
     });
   });
 }
 
 function buildCovenants(source, images) {
-  return source.records('covenants').map((record) =>
-    clean({
+  return source.records('covenants').map((record) => {
+    safeId(record);
+    return clean({
       id: record.id,
-      slug: record.route.slug,
+      slug: safeSlug(record),
       name: record.name,
       source: record.acquisitionSource,
       lineupToken: record.lineupToken,
       images: clean({ icon: images.add(source.assetPath(record.assets?.icon), `covenants/${record.id}.webp`) }),
       setEffects: (record.setEffects ?? []).map((effect) => ({ pieces: effect.set, desc: normalizeDescription(effect) })),
-      skeydbUrl: `${SKEYDB_SITE}${record.route.canonicalPath}`,
-    }),
-  );
+      skeydbUrl: skeydbUrl(record),
+    });
+  });
 }
 
 function buildPosses(source, images) {
-  return source.records('posses').map((record) =>
-    clean({
+  return source.records('posses').map((record) => {
+    safeId(record);
+    return clean({
       id: record.id,
-      slug: record.route.slug,
+      slug: safeSlug(record),
       name: record.name,
       realm: record.realm,
       ownerAwakenerId: record.ownerAwakenerId,
@@ -393,9 +451,9 @@ function buildPosses(source, images) {
       equippable: record.equippable === false ? false : undefined,
       images: clean({ icon: images.add(source.assetPath(record.assets?.icon), `posses/${record.id}.webp`) }),
       desc: normalizeDescription(record),
-      skeydbUrl: `${SKEYDB_SITE}${record.route.canonicalPath}`,
-    }),
-  );
+      skeydbUrl: skeydbUrl(record),
+    });
+  });
 }
 
 /** Game-wide mechanic and realm definitions, used for keyword tooltips and the glossary. */
@@ -404,22 +462,22 @@ function buildKeywords(source) {
     .records('overlays')
     .filter((record) => !record.ownerAwakenerId)
     .map((record) =>
-      clean({ id: record.id, name: record.name, type: record.overlayType, aliases: record.aliases, desc: normalizeDescription(record) }),
+      clean({ id: safeId(record), name: record.name, type: record.overlayType, aliases: record.aliases, desc: normalizeDescription(record) }),
     )
     .sort((a, b) => a.name.localeCompare(b.name));
 }
 
 function buildDzone(source) {
   const dzoneDir = path.join(source.dataDir, 'dzone');
-  const seasons = readJson(path.join(dzoneDir, 'dzones.json')).records;
-  const monsters = new Map(readJson(path.join(dzoneDir, 'monsters.json')).records.map((m) => [m.id, m]));
+  const seasons = source.read(path.join(dzoneDir, 'dzones.json')).records;
+  const monsters = new Map(source.read(path.join(dzoneDir, 'monsters.json')).records.map((m) => [m.id, m]));
   const characteristics = new Map(
-    readJson(path.join(dzoneDir, 'enemy-characteristics.json')).records.map((c) => [c.id, c.name]),
+    source.read(path.join(dzoneDir, 'enemy-characteristics.json')).records.map((c) => [c.id, c.name]),
   );
   const relicNames = new Map(source.records('relics').map((relic) => [relic.id, relic.name]));
 
   const detailed = seasons.slice(-DZONE_DETAIL_SEASONS).map((season) => {
-    const record = readJson(path.join(dzoneDir, season.seasonPath)).records[0];
+    const record = source.read(path.join(dzoneDir, String(season.seasonPath))).records[0];
     return {
       id: season.id,
       zones: record.waves.map((wave) => {
@@ -470,7 +528,7 @@ function buildTimeline(source) {
   };
   const names = (entries) => (entries ?? []).map((entry) => entry.name);
 
-  const banners = readJson(path.join(dir, 'banners.json'))
+  const banners = source.read(path.join(dir, 'banners.json'))
     .filter(recent)
     .map((banner) =>
       clean({
@@ -488,7 +546,7 @@ function buildTimeline(source) {
       }),
     );
 
-  const events = readJson(path.join(dir, 'events.json'))
+  const events = source.read(path.join(dir, 'events.json'))
     .filter(recent)
     .map((event) =>
       clean({
@@ -501,7 +559,7 @@ function buildTimeline(source) {
       }),
     );
 
-  const patches = readJson(path.join(dir, 'patches.json')).map((patch) =>
+  const patches = source.read(path.join(dir, 'patches.json')).map((patch) =>
     clean({
       id: patch.id,
       title: patch.title,
@@ -539,7 +597,7 @@ function diffHashes(previous, next) {
 async function main() {
   const args = parseArgs(process.argv);
   const source = new Source(path.resolve(args.source));
-  const images = new ImagePlan();
+  const images = new ImagePlan(source.dir);
   const { tags, toIds } = buildTags(source);
 
   const awakeners = buildAwakeners(source, images, toIds);
@@ -573,6 +631,15 @@ async function main() {
   const diff = diffHashes(previousHashes, hashes);
   const changeCount = diff.added.length + diff.removed.length + diff.changed.length;
   const firstRun = Object.keys(previousHashes).length === 0;
+
+  // A broken upstream export must not wipe the site. Small removals are normal; a large one needs a human.
+  const previousTotal = Object.keys(previousHashes).length;
+  if (!firstRun && !args.allowShrink && diff.removed.length > Math.max(5, previousTotal * MAX_SHRINK)) {
+    throw new Error(
+      `Upstream lost ${diff.removed.length} of ${previousTotal} records (${diff.removed.slice(0, 8).map((e) => e.name).join(', ')}...). ` +
+        'Nothing was written. Run again with --allow-shrink if this is intended.',
+    );
+  }
 
   const imageResult = await images.run();
 
@@ -615,7 +682,7 @@ async function main() {
   writeJson(path.join(OUT_DATA, 'meta.json'), meta);
   writeJson(hashesFile, hashes);
 
-  if (!firstRun) {
+  if (!firstRun && changeCount > 0) {
     const changesFile = path.join(OUT_DATA, 'changes.json');
     const log = readJsonIfExists(changesFile, []);
     log.unshift({

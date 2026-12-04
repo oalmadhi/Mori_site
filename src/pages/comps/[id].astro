@@ -12,6 +12,7 @@ import { DIFFICULTY_LABEL, GROUP_LABEL, compViews, type CompView } from '../../l
 import { AVAILABILITY_LABEL, REALM_LABEL, formatDate } from '../../lib/labels';
 import { MODES, fitLabel } from '../../engine/score.ts';
 import { asset, href } from '../../lib/url';
+import { changedAmong, reviewedOn } from '../../lib/review';
 
 export function getStaticPaths() {
   return compViews.map((view) => ({ params: { id: view.comp.id }, props: { view } }));
@@ -28,6 +29,7 @@ const isFree = (slug: string) => {
   const availability = awakenerBySlug.get(slug)?.availability;
   return availability === 'PERMANENT' || availability === 'WELFARE';
 };
+const recheck = changedAmong(view.slugs);
 const teamAuto = primary.result.breakdown.auto;
 const autoWord = AUTO_LABEL[Math.max(1, Math.min(5, Math.round(teamAuto)))];
 const related = compViews
@@ -74,6 +76,14 @@ const sections = [
       <li class="chip">{view.limited === 0 ? 'No limited Awakeners' : `${view.limited} limited ${view.limited === 1 ? 'Awakener' : 'Awakeners'}`}</li>
       {comp.auto && <li class="chip">Auto-friendly</li>}
     </ul>
+    {
+      recheck.length > 0 && (
+        <p class="callout" data-tone="accent">
+          <strong>Being re-checked.</strong> The game changed {recheck.join(' and ')} after our last review on {reviewedOn}. The gear and
+          team strength below already use the new numbers. The written advice may be out of date.
+        </p>
+      )
+    }
     <div class="flex flex-wrap gap-2">
       <a class="btn btn-primary" href={href(view.builder)}>
         <Icon name="builder" size={16} />

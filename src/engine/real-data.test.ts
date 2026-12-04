@@ -5,7 +5,7 @@
 import { describe, expect, it } from 'vitest';
 import { engineSources } from '../../scripts/lib/load.mjs';
 import { MODE_LIST, assignGear, assignPlanGear, buildEngineData, defaultLead, findTeamsPrepared, planTeams, prepare } from './index.ts';
-import type { Context, EngineData, TeamResult } from './types.ts';
+import type { Context, EngineData, Rating, TeamResult } from './types.ts';
 
 const data: EngineData = buildEngineData(engineSources());
 const unit = (slug: string) => data.units.find((item) => item.slug === slug)!;
@@ -41,9 +41,31 @@ function expectGeared(team: TeamResult, ctx: Context) {
 }
 
 describe('real data', () => {
-  it('has a reviewed profile and a rating for every released awakener', () => {
-    const missing = data.units.filter((item) => item.derived || !item.rating).map((item) => item.slug);
-    expect(missing).toEqual([]);
+  it('fields a brand-new awakener that has no write-up or rating yet', () => {
+    // The daily sync publishes new Awakeners before anyone has reviewed them. The engine must still build
+    // legal, geared teams around them from a profile estimated out of their cards. `npm run validate` lists
+    // them for review instead of failing.
+    const sources = engineSources();
+    const newest = [...sources.awakeners].sort((a, b) => (b.releaseDate ?? '').localeCompare(a.releaseDate ?? ''))[0]!.slug;
+    const bare = buildEngineData({
+      ...sources,
+      profiles: sources.profiles.filter((profile: { slug: string }) => profile.slug !== newest),
+      ratings: Object.fromEntries(Object.entries(sources.ratings as Record<string, Rating>).filter(([slug]) => slug !== newest)),
+    });
+    const fresh = bare.units.find((item) => item.slug === newest)!;
+    expect(fresh.derived).toBe(true);
+    expect(fresh.rating).toBeUndefined();
+    expect(fresh.roles.length).toBeGreaterThan(0);
+    for (const mode of MODE_LIST) {
+      const ctx: Context = { mode: mode.id, auto: mode.id === 'farm', ruleset: mode.id === 'endgame' || mode.id === 'boss' ? 'astral' : 'faded', invest: 'low' };
+      const result = findTeamsPrepared(prepare(bare, ctx), { locked: [newest], carry: defaultLead(bare, [newest], ctx), limit: 2 });
+      expect(result.problem, mode.id).toBeUndefined();
+      expect(result.teams.length, mode.id).toBeGreaterThan(0);
+      expect(result.teams[0]!.members).toContain(newest);
+      expect(new Set(result.teams[0]!.members.map((slug) => bare.units.find((item) => item.slug === slug)!.realm)).size).toBeLessThanOrEqual(2);
+      const gear = assignGear(bare, result.teams[0]!, { ctx });
+      expect(gear.members.flatMap((member) => member.wheels)).toHaveLength(8);
+    }
   });
 
   it('is calibrated for the current data', () => {

@@ -1,0 +1,123 @@
+# Keeps the game facts current without anyone touching the repository.
+#
+# Four times a day this pulls the SKeyDB open data export, converts it to this site's own format and, when
+# something changed, checks the whole site and commits the new facts. Then the site is rebuilt and published,
+# changed or not, so banners, events and the D-Tide season on the home page are never more than a few hours old.
+#
+# Only facts move here. Ratings, write-ups and comps change through the weekly review.
+name: Update game data
+
+on:
+  schedule:
+    # 01:23, 07:23, 13:23 and 19:23 UTC. The game's daily reset is at 01:00 UTC.
+    - cron: '23 1,7,13,19 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: update-game-data
+  cancel-in-progress: false
+
+env:
+  ASTRO_TELEMETRY_DISABLED: 1
+
+jobs:
+  sync:
+    name: Sync facts from SKeyDB
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      # The export is data we do not control. It is kept outside the workspace, only read, never run,
+      # and the sync script refuses unsafe names, paths that leave the checkout and files that are not images.
+      - name: Download the SKeyDB data export
+        run: git clone --quiet --depth 1 https://github.com/dansa/SKeyDB.git "$RUNNER_TEMP/skeydb"
+
+      - name: Convert it to this site's format
+        id: sync
+        run: |
+          set -o pipefail
+          node scripts/sync-skeydb.mjs --source "$RUNNER_TEMP/skeydb" 2>&1 | tee "$RUNNER_TEMP/sync.log"
+          if [ -n "$(git status --porcelain -- src/data/game public/assets/game)" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Recalibrate the builder and check the whole site
+        if: steps.sync.outputs.changed == 'true'
+        run: |
+          set -o pipefail
+          node scripts/calibrate.mjs > /dev/null
+          npm run verify 2>&1 | tee "$RUNNER_TEMP/verify.log"
+
+      - name: Commit the new facts
+        if: steps.sync.outputs.changed == 'true'
+        run: |
+          version=$(node -p "require('./src/data/game/meta.json').gameDataVersion")
+          { echo "Sync game data $version"; echo; cat "$RUNNER_TEMP/sync.log"; } > "$RUNNER_TEMP/message.txt"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- src/data/game public/assets/game src/data/knowledge/calibration.json
+          git commit --quiet -F "$RUNNER_TEMP/message.txt"
+          git pull --quiet --rebase origin "$GITHUB_REF_NAME"
+          git push --quiet origin "HEAD:$GITHUB_REF_NAME"
+
+      # One issue, opened once and then kept up to date, so a problem that lasts a few days does not send a
+      # notification every six hours. It closes itself when updates work again.
+      - name: Open an issue when the update fails
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          {
+            echo "The automatic game data update stopped at a check, so nothing new was published. The site keeps showing the last good data, and this will be tried again in a few hours."
+            echo
+            echo "Latest failed run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            echo
+            echo "Last lines of the log:"
+            echo
+            echo '```'
+            cat "$RUNNER_TEMP/sync.log" "$RUNNER_TEMP/verify.log" 2>/dev/null | sed 's/\x1b\[[0-9;]*m//g' | tr -d '`@' | cut -c1-300 | tail -n 40
+            echo '```'
+            echo
+            echo "To fix it, open Claude Code on this repository and say: **The automatic update failed, please fix it.**"
+          } > "$RUNNER_TEMP/issue.md"
+          number=$(gh issue list --state open --search 'in:title "Automatic update needs attention"' --json number --jq '.[0].number // empty')
+          if [ -n "$number" ]; then
+            gh issue edit "$number" --body-file "$RUNNER_TEMP/issue.md"
+          else
+            gh issue create --title "Automatic update needs attention" --body-file "$RUNNER_TEMP/issue.md"
+          fi
+
+      - name: Close that issue once updates work again
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          number=$(gh issue list --state open --search 'in:title "Automatic update needs attention"' --json number --jq '.[0].number // empty')
+          if [ -n "$number" ]; then
+            gh issue close "$number" --comment "Automatic updates work again: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          fi
+
+  publish:
+    name: Rebuild and publish
+    needs: sync
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/site.yml

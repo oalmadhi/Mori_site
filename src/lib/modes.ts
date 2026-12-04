@@ -57,5 +57,5 @@ export const RULESET_SHORT: Record<GameMode['ruleset'], string> = {
   own: 'Its own rules',
 };
 
-export const AVAILABILITY_WORD: Record<Availability, string> = { yes: 'Yes', some: 'Some stages', no: 'No', unknown: 'Not confirmed' };
+export const AVAILABILITY_WORD: Record<Availability, string> = { yes: 'Yes', some: 'Partly', no: 'No', unknown: 'Not confirmed' };
 export const AVAILABILITY_TONE: Record<Availability, string> = { yes: 'text-good', some: 'text-warn', no: 'text-bad', unknown: 'text-faint' };

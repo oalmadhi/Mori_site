@@ -15,9 +15,12 @@
     "check": "astro check",
     "test": "vitest run",
     "sync": "node scripts/sync-skeydb.mjs",
-    "validate": "node scripts/validate-data.mjs",
-    "verify": "npm run validate && npm run test && npm run check && npm run build",
     "calibrate": "node scripts/calibrate.mjs",
+    "validate": "node scripts/validate-data.mjs",
+    "links": "node scripts/check-links.mjs",
+    "verify": "npm run validate && npm run test && npm run check && npm run build && npm run links",
+    "review": "node scripts/review.mjs",
+    "review:mark": "node scripts/review.mjs --mark",
     "recommend": "node scripts/recommend.mjs"
   },
   "dependencies": {

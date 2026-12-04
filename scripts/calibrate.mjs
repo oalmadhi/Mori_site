@@ -1,6 +1,7 @@
 // Measures the best score any team can reach in each situation (mode, auto on or off, investment).
 // The line-up builder divides by these numbers to show a 0-100 "fit", so they must be refreshed when
-// ratings, profiles, engine weights or the roster change. Runs as part of `npm run sync` and `npm run verify`.
+// ratings, profiles, comps, engine weights or the roster change. The data update workflow runs it after every
+// sync that changed something, and `npm run validate` fails when it was made for an older game version.
 import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT, engineSources } from './lib/load.mjs';

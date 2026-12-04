@@ -8,6 +8,7 @@ import { REALMS, REALM_LABEL } from '../../lib/labels';
 import { TIER_COLUMN_HINT, TIER_COLUMN_LABEL, TIER_HINT, TIER_MODE_LABEL, placements, type Placement, type TierColumn, type TierMode } from '../../lib/tiers';
 import { href } from '../../lib/url';
 import type { AwakenerLite } from '../../lib/types';
+import { changedAmong, reviewedOn } from '../../lib/review';
 
 const columns: TierColumn[] = ['damage', 'support', 'sustain'];
 const INVEST_ORDER = ['E0', 'E1', 'E2', 'E3', 'AA', 'OE'];
@@ -52,6 +53,8 @@ const autoRows = [5, 4, 3, 2, 1].map((score) => ({
 }));
 const AUTO_TIER: Record<number, string> = { 5: 'S', 4: 'A', 3: 'B', 2: 'C', 1: 'D' };
 const rated = Object.keys(ratings).length;
+const recheck = changedAmong(awakeners.map((awakener) => awakener.slug));
+const unrated = awakeners.filter((awakener) => !ratings[awakener.slug]);
 ---
 
 <Base
@@ -68,6 +71,27 @@ const rated = Object.keys(ratings).length;
   </header>
 
   <div data-tabs data-filter-root class="grid gap-4">
+    {
+      (recheck.length > 0 || unrated.length > 0) && (
+        <div class="callout" data-tone="accent">
+          {recheck.length > 0 && (
+            <p>
+              <strong>Being re-rated:</strong> {recheck.join(', ')}. The game changed {recheck.length === 1 ? 'this kit' : 'these kits'} after
+              our last review on {reviewedOn}, so {recheck.length === 1 ? 'its rating' : 'their ratings'} below may be out of date.
+            </p>
+          )}
+          {unrated.length > 0 && (
+            <p>
+              <strong>Not rated yet:</strong>{' '}
+              {unrated.map((awakener, index) => (
+                <>{index > 0 ? ', ' : ''}<a class="link" href={href(`/awakeners/${awakener.slug}/`)}>{awakener.displayName}</a>{index === unrated.length - 1 ? '.' : ''}</>
+              ))}{' '}
+              New Awakeners join the list after our first review.
+            </p>
+          )}
+        </div>
+      )
+    }
     <div class="card grid gap-3 p-3 sm:p-4">
       <div role="tablist" aria-label="Tier list" class="flex flex-wrap gap-1 rounded-lg border border-line bg-panel-2 p-1">
         <button type="button" role="tab" data-tab="story" aria-selected="true" class="tab-btn">Story</button>
