@@ -95,6 +95,38 @@ function cleanUnlocks(record: Record<string, string> | undefined, provides: Stre
   return Object.keys(out).length ? out : undefined;
 }
 
+/** Enlighten slots of the open data as our investment levels, earliest unlock first. */
+const ENLIGHTEN_LEVELS: [string, Invest][] = [
+  ['E1', 'E1'],
+  ['E2', 'E2'],
+  ['E3', 'E3'],
+  ['AbsoluteAxiom', 'AA'],
+  ['OverExalt', 'OE'],
+];
+const DEBUFF_WORD: [Mechanic, RegExp][] = [
+  ['vulnerable', /\bVulnerable\b/],
+  ['weakness', /\bWeakness\b/],
+];
+
+/**
+ * For an awakener nobody has reviewed yet: the open-data tags list Vulnerable and Weakness even when only an
+ * Enlighten adds them. When the base kit never names the debuff and an Enlighten does, it unlocks at that Enlighten.
+ */
+function derivedUnlocks(detail: AwakenerDetail, provides: Strengths): EngineUnit['unlocks'] {
+  const base = kitTexts({ ...detail, skills: detail.skills.filter((skill) => skill.slot !== 'OverExalt') }).join('\n');
+  const out: NonNullable<EngineUnit['unlocks']> = {};
+  for (const [id, word] of DEBUFF_WORD) {
+    if (!provides[id] || word.test(base)) continue;
+    for (const [slot, level] of ENLIGHTEN_LEVELS) {
+      if ((detail.enlightens ?? []).some((item) => item.slot === slot && word.test(renderText(item.desc)))) {
+        out[id] = level;
+        break;
+      }
+    }
+  }
+  return Object.keys(out).length ? out : undefined;
+}
+
 function buildKind(label: string): EngineBuild['kind'] {
   if (/dps|carry|damage/i.test(label)) return 'carry';
   if (/supp|tank|defen|heal/i.test(label)) return 'support';
@@ -191,6 +223,7 @@ export function buildEngineData(sources: EngineSources): EngineData {
       roles: derived.roles,
       dmg: derived.dmg,
       provides,
+      unlocks: derivedUnlocks(detail, provides),
       wants: derived.wants,
       avoids: [],
       auto: 3,

@@ -106,6 +106,23 @@ describe('real data', () => {
     expect(auto.breakdown.auto).toBeGreaterThanOrEqual(manual.breakdown.auto);
   });
 
+  it('spots debuffs that need dupes on an awakener nobody has reviewed', () => {
+    // Without a written profile the open-data tags stand in, and they list Vulnerable and Weakness even when
+    // only an Enlighten adds them. The reviewed profiles are the reference for what the estimate should find.
+    const sources = engineSources();
+    for (const reviewed of data.units.filter((entry) => entry.unlocks)) {
+      const bare = buildEngineData({ ...sources, profiles: sources.profiles.filter((profile: { slug: string }) => profile.slug !== reviewed.slug) });
+      const estimated = bare.units.find((item) => item.slug === reviewed.slug)!;
+      expect(estimated.derived).toBe(true);
+      for (const key of ['vulnerable', 'weakness'] as const) {
+        if (reviewed.unlocks?.[key]) expect(estimated.unlocks?.[key], `${reviewed.slug} ${key}`).toBe(reviewed.unlocks[key]);
+      }
+    }
+    // Aigis applies Vulnerable from her base kit, so nothing is locked.
+    const bare = buildEngineData({ ...sources, profiles: sources.profiles.filter((profile: { slug: string }) => profile.slug !== 'aigis') });
+    expect(bare.units.find((item) => item.slug === 'aigis')!.unlocks).toBeUndefined();
+  });
+
   it('does not credit a fresh account with debuffs that need dupes', () => {
     const fresh: Context = { mode: 'story', auto: false, ruleset: 'faded', invest: 'low' };
     for (const item of data.units.filter((entry) => entry.unlocks)) {
