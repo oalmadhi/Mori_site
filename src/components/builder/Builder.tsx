@@ -360,7 +360,8 @@ function Loaded({ lib, payload }: { lib: Lib; payload: BuilderPayload }) {
               value={state.rules}
               onChange={(value) => patch({ rules: value })}
               options={[
-                { value: 'default', label: `Usual for mode (${defaultRules(mode) === 'astral' ? 'Astral Reign' : 'Faded Legacy'})` },
+                // The ruleset name comes first, so a narrow phone select cuts off the note and not the name.
+                { value: 'default', label: `${defaultRules(mode) === 'astral' ? 'Astral Reign' : 'Faded Legacy'} (usual for this mode)` },
                 { value: 'faded', label: 'Faded Legacy' },
                 { value: 'astral', label: 'Astral Reign' },
               ]}
