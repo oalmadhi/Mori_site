@@ -63,7 +63,7 @@ function score(entry: SearchEntry, query: string): number {
   return 0;
 }
 
-const KIND_ORDER = ['Awakener', 'Comp', 'Wheel', 'Covenant', 'Posse', 'Guide', 'Term'];
+const KIND_ORDER = ['Page', 'Awakener', 'Comp', 'Mode', 'Guide', 'Wheel', 'Covenant', 'Posse', 'Term'];
 
 function renderResults(entries: SearchEntry[]) {
   if (!results || !empty) return;
