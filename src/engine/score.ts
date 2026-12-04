@@ -23,7 +23,7 @@ import {
   type ScorePart,
   type TeamBreakdown,
 } from './types.ts';
-import { DIVINE_REALM_NAME, MECHANIC_LABEL, MECHANIC_VERB, REALM_NAME, TIER_VALUE, tierOf, vulnerableBenefit } from './mechanics.ts';
+import { DIVINE_REALM_NAME, INVEST_NAME, MECHANIC_LABEL, MECHANIC_VERB, REALM_NAME, TIER_VALUE, tierOf, vulnerableBenefit } from './mechanics.ts';
 
 export interface ModeConfig {
   id: ModeId;
@@ -272,6 +272,8 @@ export function prepare(data: EngineData, ctx: Context): Prepared {
     for (const [id, strength] of Object.entries(unit.provides) as [Mechanic, number][]) {
       const m = IDX[id];
       if (m === undefined || !strength) continue;
+      // An effect that only exists from an Enlighten level is not there on an account without dupes.
+      if (ctx.invest === 'low' && unit.unlocks?.[id]) continue;
       P.prov[i * M + m] = strength;
       provList.push(m, strength);
       sustain += (sustainW[id] ?? 0) * strength;
@@ -488,20 +490,31 @@ function core(P: Prepared, team: readonly number[], c: number, detail: Detail | 
         : (totals[IDX.keyflare] as number) >= 2
           ? undefined
           : 'Give one support the Life Drain set and Keyflare Regen wheels';
+    // Members who would cover a need with dupes. Only said when the account setting leaves those effects out.
+    const later = (id: Mechanic) => {
+      if (ctx.invest !== 'low') return undefined;
+      const byLevel = new Map<string, string[]>();
+      for (const i of team) {
+        const level = (P.units[i] as EngineUnit).unlocks?.[id];
+        if (level) byLevel.set(INVEST_NAME[level], [...(byLevel.get(INVEST_NAME[level]) ?? []), name(i)]);
+      }
+      const found = [...byLevel].map(([level, names]) => `${names.join(' and ')} ${names.length > 1 ? 'add' : 'adds'} it at ${level}`);
+      return found.length ? found.join('. ') : undefined;
+    };
     detail.needs = [
       {
         key: 'vulnerable',
         label: 'Vulnerable',
         level: vulnLevel,
         by: providers(IDX.vulnerable),
-        note: (P.vuln[c] as number) < 0.5 ? `${name(c)}'s damage gains little from Vulnerable` : undefined,
+        note: (P.vuln[c] as number) < 0.5 ? `${name(c)}'s damage gains little from Vulnerable` : later('vulnerable'),
       },
       {
         key: 'weakness',
         label: 'Weakness',
         level: weakLevel,
         by: providers(IDX.weakness),
-        note: carryAvoidsWeakness ? `${name(c)} prefers enemies without Weakness` : undefined,
+        note: carryAvoidsWeakness ? `${name(c)} prefers enemies without Weakness` : later('weakness'),
       },
       { key: 'keyflare', label: 'Keyflare', level: keyLevel, by: providers(IDX.keyflare), note: keyNote },
       { key: 'sustain', label: 'Sustain', level: sustainLevel, by: sustainers },
@@ -655,12 +668,14 @@ export function explainTeam(P: Prepared, team: readonly number[], carry: number)
 
   const reasons: Record<string, string[]> = {};
   const carryUnit = P.units[carry] as EngineUnit;
+  /** What member `i` brings in this situation: effects the account has not unlocked are already left out. */
+  const brings = (i: number, id: Mechanic) => P.prov[i * M + (IDX[id] as number)] as number;
   for (const i of team) {
     const unit = P.units[i] as EngineUnit;
     const found: { text: string; weight: number }[] = [];
     if (i === carry) {
       found.push({ text: `Main damage dealer (${tierOf(P.carryVal[i] as number)} tier for ${P.mode.short})`, weight: 100 });
-      const self = (['vulnerable', 'weakness', 'keyflare'] as Mechanic[]).filter((id) => (unit.provides[id] ?? 0) >= 2);
+      const self = (['vulnerable', 'weakness', 'keyflare'] as Mechanic[]).filter((id) => brings(i, id) >= 2);
       if (self.length) found.push({ text: `Also ${self.map((id) => MECHANIC_VERB[id]).join(' and ')}`, weight: 5 });
     } else {
       const W = P.mode.weights;
@@ -670,17 +685,17 @@ export function explainTeam(P: Prepared, team: readonly number[], carry: number)
         ['keyflare', W.keyflare],
       ];
       for (const [id, weight] of universal) {
-        const strength = unit.provides[id] ?? 0;
+        const strength = brings(i, id);
         if (strength > 0) found.push({ text: capitalize(MECHANIC_VERB[id]), weight: weight * (strength / 3) + 2 });
       }
-      const sustainIds = (['shield', 'heal', 'mitigation', 'revive', 'death-resistance'] as Mechanic[]).filter((id) => (unit.provides[id] ?? 0) >= 2);
+      const sustainIds = (['shield', 'heal', 'mitigation', 'revive', 'death-resistance'] as Mechanic[]).filter((id) => brings(i, id) >= 2);
       if (sustainIds.length && (P.sustain[i] as number) >= 1.5) {
         found.push({
           text: `Keeps the team alive: ${sustainIds.map((id) => MECHANIC_LABEL[id].toLowerCase()).join(', ')}`,
           weight: W.sustain * Math.min(1, (P.sustain[i] as number) / P.mode.sustainTarget) + 1,
         });
       }
-      const flow = (['aliemus', 'arithmetica', 'draw'] as Mechanic[]).filter((id) => (unit.provides[id] ?? 0) >= 2);
+      const flow = (['aliemus', 'arithmetica', 'draw'] as Mechanic[]).filter((id) => brings(i, id) >= 2);
       if (flow.length) {
         found.push({ text: capitalize(flow.map((id) => MECHANIC_VERB[id]).join(', ')), weight: W.resources * Math.min(1, (P.resources[i] as number) / 4) });
       }

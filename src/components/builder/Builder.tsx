@@ -352,7 +352,7 @@ function Loaded({ lib, payload }: { lib: Lib; payload: BuilderPayload }) {
               { value: 'low', label: 'Few or no dupes' },
               { value: 'high', label: 'Dupes and Over-Exalt' },
             ]}
-            title="Ratings that need dupes count for less on a fresh account"
+            title="On a fresh account, ratings that need dupes count for less and effects that unlock with dupes are left out"
           />
           {state.tab === 'team' && (
             <Select<'default' | Ruleset>

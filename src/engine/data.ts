@@ -11,6 +11,7 @@ import {
   type EngineBuild,
   type EngineData,
   type EngineUnit,
+  type Invest,
   type Mechanic,
   type Rating,
   type Role,
@@ -23,6 +24,8 @@ export interface ProfileInput {
   roles: string[];
   damage: { source: string; profile: string[] };
   provides: Record<string, number>;
+  /** Mechanic to the Enlighten level that unlocks it, for effects the base kit does not have. */
+  unlocks?: Record<string, string>;
   wants: Record<string, number>;
   avoids: string[];
   auto: { score: number; reasons: string[] };
@@ -79,6 +82,17 @@ function clean(record: Record<string, number> | undefined): Strengths {
     if (MECHANIC_SET.has(id) && value > 0) out[id as Mechanic] = Math.min(3, Math.max(1, Math.round(value)));
   }
   return out;
+}
+
+const UNLOCK_LEVELS = new Set<string>(['E1', 'E2', 'E3', 'OE', 'AA']);
+
+/** Keeps the unlock levels that name a known mechanic the profile really provides. */
+function cleanUnlocks(record: Record<string, string> | undefined, provides: Strengths): EngineUnit['unlocks'] {
+  const out: NonNullable<EngineUnit['unlocks']> = {};
+  for (const [id, level] of Object.entries(record ?? {})) {
+    if (MECHANIC_SET.has(id) && provides[id as Mechanic] && UNLOCK_LEVELS.has(level)) out[id as Mechanic] = level as Invest;
+  }
+  return Object.keys(out).length ? out : undefined;
 }
 
 function buildKind(label: string): EngineBuild['kind'] {
@@ -158,6 +172,7 @@ export function buildEngineData(sources: EngineSources): EngineData {
         roles: roles.length ? roles : ['support'],
         dmg: { source: profile.damage.source as EngineUnit['dmg']['source'], profile: profile.damage.profile },
         provides: clean(profile.provides),
+        unlocks: cleanUnlocks(profile.unlocks, clean(profile.provides)),
         wants: clean(profile.wants),
         avoids: profile.avoids.filter((id): id is Mechanic => MECHANIC_SET.has(id)),
         auto: profile.auto.score,

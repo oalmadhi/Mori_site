@@ -24,11 +24,12 @@ export function Needs({ needs }: { needs: NeedStatus[] }) {
             <Ico name={icon} className={`mt-0.5 flex-none ${tone}`} size={15} />
             <span className="min-w-0 text-[0.8rem] leading-snug">
               <span className="font-semibold">{need.label}</span> <span className={`${tone}`}>{word}</span>
-              {(need.by.length > 0 || need.note) && (
-                <span className="block truncate text-[0.72rem] text-faint" title={[need.by.join(', '), need.note].filter(Boolean).join('. ')}>
-                  {need.by.length > 0 ? need.by.slice(0, 3).join(', ') : need.note}
+              {need.by.length > 0 && (
+                <span className="block truncate text-[0.72rem] text-faint" title={need.by.join(', ')}>
+                  {need.by.slice(0, 3).join(', ')}
                 </span>
               )}
+              {need.note && (need.by.length === 0 || need.level < 0.99) && <span className="block text-[0.72rem] text-faint">{need.note}</span>}
             </span>
           </li>
         );

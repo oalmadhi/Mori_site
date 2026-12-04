@@ -4,7 +4,7 @@
  */
 import { describe, expect, it } from 'vitest';
 import { engineSources } from '../../scripts/lib/load.mjs';
-import { MODE_LIST, assignGear, assignPlanGear, buildEngineData, defaultLead, findTeamsPrepared, planTeams, prepare } from './index.ts';
+import { MODE_LIST, assignGear, assignPlanGear, buildEngineData, defaultLead, findTeamsPrepared, planTeams, prepare, rateTeam } from './index.ts';
 import type { Context, EngineData, Rating, TeamResult } from './types.ts';
 
 const data: EngineData = buildEngineData(engineSources());
@@ -104,6 +104,19 @@ describe('real data', () => {
     const manual = findTeamsPrepared(prepare(data, base), { locked: ['mouchette'], carry: 'mouchette', limit: 1 }).teams[0]!;
     const auto = findTeamsPrepared(prepare(data, { ...base, auto: true }), { locked: ['mouchette'], carry: 'mouchette', limit: 1 }).teams[0]!;
     expect(auto.breakdown.auto).toBeGreaterThanOrEqual(manual.breakdown.auto);
+  });
+
+  it('does not credit a fresh account with debuffs that need dupes', () => {
+    const fresh: Context = { mode: 'story', auto: false, ruleset: 'faded', invest: 'low' };
+    for (const item of data.units.filter((entry) => entry.unlocks)) {
+      const team = findTeamsPrepared(prepare(data, fresh), { locked: [item.slug], limit: 1 }).teams[0]!;
+      for (const key of ['vulnerable', 'weakness'] as const) {
+        if (!item.unlocks?.[key]) continue;
+        const coveredBy = (ctx: Context) => rateTeam(data, team.members, ctx, team.carry)!.breakdown.needs.find((need) => need.key === key)!.by;
+        expect(coveredBy(fresh), `${item.slug} ${key}`).not.toContain(item.name);
+        expect(coveredBy({ ...fresh, invest: 'high' }), `${item.slug} ${key}`).toContain(item.name);
+      }
+    }
   });
 
   it('respects a roster: only owned awakeners are used', () => {

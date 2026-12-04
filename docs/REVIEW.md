@@ -67,7 +67,9 @@ one that does not apply. `at` names the dupe level the rating assumes when sourc
 `damage`, `provides`, `wants`, `avoids` (mechanics, strength 1 to 3) and `auto` (1 to 5, with reasons). The fields the
 reader sees are `summary`, `playstyle`, `strengths`, `weaknesses`, `teamNote`, `investment`. Mechanic and role names are
 listed at the top of `src/engine/types.ts`. Be strict with `provides`: a strength of 3 means the unit is one of the best
-sources of that effect in the game.
+sources of that effect in the game. When an effect in `provides` only exists from an Enlighten level, also list it in
+`unlocks`, such as `"unlocks": { "vulnerable": "E1" }`. The builder then leaves it out for accounts without dupes and
+tells the player which Enlighten adds it.
 
 **`comps.json`**: the curated teams. Change a comp when a member's kit changed enough to matter, add one when a new
 damage dealer earns it, and remove one that the engine and the community have both moved past. Damage dealer first,

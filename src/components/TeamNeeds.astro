@@ -25,7 +25,8 @@ const tone = (need: NeedStatus) =>
           <Icon name={icon} class={`mt-0.5 flex-none ${color}`} size={15} />
           <span class="min-w-0 text-[0.82rem] leading-snug">
             <span class="font-semibold">{need.label}</span> <span class={color}>{word}</span>
-            {(by.length > 0 || need.note) && <span class="block text-[0.74rem] text-faint">{by.length > 0 ? by.join(', ') : need.note}</span>}
+            {by.length > 0 && <span class="block text-[0.74rem] text-faint">{by.join(', ')}</span>}
+            {need.note && (by.length === 0 || need.level < 0.99) && <span class="block text-[0.74rem] text-faint">{need.note}</span>}
           </span>
         </li>
       );

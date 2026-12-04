@@ -753,6 +753,10 @@
       "weakness": 1,
       "vulnerable": 1
     },
+    "unlocks": {
+      "weakness": "E2",
+      "vulnerable": "E3"
+    },
     "wants": {
       "discard": 2,
       "tentacle": 2,
@@ -927,6 +931,10 @@
       "poison-trigger": 1,
       "vulnerable": 1,
       "weakness": 1
+    },
+    "unlocks": {
+      "vulnerable": "E1",
+      "weakness": "E1"
     },
     "wants": {
       "heal": 2,
@@ -1457,6 +1465,10 @@
       "heal": 1,
       "vulnerable": 1,
       "weakness": 1
+    },
+    "unlocks": {
+      "vulnerable": "E1",
+      "weakness": "E1"
     },
     "wants": {
       "draw": 1

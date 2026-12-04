@@ -274,6 +274,8 @@ const profiles = check(
     roles: z.array(z.enum(ROLES)).min(1),
     damage: z.strictObject({ source: z.enum(['command', 'exalt', 'mixed', 'passive', 'none']), profile: z.array(z.string()) }),
     provides: mechanics,
+    // Effects in `provides` that only exist from an Enlighten level, such as { "vulnerable": "E1" }.
+    unlocks: z.partialRecord(z.enum(MECHANICS), z.enum(['E1', 'E2', 'E3', 'OE', 'AA'])).optional(),
     wants: mechanics,
     avoids: z.array(z.enum(MECHANICS)),
     auto: z.strictObject({ score: z.number().int().min(1).max(5), reasons: z.array(text).min(1) }),
@@ -282,6 +284,11 @@ const profiles = check(
 );
 unique('profiles', profiles, 'slug');
 for (const profile of profiles) if (!awakenerSlugs.has(profile.slug)) warn(`profile "${profile.slug}" has no awakener: upstream renamed or removed it`);
+for (const profile of profiles) {
+  for (const id of Object.keys(profile.unlocks ?? {})) {
+    if (!profile.provides[id]) error(`profile ${profile.slug}: "unlocks" names ${id}, which is not in "provides"`);
+  }
+}
 
 const cell = z.strictObject({ tier: z.enum(TIERS), at: z.enum(INVEST).optional() });
 const modeRating = z.strictObject({ carry: cell.optional(), support: cell.optional() }).refine((value) => value.carry || value.support, 'needs a carry or support rating');

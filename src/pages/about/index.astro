@@ -221,7 +221,9 @@ const sections = [
         leave open. In the D-Tide planner the same rule holds across all five teams.
       </p>
       <p>
-        <strong>Low investment by default.</strong> Ratings that assume dupes are discounted unless you switch the builder to "high".
+        <strong>Low investment by default.</strong> Ratings that assume dupes are discounted, and effects that only unlock at an
+        Enlighten level are not counted. A team check then names who adds the effect and at which Enlighten. Switch the builder's
+        Account setting to "Dupes and Over-Exalt" to count them.
       </p>
     </div>
   </section>
@@ -257,6 +259,7 @@ const sections = [
       <li class="flex gap-2.5"><Icon name="info" size={16} class="mt-0.5 flex-none text-info" /><span><strong class="text-text">No damage simulator.</strong> Team strength compares teams with each other. It does not predict a damage number or a clear time.</span></li>
       <li class="flex gap-2.5"><Icon name="info" size={16} class="mt-0.5 flex-none text-info" /><span><strong class="text-text">New Awakeners start with a draft profile.</strong> On release day the profile is derived from the kit text by rules, and a person reviews it afterwards. {profiles.length} of {meta.counts.awakeners} Awakeners have a reviewed profile today.</span></li>
       <li class="flex gap-2.5"><Icon name="info" size={16} class="mt-0.5 flex-none text-info" /><span><strong class="text-text">Your account differs.</strong> Wheels, Covenant substats and dupes change results. Use the roster filter in the builder and read the dupe tags.</span></li>
+      <li class="flex gap-2.5"><Icon name="info" size={16} class="mt-0.5 flex-none text-info" /><span><strong class="text-text">Card numbers are top-level numbers.</strong> Write-ups, comps and guides quote cards at skill level 6. At lower levels the cards do the same thing with smaller numbers. Each Awakener page lets you switch the level.</span></li>
       <li class="flex gap-2.5"><Icon name="info" size={16} class="mt-0.5 flex-none text-info" /><span><strong class="text-text">Comps are a starting point.</strong> The {comps.length} written comps are checked against the engine on every build, but boss mechanics in a given season can favour other teams.</span></li>
     </ul>
     <p class="callout mt-3">

@@ -1,5 +1,15 @@
 /** Names and short phrases for the mechanics the engine reasons about. */
-import type { Mechanic, Role, Tier } from './types.ts';
+import type { Invest, Mechanic, Role, Tier } from './types.ts';
+
+/** "E2" to "Enlighten 2", for sentences the reader sees. */
+export const INVEST_NAME: Record<Invest, string> = {
+  E0: 'no dupes',
+  E1: 'Enlighten 1',
+  E2: 'Enlighten 2',
+  E3: 'Enlighten 3',
+  OE: 'Over-Exalt',
+  AA: 'Absolute Axiom',
+};
 
 export const MECHANIC_LABEL: Record<Mechanic, string> = {
   vulnerable: 'Vulnerable',

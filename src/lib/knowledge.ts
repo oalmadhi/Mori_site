@@ -6,7 +6,7 @@ import compsJson from '../data/knowledge/comps.json';
 import sourcesJson from '../data/knowledge/sources.json';
 import calibrationJson from '../data/knowledge/calibration.json';
 import glossaryJson from '../data/knowledge/glossary.json';
-import { TIERS, type Mechanic, type ModeId, type ModeRating, type PairEdge, type Rating, type RatingCell, type Role, type Ruleset, type Tier } from '../engine/types.ts';
+import { TIERS, type Invest, type Mechanic, type ModeId, type ModeRating, type PairEdge, type Rating, type RatingCell, type Role, type Ruleset, type Tier } from '../engine/types.ts';
 
 export { TIERS };
 export type { Tier, Role, Rating, ModeRating, RatingCell };
@@ -25,6 +25,8 @@ export interface Profile {
   roles: Role[];
   damage: { source: 'command' | 'exalt' | 'mixed' | 'passive' | 'none'; profile: string[] };
   provides: Partial<Record<Mechanic, Strength>>;
+  /** Effects in `provides` that only exist from an Enlighten level. */
+  unlocks?: Partial<Record<Mechanic, Invest>>;
   wants: Partial<Record<Mechanic, Strength>>;
   avoids: Mechanic[];
   auto: { score: 1 | 2 | 3 | 4 | 5; reasons: string[] };
@@ -135,11 +137,4 @@ export function bestTier(rating: ModeRating | undefined): Tier | undefined {
 }
 
 /** "E2" -> "Enlighten 2", for tooltips. */
-export const INVEST_LABEL: Record<string, string> = {
-  E0: 'no dupes',
-  E1: 'Enlighten 1',
-  E2: 'Enlighten 2',
-  E3: 'Enlighten 3',
-  OE: 'Over-Exalt',
-  AA: 'Absolute Axiom',
-};
+export { INVEST_NAME as INVEST_LABEL } from '../engine/mechanics.ts';

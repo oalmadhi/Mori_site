@@ -108,6 +108,8 @@ export interface EngineUnit {
   roles: Role[];
   dmg: { source: 'command' | 'exalt' | 'mixed' | 'passive' | 'none'; profile: string[] };
   provides: Strengths;
+  /** Effects in `provides` that only exist from an Enlighten level. They do not count for an account without dupes. */
+  unlocks?: Partial<Record<Mechanic, Invest>>;
   wants: Strengths;
   avoids: Mechanic[];
   /** Auto-battle friendliness, 1 (manual only) to 5 (plays itself). */

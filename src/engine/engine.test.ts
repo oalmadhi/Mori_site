@@ -158,6 +158,36 @@ describe('findTeams', () => {
     expect([...values].sort((a, b) => b - a)).toEqual(values);
   });
 
+  it('leaves out effects that need dupes on an account without them, and says who adds them', () => {
+    const gated = fixture();
+    const breaker = gated.units.find((item) => item.slug === 'breaker') as EngineUnit;
+    breaker.unlocks = { vulnerable: 'E1' };
+    const team = ['fang', 'breaker', 'healer', 'filler'];
+    const need = (invest: Context['invest']) => rateTeam(gated, team, { ...ctx, invest }, 'fang')?.breakdown.needs.find((item) => item.key === 'vulnerable');
+
+    const fresh = need('low');
+    expect(fresh?.level).toBe(0);
+    expect(fresh?.by).toEqual([]);
+    expect(fresh?.note).toBe('Breaker adds it at Enlighten 1');
+    const invested = need('high');
+    expect(invested?.level).toBe(1);
+    expect(invested?.by).toEqual(['Breaker']);
+    expect(invested?.note).toBeUndefined();
+
+    // Two members with the same lock share one sentence.
+    (gated.units.find((item) => item.slug === 'filler') as EngineUnit).provides = { vulnerable: 1 };
+    (gated.units.find((item) => item.slug === 'filler') as EngineUnit).unlocks = { vulnerable: 'E1' };
+    expect(need('low')?.note).toBe('Breaker and Filler add it at Enlighten 1');
+
+    // The same support without the lock counts on both accounts.
+    const open = rateTeam(fixture(), team, { ...ctx, invest: 'low' }, 'fang')?.breakdown.needs.find((item) => item.key === 'vulnerable');
+    expect(open?.level).toBe(1);
+    // A fresh account gets no credit for the locked effect in the member's reasons either.
+    const reasons = (invest: Context['invest']) => (rateTeam(gated, team, { ...ctx, invest }, 'fang')?.breakdown.reasons.breaker ?? []).join(' ');
+    expect(reasons('low')).not.toMatch(/Vulnerable/);
+    expect(reasons('high')).toMatch(/Vulnerable/);
+  });
+
   it('values a divine realm and auto-friendly units when asked to', () => {
     const plain = rateTeam(data, ['blade', 'hexer', 'battery', 'twin-a'], ctx);
     const divine = rateTeam(data, ['blade', 'hexer', 'battery', 'dawn'], ctx);
