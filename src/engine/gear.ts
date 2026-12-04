@@ -311,7 +311,6 @@ export function assignGear(data: EngineData, team: TeamResult, options: GearOpti
   const jobOf = (unit: EngineUnit): Job => (unit.slug === carry.slug ? 'carry' : unit === bot && !primordia ? 'keyflare' : 'support');
 
   const used = new Set(options.usedWheels ?? []);
-  const usedBudget = new Set(options.usedWheels ?? []);
   const gear = new Map<string, MemberGear>();
   const candidates = new Map<string, Candidate[]>();
   for (const unit of order) {
@@ -343,16 +342,28 @@ export function assignGear(data: EngineData, team: TeamResult, options: GearOpti
         used.add(pick.id);
         member.wheels.push(pick);
       }
-      const cheap = list.find((item) => !usedBudget.has(item.id) && isBudget(L.wheel.get(item.id)));
+    }
+  }
+  // The easier-to-get version: free and SR wheels only, drafted the same way. A wheel a teammate already
+  // has equipped is left alone, so swapping in any of these never puts one wheel on two Awakeners.
+  const usedBudget = new Set(options.usedWheels ?? []);
+  for (let round = 0; round < 2; round += 1) {
+    for (const unit of order) {
+      const member = gear.get(unit.slug) as MemberGear;
+      const own = new Set(member.wheels.map((pick) => pick.id));
+      const cheap = (candidates.get(unit.slug) ?? []).find(
+        (item) => !usedBudget.has(item.id) && (own.has(item.id) || !used.has(item.id)) && isBudget(L.wheel.get(item.id)),
+      );
       if (cheap) {
         usedBudget.add(cheap.id);
         member.budget.push({ id: cheap.id, why: L.wheel.get(cheap.id)?.availability === 'WELFARE' ? 'Free wheel' : 'SR wheel, easy to max' });
       }
     }
   }
+  // List only what differs from the main picks.
   for (const member of gear.values()) {
-    const same = member.budget.length === member.wheels.length && member.budget.every((pick, index) => pick.id === member.wheels[index]?.id);
-    if (same) member.budget = [];
+    const own = new Set(member.wheels.map((pick) => pick.id));
+    member.budget = member.budget.filter((pick) => !own.has(pick.id));
   }
 
   // Covenants: a Team Unique set only works for one wielder.

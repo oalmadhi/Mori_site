@@ -30,6 +30,13 @@ function expectGeared(team: TeamResult, ctx: Context) {
   expect(wheels).toHaveLength(8);
   expect(new Set(wheels).size).toBe(8);
   for (const id of wheels) expect(wheelIds.has(id)).toBe(true);
+  // The easier-to-get wheels are real alternatives: never a wheel somebody in the team already has equipped.
+  const budget = gear.members.flatMap((member) => member.budget.map((pick) => pick.id));
+  expect(new Set(budget).size).toBe(budget.length);
+  for (const id of budget) {
+    expect(wheelIds.has(id)).toBe(true);
+    expect(wheels).not.toContain(id);
+  }
   const unique = gear.members.map((member) => member.covenant?.id).filter((id) => id && covenantById.get(id)?.teamUnique);
   expect(new Set(unique).size).toBe(unique.length);
   for (const member of gear.members) {
