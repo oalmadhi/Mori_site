@@ -73,7 +73,9 @@ sources of that effect in the game.
 damage dealer earns it, and remove one that the engine and the community have both moved past. Damage dealer first,
 at most two Realms, and every substitute must also make a legal team. `npm run validate` checks all of that.
 
-**`modes.json` and `src/content/guides/`**: only when the patch notes changed a rule or a mode. Update the `updated` date.
+**`modes.json` and `src/content/guides/`**: when the patch notes changed a rule or a mode. The guides also name a few
+Awakeners by rating or auto score (the free first team, the best permanent picks). Search them for every Awakener whose
+rating moved. Update the `updated` date of what you touch.
 
 **`sources.json`**: set `checked` to today for every source you read.
 

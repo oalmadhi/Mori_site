@@ -8,15 +8,21 @@ import { compViews } from '../../../lib/comp-data';
 import { bestTeamPerLead } from '../../../lib/best-teams';
 import { MODES } from '../../../engine/score.ts';
 import type { ModeId, TeamResult } from '../../../engine/types.ts';
+import { AVAILABILITY_TONE, gameModeById } from '../../../lib/modes';
 import { href } from '../../../lib/url';
 
-const SECTIONS: { mode: ModeId; id: string; title: string; goal: string; advice: string }[] = [
+const CONFIRMED = { yes: 'confirmed', some: 'confirmed in part', no: 'not available', unknown: 'not confirmed' } as const;
+
+/** `pages`: the game modes each section covers, for the "what the game confirms" line. */
+const SECTIONS: { mode: ModeId; id: string; title: string; goal: string; advice: string; pages: string[] }[] = [
   {
     mode: 'farm',
     id: 'farming',
     title: 'Daily farming and dungeons',
     goal: 'Clear repeat stages fast with no input.',
-    advice: 'Speed matters more than safety here. Pick a damage dealer who hits every enemy and whose damage does not depend on card order.',
+    advice:
+      'Speed matters more than safety here. Pick a damage dealer who hits every enemy and whose damage does not depend on card order. Once a stage offers Reenact, use that instead: it skips the fight.',
+    pages: ['dungeons', 'verboten-covenant'],
   },
   {
     mode: 'story',
@@ -24,20 +30,23 @@ const SECTIONS: { mode: ModeId; id: string; title: string; goal: string; advice:
     title: 'Story and Investigation',
     goal: 'Get through chapters and Investigation runs without watching every turn.',
     advice: 'Fights are short to medium. A team with some shields or healing saves you from restarts when the AI plays a poor hand.',
+    pages: ['investigation'],
   },
   {
     mode: 'endgame',
     id: 'd-tide',
     title: 'D-Tide',
-    goal: 'Clear the lower Threat Levels of each Zone on auto and save your attention for the hard ones.',
+    goal: 'Let the lower Threat Levels play themselves and save your attention for the hard ones.',
     advice: 'Long boss fights punish mistakes, so sustain and passive damage matter most. Expect to play the top Threat Levels by hand.',
+    pages: ['d-tide'],
   },
   {
     mode: 'boss',
     id: 'raids',
     title: 'Events and raids',
-    goal: 'Farm event stages and take daily raid attempts with little effort.',
+    goal: 'Farm event stages and take raid attempts with little effort.',
     advice: 'One big target over many turns. Teams whose buffs and debuffs apply by themselves keep most of their damage on auto.',
+    pages: ['events', 'raids'],
   },
 ];
 
@@ -55,7 +64,11 @@ const sections = SECTIONS.map((section) => {
     .sort((a, b) => (b.rating?.result.score ?? 0) - (a.rating?.result.score ?? 0))
     .map((row) => row.view);
   const leads = new Set(curated.map((view) => view.lead));
-  return { ...section, curated, engine: enginePicks(section.mode, false, 6, leads), free: enginePicks(section.mode, true, 3, new Set()) };
+  const inGame = section.pages.flatMap((id) => {
+    const mode = gameModeById.get(id);
+    return mode ? [mode] : [];
+  });
+  return { ...section, curated, inGame, engine: enginePicks(section.mode, false, 6, leads), free: enginePicks(section.mode, true, 3, new Set()) };
 });
 const total = new Set(sections.flatMap((section) => section.curated.map((view) => view.comp.id))).size;
 ---
@@ -101,6 +114,11 @@ const total = new Set(sections.flatMap((section) => section.curated.map((view) =
       <a class="link" href={href('/about/#auto')}>How we score it</a>
     </div>
   </div>
+  <div class="callout mt-3">
+    <strong>Check the stage for the Auto Battle button first.</strong> The official notes say Auto Battle works in "many stages" and do
+    not list them, so each mode below shows what is confirmed. Nothing is lost either way: a team that plays itself is also the
+    easiest team to play by hand.
+  </div>
 
   <nav class="mt-4 flex flex-wrap gap-2" aria-label="Modes">
     {sections.map((section) => <a class="chip" href={`#${section.id}`}>{section.title}</a>)}
@@ -113,6 +131,17 @@ const total = new Set(sections.flatMap((section) => section.curated.map((view) =
         <p class="mt-1 max-w-3xl text-[0.9rem] text-muted">
           <span class="font-semibold text-text">{section.goal}</span> {section.advice}
         </p>
+        {section.inGame.length > 0 && (
+          <ul class="mt-2 flex flex-wrap gap-x-5 gap-y-1 text-[0.8rem] text-faint">
+            {section.inGame.map((mode) => (
+              <li>
+                <a class="link" href={href(`/modes/${mode.id}/`)}>{mode.name}</a>: Auto Battle{' '}
+                <span class:list={['font-semibold', AVAILABILITY_TONE[mode.auto.battle]]}>{CONFIRMED[mode.auto.battle]}</span>, Reenact{' '}
+                <span class:list={['font-semibold', AVAILABILITY_TONE[mode.auto.sweep]]}>{CONFIRMED[mode.auto.sweep]}</span>
+              </li>
+            ))}
+          </ul>
+        )}
         {section.curated.length > 0 && (
           <div class="mt-3 grid gap-3 md:grid-cols-2 xl:grid-cols-3">
             {section.curated.map((view) => (
