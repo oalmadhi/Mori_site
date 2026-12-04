@@ -68,7 +68,7 @@ import { href } from '../../lib/url';
                 <p class="text-[0.9rem] text-muted">{mode.summary}</p>
                 <ul class="flex flex-wrap gap-1.5">
                   <li class="chip">{RULESET_SHORT[mode.ruleset]}</li>
-                  {mode.cost && <li class="chip">{mode.cost.replace(/\.$/, '')}</li>}
+                  {mode.cost && <li class="chip max-w-full rounded-xl whitespace-normal">{mode.cost.replace(/\.$/, '')}</li>}
                 </ul>
                 <dl class="mt-auto grid grid-cols-2 gap-x-4 border-t border-line pt-2.5 text-[0.8rem]">
                   <div>
