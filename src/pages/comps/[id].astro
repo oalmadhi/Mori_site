@@ -33,6 +33,8 @@ const easyToGet = (slug: string) => {
 const recheck = changedAmong(view.slugs);
 const teamAuto = primary.result.breakdown.auto;
 const autoWord = AUTO_LABEL[Math.max(1, Math.min(5, Math.round(teamAuto)))];
+/** The advice must agree with the label: a team rated "Fine on auto" or better works there, just not as well. */
+const autoWorks = Math.round(teamAuto) >= 3;
 const related = compViews
   .filter((other) => other.comp.id !== comp.id)
   .map((other) => ({ other, shared: other.slugs.filter((slug) => view.slugs.includes(slug)).length, sameLead: other.lead === view.lead }))
@@ -200,8 +202,19 @@ const sections = [
         </div>
       ) : (
         <p class="callout mt-3">
-          <strong>Play this one by hand.</strong> Our auto estimate for this team is {teamAuto.toFixed(1)} of 5 ({autoWord}). For teams
-          that play themselves, see the <a class="link" href={href('/comps/auto/')}>auto comps</a>.
+          {
+            autoWorks ? (
+              <>
+                <strong>Better by hand.</strong> Auto-battle will not follow the steps above. Our auto estimate for this team is{' '}
+                {teamAuto.toFixed(1)} of 5 ({autoWord}): expect it to manage easier fights, with weaker turns.
+              </>
+            ) : (
+              <>
+                <strong>Play this one by hand.</strong> Our auto estimate for this team is {teamAuto.toFixed(1)} of 5 ({autoWord}).
+              </>
+            )
+          }{' '}
+          For teams built to play themselves, see the <a class="link" href={href('/comps/auto/')}>auto comps</a>.
         </p>
       )
     }
