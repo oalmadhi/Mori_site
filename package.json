@@ -15,6 +15,7 @@
     "check": "astro check",
     "test": "vitest run",
     "sync": "node scripts/sync-skeydb.mjs",
+    "sync:news": "node scripts/sync-news.mjs",
     "calibrate": "node scripts/calibrate.mjs",
     "validate": "node scripts/validate-data.mjs",
     "links": "node scripts/check-links.mjs",

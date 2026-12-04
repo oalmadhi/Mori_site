@@ -10,6 +10,7 @@ npm run dev          # local site at http://localhost:4321/Mori_site/
 npm run verify       # validate data, run tests, type-check, build, check links. Run before every commit.
 npm run validate     # data checks only. Errors block a deploy, warnings are the review list.
 npm run sync -- --source <SKeyDB checkout>   # pull game facts (the workflow does this four times a day)
+npm run sync:news    # pull official headlines from the Steam Web API (the same workflow does this)
 npm run calibrate    # refresh the 0-100 "fit" scale. Run after changing ratings, profiles, comps or engine weights.
 npm run review       # what changed in the game since the last editorial review
 npm run review:mark  # record that every opinion was checked against today's data
@@ -24,6 +25,7 @@ not depend on `import.meta.env` or any framework.
 | Path | What | Who changes it |
 | --- | --- | --- |
 | `src/data/game/`, `public/assets/game/` | Game facts and images, converted from SKeyDB | Only `scripts/sync-skeydb.mjs`. Never edit by hand. |
+| `src/data/game/news.json` | Official headlines (title, date, link) from the Steam Web API | Only `scripts/sync-news.mjs` |
 | `src/data/knowledge/` | Our analysis: `profiles.json`, `ratings.json`, `comps.json`, `modes.json`, `rules.json`, `glossary.json`, `sources.json` | People, through review |
 | `src/data/knowledge/calibration.json`, `reviewed.json` | Written by `npm run calibrate` and `npm run review:mark` | Scripts only |
 | `src/content/guides/*.md` | Written guides | People |

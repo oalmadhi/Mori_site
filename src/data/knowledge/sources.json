@@ -14,7 +14,7 @@
     "url": "https://store.steampowered.com/app/3052450/",
     "kind": "official",
     "license": "Official announcements",
-    "use": "Patch notes and maintenance notices. We use them to spot new versions and to confirm how modes and auto-battle work.",
+    "use": "Patch notes and maintenance notices. We use them to confirm how modes and auto-battle work. The latest official headlines on the home page come from the Steam Web API, four times a day, as titles and links only.",
     "checked": "2026-12-04"
   },
   {

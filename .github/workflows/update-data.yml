@@ -1,8 +1,9 @@
 # Keeps the game facts current without anyone touching the repository.
 #
-# Four times a day this pulls the SKeyDB open data export, converts it to this site's own format and, when
-# something changed, checks the whole site and commits the new facts. Then the site is rebuilt and published,
-# changed or not, so banners, events and the D-Tide season on the home page are never more than a few hours old.
+# Four times a day this pulls the SKeyDB open data export and the official news headlines from the Steam Web
+# API, converts them to this site's own format and, when something changed, checks the whole site and commits
+# the new facts. Then the site is rebuilt and published, changed or not, so banners, events and the D-Tide
+# season on the home page are never more than a few hours old.
 #
 # Only facts move here. Ratings, write-ups and comps change through the weekly review.
 name: Update game data
@@ -51,6 +52,8 @@ jobs:
         run: |
           set -o pipefail
           node scripts/sync-skeydb.mjs --source "$RUNNER_TEMP/skeydb" 2>&1 | tee "$RUNNER_TEMP/sync.log"
+          # Official announcement headlines from the Steam Web API. A Steam outage leaves the old list in place.
+          node scripts/sync-news.mjs 2>&1 | tee -a "$RUNNER_TEMP/sync.log"
           if [ -n "$(git status --porcelain -- src/data/game public/assets/game)" ]; then
             echo "changed=true" >> "$GITHUB_OUTPUT"
           else
@@ -68,7 +71,12 @@ jobs:
         if: steps.sync.outputs.changed == 'true'
         run: |
           version=$(node -p "require('./src/data/game/meta.json').gameDataVersion")
-          { echo "Sync game data $version"; echo; cat "$RUNNER_TEMP/sync.log"; } > "$RUNNER_TEMP/message.txt"
+          if [ -z "$(git status --porcelain -- src/data/game public/assets/game | grep -v 'src/data/game/news.json$' || true)" ]; then
+            subject="Update official news headlines"
+          else
+            subject="Sync game data $version"
+          fi
+          { echo "$subject"; echo; cat "$RUNNER_TEMP/sync.log"; } > "$RUNNER_TEMP/message.txt"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -- src/data/game public/assets/game src/data/knowledge/calibration.json

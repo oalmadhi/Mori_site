@@ -10,6 +10,7 @@ mode, meta team comps with setup steps, auto-battle comps and a line-up builder 
 | Layer | Where | Updated by |
 | --- | --- | --- |
 | Game facts (kits, wheels, covenants, posses, D-Tide seasons, banners) | `src/data/game/` | The "Update game data" workflow, four times a day, from [SKeyDB](https://github.com/dansa/SKeyDB) open data |
+| Official news headlines | `src/data/game/news.json` | The same workflow, from the Steam Web API. Headline, date and link only |
 | Our analysis (profiles, ratings, comps, mode notes, guides) | `src/data/knowledge/`, `src/content/guides/` | People, through the weekly review |
 | Recommendation engine | `src/engine/` | Code, covered by tests |
 | Site | `src/pages/`, `src/components/` | Astro static build, published to GitHub Pages |
@@ -24,6 +25,7 @@ npm install
 npm run dev          # local site at http://localhost:4321/Mori_site/
 npm run verify       # validate data, run tests, type-check, build, check links
 npm run sync         # pull game data from a SKeyDB checkout (see below)
+npm run sync:news    # pull the latest official headlines from the Steam Web API
 npm run review       # what changed in the game since the last editorial review
 npm run recommend -- mouchette --mode endgame   # ask the engine from a terminal
 ```

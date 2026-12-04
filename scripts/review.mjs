@@ -72,6 +72,10 @@ const collect = (key, types) => [...new Set(log.flatMap((entry) => entry[key]).f
 const newGear = collect('added', ['wheel', 'covenant', 'posse']);
 const removed = collect('removed', ['awakener', 'wheel', 'covenant', 'posse']);
 
+// Official posts since the last review that may change how the game plays.
+const lastReview = reviewed.updated ? Date.parse(reviewed.updated) : 0;
+const posts = game('news.json').filter((item) => item.kind === 'update' && Date.parse(item.date) >= lastReview);
+
 const seasons = game('dzone.json').seasons;
 const season = seasons.find((item) => Date.parse(item.start) <= today && today <= Date.parse(item.end));
 const nextSeason = seasons.find((item) => Date.parse(item.start) > today);
@@ -109,6 +113,7 @@ const liveBanners = (timeline.banners ?? []).filter(live);
 const soonBanners = (timeline.banners ?? []).filter(soon);
 if (liveBanners.length) moved.push(`Banners now: ${liveBanners.map(bannerLine).join('. ')}.`);
 if (soonBanners.length) moved.push(`Banners starting soon: ${soonBanners.map((banner) => `${bannerLine(banner)} on ${day(banner.start)}`).join('. ')}.`);
+if (posts.length) moved.push(`Official posts since the last review: ${posts.slice(0, 6).map((item) => `[${plain(item.title)}](${item.url})`).join(', ')}.`);
 if (newGear.length) moved.push(`New gear the builder already uses: ${list(newGear)}.`);
 if (removed.length) moved.push(`Removed upstream: ${list(removed)}.`);
 if (log.length) moved.push(`${log.length} fact update${log.length === 1 ? '' : 's'} published since the last review.`);

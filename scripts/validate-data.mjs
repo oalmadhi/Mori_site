@@ -241,6 +241,18 @@ check(
   z.looseObject({ gameDataVersion: z.string(), added: z.array(z.object({ type: z.string(), id: z.string(), name: z.string() })), removed: z.array(z.any()), changed: z.array(z.any()) }),
   (item) => item?.gameDataVersion,
 );
+check(
+  'news item',
+  load(game, 'news.json'),
+  z.strictObject({
+    id: z.string().regex(/^\d{6,24}$/),
+    title: text.max(140),
+    date: z.iso.datetime(),
+    url: z.string().regex(/^https:\/\/(?:steamstore-a\.akamaihd\.net\/news\/externalpost\/steam_community_announcements\/\d{6,24}|store\.steampowered\.com\/news\/app\/\d+)$/),
+    kind: z.enum(['update', 'news']),
+  }),
+  (item) => item?.id,
+);
 const upstreamAge = meta.upstream?.generatedAt ? (now - Date.parse(meta.upstream.generatedAt)) / 86_400_000 : undefined;
 if (upstreamAge !== undefined && upstreamAge > 45) warn(`game data was last exported upstream ${Math.round(upstreamAge)} days ago: check that SKeyDB is still maintained`);
 

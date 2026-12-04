@@ -9,6 +9,7 @@ import metaJson from '../data/game/meta.json';
 import dzoneJson from '../data/game/dzone.json';
 import timelineJson from '../data/game/timeline.json';
 import changesJson from '../data/game/changes.json';
+import newsJson from '../data/game/news.json';
 import type {
   AwakenerDetail,
   AwakenerLite,
@@ -42,6 +43,17 @@ export interface ChangeEntry {
   changed: { type: string; id: string; name: string }[];
 }
 export const changes = changesJson as unknown as ChangeEntry[];
+
+/** An official announcement on Steam. Headline and link only: the text stays on Steam. */
+export interface NewsItem {
+  id: string;
+  title: string;
+  date: string;
+  url: string;
+  /** `update`: maintenance notes, version previews and other posts that change how the game plays. */
+  kind: 'update' | 'news';
+}
+export const news = newsJson as unknown as NewsItem[];
 
 const detailModules = import.meta.glob<{ default: AwakenerDetail }>('../data/game/awakeners/*.json', { eager: true });
 const details = new Map<string, AwakenerDetail>();

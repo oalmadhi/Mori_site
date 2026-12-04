@@ -203,7 +203,7 @@ function ownerBonus(posse: EnginePosse, owner: EngineUnit): string {
   return bonus ? `${owner.name}'s own Posse. Bonus: ${bonus}` : `${owner.name}'s own Posse`;
 }
 
-function choosePosse(data: EngineData, L: Lookup, team: TeamResult, units: EngineUnit[], carry: EngineUnit, taken: Set<string> | undefined) {
+function choosePosse(data: EngineData, team: TeamResult, units: EngineUnit[], carry: EngineUnit, taken: Set<string> | undefined) {
   const needs = team.breakdown.needs;
   const realms = new Set(units.map((unit) => unit.realm as string));
   const vulnGap = (1 - needLevel(needs, 'vulnerable')) * vulnerableBenefit(carry.dmg);
@@ -382,7 +382,7 @@ export function assignGear(data: EngineData, team: TeamResult, options: GearOpti
   }
 
   // Posse.
-  const rankedPosses = choosePosse(data, L, team, units, carry, options.usedPosses);
+  const rankedPosses = choosePosse(data, team, units, carry, options.usedPosses);
   const posse = rankedPosses[0];
   const posseAlts = rankedPosses.slice(1, 3).map(({ id, why }) => ({ id, why }));
 

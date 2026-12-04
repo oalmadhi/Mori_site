@@ -28,7 +28,7 @@ equip, and how to play the team, for every mode, and stay current without anyone
 | Source | Kind | How it is used |
 | --- | --- | --- |
 | [SKeyDB](https://github.com/dansa/SKeyDB) open data export | Game facts, CC BY-NC-SA 4.0 | Everything factual: kits, wheels, Covenants, Posses, keywords, D-Tide seasons and bosses, banners, events, images. Synced four times a day. |
-| Official notes on [Steam](https://store.steampowered.com/news/app/3052450) | Official | The only basis for calling a rule or feature "confirmed" |
+| Official notes on [Steam](https://store.steampowered.com/news/app/3052450) | Official | The only basis for calling a rule or feature "confirmed". The Steam Web API also supplies the headlines on the home page, four times a day: title, date and link only. |
 | Mythag Library, Kaiden.gg | Community references, all rights reserved | Signals for our blended ratings and a check on which teams players run. Read, credited and linked. Never copied. |
 | Morimens Wiki (Fandom) | Community reference | Cross-check for names and basic rules |
 
@@ -49,6 +49,8 @@ weekly: compare kits with the last review ──► short issue "what needs a de
 
 - `update-data.yml` runs at 01:23, 07:23, 13:23 and 19:23 UTC (the game resets at 01:00 UTC). It always rebuilds, so
   banners and the D-Tide season on the home page are never more than a few hours old.
+- The same run fetches the official headlines from Steam. Posts about maintenance, patches and version previews are
+  marked as updates and listed in the weekly review. If Steam cannot be reached, the old headlines stay and the run goes on.
 - A new Awakener shows up within hours with complete facts. Until someone writes about them, the engine estimates their
   role from their cards, and their page and the tier list say that a review is pending.
 - When a patch changes an existing kit, the card text updates at once and the page says our rating is being re-checked.

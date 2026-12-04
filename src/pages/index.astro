@@ -7,7 +7,7 @@ import DtideSeason from '../components/DtideSeason.astro';
 import Icon from '../components/Icon.astro';
 import TeamRow from '../components/TeamRow.astro';
 import { bestTeamPerLead } from '../lib/best-teams';
-import { awakeners, meta, timeline, wheels } from '../lib/game';
+import { awakeners, meta, news, timeline, wheels } from '../lib/game';
 import { compViews } from '../lib/comp-data';
 import { TIERS, ratings } from '../lib/knowledge';
 import { badgeTier } from '../lib/tiers';
@@ -197,6 +197,28 @@ const GUIDES = [
         </p>
       </div>
     </div>
+    {
+      news.length > 0 && (
+        <div class="card mt-3 p-4">
+          <div class="mb-2.5 flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="text-[0.95rem] font-bold">Official news</h3>
+            <a class="link text-[0.8rem]" href="https://store.steampowered.com/news/app/3052450" rel="noopener">All posts on Steam</a>
+          </div>
+          <ul class="grid gap-x-6 gap-y-1.5 text-[0.86rem] md:grid-cols-2">
+            {news.slice(0, 6).map((item) => (
+              <li class="flex items-baseline gap-2.5">
+                <span class="w-[3.4rem] flex-none text-[0.76rem] text-faint">{formatDateShort(item.date)}</span>
+                <span class="min-w-0">
+                  <a class="link" href={item.url} rel="noopener">{item.title}</a>
+                  {item.kind === 'update' && <span class="ml-1.5 rounded bg-panel-3 px-1.5 py-0.5 text-[0.66rem] font-bold uppercase tracking-wide text-accent-strong">Update</span>}
+                </span>
+              </li>
+            ))}
+          </ul>
+          <p class="mt-2.5 text-[0.76rem] text-faint">Headlines from the developer's Steam announcements. Each link opens the full post on Steam.</p>
+        </div>
+      )
+    }
   </section>
 
   <section class="mt-7" aria-labelledby="explore-title">
