@@ -68,7 +68,9 @@ const sections = SECTIONS.map((section) => {
     const mode = gameModeById.get(id);
     return mode ? [mode] : [];
   });
-  return { ...section, curated, inGame, engine: enginePicks(section.mode, false, 6, leads), free: enginePicks(section.mode, true, 3, new Set()) };
+  // A curated comp without limited Awakeners is already the free answer for its damage dealer.
+  const freeLeads = new Set(curated.filter((view) => view.limited === 0).map((view) => view.lead));
+  return { ...section, curated, inGame, engine: enginePicks(section.mode, false, 6, leads), free: enginePicks(section.mode, true, 3, freeLeads) };
 });
 const total = new Set(sections.flatMap((section) => section.curated.map((view) => view.comp.id))).size;
 ---

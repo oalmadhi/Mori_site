@@ -25,9 +25,10 @@ const { view } = Astro.props;
 const { comp, primary } = view;
 const lead = awakenerBySlug.get(view.lead);
 const RULESET_LABEL = { faded: 'Faded Legacy rules', astral: 'Astral Reign rules', any: 'Any ruleset' } as const;
-const isFree = (slug: string) => {
+/** Label for a substitute that needs no limited banner: given by the game, or always in the standard pool. */
+const easyToGet = (slug: string) => {
   const availability = awakenerBySlug.get(slug)?.availability;
-  return availability === 'PERMANENT' || availability === 'WELFARE';
+  return availability === 'PERMANENT' || availability === 'WELFARE' ? AVAILABILITY_LABEL[availability] : undefined;
 };
 const recheck = changedAmong(view.slugs);
 const teamAuto = primary.result.breakdown.auto;
@@ -140,7 +141,7 @@ const sections = [
                           </a>
                           <span class="min-w-0 text-[0.8rem] leading-snug">
                             <a class="font-semibold hover:text-accent-strong" href={href(`/awakeners/${other.slug}/`)}>{other.name}</a>
-                            {isFree(other.slug) && <span class="ml-1 text-[0.68rem] font-semibold uppercase tracking-wide text-good">Free</span>}
+                            {easyToGet(other.slug) && <span class="ml-1 text-[0.68rem] font-semibold uppercase tracking-wide text-good">{easyToGet(other.slug)}</span>}
                             {sub.note && <span class="block text-[0.76rem] text-muted">{sub.note}</span>}
                           </span>
                         </li>
@@ -173,6 +174,9 @@ const sections = [
 
   <section id="play" class="mt-6 scroll-mt-20">
     <h2 class="section-title">How to play it</h2>
+    <p class="mt-1 text-[0.88rem] text-muted">
+      Card numbers on this page are for skill level 6, the top level. At lower levels the cards do the same thing with smaller numbers.
+    </p>
     <ol class="mt-3 grid gap-2.5">
       {
         comp.howTo.map((step, index) => (
