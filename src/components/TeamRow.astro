@@ -24,7 +24,7 @@ const lead = awakenerBySlug.get(team.carry);
 <article class="flex flex-wrap items-center gap-x-3 gap-y-2 rounded-xl border border-line bg-panel-2 p-2.5">
   <FitRing fit={team.fit} size="sm" label={false} />
   <div class="min-w-0 flex-1 basis-[11rem]">
-    <p class="truncate text-[0.9rem] font-bold leading-tight">{title ?? lead?.displayName ?? team.carry}</p>
+    <p class="text-[0.9rem] font-bold leading-tight">{title ?? lead?.displayName ?? team.carry}</p>
     <p class="mt-0.5 flex flex-wrap gap-x-2 text-[0.72rem] text-faint">
       <span>{team.breakdown.realm.label}</span>
       {showAuto && <span>Auto {team.breakdown.auto.toFixed(1)} of 5</span>}

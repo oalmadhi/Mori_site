@@ -1,7 +1,7 @@
 /** Engine searches that pages run at build time. Results are cached, since several pages ask the same question. */
-import { findTeamsPrepared } from '../engine/recommend.ts';
+import { defaultLead, findTeamsPrepared } from '../engine/recommend.ts';
 import { MODES, carryValue, prepare, type Prepared } from '../engine/score.ts';
-import type { Context, ModeId, TeamResult } from '../engine/types.ts';
+import type { Context, ModeId, PartnerResult, TeamResult } from '../engine/types.ts';
 import { engineData } from './engine-data';
 
 export const FREE_POOL = engineData.units
@@ -60,6 +60,38 @@ export function bestTeamFor(slug: string, mode: ModeId, options: { auto?: boolea
   const team = findTeamsPrepared(prepared(modeContext(mode, auto)), { locked: [slug], carry: options.lead, pool, limit: 1 }).teams[0];
   unitCache.set(key, team);
   return team;
+}
+
+export interface UnitTeams {
+  mode: ModeId;
+  /** Best team that includes the Awakener. */
+  team: TeamResult;
+  /** Best partners, strongest first. Members of the best team come first. */
+  partners: PartnerResult[];
+  /** Best team when every partner must be free or permanent. Missing when it is the same team. */
+  free?: TeamResult;
+}
+
+const teamsCache = new Map<string, UnitTeams | undefined>();
+
+/** Everything an Awakener page shows about teams for one mode. Damage dealers lead, supports get the best damage dealer. */
+export function teamsFor(slug: string, mode: ModeId): UnitTeams | undefined {
+  const key = `${slug}|${mode}`;
+  if (teamsCache.has(key)) return teamsCache.get(key);
+  const ctx = modeContext(mode);
+  const P = prepared(ctx);
+  const carry = defaultLead(engineData, [slug], ctx);
+  const found = findTeamsPrepared(P, { locked: [slug], carry, limit: 1 });
+  const team = found.teams[0];
+  let out: UnitTeams | undefined;
+  if (team) {
+    const pool = [...new Set([...FREE_POOL, slug])];
+    const free = findTeamsPrepared(P, { locked: [slug], carry, pool, limit: 1 }).teams[0];
+    const same = free && [...free.members].sort().join() === [...team.members].sort().join();
+    out = { mode, team, partners: found.partners.filter((partner) => partner.slug !== slug).slice(0, 8), free: same ? undefined : free };
+  }
+  teamsCache.set(key, out);
+  return out;
 }
 
 /** Builder link with a team loaded. */

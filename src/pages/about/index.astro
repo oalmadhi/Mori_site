@@ -1,0 +1,279 @@
+---
+/** Sources and method: where every fact comes from, how ratings and recommendations are made, and what we do not know. */
+import Base from '../../layouts/Base.astro';
+import Icon from '../../components/Icon.astro';
+import { changes, meta } from '../../lib/game';
+import { comps, profiles, ratings, sources } from '../../lib/knowledge';
+import { MODE_LIST, TUNING } from '../../engine/score.ts';
+import { formatDate } from '../../lib/labels';
+import { SITE } from '../../site.config';
+import { href } from '../../lib/url';
+
+const KIND_LABEL = { data: 'Game data', official: 'Official', reference: 'Reference' } as const;
+const rated = Object.keys(ratings).length;
+const confidence = { high: 0, medium: 0, low: 0 };
+for (const rating of Object.values(ratings)) confidence[rating.confidence] += 1;
+const recent = changes.slice(0, 5);
+const sections = [
+  { id: 'sources', label: 'Sources' },
+  { id: 'updates', label: 'How it stays current' },
+  { id: 'ratings', label: 'How we rate' },
+  { id: 'builder', label: 'How the builder works' },
+  { id: 'auto', label: 'Auto-battle estimate' },
+  { id: 'limits', label: 'What we do not know' },
+  { id: 'credits', label: 'Licences and credits' },
+];
+---
+
+<Base
+  title="Sources and method"
+  description={`Where ${SITE.name} gets its Morimens data, how the tier list is blended, how the line-up builder scores teams, and what the auto-battle estimate means.`}
+>
+  <header class="mb-5">
+    <p class="eyebrow">About</p>
+    <h1 class="page-title mt-1">Sources and method</h1>
+    <p class="prose-guide mt-2">
+      {SITE.name} is an unofficial fan site. It is free, has no ads and does no tracking. Facts come from open game data. Ratings and
+      team advice are our own work, and this page shows how they are made so you can judge them.
+    </p>
+    <nav class="mt-3 flex flex-wrap gap-1.5" aria-label="On this page">
+      {sections.map((section) => <a class="chip" href={`#${section.id}`}>{section.label}</a>)}
+    </nav>
+  </header>
+
+  <section id="sources" class="scroll-mt-20">
+    <h2 class="section-title mb-3">Sources</h2>
+    <div class="card overflow-x-auto">
+      <table class="table min-w-[38rem]">
+        <thead>
+          <tr><th>Source</th><th>Type</th><th>What we use it for</th><th>Licence</th></tr>
+        </thead>
+        <tbody>
+          {
+            sources.map((source) => (
+              <tr>
+                <td class="whitespace-nowrap font-semibold">
+                  <a class="link" href={source.url} rel="noopener">{source.name}</a>
+                </td>
+                <td class="whitespace-nowrap text-muted">{KIND_LABEL[source.kind]}</td>
+                <td class="text-muted">{source.use}</td>
+                <td class="whitespace-nowrap text-muted">{source.license}</td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+    <p class="mt-2 text-[0.84rem] text-muted">
+      Reference sites are all rights reserved. We read them the way a player would, to check our own conclusions. We do not copy
+      their text, their lists or their data, and we link to them so you can read the originals.
+    </p>
+  </section>
+
+  <section id="updates" class="mt-8 scroll-mt-20">
+    <h2 class="section-title mb-3">How it stays current</h2>
+    <div class="grid gap-3 md:grid-cols-3">
+      <div class="card p-4">
+        <p class="eyebrow">Facts: automatic</p>
+        <p class="mt-2 text-[0.9rem] text-muted">
+          Every day the site pulls the latest open game data, checks it for errors and republishes. New Awakeners, wheels and balance
+          changes appear without anyone touching the site.
+        </p>
+      </div>
+      <div class="card p-4">
+        <p class="eyebrow">Opinions: reviewed</p>
+        <p class="mt-2 text-[0.9rem] text-muted">
+          Tier ratings, comps and written advice never change by themselves. When game data changes, the affected pages are flagged
+          and a person approves the update.
+        </p>
+      </div>
+      <div class="card p-4">
+        <p class="eyebrow">Right now</p>
+        <dl class="mt-2 grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-[0.86rem]">
+          <dt class="text-faint">Game data</dt>
+          <dd class="font-semibold">{meta.gameDataVersion}</dd>
+          <dt class="text-faint">Data built</dt>
+          <dd>{formatDate(meta.upstream.generatedAt)}</dd>
+          <dt class="text-faint">Awakeners</dt>
+          <dd>{meta.counts.awakeners}</dd>
+          <dt class="text-faint">Wheels</dt>
+          <dd>{meta.counts.wheels}</dd>
+        </dl>
+      </div>
+    </div>
+    {
+      recent.length > 0 && (
+        <div class="card mt-3 p-4">
+          <p class="eyebrow mb-2">Latest data changes</p>
+          <ul class="grid gap-2 text-[0.88rem] text-muted">
+            {recent.map((entry) => (
+              <li>
+                <span class="font-semibold text-text">{entry.gameDataVersion}</span>
+                {entry.upstreamGeneratedAt && <span class="text-faint"> · {formatDate(entry.upstreamGeneratedAt)}</span>}
+                {entry.added.length > 0 && <span> · Added: {entry.added.slice(0, 8).map((item) => item.name).join(', ')}{entry.added.length > 8 ? ` and ${entry.added.length - 8} more` : ''}</span>}
+                {entry.changed.length > 0 && <span> · Changed: {entry.changed.slice(0, 8).map((item) => item.name).join(', ')}{entry.changed.length > 8 ? ` and ${entry.changed.length - 8} more` : ''}</span>}
+              </li>
+            ))}
+          </ul>
+        </div>
+      )
+    }
+  </section>
+
+  <section id="ratings" class="mt-8 scroll-mt-20">
+    <h2 class="section-title mb-3">How we rate Awakeners</h2>
+    <div class="prose-guide">
+      <p>
+        The <a href={href('/tier-list/')}>tier list</a> rates {rated} Awakeners from S to D. Each rating is a blend of two things: what
+        the community's tier lists say, and our own reading of the kit.
+      </p>
+      <ul>
+        <li><strong>Separate jobs.</strong> An Awakener is rated as a main damage dealer and as a support, each on its own. A great support is not a bad carry, it is simply not a carry.</li>
+        <li><strong>Separate modes.</strong> Story and D-Tide get their own ratings, because short fights and long boss fights reward different kits.</li>
+        <li><strong>Dupe tags.</strong> When a rating only holds at a certain dupe level, the tile carries a tag such as E2 or OE. With fewer copies, expect about one tier lower.</li>
+        <li><strong>Agreement.</strong> Every rating records how closely our sources agree: {confidence.high} high, {confidence.medium} medium, {confidence.low} low. Low agreement is marked with a question mark.</li>
+      </ul>
+      <p>
+        We store only our blended result. The original lists stay on the sites that made them, linked in the table above.
+      </p>
+    </div>
+  </section>
+
+  <section id="builder" class="mt-8 scroll-mt-20">
+    <h2 class="section-title mb-3">How the line-up builder works</h2>
+    <div class="prose-guide">
+      <p>
+        The <a href={href('/builder/')}>builder</a> does not look teams up in a list. For the Awakeners you pick, it scores every legal
+        team of four, usually ten to sixteen thousand of them, and shows the best. A team is legal when it uses two realms at most and
+        does not pair two versions of the same character.
+      </p>
+      <p>Each team gets points in six parts:</p>
+    </div>
+    <div class="mt-3 grid gap-3 md:grid-cols-2 xl:grid-cols-3">
+      <div class="card p-4">
+        <p class="eyebrow">1. Power</p>
+        <p class="mt-2 text-[0.9rem] text-muted">The damage dealer's rating for the mode, plus a smaller share for each support's rating. In D-Tide, Awakeners of the season's Realm Ring get a small bonus.</p>
+      </div>
+      <div class="card p-4">
+        <p class="eyebrow">2. Coverage</p>
+        <p class="mt-2 text-[0.9rem] text-muted">Does the team have Vulnerable, Weakness, a Keyflare source, enough shields and healing for the mode, and help with Aliemus, Arithmetica and cards?</p>
+      </div>
+      <div class="card p-4">
+        <p class="eyebrow">3. Synergy</p>
+        <p class="mt-2 text-[0.9rem] text-muted">Each kit has things it wants, such as Poison stacks or STR. The team scores by the share of the damage dealer's wants the others deliver, up to {TUNING.synergyCap} points.</p>
+      </div>
+      <div class="card p-4">
+        <p class="eyebrow">4. Realm</p>
+        <p class="mt-2 text-[0.9rem] text-muted">Pure teams, divine realms and Chaos symbiosis add points, following the game's own realm rules.</p>
+      </div>
+      <div class="card p-4">
+        <p class="eyebrow">5. Auto-battle</p>
+        <p class="mt-2 text-[0.9rem] text-muted">Only when the Auto-battle switch is on. Teams that play themselves gain points and kits that need planning lose them.</p>
+      </div>
+      <div class="card p-4">
+        <p class="eyebrow">6. Conflicts</p>
+        <p class="mt-2 text-[0.9rem] text-muted">Points come off when one member's kit works against another's.</p>
+      </div>
+    </div>
+    <h3 class="mb-2 mt-5 text-[0.98rem] font-bold">What each mode weighs</h3>
+    <div class="card overflow-x-auto">
+      <table class="table min-w-[44rem]">
+        <thead>
+          <tr>
+            <th>Mode</th><th>Damage dealer</th><th>Vulnerable</th><th>Weakness</th><th>Keyflare</th><th>Sustain</th><th>Resources</th><th>Area damage</th><th>Single target</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            MODE_LIST.map((mode) => (
+              <tr>
+                <td class="whitespace-nowrap font-semibold">{mode.label}</td>
+                <td>{mode.weights.carry}</td>
+                <td>{mode.weights.vulnerable}</td>
+                <td>{mode.weights.weakness}</td>
+                <td>{mode.weights.keyflare}</td>
+                <td>{mode.weights.sustain} <span class="text-faint">(needs {mode.sustainTarget})</span></td>
+                <td>{mode.weights.resources}</td>
+                <td>{mode.weights.aoe}</td>
+                <td>{mode.weights.single}</td>
+              </tr>
+            ))
+          }
+        </tbody>
+      </table>
+    </div>
+    <p class="mt-2 text-[0.84rem] text-muted">
+      Higher numbers matter more. "Needs" is how many sources of shields or healing the mode expects. These numbers are read from the
+      engine's own settings, so this table is always the one in use.
+    </p>
+    <div class="prose-guide mt-4">
+      <p>
+        <strong>Team strength</strong> is the score turned into a number from 0 to 100. For each mode we measure the best score any
+        team can reach and call that 100. Half of that score is 0.
+        The labels are: 90 and up Top tier, 78 Strong, 64 Good, 48 Workable, below that Starter level.
+      </p>
+      <p>
+        <strong>Gear</strong> starts from the builds in the open data and is then fitted to the team: no wheel is used twice, a Team
+        Unique Covenant goes to one member only, someone is made responsible for Keyflare, and the Posse covers what the four kits
+        leave open. In the D-Tide planner the same rule holds across all five teams.
+      </p>
+      <p>
+        <strong>Low investment by default.</strong> Ratings that assume dupes are discounted unless you switch the builder to "high".
+      </p>
+    </div>
+  </section>
+
+  <section id="auto" class="mt-8 scroll-mt-20">
+    <h2 class="section-title mb-3">The auto-battle estimate</h2>
+    <div class="callout mb-3" data-tone="accent">
+      <strong>An estimate, not a measurement.</strong> Nobody has published logged auto-battle results for Morimens. Our numbers come
+      from reading the kits.
+    </div>
+    <div class="prose-guide">
+      <p>
+        Every Awakener gets a score from 1 to 5 for how much of their kit still works when the game plays the cards. Passive effects,
+        summons and simple attack cards score high. Kits that need a set card order, hand management or a saved Exalt score low. The
+        reasons are listed on each Awakener's page.
+      </p>
+      <p>
+        A team's auto estimate is the average of its members, with the damage dealer counted twice. When the builder's Auto-battle
+        switch is on, each point above 3 adds {TUNING.autoWeight} to the team score, a damage dealer rated 2 or lower costs {TUNING.autoRiskCarry},
+        a support rated 2 or lower costs {TUNING.autoRiskSupport}, and the team is asked for about a third more sustain.
+      </p>
+      <p>
+        What the game itself tells us: Auto Battle was added in version 2.4.0.0 and improved in 2.6.1.0, and manual play gives three
+        times the Affinity. See the <a href={href('/guides/auto-battle/')}>auto-battle guide</a> and the
+        <a href={href('/comps/auto/')}>auto comps</a>.
+      </p>
+    </div>
+  </section>
+
+  <section id="limits" class="mt-8 scroll-mt-20">
+    <h2 class="section-title mb-3">What we do not know</h2>
+    <ul class="grid gap-2 text-[0.92rem] text-muted">
+      <li class="flex gap-2.5"><Icon name="info" size={16} class="mt-0.5 flex-none text-info" /><span><strong class="text-text">No damage simulator.</strong> Team strength compares teams with each other. It does not predict a damage number or a clear time.</span></li>
+      <li class="flex gap-2.5"><Icon name="info" size={16} class="mt-0.5 flex-none text-info" /><span><strong class="text-text">New Awakeners start with a draft profile.</strong> On release day the profile is derived from the kit text by rules, and a person reviews it afterwards. {profiles.length} of {meta.counts.awakeners} Awakeners have a reviewed profile today.</span></li>
+      <li class="flex gap-2.5"><Icon name="info" size={16} class="mt-0.5 flex-none text-info" /><span><strong class="text-text">Your account differs.</strong> Wheels, Covenant substats and dupes change results. Use the roster filter in the builder and read the dupe tags.</span></li>
+      <li class="flex gap-2.5"><Icon name="info" size={16} class="mt-0.5 flex-none text-info" /><span><strong class="text-text">Comps are a starting point.</strong> The {comps.length} written comps are checked against the engine on every build, but boss mechanics in a given season can favour other teams.</span></li>
+    </ul>
+    <p class="callout mt-3">
+      Found a mistake? <a class="link" href={`${SITE.repo}/issues`} rel="noopener">Open an issue on GitHub</a> and say which page and what is wrong.
+    </p>
+  </section>
+
+  <section id="credits" class="mt-8 scroll-mt-20">
+    <h2 class="section-title mb-3">Licences and credits</h2>
+    <div class="prose-guide">
+      <ul>
+        <li><strong>Game data</strong> is adapted from <a href="https://github.com/dansa/SKeyDB" rel="noopener">SKeyDB</a> community data for Morimens, created by dansa and SKeyDB contributors, and shared under CC BY-NC-SA 4.0. Our adapted data is shared under the same licence.</li>
+        <li><strong>Game art, names and card text</strong> belong to B.I.A.V. Studio, Qookka Games and their licensors. They are shown here to explain the game.</li>
+        <li><strong>Ratings, comps, guides and the builder's method</strong> are our own work.</li>
+        <li><strong>The site's code</strong> is open source under the MIT licence: <a href={SITE.repo} rel="noopener">source on GitHub</a>.</li>
+      </ul>
+      <p>
+        {SITE.name} is non-commercial and is not affiliated with or endorsed by the game's developer or publisher. Rights holders can
+        ask for material to be removed through the GitHub link above.
+      </p>
+    </div>
+  </section>
+</Base>

@@ -1,1 +1,47 @@
-[]
+[
+  {
+    "id": "skeydb",
+    "name": "SKeyDB",
+    "url": "https://github.com/dansa/SKeyDB",
+    "kind": "data",
+    "license": "CC BY-NC-SA 4.0",
+    "use": "Every game fact on this site: Awakener kits, wheels, Covenants, Posses, keywords, D-Tide seasons, banners and images. Synced every day.",
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "steam",
+    "name": "Morimens on Steam",
+    "url": "https://store.steampowered.com/app/3052450/",
+    "kind": "official",
+    "license": "Official announcements",
+    "use": "Patch notes and maintenance notices. We use them to spot new versions and to confirm how modes and auto-battle work.",
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "fandom",
+    "name": "Morimens Wiki (Fandom)",
+    "url": "https://morimens.fandom.com/",
+    "kind": "reference",
+    "license": "CC BY-SA",
+    "use": "A cross-check for names and basic rules when the open data is unclear.",
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "mythag",
+    "name": "Mythag Library",
+    "url": "https://mythag.net/handbook/",
+    "kind": "reference",
+    "license": "All rights reserved",
+    "use": "A community handbook with tier lists and team examples. One of the signals behind our blended ratings. We link to it and never copy its text or lists.",
+    "checked": "2026-12-04"
+  },
+  {
+    "id": "kaiden",
+    "name": "Kaiden.gg",
+    "url": "https://www.kaiden.gg/morimens/",
+    "kind": "reference",
+    "license": "All rights reserved",
+    "use": "A guide site with a tier list and mode guides. A second signal behind our blended ratings and a cross-check for mode rules. We link to it and never copy its text or lists.",
+    "checked": "2026-12-04"
+  }
+]

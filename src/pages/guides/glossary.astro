@@ -1,0 +1,124 @@
+---
+/** Glossary: core terms in our own plain words, then every card keyword with the game's own text. */
+import Base from '../../layouts/Base.astro';
+import Desc from '../../components/Desc.astro';
+import { keywords, meta } from '../../lib/game';
+import { glossary, type GlossaryTerm } from '../../lib/knowledge';
+import { href } from '../../lib/url';
+
+const GROUPS: { id: GlossaryTerm['group']; label: string }[] = [
+  { id: 'team', label: 'Your team and gear' },
+  { id: 'resources', label: 'Resources' },
+  { id: 'cards', label: 'Cards and upgrades' },
+  { id: 'status', label: 'Buffs, debuffs and survival' },
+  { id: 'modes', label: 'Modes and rules' },
+  { id: 'site', label: 'Words this site uses' },
+];
+const TYPE_LABEL: Record<string, string> = { mechanic: 'Card keyword', realm: 'Realm', tag: 'Tag', help: 'Game system' };
+const anchor = (id: string) => id.replace(/^overlay\.global\./, '');
+const sorted = keywords.filter((keyword) => keyword.desc?.template?.trim()).sort((a, b) => a.name.localeCompare(b.name));
+const letters = [...new Set(sorted.map((keyword) => keyword.name.charAt(0).toUpperCase()))];
+---
+
+<Base
+  title="Glossary"
+  description={`Morimens glossary: ${glossary.length} core terms explained in plain words, plus all ${sorted.length} card keywords, realms and statuses with the game's own text.`}
+>
+  <header class="mb-5">
+    <p class="eyebrow">Guides</p>
+    <h1 class="page-title mt-1">Glossary</h1>
+    <p class="prose-guide mt-2">
+      Morimens uses a lot of its own words. The first part explains the ones you need in plain language. The second part lists every
+      keyword that appears on cards, with the game's own text.
+    </p>
+  </header>
+
+  <section aria-labelledby="core-title">
+    <h2 id="core-title" class="section-title mb-3">Core terms in plain words</h2>
+    <div class="gap-3 lg:columns-2">
+      {
+        GROUPS.map((group) => (
+          <div class="card mb-3 break-inside-avoid p-4">
+            <h3 class="eyebrow mb-2">{group.label}</h3>
+            <dl class="grid gap-3">
+              {glossary
+                .filter((entry) => entry.group === group.id)
+                .map((entry) => (
+                  <div id={entry.id} class="scroll-mt-20">
+                    <dt class="text-[0.95rem] font-bold">{entry.term}</dt>
+                    <dd class="mt-0.5 text-[0.9rem] leading-relaxed text-muted">
+                      {entry.text}
+                      {entry.link && (
+                        <>
+                          {' '}
+                          <a class="link whitespace-nowrap" href={href(entry.link)}>
+                            More
+                          </a>
+                        </>
+                      )}
+                    </dd>
+                  </div>
+                ))}
+            </dl>
+          </div>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="mt-8" data-filter-root aria-labelledby="keywords-title">
+    <h2 id="keywords-title" class="section-title">Every card keyword</h2>
+    <p class="mb-3 mt-1 text-[0.88rem] text-muted">
+      The game's own wording, from open game data {meta.gameDataVersion}. Dotted words on any page of this site open these same definitions.
+    </p>
+    <div class="card mb-3 flex flex-wrap items-center gap-x-4 gap-y-2 p-3">
+      <input type="search" class="input max-w-[16rem]" placeholder="Find a keyword" data-filter-text aria-label="Find a keyword" />
+      <div class="flex flex-wrap gap-1.5">
+        {
+          Object.entries(TYPE_LABEL).map(([type, label]) => (
+            <button type="button" class="chip" data-filter-key="type" data-filter-value={type} aria-pressed="false">
+              {label}
+            </button>
+          ))
+        }
+      </div>
+      <p class="ml-auto text-sm text-faint">
+        <span class="font-semibold text-text" data-filter-count>{sorted.length}</span> of {sorted.length} shown
+        <button type="button" class="link ml-2" data-filter-reset>Reset</button>
+      </p>
+    </div>
+    <nav class="mb-3 flex flex-wrap gap-1 text-sm" aria-label="Jump to letter">
+      {letters.map((letter) => <a class="chip" href={`#letter-${letter}`}>{letter}</a>)}
+    </nav>
+    <div class="grid gap-2.5">
+      {
+        sorted.map((keyword, index) => {
+          const letter = keyword.name.charAt(0).toUpperCase();
+          const first = index === 0 || sorted[index - 1]?.name.charAt(0).toUpperCase() !== letter;
+          return (
+            <article
+              class="card scroll-mt-20 p-3.5"
+              id={anchor(keyword.id)}
+              data-filter-item
+              data-name={`${keyword.name} ${(keyword.aliases ?? []).join(' ')}`.toLowerCase()}
+              data-type={keyword.type ?? 'mechanic'}
+            >
+              {first && <span id={`letter-${letter}`} class="block scroll-mt-24" />}
+              <h3 class="flex flex-wrap items-baseline gap-x-2 text-[1rem] font-bold">
+                {keyword.name}
+                <span class="text-[0.68rem] font-semibold uppercase tracking-wide text-faint">{TYPE_LABEL[keyword.type ?? 'mechanic']}</span>
+              </h3>
+              {keyword.aliases && keyword.aliases.length > 0 && <p class="text-[0.76rem] text-faint">Also written: {keyword.aliases.join(', ')}</p>}
+              <Desc desc={keyword.desc} class="mt-1.5 text-[0.9rem]" />
+            </article>
+          );
+        })
+      }
+    </div>
+    <p class="callout mt-4" data-filter-empty hidden>No keyword matches. Try a shorter word.</p>
+  </section>
+
+  <script>
+    import '../../scripts/filter.ts';
+  </script>
+</Base>

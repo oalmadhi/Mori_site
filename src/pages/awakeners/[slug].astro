@@ -7,7 +7,7 @@ import SkillCard from '../../components/SkillCard.astro';
 import WheelRow from '../../components/WheelRow.astro';
 import CovenantRow from '../../components/CovenantRow.astro';
 import PosseRow from '../../components/PosseRow.astro';
-import { awakenerDetail, awakeners, covenantById, isNew, posseById, tagById, wheelById } from '../../lib/game';
+import { awakenerBySlug, awakenerDetail, awakeners, covenantById, isNew, posseById, tagById, wheelById } from '../../lib/game';
 import { asset, href } from '../../lib/url';
 import { levelCount } from '../../lib/describe';
 import {
@@ -25,6 +25,11 @@ import {
 } from '../../lib/labels';
 import { AUTO_LABEL, INVEST_LABEL, ROLE_LABEL, profileBySlug, ratings } from '../../lib/knowledge';
 import { ratingEntries } from '../../lib/tiers';
+import { teamsFor } from '../../lib/best-teams';
+import { compsWith } from '../../lib/comp-data';
+import { MODES } from '../../engine/score.ts';
+import CompCard from '../../components/CompCard.astro';
+import TeamRow from '../../components/TeamRow.astro';
 
 export function getStaticPaths() {
   return awakeners.map((awakener) => ({ params: { slug: awakener.slug } }));
@@ -47,6 +52,9 @@ const enlightens = (a.enlightens ?? []).filter((enlighten) => enlighten.slot !==
 const signatureWheels = (a.signatureWheelIds ?? []).map((id) => wheelById.get(id)).filter((wheel) => wheel !== undefined);
 const ownPosses = (a.posseIds ?? []).map((id) => posseById.get(id)).filter((posse) => posse !== undefined);
 const tags = a.tags.map((id) => tagById.get(id)).filter((tag) => tag !== undefined);
+
+const teamModes = (['story', 'endgame'] as const).map((mode) => teamsFor(a.slug, mode)).filter((entry) => entry !== undefined);
+const inComps = compsWith(a.slug);
 
 const sections: { id: string; label: string }[] = [
   ...(profile ? [{ id: 'overview', label: 'Overview' }] : []),
@@ -485,13 +493,77 @@ const description = profile?.summary ?? `${a.displayName} is a ${REALM_LABEL[a.r
     </section>
 
     <section id="teams" aria-labelledby="teams-title">
-      <h2 id="teams-title" class="section-title mb-3">Teams</h2>
-      <slot name="teams">
-        <div class="callout" data-tone="accent">
-          <a class="link" href={href(`/builder/?a=${a.slug}`)}>Open the line-up builder</a> with {a.displayName} selected to see the best
-          partners, wheels and posse for the mode you play.
-        </div>
-      </slot>
+      <h2 id="teams-title" class="section-title">Teams</h2>
+      <p class="mb-3 mt-1 text-[0.88rem] text-muted">
+        Worked out by the line-up builder's engine from every legal team of four. Press Gear on a team to see its wheels, Covenants and Posse.
+      </p>
+      <div class="grid gap-3 lg:grid-cols-2">
+        {
+          teamModes.map((entry) => {
+            const leadUnit = awakenerBySlug.get(entry.team.carry);
+            return (
+              <div class="card grid content-start gap-3 p-3.5">
+                <h3 class="text-[0.98rem] font-bold">Best team for {MODES[entry.mode].label}</h3>
+                <TeamRow
+                  team={entry.team}
+                  mode={entry.mode}
+                  title={entry.team.carry === a.slug ? `${a.name} as main damage` : `With ${leadUnit?.name ?? 'a damage dealer'} as main damage`}
+                />
+                {entry.free && (
+                  <TeamRow
+                    team={entry.free}
+                    mode={entry.mode}
+                    title={entry.free.carry === a.slug ? 'No limited partners' : `Led by ${awakenerBySlug.get(entry.free.carry)?.name ?? 'a free damage dealer'}`}
+                    free
+                  />
+                )}
+                <div>
+                  <p class="eyebrow mb-1.5">Best partners</p>
+                  <ul class="grid gap-1.5 sm:grid-cols-2">
+                    {entry.partners.slice(0, 6).map((partner) => {
+                      const other = awakenerBySlug.get(partner.slug);
+                      if (!other) return null;
+                      return (
+                        <li class="flex items-start gap-2" data-realm={other.realm}>
+                          <a class="portrait w-9 flex-none" href={href(`/awakeners/${other.slug}/`)} title={other.displayName}>
+                            {other.images.portrait && <img src={asset(other.images.portrait)} alt="" width="36" height="36" loading="lazy" decoding="async" />}
+                          </a>
+                          <span class="min-w-0 text-[0.8rem] leading-snug">
+                            <a class="font-semibold hover:text-accent-strong" href={href(`/awakeners/${other.slug}/`)}>{other.name}</a>
+                            {partner.reasons[0] && <span class="block text-[0.74rem] text-muted">{partner.reasons[0]}</span>}
+                          </span>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </div>
+              </div>
+            );
+          })
+        }
+      </div>
+      {
+        inComps.length > 0 && (
+          <>
+            <h3 class="mb-2 mt-5 text-[0.98rem] font-bold">Meta comps with {a.name}</h3>
+            <div class="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
+              {inComps.slice(0, 6).map((view) => (
+                <CompCard view={view} />
+              ))}
+            </div>
+          </>
+        )
+      }
+      <div class="callout mt-3 flex flex-wrap items-center gap-x-3 gap-y-2" data-tone="accent">
+        <span>
+          <strong>Do not own these partners?</strong> The line-up builder can limit itself to your roster, switch to auto-battle, or plan
+          all five D-Tide teams.
+        </span>
+        <a class="btn btn-primary btn-sm ml-auto" href={href(`/builder/?a=${a.slug}`)}>
+          <Icon name="builder" size={14} />
+          Build around {a.name}
+        </a>
+      </div>
     </section>
   </div>
 </Base>

@@ -5,6 +5,7 @@ import rulesJson from '../data/knowledge/rules.json';
 import compsJson from '../data/knowledge/comps.json';
 import sourcesJson from '../data/knowledge/sources.json';
 import calibrationJson from '../data/knowledge/calibration.json';
+import glossaryJson from '../data/knowledge/glossary.json';
 import { TIERS, type Mechanic, type ModeId, type ModeRating, type PairEdge, type Rating, type RatingCell, type Role, type Ruleset, type Tier } from '../engine/types.ts';
 
 export { TIERS };
@@ -104,6 +105,16 @@ export interface Comp {
 
 export const comps = compsJson as unknown as Comp[];
 export const compById = new Map(comps.map((comp) => [comp.id, comp]));
+
+export interface GlossaryTerm {
+  id: string;
+  term: string;
+  group: 'team' | 'resources' | 'cards' | 'status' | 'modes' | 'site';
+  /** Our own plain-language explanation. */
+  text: string;
+  link?: string;
+}
+export const glossary = glossaryJson as unknown as GlossaryTerm[];
 
 export interface Source {
   id: string;

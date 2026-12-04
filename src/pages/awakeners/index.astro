@@ -3,6 +3,8 @@ import Base from '../../layouts/Base.astro';
 import AwakenerTile from '../../components/AwakenerTile.astro';
 import { awakeners, searchTags } from '../../lib/game';
 import { REALMS, REALM_LABEL, TYPE_LABEL } from '../../lib/labels';
+import { badgeTier } from '../../lib/tiers';
+import { href } from '../../lib/url';
 
 const types = ['ASSAULT', 'CHORUS', 'WARDEN'] as const;
 const rarities = ['Genesis', 'SSR', 'SR'] as const;
@@ -19,7 +21,8 @@ const tags = searchTags.filter((tag) => usedTags.has(tag.id)).sort((a, b) => a.l
     <h1 class="page-title mt-1">Awakeners</h1>
     <p class="prose-guide mt-2">
       Every released Awakener, synced from open game data. Open one for the full kit, recommended wheels and covenants, and the
-      teammates that fit best.
+      teammates that fit best. The two letters on each tile are our ratings for Story and for D-Tide, from the
+      <a class="link" href={href('/tier-list/')}>tier list</a>.
     </p>
   </header>
 
@@ -81,7 +84,7 @@ const tags = searchTags.filter((tag) => usedTags.has(tag.id)).sort((a, b) => a.l
             data-tag={awakener.tags.join(' ')}
             data-divine={awakener.isDivine ? 'yes' : 'no'}
           >
-            <AwakenerTile awakener={awakener} />
+            <AwakenerTile awakener={awakener} tiers={{ Story: badgeTier(awakener.slug, 'story'), 'D-Tide': badgeTier(awakener.slug, 'endgame') }} />
           </div>
         ))
       }

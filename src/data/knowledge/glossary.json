@@ -1,0 +1,36 @@
+[
+  { "id": "awakener", "term": "Awakener", "group": "team", "text": "A playable character. You field four at a time. All four share one HP bar, one hand of cards and one pool of Arithmetica.", "link": "/awakeners/" },
+  { "id": "main-damage", "term": "Main damage dealer", "group": "team", "text": "The Awakener a team is built to feed, often called the carry. Most strong teams run one damage dealer and three supports.", "link": "/guides/team-building/" },
+  { "id": "realm", "term": "Realm", "group": "team", "text": "Every Awakener belongs to one of four realms: Chaos, Aequor, Caro or Ultra. A team can use two realms at most. Each realm gives the team its own built-in mechanic.", "link": "/guides/realms-and-rules/" },
+  { "id": "pure-team", "term": "Pure team", "group": "team", "text": "A team whose Awakeners all share one realm. The realm's effect gets stronger. Classic Chaos Awakeners do not break another realm's pure bonus.", "link": "/guides/realms-and-rules/" },
+  { "id": "divine-realm", "term": "Divine realm", "group": "team", "text": "An upgraded realm that certain Awakeners bring with them: Primordia: Chaos, Benthos: Aequor, Propagation: Caro and Singularity: Ultra. It gives the team 50% DMG Amplification, doubled on a pure team.", "link": "/guides/realms-and-rules/" },
+  { "id": "wheel", "term": "Wheel of Destiny", "group": "team", "text": "Equipment, usually just called a wheel. Each Awakener carries two. In modes with several teams, the same wheel cannot be used twice.", "link": "/wheels/" },
+  { "id": "covenant", "term": "Covenant", "group": "team", "text": "A six-piece gear set worn by one Awakener. Three pieces give a stat bonus and all six give the set effect. A set marked Team Unique works for only one wearer per team.", "link": "/covenants/" },
+  { "id": "posse", "term": "Posse", "group": "team", "text": "A team-wide active skill you pick in the line-up. Using it costs Keyflare. A team takes one Posse into battle.", "link": "/posses/" },
+
+  { "id": "arithmetica", "term": "Arithmetica", "group": "resources", "text": "The energy you spend to play cards. It refills every turn." },
+  { "id": "aliemus", "term": "Aliemus", "group": "resources", "text": "Each Awakener's own gauge. When it is full, that Awakener can use their Exalt." },
+  { "id": "keyflare", "term": "Keyflare", "group": "resources", "text": "A team resource that pays for the Posse and, under Astral Reign rules, for Keyflare Rouse. Every team needs a steady source of it.", "link": "/guides/team-building/" },
+
+  { "id": "command-card", "term": "Command Card", "group": "cards", "text": "A card from an Awakener's own kit: their Strike, their Defense and their two skill cards." },
+  { "id": "rouse-card", "term": "Rouse", "group": "cards", "text": "A special card each Awakener has. Playing it gives that Awakener permanent boosts for the battle. Playing it again does not stack." },
+  { "id": "exalt", "term": "Exalt", "group": "cards", "text": "An Awakener's ultimate. It becomes available when their Aliemus is full." },
+  { "id": "over-exalt-upgrade", "term": "Over-Exalt (OE)", "group": "cards", "text": "A stronger Exalt unlocked with duplicate copies. The Aliemus gauge can then fill twice, and the second full charge upgrades the Exalt." },
+  { "id": "enlighten", "term": "Enlighten (E1 to E3)", "group": "cards", "text": "Upgrades from duplicate copies of an Awakener. After Enlighten 3 come Over-Exalt (OE) and Absolute Axiom (AA). A tag such as E2 on our tier list means the rating assumes that level.", "link": "/tier-list/" },
+
+  { "id": "vulnerable-debuff", "term": "Vulnerable", "group": "status", "text": "A debuff on an enemy. It takes 50% more Active and Tentacle damage. One stack drops off each turn. Almost every team wants a source." },
+  { "id": "weakness-debuff", "term": "Weakness", "group": "status", "text": "A debuff on an enemy. It deals 25% less Active and Tentacle damage. One stack drops off each turn." },
+  { "id": "str-buff", "term": "STR", "group": "status", "text": "Each stack adds 1 damage to every hit of Active damage, so cards that hit many times gain the most. Tentacles get half the benefit." },
+  { "id": "sustain", "term": "Sustain", "group": "status", "text": "Our word for everything that keeps the shared HP bar alive: shields, healing and Death Resistance." },
+  { "id": "death-resistance-stat", "term": "Death Resistance", "group": "status", "text": "A chance to survive a killing blow at 1 HP. Each time it triggers, your Death Resistance is halved." },
+
+  { "id": "rulesets", "term": "Faded Legacy and Astral Reign", "group": "modes", "text": "The two rulesets that stages use. Faded Legacy is the first story arc. Astral Reign covers the second arc and D-Tide: it adds Keyflare Rouse, halves Aliemus % bonuses, caps Poison and Counter and cuts healing in long boss fights.", "link": "/guides/realms-and-rules/" },
+  { "id": "d-tide", "term": "D-Tide", "group": "modes", "text": "The rotating endgame, officially called D-Effect Zone. A season has five Zones, and each Zone needs its own team.", "link": "/modes/d-tide/" },
+  { "id": "realm-ring", "term": "Realm Ring", "group": "modes", "text": "The realm a D-Tide season features. Awakeners of that realm get their Dimensional Image relic in that season.", "link": "/modes/d-tide/" },
+  { "id": "auto-battle", "term": "Auto Battle", "group": "modes", "text": "The game plays your cards for you. Manual play gives three times the Affinity, so use auto for farming.", "link": "/guides/auto-battle/" },
+  { "id": "reenact", "term": "Reenact", "group": "modes", "text": "The game's name for sweeping: repeating a stage you have already cleared without playing it again." },
+
+  { "id": "team-strength", "term": "Team strength", "group": "site", "text": "Our score from 0 to 100 for a team in one mode. 100 is the best team anyone could build for that mode.", "link": "/about/#builder" },
+  { "id": "tier", "term": "Tier (S to D)", "group": "site", "text": "Our rating of an Awakener in the job they do best, blended from community tier lists and our own review of the kit.", "link": "/about/#ratings" },
+  { "id": "auto-estimate", "term": "Auto estimate", "group": "site", "text": "Our score from 1 to 5 for how much of a kit still works when the game plays the cards. It is an estimate from the kit, not a measurement.", "link": "/about/#auto" }
+]
