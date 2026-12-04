@@ -75,6 +75,13 @@ tells the player which Enlighten adds it.
 damage dealer earns it, and remove one that the engine and the community have both moved past. Damage dealer first,
 at most two Realms, and every substitute must also make a legal team. `npm run validate` checks all of that.
 
+A comp explains its plan twice. `howTo` is the plan in full sentences. `flow` is the same plan as three to six cards, drawn
+above it with arrows. A `flow` step names a member (`who`), one of that member's cards by its exact name (`card`), a tag
+(`goal`: setup, find, charge, stack, protect, buff, debuff, burst or repeat) and one short line of at most 120 characters
+(`text`). `{ "posse": true, "goal": ..., "text": ... }` shows the team's Posse instead of a card. Write only the name and
+the line: cost, type and art come from the game data. When you change `howTo`, change `flow` to match. The validator
+warns when a card name is no longer in the game data, which usually means upstream renamed the card.
+
 **`modes.json` and `src/content/guides/`**: when the patch notes changed a rule or a mode. The guides also name a few
 Awakeners by rating or auto score (the free first team, the best permanent picks). Search them for every Awakener whose
 rating moved. Update the `updated` date of what you touch.

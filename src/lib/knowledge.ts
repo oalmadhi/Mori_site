@@ -6,6 +6,7 @@ import compsJson from '../data/knowledge/comps.json';
 import sourcesJson from '../data/knowledge/sources.json';
 import calibrationJson from '../data/knowledge/calibration.json';
 import glossaryJson from '../data/knowledge/glossary.json';
+import type { FlowStep } from './flow.ts';
 import { TIERS, type Invest, type Mechanic, type ModeId, type ModeRating, type PairEdge, type Rating, type RatingCell, type Role, type Ruleset, type Tier } from '../engine/types.ts';
 
 export { TIERS };
@@ -99,6 +100,8 @@ export interface Comp {
   /** Posse slug when we disagree with the engine's pick. */
   posse?: string;
   why: string[];
+  /** The plan as a short row of cards, drawn above the written steps. */
+  flow?: FlowStep[];
   howTo: string[];
   tips?: string[];
   budget?: string;

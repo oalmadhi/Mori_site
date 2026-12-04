@@ -14,6 +14,7 @@ import path from 'node:path';
 import { z } from 'zod';
 import { ROOT, awakenerDetails, engineSources, game, hasKnowledge, knowledge } from './lib/load.mjs';
 import { MECHANICS, MODE_LIST, ROLES, TIERS, buildEngineData, nominalKey, rateTeam } from '../src/engine/index.ts';
+import { FLOW_GOALS, findCard } from '../src/lib/flow.ts';
 
 const errors = [];
 const warnings = [];
@@ -333,6 +334,11 @@ const legalProblem = (members) => {
   for (const group of rules.exclusive ?? []) if (members.filter((item) => group.includes(item)).length > 1) return `${group.join(' and ')} cannot share a team`;
   return undefined;
 };
+// A caption under a card in the flow has to fit under the card: one or two short sentences.
+const flowText = text.max(120);
+const detailBySlug = new Map(details.map((detail) => [detail?.slug, detail]));
+const listOf = (value) => (Array.isArray(value) ? value.filter((item) => item && typeof item === 'object') : []);
+const cardsOf = (who) => ({ skills: listOf(detailBySlug.get(who)?.skills), derivedSkills: listOf(detailBySlug.get(who)?.derivedSkills) });
 const comps = check(
   'comp',
   hasKnowledge('comps.json') ? load(knowledge, 'comps.json') : [],
@@ -348,6 +354,16 @@ const comps = check(
     members: z.array(z.strictObject({ slug, job: text, subs: z.array(z.strictObject({ slug, note: z.string().optional() })).optional() })).length(4),
     posse: slug.optional(),
     why: z.array(text).min(1),
+    flow: z
+      .array(
+        z.union([
+          z.strictObject({ who: slug, card: text, goal: z.enum(FLOW_GOALS), text: flowText }),
+          z.strictObject({ posse: z.literal(true), goal: z.enum(FLOW_GOALS), text: flowText }),
+        ]),
+      )
+      .min(3)
+      .max(6)
+      .optional(),
     howTo: z.array(text).min(1),
     tips: z.array(text).optional(),
     budget: z.string().optional(),
@@ -370,6 +386,15 @@ for (const comp of comps) {
     continue;
   }
   if (comp.posse && !posseSlugs.has(comp.posse)) error(`comp ${comp.id}: unknown posse "${comp.posse}"`);
+  // The card flow may only show cards of the four members. A card the game data no longer has is a warning,
+  // not an error: upstream renames cards, and the page still shows the step with the name we wrote.
+  for (const [index, step] of (Array.isArray(comp.flow) ? comp.flow : []).entries()) {
+    if (!step || step.posse || typeof step.who !== 'string') continue;
+    if (!members.includes(step.who)) error(`comp ${comp.id}: flow step ${index + 1} uses ${step.who}, who is not in the team`);
+    else if (!findCard(cardsOf(step.who), step.card)) {
+      warn(`comp ${comp.id}: flow step ${index + 1} names "${step.card}", a card ${step.who} does not have: upstream renamed it or the name is misspelt`);
+    }
+  }
   for (const member of comp.members) {
     for (const sub of member.subs ?? []) {
       if (!awakenerSlugs.has(sub.slug)) error(`comp ${comp.id}: unknown substitute "${sub.slug}"`);

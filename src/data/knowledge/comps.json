@@ -40,6 +40,13 @@
       "Thais feeds Xu Aliemus with Ancient Caress and Scion of Purity, and Sacred Blood's Instinct adds Vulnerable or Weakness for a turn.",
       "Doll: Inferno heals at turn end after her Rouse. Saya adds a large Shield and brings Propagation: Caro, which raises team DMG Amplification."
     ],
+    "flow": [
+      { "who": "xu", "card": "Lady of Dreamless Land", "goal": "setup", "text": "Rouse Xu early. Each Xu skill then costs 0 the first time it triggers Resonance in a turn." },
+      { "who": "xu", "card": "Fan-Sealed Kiss", "goal": "stack", "text": "Play three teammate cards, then this. It adds Poison and 1 Spellbound to every enemy." },
+      { "who": "thais", "card": "Ancient Caress", "goal": "charge", "text": "Choose Xu. She gains 20 Aliemus toward her Exalt." },
+      { "who": "xu", "card": "Mist-Bound Vow", "goal": "stack", "text": "Exalt and pick Betroth for 2 Spellbound. Repeat until enemies hold 5 stacks." },
+      { "who": "xu", "card": "Enthrall", "goal": "burst", "text": "At 5 stacks, Exalt and pick Enthrall. Every stack turns into Pure DMG and a Poison trigger." }
+    ],
     "howTo": [
       "Rouse Xu and Doll: Inferno early. After Lady of Dreamless Land, a Xu skill costs 0 the first time it triggers Resonance each turn.",
       "Play three cards from other Awakeners, then a Xu skill. That triggers Resonance 3, and Fan-Sealed Kiss then adds 1 Spellbound to all enemies.",
@@ -101,11 +108,18 @@
       "Ramona refunds Arithmetica after her Rouse. Her Exalt, Mundus Decree, fetches End of Suffering from the Draw Pile or Discard Pile at cost 0.",
       "Doll: Inferno heals at turn end and her Self-Destruct can add 50% team DMG Amplification. Caraboo adds Shield, Weakness and the Propagation: Caro bonus."
     ],
+    "flow": [
+      { "who": "salvador", "card": "Benediction", "goal": "setup", "text": "Rouse Salvador first. He then gains STR at the end of every turn." },
+      { "who": "salvador", "card": "Blessed are the Bones", "goal": "debuff", "text": "Puts Weakness on all enemies for 1 turn and stores healing in Crimson Furnace." },
+      { "who": "salvador", "card": "He Who Protects", "goal": "debuff", "text": "Exalt to start your damage turn. All enemies become Vulnerable for 1 turn." },
+      { "posse": true, "goal": "buff", "text": "Use it before End of Suffering. That card then activates once more." },
+      { "who": "salvador", "card": "End of Suffering", "goal": "burst", "text": "Pick Liberation to spend all Crimson Furnace on damage. On calm turns pick Dedication to store more." }
+    ],
     "howTo": [
       "Rouse Salvador, Ramona and Doll: Inferno in the first turns. Benediction gives STR at every turn end and a 0 cost Sanctuary of Mercy for a Temporary Barrier.",
       "Play Blessed are the Bones for Weakness and stored Furnace. Play End of Suffering with Dedication to store more while HP is safe.",
-      "Use the Posse, Miracle's Dawn, before End of Suffering. That card then activates once more, and damage you take adds to the Furnace.",
       "Exalt at the start of a damage turn. He Who Protects applies Vulnerable for 1 turn and turns 10% of damage taken into Furnace.",
+      "Use the Posse, Miracle's Dawn, before End of Suffering. That card then activates once more, and damage you take adds to the Furnace.",
       "Pick Liberation to spend all Furnace on damage, strongest in boss battles. Pick Redemption when you need a Shield worth 150% of the Furnace."
     ],
     "tips": [
@@ -163,12 +177,19 @@
       "STR adds damage to every hit, so Ryker's Rouse and Exalt lift all those small Strikes. Unexpected Gain fetches the card you need.",
       "Doll: Inferno heals at turn end and feeds Aliemus. Caraboo adds Shield, Weakness and the Propagation: Caro bonus to team DMG Amplification."
     ],
+    "flow": [
+      { "who": "mouchette", "card": "Mist Realm Vestige", "goal": "setup", "text": "Rouse Mouchette first. Her free follow-up attack, Dramatic Encounter, gains 2 hits." },
+      { "posse": true, "goal": "find", "text": "Use it early in the turn. It draws 2 Strikes and makes them cost 1 less." },
+      { "who": "doll-inferno", "card": "Self-Destruct", "goal": "buff", "text": "Pick Elation to start a big turn. It adds 50% team DMG Amplification for 1 turn." },
+      { "who": "mouchette", "card": "Shining☆Tornado", "goal": "buff", "text": "Exalt before your Strikes. It hits all enemies and boosts every Strike played later that turn." },
+      { "who": "mouchette", "card": "Mortal Blast", "goal": "burst", "text": "Now play every Strike you hold. Every second Strike fires a free Dramatic Encounter." }
+    ],
     "howTo": [
       "Rouse Mouchette first with Mist Realm Vestige. It costs 2, adds 2 hits to Dramatic Encounter and gives a Temporary Mortal Blast.",
-      "Each turn, play as many Strike cards as you can. Every second one triggers Dramatic Encounter, which adds 25% Temporary Final DMG to her Strikes.",
       "Use the Posse, From the Mist Realm, early in the turn. It draws 2 Strikes and makes them cost 1 less.",
+      "Play Doll: Inferno's Self-Destruct and pick Elation at the start of a big turn. It adds 50% team DMG Amplification for 1 turn.",
       "Exalt before your Strikes, not after. Shining☆Tornado boosts every Strike played later that turn, including teammates' Strikes.",
-      "Play Doll: Inferno's Self-Destruct and pick Elation at the start of a big turn. It adds 50% team DMG Amplification for 1 turn."
+      "Then play as many Strike cards as you can, on this turn and every turn. Every second one triggers Dramatic Encounter, which adds 25% Temporary Final DMG to her Strikes."
     ],
     "tips": [
       "In Astral Reign, Mouchette gains 50 Aliemus each time Death Resistance triggers. Death Resistance is a chance to survive a fatal hit at 1 HP.",
@@ -220,12 +241,19 @@
       "Pickman's Exalt, Truth in Delusion, adds STR and raises other Awakeners' Exalt Final DMG by 15% for the turn.",
       "Doll: Inferno's Exalt gives other Awakeners 15 Aliemus and adds 50% Temporary DMG Amplification. Saya adds a large Shield and the Propagation: Caro bonus."
     ],
+    "flow": [
+      { "who": "24", "card": "Mediating Personalities", "goal": "setup", "text": "Rouse \"24\" early. Every Arithmetica she spends then gives her STR." },
+      { "who": "24", "card": "Symbiotic Aberration", "goal": "charge", "text": "Build her Aliemus with this card, her Strike and her Defense." },
+      { "posse": true, "goal": "charge", "text": "Use it when she is short of 100 Aliemus. Choose her for 24 Aliemus and 2 of her cards." },
+      { "who": "pickman", "card": "Truth in Delusion", "goal": "buff", "text": "Play Pickman's Exalt first, in the same turn. It adds STR and 15% Exalt Final DMG." },
+      { "who": "24", "card": "Twisted Carrion Revel", "goal": "burst", "text": "Then Exalt with \"24\". Its Base DMG grows by 20% with every cast in the battle." }
+    ],
     "howTo": [
       "Rouse \"24\" early with Mediating Personalities. It costs 2. From then on, every Arithmetica she spends gives STR.",
       "Build her Aliemus with her Strike, Defense and Symbiotic Aberration. Doll: Inferno's Exalt adds 15 more.",
+      "Use the Posse, All of Her, when she is short of 100 Aliemus. It gives a chosen Awakener 24 Aliemus and draws 2 of her Command Cards.",
       "Before she Exalts, play Pickman's Exalt in the same turn. His 15% Exalt Final DMG bonus lasts only that turn.",
-      "Each Exalt swaps her Persona. Here one Persona adds Embryo Fusion and Crimson Furnace healing. The other gives the Exalt a 6 times STR bonus and Bleed.",
-      "Use the Posse, All of Her, when she is short of 100 Aliemus. It gives a chosen Awakener 24 Aliemus and draws 2 of her Command Cards."
+      "Each Exalt swaps her Persona. Here one Persona adds Embryo Fusion and Crimson Furnace healing. The other gives the Exalt a 6 times STR bonus and Bleed."
     ],
     "tips": [
       "Which Realm effects \"24\" uses depends on her teammates. With a Caro teammate she uses the Caro version described here. Four Chaos Awakeners play differently.",
@@ -281,12 +309,19 @@
       "Murphy's Vortex Reversed applies Weakness and Vulnerable for 1 turn. Her Rouse adds Temporary Tentacles and Keyflare as she plays cards.",
       "Doll: Inferno heals at turn end and her Exalt gives other Awakeners 15 Aliemus, which helps Pontos reach his 150 cost Exalt."
     ],
+    "flow": [
+      { "who": "pontos", "card": "Gauntwards' Call", "goal": "setup", "text": "Play it early. The first use gives 3 Gaunt cards and a Shield. Later uses draw 3 Gaunts." },
+      { "who": "pontos", "card": "Gaunts", "goal": "stack", "text": "Play your Gaunts every turn. They deal Fixed DMG, give Aliemus and raise Tentacle DMG." },
+      { "who": "murphy", "card": "Vortex Reversed", "goal": "debuff", "text": "Play it early in your damage turn. It hits all enemies and applies Weakness and Vulnerable for 1 turn." },
+      { "who": "celeste", "card": "Everlasting Phantasm", "goal": "buff", "text": "Heal in the same turn. It adds Temporary Tentacle DMG, which sets how hard the Exalt hits." },
+      { "who": "pontos", "card": "Relentless Hunt", "goal": "burst", "text": "Exalt. It cuts all enemies' STR and deals Fixed DMG to the lowest HP enemy." }
+    ],
     "howTo": [
       "Play Gauntwards' Call early. The first use gives 3 Gaunt cards and a Shield. Later uses draw 3 Gaunts.",
       "Rouse Pontos, Celeste and Murphy. After Wrath of the Abyss, each Pontos card you play adds 25% to the STR cut of the next Relentless Hunt.",
       "Each turn play your Gaunts. Raid-Gaunt gives other Awakeners Aliemus, Slay-Gaunt deals Fixed DMG and Vex-Gaunt raises Tentacle DMG. Put spare Arithmetica into Gaunt Ravage.",
-      "Before Relentless Hunt, play Celeste's heals in the same turn for Temporary Tentacle DMG. Time the Exalt for a kill to gain a Permanent Gaunt.",
-      "Murphy's Rouse adds Keyflare with each card she plays, so use the Posse as soon as it is ready."
+      "Play Murphy's Vortex Reversed early in a damage turn. It applies Weakness and Vulnerable for 1 turn. Her Rouse adds Keyflare with each card she plays, so use the Posse as soon as it is ready.",
+      "Before Relentless Hunt, play Celeste's heals in the same turn for Temporary Tentacle DMG. Time the Exalt for a kill to gain a Permanent Gaunt."
     ],
     "tips": [
       "Murphy's Divine Maiden's Birth costs 0 and gives a Shield and 1 Arithmetica, but you lose 5% Max HP next turn.",
@@ -337,6 +372,13 @@
       "With Vortex Reload stacked, each teammate Exalt makes Vortice fire Vortex! Shell!, a Pursuit (automatic follow-up attack) that deals Fixed DMG to the highest HP enemy.",
       "Thais feeds her Aliemus with Ancient Caress and Scion of Purity. Tulu: Godking adds 3 Tentacles, Keyflare and a Shield.",
       "The team runs two divine Realms, Benthos: Aequor and Propagation: Caro. Each raises team DMG Amplification."
+    ],
+    "flow": [
+      { "who": "vortice", "card": "Reload!", "goal": "stack", "text": "Rouse Vortice to draw it. Each play adds 1 Vortex Reload, and the card has 3 uses." },
+      { "who": "vortice", "card": "Vortex! Shell!", "goal": "buff", "text": "Exalt with a teammate. That spends 1 Vortex Reload, fires this shot and powers up her cannon." },
+      { "who": "vortice", "card": "Charge!", "goal": "charge", "text": "Gives Vortice 75 Aliemus and Crit. Rate for the cannon. The Posse adds 15 Aliemus and a free shot." },
+      { "who": "thais", "card": "Sacred Blood's Instinct", "goal": "debuff", "text": "Pick Blood of Decay before the cannon. All enemies become Vulnerable for 1 turn." },
+      { "who": "vortice", "card": "Abyssal! Vortex! Cannon!", "goal": "burst", "text": "Fire at 200 Aliemus. It hits all enemies and deals double to the highest HP enemy." }
     ],
     "howTo": [
       "Rouse Vortice early. Her Rouse costs 2 and draws 1 Reload! card. Each play of Reload! adds 1 Vortex Reload stack, and the card has 3 uses.",
@@ -394,12 +436,19 @@
       "Pain Extraction hits 3 times, so every repeat adds hits. STR adds damage to each hit, and her first card each turn grants STR.",
       "Arachne brings Singularity: Ultra, which raises team DMG Amplification. Her Exalt adds 100% Temporary DMG Amplification. Doll: Inferno heals and feeds Aliemus."
     ],
+    "flow": [
+      { "who": "clementine", "card": "Call of Shaggai", "goal": "setup", "text": "Rouse Clementine first. Her first Command Card each turn then triggers 2 more times." },
+      { "who": "hameln", "card": "Ascending Scale", "goal": "buff", "text": "Rouse Hameln to get this choice each turn. Pain Extraction then costs 2 more and takes effect twice." },
+      { "who": "clementine", "card": "Lifeform Reconstruction", "goal": "debuff", "text": "Exalt on your damage turn and pick Psychic Trauma. Enemies take more damage that turn." },
+      { "posse": true, "goal": "buff", "text": "Use it right before her opener. It adds 2 more repeats to her next Command Card." },
+      { "who": "clementine", "card": "Pain Extraction", "goal": "burst", "text": "Make it her first card of the turn. It hits 3 times, and every repeat adds hits." }
+    ],
     "howTo": [
       "Rouse Clementine first. After Call of Shaggai, her first Command Card each turn repeats its damage, healing and Keyflare 2 more times. Make it Pain Extraction.",
-      "Use the Posse, Sacred Mending, right before her opener. It heals, gives STR and adds 2 more repeats to her next Command Card this turn.",
       "Rouse Hameln. Each turn you then get Symphony of Harmony. Pick Ascending Scale before Pain Extraction, which then costs 2 more and takes effect twice.",
-      "Your first card each turn is copied into Ultra Space. After Arachne's Rouse, the Realm action Annihilation pulls a chosen copy into hand with 1 extra trigger.",
-      "Exalt with Clementine on your damage turn and pick Psychic Trauma. Each Symbiosis stack makes enemies take 3% more damage that turn, up to 10 stacks."
+      "Exalt with Clementine on your damage turn and pick Psychic Trauma. Each Symbiosis stack makes enemies take 3% more damage that turn, up to 10 stacks.",
+      "Use the Posse, Sacred Mending, right before her opener. It heals, gives STR and adds 2 more repeats to her next Command Card this turn.",
+      "Your first card each turn is copied into Ultra Space. After Arachne's Rouse, the Realm action Annihilation pulls a chosen copy into hand with 1 extra trigger."
     ],
     "tips": [
       "Ascending Scale adds 2 to the cost. Pain Extraction has Retain and Prepare, so it gets cheaper each turn you hold it.",
@@ -450,6 +499,13 @@
       "Vivian's Whatever's at Hand gives him 30 Aliemus for the next Exalt. Her own Exalt heals and adds team STR.",
       "Celeste heals, applies Weakness with Everlasting Phantasm and raises Tentacle DMG. Usurp turns Tentacle DMG into Temporary STR for Goliath's blades.",
       "Tulu: Godking adds 3 Tentacles, Keyflare and a Shield. Two divine Realms, Primordia: Chaos and Benthos: Aequor, each raise team DMG Amplification."
+    ],
+    "flow": [
+      { "who": "goliath", "card": "Preemptive Revenge", "goal": "setup", "text": "Rouse Goliath first. Every time he deals damage he then gains STR and Tentacle DMG." },
+      { "who": "vivian", "card": "Whatever's at Hand", "goal": "charge", "text": "Choose Goliath. He gains 30 Aliemus toward his Exalt." },
+      { "who": "goliath", "card": "Abyssal Depths' Power", "goal": "buff", "text": "Exalt at 100 Aliemus. Pick Dormancy or Usurp. You get 3 Blade's Dominion cards." },
+      { "who": "tulu-godking", "card": "Strike", "goal": "debuff", "text": "Play three teammate cards, then this Strike. All enemies become Vulnerable for 1 turn." },
+      { "who": "goliath", "card": "Blade's Dominion (Normal)", "goal": "burst", "text": "Play the blades. Each hits all enemies and counts STR 3 times." }
     ],
     "howTo": [
       "Rouse Goliath first with Preemptive Revenge. It costs 3 and adds a Tentacle. From then on, every time he deals damage he gains STR and Tentacle DMG.",
@@ -508,6 +564,13 @@
       "Her Exalt, Mundus Severance, costs 200 Aliemus and consumes Whalefall. It is a guaranteed crit on one enemy with a 1500% STR Bonus.",
       "Vivian feeds her 30 Aliemus with Whatever's at Hand and adds STR. Aigis keeps Vulnerable on all enemies after her Rouse.",
       "The team skips Weakness on purpose. Mundus Severance grows with the extra damage enemies deal while Whalefall is in hand. Saya's Shield covers you."
+    ],
+    "flow": [
+      { "who": "lotan-cetarchon", "card": "Short Blade: Devour", "goal": "stack", "text": "Play it whenever you draw it. It hits 3 times, gives STR and returns to the Draw Pile." },
+      { "who": "lotan-cetarchon", "card": "Long Blade: Perish", "goal": "setup", "text": "Keep it in hand. Play it right after the third Short Blade to forge Great Blade: Whalefall." },
+      { "who": "lotan-cetarchon", "card": "Deadly Duel", "goal": "charge", "text": "With Whalefall in hand, her cards become this. Each draws a card and steals Aliemus from teammates." },
+      { "who": "aigis", "card": "Stagnant Curse", "goal": "debuff", "text": "Rouse Aigis. Every card she plays then applies Vulnerable to all enemies." },
+      { "who": "lotan-cetarchon", "card": "Mundus Severance", "goal": "burst", "text": "Exalt at 200 Aliemus. A guaranteed crit on the enemy that deals the most damage." }
     ],
     "howTo": [
       "Rouse one Awakener per turn, Lotan: Cetarchon first. In Primordia: Chaos your first Rouse each turn fires the Posse.",
@@ -572,6 +635,13 @@
       "Vivian's Exalt heals and gives 50% ATK STR. Aigis applies Vulnerable to all enemies with every card she plays after her Rouse.",
       "Caraboo adds a Shield, Weakness from Snowy Hex and the Propagation: Caro bonus. Her Blessing cards can give STR, Arithmetica or DMG Amplification."
     ],
+    "flow": [
+      { "who": "ramona-timeworn", "card": "Entropy Undone", "goal": "setup", "text": "Rouse her first, then one Awakener per turn. Each turn's first Rouse fires the Posse." },
+      { "who": "ramona-timeworn", "card": "Sight Unbound", "goal": "find", "text": "Play it when Loop is ready. You take Predetermined Strike from the Draw or Discard Pile at cost 0." },
+      { "who": "vivian", "card": "The Sleeper of Heaths", "goal": "buff", "text": "Vivian's Exalt heals and gives 50% ATK STR. Build STR before the big hit." },
+      { "who": "ramona-timeworn", "card": "Predetermined Strike", "goal": "burst", "text": "Play it while Aigis keeps enemies Vulnerable. It counts STR 3 times, plus 1 per Posse use." },
+      { "who": "ramona-timeworn", "card": "Paradox Converged", "goal": "repeat", "text": "Exalt next turn. It copies the last 3 different cards of the turn before at 1 less cost." }
+    ],
     "howTo": [
       "Rouse one Awakener per turn, Ramona: Timeworn first. Each turn's first Rouse fires the Posse, and every Posse use strengthens Predetermined Strike.",
       "After her Rouse, each card she plays gives 1 Negentropy and 50 Keyflare, up to 3 a turn. At 3 Negentropy her next card triggers Loop.",
@@ -630,6 +700,13 @@
       "Miryam's Rouse adds a Tentacle and puts Weakness and Vulnerable on all enemies. The Chosen One gives Tulu: Godking 50 Aliemus.",
       "Vivian adds Primordia: Chaos next to his Benthos: Aequor. Each raises team DMG Amplification, and battles start with 2,000 Keyflare."
     ],
+    "flow": [
+      { "who": "ramona", "card": "First Doctrine", "goal": "setup", "text": "Rouse Ramona first. Each card she plays then refunds 1 Arithmetica, up to 3 a turn." },
+      { "who": "miryam", "card": "Testament of Faith", "goal": "debuff", "text": "Rouse Miryam next. It adds a Tentacle and puts Weakness and Vulnerable on all enemies." },
+      { "who": "tulu-godking", "card": "Axis Mundis", "goal": "stack", "text": "Play his Rouse as soon as you can pay for it. It adds 3 Tentacles." },
+      { "who": "tulu-godking", "card": "Strike", "goal": "debuff", "text": "Play three teammate cards, then his Strike. All enemies become Vulnerable for 1 turn." },
+      { "who": "tulu-godking", "card": "Great Old Decree", "goal": "burst", "text": "Then give the order. Every Tentacle attacks all enemies at once." }
+    ],
     "howTo": [
       "Hold his cards in the first turns. They all have Retain and Prepare, so they stay in hand and get cheaper each turn.",
       "Rouse Ramona and Miryam first, one per turn. With Vivian, each turn's first Rouse fires the Posse. Ramona then refunds Arithmetica. Miryam adds a Tentacle, Weakness and Vulnerable.",
@@ -686,6 +763,13 @@
       "After his Rouse, his first kill each turn deals half the overflow as Pure DMG to the other enemies. That helps against groups.",
       "Pickman's Exalt adds STR and 15% Exalt Final DMG for the turn. Thais feeds Aliemus, and Sacred Blood's Instinct adds Vulnerable or Weakness.",
       "All four are Caro, and Caraboo turns the Realm into Propagation: Caro. In a one Realm team its DMG Amplification bonus is doubled."
+    ],
+    "flow": [
+      { "who": "doresain", "card": "Crimson Invite", "goal": "setup", "text": "Rouse Doresain first. It gives 40% ATK STR right away." },
+      { "who": "doresain", "card": "Netherward Path", "goal": "debuff", "text": "Open your damage turn with it. It hits all enemies and makes them Vulnerable for 1 turn." },
+      { "who": "doresain", "card": "Dirge of the Fallen", "goal": "stack", "text": "Follow with this. It hits the lowest HP enemy and adds STR each time you play it." },
+      { "who": "pickman", "card": "Truth in Delusion", "goal": "buff", "text": "Play Pickman's Exalt before Doresain's, in the same turn. It adds STR and Exalt Final DMG." },
+      { "who": "doresain", "card": "Necrotic Gala", "goal": "burst", "text": "Save his Exalt for a wounded enemy. It gains 3% Final DMG for every 1% HP the target has lost." }
     ],
     "howTo": [
       "Rouse Doresain first. Crimson Invite costs 3 and gets cheaper while you hold it. It gives 40% ATK STR right away.",
@@ -746,6 +830,13 @@
       "Horla's Carol Psalm costs 0 and gives Arachne 15 Aliemus. Doll: Inferno's Exalt adds 15 more and her Rouse heals at turn end.",
       "Ramona refunds Arithmetica after her Rouse. Mundus Decree fetches Eternal Weave from the Draw Pile or Discard Pile at cost 0."
     ],
+    "flow": [
+      { "who": "arachne", "card": "Puppet Stage Unveiled", "goal": "setup", "text": "Rouse Arachne early. Annihilation can then pull a card out of Ultra Space to play again." },
+      { "who": "arachne", "card": "Eternal Weave", "goal": "stack", "text": "Open each turn with it. It stacks Final Verdict on all enemies and creates Guiding Strings." },
+      { "who": "arachne", "card": "Guiding Strings", "goal": "stack", "text": "Play it for 1 Weaver, up to 3. It also raises her Final Verdict by 10% for the battle." },
+      { "who": "horla", "card": "Carol Psalm", "goal": "charge", "text": "Choose Arachne and she gains 15 Aliemus. Her Exalt needs 150." },
+      { "who": "arachne", "card": "Moira, As I Decree", "goal": "burst", "text": "Use Annihilation, then Exalt. Each teammate card that turn spends 1 Weaver on a big hit." }
+    ],
     "howTo": [
       "Rouse Arachne early. Puppet Stage Unveiled costs 2. After it, the Realm action Annihilation pulls a chosen card out of Ultra Space with 1 extra trigger.",
       "Open each turn with Eternal Weave when you hold it. The first card you play each turn is copied into Ultra Space.",
@@ -803,6 +894,13 @@
       "STR adds damage to every hit. Ryker's Rouse and Exalt give STR, and Four Wings steals Temporary STR with each of its 4 hits.",
       "Thais feeds Tawil Aliemus and adds Vulnerable or Weakness. Caraboo adds a Shield, Weakness and the Propagation: Caro bonus to team DMG Amplification."
     ],
+    "flow": [
+      { "who": "tawil", "card": "Pinions of Time", "goal": "setup", "text": "Start the chain. It shuffles Twin Wings into the Draw Pile." },
+      { "who": "ryker", "card": "Unexpected Gain", "goal": "find", "text": "Take Twin Wings from the Draw Pile at once instead of waiting to draw it." },
+      { "who": "tawil", "card": "Twin Wings", "goal": "stack", "text": "Play Twin Wings, then Four Wings. Each one shuffles the next Wings card into the Draw Pile." },
+      { "who": "tawil", "card": "Omnifex Convergence", "goal": "buff", "text": "Exalt before Six Wings. The next Tawil card takes effect 1 more time." },
+      { "who": "tawil", "card": "Six Wings", "goal": "burst", "text": "Play it last. It deals Pierce DMG 6 times, and STR adds damage to every hit." }
+    ],
     "howTo": [
       "Rouse Tawil on turn one. The Silver Key Gate costs 1 and gives Silver Key Dawn, a free card that fires 1 of 3 random Posses twice.",
       "Play Pinions of Time to start the chain. Then fetch Twin Wings with Unexpected Gain instead of waiting to draw it.",
@@ -858,6 +956,13 @@
       "Her Exalt, Honey-Colored Tragedy, hits all enemies 2 times and gains 1 damage per Counter stack. More Counter means a bigger Exalt.",
       "Winkle adds Counter with every card after her Rouse, plus Shield, Weakness and Keyflare. Her Exalt can give Pandia 50 Aliemus.",
       "Ogier adds Shield, STR and Vulnerable on one target. Ramona refunds Arithmetica so you can play more cards each turn."
+    ],
+    "flow": [
+      { "who": "pandia", "card": "Give and Take", "goal": "setup", "text": "Rouse Pandia first. She gains Counter at once and more each time she deals damage." },
+      { "who": "winkle", "card": "Self-Imprisonment", "goal": "stack", "text": "Rouse Winkle. Every card she plays then adds more Counter." },
+      { "who": "pandia", "card": "Wax-Hot Desire", "goal": "stack", "text": "Gain Counter and steal STR from all enemies. Whip of Madness adds 3 hits and more Counter." },
+      { "who": "ogier", "card": "Piercing Strike", "goal": "debuff", "text": "Makes the main target Vulnerable. Winkle's Energy Beam adds Weakness." },
+      { "who": "pandia", "card": "Honey-Colored Tragedy", "goal": "burst", "text": "Exalt when Counter is high. It hits all enemies 2 times and grows with every Counter stack." }
     ],
     "howTo": [
       "Rouse Pandia and Winkle first. Both Rouses cost 2. Pandia gains Counter at once, and Winkle adds more with every card she plays.",
@@ -919,6 +1024,13 @@
       "Nymphaea's Knell of Death applies Weakness and Vulnerable to all enemies for 1 turn and adds Poison.",
       "The same Shield keeps the team alive, so the plan is simple. Ramona refunds Arithmetica for more Shield cards."
     ],
+    "flow": [
+      { "who": "sanga", "card": "Opus of Isolation", "goal": "stack", "text": "Play it the turn before you Exalt. Its Shield arrives at the start of your next turn." },
+      { "who": "sanga", "card": "Beauty's Mercy", "goal": "stack", "text": "On the Exalt turn, stack Shield first with this, No Trespassing and Defense cards." },
+      { "who": "nautila", "card": "Ready and Set", "goal": "buff", "text": "Then Nautila's Exalt. It raises your current Shield by 50%." },
+      { "who": "nymphaea", "card": "Knell of Death", "goal": "debuff", "text": "Play it before Sanga's Exalt. Weakness and Vulnerable on all enemies for 1 turn." },
+      { "who": "sanga", "card": "The Lost Art", "goal": "burst", "text": "Exalt last. It hits all enemies and gains 3 damage for every point of Shield you hold." }
+    ],
     "howTo": [
       "Rouse Sanga and Nautila first. Both Rouses cost 2. Sanga's Shield grows by 15%, and Nautila's Shield and Counter grow by 50%.",
       "Play Opus of Isolation the turn before you Exalt. Its Shield arrives at the start of your next turn.",
@@ -974,6 +1086,13 @@
       "Each STR stack adds 1 damage to every hit. Ogier's Rouse gives STR after each card he plays, and his Exalt adds Temporary STR.",
       "Ramona's Assault Thesis draws 1 card, which pulls Swarm Impact off the top of the Draw Pile in the same turn.",
       "Nymphaea's Knell of Death applies Weakness and Vulnerable to all enemies for 1 turn. Vulnerable raises the damage of every Swarm Impact hit."
+    ],
+    "flow": [
+      { "who": "jenkin", "card": "Mice Assemble", "goal": "setup", "text": "End a turn by putting all spare Arithmetica into it. Swarm Impact lands on top of the Draw Pile." },
+      { "who": "nymphaea", "card": "Knell of Death", "goal": "debuff", "text": "Next turn, play this first. Weakness and Vulnerable on all enemies for 1 turn." },
+      { "who": "ogier", "card": "Seven Arts and Virtues", "goal": "buff", "text": "Ogier's Exalt adds Temporary STR. Every STR stack adds 1 damage to each hit." },
+      { "who": "jenkin", "card": "Mistborn Street Urchin", "goal": "buff", "text": "Exalt before Swarm Impact for 75% Temporary Crit. DMG and 3 free Get 'em! Brown! cards." },
+      { "who": "jenkin", "card": "Swarm Impact", "goal": "burst", "text": "Now play it. It attacks a random enemy X+4 times. X is the Arithmetica you put into Mice Assemble." }
     ],
     "howTo": [
       "Rouse Jenkin, Ogier and Ramona in the first turns. Jenkin's Rouse adds 25% Crit. Rate. Ramona's refunds Arithmetica and Ogier's builds STR.",

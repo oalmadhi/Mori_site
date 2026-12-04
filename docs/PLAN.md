@@ -16,7 +16,7 @@ equip, and how to play the team, for every mode, and stay current without anyone
 | Awakeners | `/awakeners/` | Every Awakener: verdict, tiers, how to play, full kit with level sliders, gear, best teams and partners |
 | Wheels, Covenants, Posses | `/wheels/` and so on | The full database, with who uses each item |
 | Tier list | `/tier-list/` | Story and D-Tide tiers by job (damage, support, sustain), plus an auto-battle estimate |
-| Meta comps | `/comps/` | Curated teams to copy: who, why, how to play, substitutes, exact gear, budget version |
+| Meta comps | `/comps/` | Curated teams to copy: who, why, how to play (a row of cards in play order, then full steps), substitutes, exact gear, budget version |
 | Auto comps | `/comps/auto/` | The best teams for auto-battle in farming, story, D-Tide and raids |
 | Line-up builder | `/builder/` | Pick any Awakeners and get the best partners, wheels, Covenants and Posse, with the reasons. Also plans five D-Tide teams with no shared units or gear |
 | Game modes | `/modes/` | What each mode is, which rules apply, which team to bring, what is and is not confirmed |

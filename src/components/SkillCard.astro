@@ -12,8 +12,10 @@ interface Props {
   desc?: DescType;
   tone?: 'default' | 'exalt' | 'rouse' | 'generated';
   maxLevel?: number;
+  /** Id for links that point at this card, such as the card flow on a comp page. */
+  anchor?: string;
 }
-const { label, name, cost, costUnit = 'Arithmetica', keywords = [], desc, tone = 'default', maxLevel } = Astro.props;
+const { label, name, cost, costUnit = 'Arithmetica', keywords = [], desc, tone = 'default', maxLevel, anchor } = Astro.props;
 const toneClass = {
   default: 'text-muted',
   exalt: 'text-accent-strong',
@@ -23,7 +25,7 @@ const toneClass = {
 const pretty = (keyword: string) => keyword.replace(/_/g, ' ').replace(/\b\w/g, (letter) => letter.toUpperCase());
 ---
 
-<article class="card flex flex-col gap-2 p-3.5 sm:p-4">
+<article id={anchor} class="card flex scroll-mt-20 flex-col gap-2 p-3.5 sm:p-4">
   <header class="flex items-start gap-3">
     <div class="min-w-0 flex-1">
       <p class:list={['eyebrow', toneClass]}>{label}</p>

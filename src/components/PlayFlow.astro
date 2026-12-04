@@ -1,0 +1,73 @@
+---
+/**
+ * "How to play it" as cards: what to play, in order, with one short line under each card and an arrow to the next.
+ * A list with the art on the left on phones, a row of cards when there is room (see `.flow` in global.css).
+ * Cost, type and art come from the game data through `resolveFlow`, never from our own text.
+ */
+import Icon from './Icon.astro';
+import type { FlowTile } from '../lib/flow.ts';
+import { asset, href } from '../lib/url';
+
+interface Props {
+  tiles: FlowTile[];
+}
+const { tiles } = Astro.props;
+
+/** Between the phone list and the single row, long flows wrap. These are the cards that start the second row. */
+const wrapAt = tiles.length === 4 ? 2 : tiles.length >= 5 ? 3 : 0;
+const startsRow = (index: number) => wrapAt > 0 && index > 0 && index % wrapAt === 0;
+
+/**
+ * What a screen reader says for the card link. It starts with the text printed on the card, in the same order
+ * (owner, name, type, cost), so someone who speaks what they see still reaches the link.
+ */
+const describe = (tile: FlowTile) => {
+  const parts = [tile.owner ? `${tile.owner} ${tile.name}` : tile.name, tile.kindLabel];
+  if (tile.cost !== undefined) parts.push(`${tile.cost} ${tile.costUnit}`);
+  return `${parts.join(', ')}. Read the full text`;
+};
+---
+
+<div class="flow-wrap">
+  <ol class="flow" data-steps={tiles.length} style={`--flow-n:${tiles.length}`}>
+    {
+      tiles.map((tile, index) => {
+        const Card = tile.link ? 'a' : 'span';
+        return (
+          <li class="flow-step" data-realm={tile.realm} data-row-start={startsRow(index) ? '' : undefined}>
+            {index > 0 && (
+              <span class="flow-arrow" aria-hidden="true">
+                <Icon name="arrow" size={20} class="flow-next" />
+                <Icon name="turn" size={20} class="flow-turn" />
+              </span>
+            )}
+            <Card class="flow-card" data-shape={tile.artShape} data-kind={tile.kind} href={tile.link ? href(tile.link) : undefined} aria-label={tile.link ? describe(tile) : undefined}>
+              {tile.art && <img src={asset(tile.art)} alt="" width={tile.artShape === 'tall' ? 240 : 256} height={tile.artShape === 'tall' ? 600 : 256} loading="lazy" decoding="async" />}
+              <span class="flow-plate">
+                {tile.owner && <span class="flow-plate-owner">{tile.owner} </span>}
+                <span class="flow-plate-name">{tile.name} </span>
+              </span>
+              <span class="flow-kind">{tile.kindLabel} </span>
+              {tile.cost !== undefined && (
+                <span class="flow-cost" data-unit={tile.costUnit} title={`Costs ${tile.cost} ${tile.costUnit}`}>
+                  {tile.cost}
+                </span>
+              )}
+            </Card>
+            <div class="flow-body">
+              <p class="flow-goal" data-goal={tile.goal}>
+                <span class="flow-num">{index + 1}</span>
+                {tile.goalLabel}
+              </p>
+              <p class="flow-name">
+                {tile.name}
+                <span class="flow-sub">{tile.owner ? `${tile.owner} · ${tile.kindLabel}` : tile.kindLabel}</span>
+              </p>
+              <p class="flow-text">{tile.text}</p>
+            </div>
+          </li>
+        );
+      })
+    }
+  </ol>
+</div>

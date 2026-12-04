@@ -4,9 +4,11 @@ import Base from '../../layouts/Base.astro';
 import CompCard from '../../components/CompCard.astro';
 import FitRing from '../../components/FitRing.astro';
 import Icon from '../../components/Icon.astro';
+import PlayFlow from '../../components/PlayFlow.astro';
 import TeamGear from '../../components/TeamGear.astro';
 import TeamNeeds from '../../components/TeamNeeds.astro';
-import { awakenerBySlug, meta } from '../../lib/game';
+import { awakenerBySlug, awakenerDetail, meta, posseById } from '../../lib/game';
+import { resolveFlow, type FlowKit } from '../../lib/flow.ts';
 import { ARCHETYPE_HINT, ARCHETYPE_LABEL, AUTO_LABEL, INVEST_LABEL } from '../../lib/knowledge';
 import { DIFFICULTY_LABEL, GROUP_LABEL, compViews, type CompView } from '../../lib/comp-data';
 import { AVAILABILITY_LABEL, REALM_LABEL, formatDate } from '../../lib/labels';
@@ -43,6 +45,13 @@ const related = compViews
   .slice(0, 3)
   .map((row) => row.other);
 const names = comp.members.map((member) => awakenerBySlug.get(member.slug)?.name ?? member.slug);
+/** The plan as cards. A Posse step shows the Posse the Gear section recommends, so the two always agree. */
+const kitOf = (slug: string): FlowKit | undefined => {
+  if (!awakenerBySlug.has(slug)) return undefined;
+  const detail = awakenerDetail(slug);
+  return { ...detail, name: detail.displayName };
+};
+const flow = resolveFlow(comp.flow ?? [], kitOf, primary.gear.posse ? posseById.get(primary.gear.posse.id) : undefined);
 const description = `${comp.name}: ${names.join(', ')}. ${comp.tagline} Wheels, Covenants, substitutes and how to play it in ${MODES[primary.mode].label}.`;
 const sections = [
   { id: 'team', label: 'The team' },
@@ -176,6 +185,21 @@ const sections = [
 
   <section id="play" class="mt-6 scroll-mt-20">
     <h2 class="section-title">How to play it</h2>
+    {
+      flow.length > 0 && (
+        <>
+          <p class="mt-1 text-[0.88rem] text-muted">The plan as cards, in the order you play them. Select a card to read its full text.</p>
+          <div class="card mt-3 p-4 sm:p-5">
+            <PlayFlow tiles={flow} />
+            <p class="mt-4 border-t border-line pt-3 text-[0.78rem] text-faint">
+              The number on a card is its cost: Arithmetica for most cards, Aliemus for an Exalt. Each card shows its Awakener's card
+              art from the game.
+            </p>
+          </div>
+          <h3 class="mt-5 text-[1rem] font-bold">The same plan in detail</h3>
+        </>
+      )
+    }
     <p class="mt-1 text-[0.88rem] text-muted">
       Card numbers on this page are for skill level 6, the top level. At lower levels the cards do the same thing with smaller numbers.
     </p>

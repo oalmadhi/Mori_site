@@ -10,6 +10,7 @@ import PosseRow from '../../components/PosseRow.astro';
 import { awakenerBySlug, awakenerDetail, awakeners, covenantById, isNew, posseById, tagById, wheelById } from '../../lib/game';
 import { asset, href } from '../../lib/url';
 import { levelCount } from '../../lib/describe';
+import { cardAnchor } from '../../lib/flow.ts';
 import {
   AVAILABILITY_LABEL,
   DIVINE_REALM_LABEL,
@@ -321,18 +322,27 @@ const description = profile?.summary ?? `${a.displayName} is a ${REALM_LABEL[a.r
               cost={skill.cost}
               keywords={skill.keywords}
               desc={skill.desc}
+              anchor={cardAnchor(skill.id)}
             />
           ))
         }
         {
           rouse && (
-            <SkillCard label="Rouse" name={rouse.name} cost={rouse.cost} keywords={rouse.keywords} desc={rouse.desc} tone="rouse" />
+            <SkillCard label="Rouse" name={rouse.name} cost={rouse.cost} keywords={rouse.keywords} desc={rouse.desc} tone="rouse" anchor={cardAnchor(rouse.id)} />
           )
         }
-        {exalt && <SkillCard label="Exalt" name={exalt.name} cost={exalt.cost} costUnit="Aliemus" desc={exalt.desc} tone="exalt" />}
+        {exalt && <SkillCard label="Exalt" name={exalt.name} cost={exalt.cost} costUnit="Aliemus" desc={exalt.desc} tone="exalt" anchor={cardAnchor(exalt.id)} />}
         {
           overExalt && (
-            <SkillCard label="Over-Exalt (adds to the Exalt)" name={overExalt.name} cost={200} costUnit="Aliemus" desc={overExalt.desc} tone="exalt" />
+            <SkillCard
+              label="Over-Exalt (adds to the Exalt)"
+              name={overExalt.name}
+              cost={200}
+              costUnit="Aliemus"
+              desc={overExalt.desc}
+              tone="exalt"
+              anchor={cardAnchor(overExalt.id)}
+            />
           )
         }
       </div>
@@ -342,7 +352,15 @@ const description = profile?.summary ?? `${a.displayName} is a ${REALM_LABEL[a.r
             <h3 class="eyebrow mb-2 mt-5">Cards this kit generates</h3>
             <div class="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
               {(a.derivedSkills ?? []).map((skill) => (
-                <SkillCard label="Generated card" name={skill.name} cost={skill.cost} keywords={skill.keywords} desc={skill.desc} tone="generated" />
+                <SkillCard
+                  label="Generated card"
+                  name={skill.name}
+                  cost={skill.cost}
+                  keywords={skill.keywords}
+                  desc={skill.desc}
+                  tone="generated"
+                  anchor={cardAnchor(skill.id)}
+                />
               ))}
             </div>
           </>

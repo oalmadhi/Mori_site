@@ -827,6 +827,293 @@
     }
   }
 
+  /* Card flow on a comp page: the plan as cards in play order, with an arrow to the next card.
+     A list with the art on the left on phones. A row of cards when the panel is wide enough. */
+  .flow-wrap {
+    container-type: inline-size;
+  }
+  .flow {
+    --flow-gap: 1.9rem;
+    display: grid;
+    row-gap: var(--flow-gap);
+  }
+  .flow-step {
+    display: grid;
+    grid-template-columns: 6.25rem minmax(0, 1fr);
+    column-gap: 0.9rem;
+    align-items: start;
+  }
+  .flow-arrow {
+    grid-area: 1 / 1;
+    align-self: start;
+    justify-self: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: var(--flow-gap);
+    margin-top: calc(-1 * var(--flow-gap));
+    color: var(--color-accent);
+  }
+  .flow-arrow .flow-next {
+    transform: rotate(90deg);
+  }
+  .flow-arrow .flow-turn {
+    display: none;
+  }
+  .flow-card {
+    grid-area: 1 / 1;
+    position: relative;
+    display: block;
+    overflow: hidden;
+    aspect-ratio: 5 / 7;
+    border-radius: 0.65rem;
+    border: 1px solid color-mix(in srgb, var(--realm, #555) 60%, var(--color-line));
+    background: linear-gradient(165deg, color-mix(in srgb, var(--realm, #555) 30%, #10131a), #10131a 75%);
+    transition:
+      border-color 0.15s ease,
+      transform 0.15s ease;
+  }
+  a.flow-card:hover {
+    border-color: var(--realm, var(--color-faint));
+    transform: translateY(-2px);
+  }
+  .flow-card img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 6%;
+  }
+  .flow-card[data-shape='icon'] img {
+    object-fit: contain;
+    object-position: 50% 42%;
+    padding: 16% 12% 30%;
+  }
+  .flow-cost,
+  .flow-kind {
+    position: absolute;
+    top: 0.4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgb(8 10 14 / 0.9);
+    font-weight: 800;
+    line-height: 1;
+  }
+  .flow-cost {
+    left: 0.4rem;
+    min-width: 1.6rem;
+    height: 1.6rem;
+    padding: 0 0.3rem;
+    border-radius: 999px;
+    border: 1px solid var(--color-line-strong);
+    font-size: 0.84rem;
+    font-variant-numeric: tabular-nums;
+    color: var(--color-text);
+  }
+  .flow-cost[data-unit='Aliemus'] {
+    border-color: var(--color-accent);
+    color: var(--color-accent-strong);
+  }
+  .flow-kind {
+    display: none;
+    right: 0.4rem;
+    height: 1.25rem;
+    padding: 0 0.4rem;
+    border-radius: 0.3rem;
+    font-size: 0.58rem;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    color: var(--color-muted);
+  }
+  .flow-card[data-kind='rouse'] .flow-kind {
+    color: var(--color-ultra);
+  }
+  .flow-card[data-kind='exalt'] .flow-kind,
+  .flow-card[data-kind='posse'] .flow-kind {
+    color: var(--color-accent-strong);
+  }
+  .flow-card[data-kind='generated'] .flow-kind {
+    color: var(--color-info);
+  }
+  .flow-plate {
+    display: none;
+    position: absolute;
+    inset: auto 0 0;
+    padding: 1.5rem 0.55rem 0.5rem;
+    background: linear-gradient(to top, rgb(8 10 14 / 0.96), rgb(8 10 14 / 0.9) 62%, rgb(8 10 14 / 0));
+  }
+  .flow-plate-owner {
+    display: block;
+    font-size: 0.6rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-muted);
+  }
+  .flow-plate-name {
+    display: block;
+    margin-top: 0.1rem;
+    font-size: 0.86rem;
+    font-weight: 700;
+    line-height: 1.2;
+    color: var(--color-text);
+    text-wrap: balance;
+  }
+  a.flow-card:hover .flow-plate-name {
+    color: var(--color-accent-strong);
+  }
+  .flow-body {
+    grid-area: 1 / 2;
+    min-width: 0;
+  }
+  .flow-goal {
+    display: flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.7rem;
+    font-weight: 800;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+    color: var(--color-muted);
+  }
+  .flow-goal[data-goal='find'],
+  .flow-goal[data-goal='repeat'] {
+    color: var(--color-info);
+  }
+  .flow-goal[data-goal='charge'] {
+    color: var(--color-ultra);
+  }
+  .flow-goal[data-goal='stack'] {
+    color: var(--color-warn);
+  }
+  .flow-goal[data-goal='protect'] {
+    color: var(--color-aequor);
+  }
+  .flow-goal[data-goal='buff'] {
+    color: var(--color-good);
+  }
+  .flow-goal[data-goal='debuff'] {
+    color: var(--color-bad);
+  }
+  .flow-goal[data-goal='burst'] {
+    color: var(--color-accent-strong);
+  }
+  .flow-num {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.35rem;
+    height: 1.35rem;
+    flex: none;
+    border-radius: 999px;
+    background: var(--color-accent);
+    color: var(--color-accent-ink);
+    font-size: 0.78rem;
+    letter-spacing: 0;
+  }
+  .flow-name {
+    margin-top: 0.35rem;
+    font-size: 0.98rem;
+    font-weight: 700;
+    line-height: 1.25;
+  }
+  .flow-sub {
+    display: block;
+    font-size: 0.74rem;
+    font-weight: 500;
+    color: var(--color-faint);
+  }
+  .flow-text {
+    margin-top: 0.35rem;
+    font-size: 0.9rem;
+    line-height: 1.42;
+  }
+
+  @container (min-width: 33rem) {
+    .flow {
+      --flow-cols: var(--flow-n);
+      grid-template-columns: repeat(var(--flow-cols), minmax(0, 12.5rem));
+      justify-content: center;
+      column-gap: var(--flow-gap);
+      row-gap: 1.4rem;
+    }
+    .flow-step {
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: auto 1fr;
+      row-gap: 0.65rem;
+    }
+    .flow-arrow {
+      align-self: center;
+      justify-self: start;
+      width: var(--flow-gap);
+      height: auto;
+      margin-top: 0;
+      margin-left: calc(-1 * var(--flow-gap));
+    }
+    .flow-arrow .flow-next {
+      transform: none;
+    }
+    .flow-body {
+      grid-area: 2 / 1;
+    }
+    .flow-kind {
+      display: flex;
+    }
+    .flow-plate {
+      display: block;
+    }
+    .flow-name {
+      display: none;
+    }
+    .flow-text {
+      font-size: 0.86rem;
+    }
+  }
+  /* Too narrow for one row: wrap, and turn the arrow at the start of the second row. */
+  @container (min-width: 33rem) and (max-width: 40.99rem) {
+    .flow[data-steps='4'] {
+      --flow-cols: 2;
+      padding-inline: var(--flow-gap);
+    }
+    .flow[data-steps='4'] [data-row-start] .flow-next {
+      display: none;
+    }
+    .flow[data-steps='4'] [data-row-start] .flow-turn {
+      display: block;
+    }
+  }
+  @container (min-width: 33rem) and (max-width: 51.99rem) {
+    .flow[data-steps='5'] {
+      --flow-cols: 3;
+      padding-inline: var(--flow-gap);
+    }
+    .flow[data-steps='5'] [data-row-start] .flow-next {
+      display: none;
+    }
+    .flow[data-steps='5'] [data-row-start] .flow-turn {
+      display: block;
+    }
+  }
+  @container (min-width: 33rem) and (max-width: 62.99rem) {
+    .flow[data-steps='6'] {
+      --flow-cols: 3;
+      padding-inline: var(--flow-gap);
+    }
+    .flow[data-steps='6'] [data-row-start] .flow-next {
+      display: none;
+    }
+    .flow[data-steps='6'] [data-row-start] .flow-turn {
+      display: block;
+    }
+  }
+
+  /* A card on an Awakener page that a link pointed at. */
+  .card:target {
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 1px var(--color-accent);
+  }
+
   .scroll-x {
     overflow-x: auto;
     scrollbar-width: thin;
