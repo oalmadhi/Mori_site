@@ -1134,7 +1134,7 @@
   },
   {
     "slug": "faros",
-    "summary": "Lemurian card engine. After Rouse each Faros card draws a card and triggers Poison, and his Exalt pulls up to 3 chosen cards from the Draw Pile. Deep Currents turns Tentacle hits into Poison on all enemies.",
+    "summary": "Lemurian card engine. After Rouse each Faros card draws a card and triggers Poison, and her Exalt pulls up to 3 chosen cards from the Draw Pile. Deep Currents turns Tentacle hits into Poison on all enemies.",
     "playstyle": [
       "Rouse early. Each Faros card then draws 1 card and triggers Poison, up to 3 times per turn.",
       "Play Deep Currents before Tentacle attacks so Tentacle DMG adds Poison to all enemies.",
@@ -1149,7 +1149,7 @@
       "Low direct damage",
       "Poison plan needs many Tentacle attacks"
     ],
-    "teamNote": "Works in Aequor teams with many Tentacle attacks, ideally with Poison trigger effects. Other Lemurians raise his DMG Amplification in Astral Reign.",
+    "teamNote": "Works in Aequor teams with many Tentacle attacks, ideally with Poison trigger effects. Other Lemurians raise her DMG Amplification in Astral Reign.",
     "investment": "E3 rewards a full hand. Each card held at turn end triggers 3% Poison and gives 3 Aliemus. E1 adds another Temporary Tentacle to Ocean of Elation.",
     "roles": [
       "support",
