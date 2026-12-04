@@ -327,3 +327,9 @@ window.addEventListener('hashchange', () => {
   const id = window.location.hash.slice(1);
   if (id) document.querySelectorAll<HTMLElement>('[data-tabs]').forEach((root) => showTab(root, id, false));
 });
+
+/* ---------- Time-limited blocks: <li data-until="2026-12-07T00:59:58Z"> hides itself once that time has passed ---------- */
+document.querySelectorAll<HTMLElement>('[data-until]').forEach((element) => {
+  const end = Date.parse(element.dataset.until ?? '');
+  if (!Number.isNaN(end) && end < Date.now()) element.hidden = true;
+});

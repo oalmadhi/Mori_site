@@ -1,0 +1,233 @@
+---
+/** One game mode: what it is, how it works, which team to bring, auto and sweep, tips, and what we could not confirm. */
+import Base from '../../layouts/Base.astro';
+import CompCard from '../../components/CompCard.astro';
+import DtideSeason from '../../components/DtideSeason.astro';
+import Icon from '../../components/Icon.astro';
+import TeamRow from '../../components/TeamRow.astro';
+import { bestTeamPerLead } from '../../lib/best-teams';
+import { compViews } from '../../lib/comp-data';
+import { sources } from '../../lib/knowledge';
+import { AVAILABILITY_TONE, AVAILABILITY_WORD, MODE_GROUPS, RULESET_SHORT, gameModes, modesUpdated, type GameMode } from '../../lib/modes';
+import { MODES } from '../../engine/score.ts';
+import { formatDate } from '../../lib/labels';
+import { href } from '../../lib/url';
+
+export function getStaticPaths() {
+  return gameModes.map((mode) => ({ params: { id: mode.id }, props: { mode } }));
+}
+
+interface Props {
+  mode: GameMode;
+}
+const { mode } = Astro.props;
+const group = MODE_GROUPS.find((entry) => entry.id === mode.group);
+const preset = mode.builder;
+const topTeams = preset ? bestTeamPerLead(preset).slice(0, 4) : [];
+const freeTeams = preset ? bestTeamPerLead(preset, { freeOnly: true }).slice(0, 2) : [];
+const curated = preset
+  ? compViews
+      .filter((view) => view.comp.modes.includes(preset))
+      .sort((a, b) => (b.ratings.find((entry) => entry.mode === preset)?.result.fit ?? 0) - (a.ratings.find((entry) => entry.mode === preset)?.result.fit ?? 0))
+      .slice(0, 3)
+  : [];
+const quick = [
+  { label: 'Rules', value: RULESET_SHORT[mode.ruleset] },
+  { label: 'Unlock', value: mode.unlock },
+  { label: 'Schedule', value: mode.cadence },
+  { label: 'Cost', value: mode.cost },
+].filter((entry): entry is { label: string; value: string } => Boolean(entry.value));
+const used = mode.sources.map((id) => sources.find((source) => source.id === id)).filter((source) => source !== undefined);
+const others = gameModes.filter((other) => other.id !== mode.id);
+const autoAnchor = preset === 'farm' ? 'farming' : preset === 'story' ? 'story' : preset === 'endgame' ? 'd-tide' : preset === 'boss' ? 'raids' : '';
+---
+
+<Base title={`${mode.name} guide`} description={mode.summary}>
+  <nav class="mb-4 text-sm text-faint" aria-label="Breadcrumb">
+    <a class="link" href={href('/modes/')}>Game modes</a>
+    <span class="mx-1.5">/</span>
+    <span class="text-muted">{mode.name}</span>
+  </nav>
+
+  <header class="mb-5">
+    <p class="eyebrow">{group?.label ?? 'Game mode'}</p>
+    <h1 class="page-title mt-1">
+      {mode.name}
+      {mode.officialName && <span class="ml-2 align-middle font-sans text-[0.9rem] font-medium tracking-normal text-faint">{mode.officialName} in game</span>}
+    </h1>
+    <p class="prose-guide mt-2 text-[1rem]">{mode.summary}</p>
+  </header>
+
+  <div class="grid gap-3 lg:grid-cols-[1fr_20rem]">
+    <dl class="card grid gap-x-6 gap-y-3 p-4 sm:grid-cols-2">
+      {
+        quick.map((entry) => (
+          <div>
+            <dt class="eyebrow">{entry.label}</dt>
+            <dd class="mt-0.5 text-[0.92rem]">
+              {entry.label === 'Rules' && mode.ruleset !== 'own' ? (
+                <a class="link" href={href(`/modes/#${mode.ruleset === 'both' ? 'rulesets' : mode.ruleset}`)}>{entry.value}</a>
+              ) : (
+                entry.value
+              )}
+            </dd>
+          </div>
+        ))
+      }
+    </dl>
+    <dl class="card grid grid-cols-2 gap-x-4 p-4">
+      <div>
+        <dt class="eyebrow">Auto Battle</dt>
+        <dd class:list={['mt-0.5 text-[1rem] font-bold', AVAILABILITY_TONE[mode.auto.battle]]}>{AVAILABILITY_WORD[mode.auto.battle]}</dd>
+      </div>
+      <div>
+        <dt class="eyebrow">Sweep (Reenact)</dt>
+        <dd class:list={['mt-0.5 text-[1rem] font-bold', AVAILABILITY_TONE[mode.auto.sweep]]}>{AVAILABILITY_WORD[mode.auto.sweep]}</dd>
+      </div>
+      <p class="col-span-2 mt-2 text-[0.82rem] leading-snug text-muted">{mode.auto.note}</p>
+    </dl>
+  </div>
+
+  {mode.id === 'd-tide' && (
+    <section class="mt-6" aria-label="Current season">
+      <h2 class="section-title mb-3">This season</h2>
+      <DtideSeason full />
+    </section>
+  )}
+
+  {
+    mode.facts.length > 0 && (
+      <section class="mt-6" aria-labelledby="facts-title">
+        <h2 id="facts-title" class="section-title mb-3">Key numbers</h2>
+        <dl class="grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
+          {mode.facts.map((fact) => (
+            <div class="rounded-lg border border-line bg-panel px-3 py-2.5">
+              <dt class="text-[0.72rem] font-semibold uppercase tracking-wide text-faint">{fact.label}</dt>
+              <dd class="mt-0.5 text-[0.9rem] font-medium leading-snug">{fact.value}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+    )
+  }
+
+  <div class="mt-6 grid gap-6 lg:grid-cols-2">
+    <section aria-labelledby="how-title">
+      <h2 id="how-title" class="section-title mb-3">How it works</h2>
+      <ol class="grid gap-2">
+        {
+          mode.howItWorks.map((line, index) => (
+            <li class="flex gap-3 text-[0.92rem] leading-relaxed text-muted">
+              <span class="mt-0.5 flex h-5 w-5 flex-none items-center justify-center rounded-full bg-panel-3 text-[0.7rem] font-bold text-text">{index + 1}</span>
+              <span>{line}</span>
+            </li>
+          ))
+        }
+      </ol>
+    </section>
+    <section aria-labelledby="team-title">
+      <h2 id="team-title" class="section-title mb-3">Which team to bring</h2>
+      <ul class="grid gap-2">
+        {
+          mode.teamAdvice.map((line) => (
+            <li class="flex gap-2.5 text-[0.92rem] leading-relaxed text-muted">
+              <Icon name="check" size={16} class="mt-1 flex-none text-good" />
+              <span>{line}</span>
+            </li>
+          ))
+        }
+      </ul>
+      {preset && (
+        <div class="mt-3 flex flex-wrap gap-2">
+          <a class="btn btn-primary btn-sm" href={href(`/builder/${preset === 'story' ? '' : `?m=${preset}`}`)}>
+            <Icon name="builder" size={14} />
+            Build a team for {mode.name}
+          </a>
+          {autoAnchor && <a class="btn btn-sm" href={href(`/comps/auto/#${autoAnchor}`)}>Auto comps</a>}
+        </div>
+      )}
+    </section>
+  </div>
+
+  {
+    preset && (topTeams.length > 0 || curated.length > 0) && (
+      <section class="mt-6" aria-labelledby="teams-title">
+        <h2 id="teams-title" class="section-title">Strong teams for {mode.name}</h2>
+        <p class="mb-3 mt-1 text-[0.88rem] text-muted">
+          Scored with the builder's "{MODES[preset].label}" setting, which is the closest fit for this mode.
+        </p>
+        {curated.length > 0 && (
+          <div class="mb-3 grid gap-3 md:grid-cols-2 xl:grid-cols-3">
+            {curated.map((view) => (
+              <CompCard view={view} />
+            ))}
+          </div>
+        )}
+        <div class="grid gap-3 lg:grid-cols-2">
+          <div class="card p-3.5">
+            <h3 class="mb-2.5 text-[0.95rem] font-bold">Best team for the top damage dealers</h3>
+            <div class="grid gap-2">
+              {topTeams.map((team) => (
+                <TeamRow team={team} mode={preset} />
+              ))}
+            </div>
+          </div>
+          <div class="card p-3.5">
+            <h3 class="mb-2.5 text-[0.95rem] font-bold">With free and permanent Awakeners only</h3>
+            <div class="grid gap-2">
+              {freeTeams.map((team) => (
+                <TeamRow team={team} mode={preset} free />
+              ))}
+            </div>
+            <a class="link mt-3 inline-block text-sm" href={href('/comps/')}>All meta comps</a>
+          </div>
+        </div>
+      </section>
+    )
+  }
+
+  {
+    mode.tips.length > 0 && (
+      <section class="mt-6" aria-labelledby="tips-title">
+        <h2 id="tips-title" class="section-title mb-3">Tips</h2>
+        <ul class="card grid gap-2 p-4">
+          {mode.tips.map((tip) => (
+            <li class="flex gap-2.5 text-[0.92rem] leading-relaxed text-muted">
+              <Icon name="spark" size={16} class="mt-1 flex-none text-accent" />
+              <span>{tip}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
+  {
+    mode.unverified && mode.unverified.length > 0 && (
+      <section class="mt-6" aria-labelledby="open-title">
+        <h2 id="open-title" class="section-title mb-3">What we could not confirm</h2>
+        <ul class="callout grid gap-1.5" data-tone="warn">
+          {mode.unverified.map((line) => (
+            <li class="flex gap-2">
+              <Icon name="info" size={15} class="mt-0.5 flex-none text-warn" />
+              <span>{line}</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
+  <p class="mt-6 text-[0.8rem] text-faint">
+    Written in our own words and checked on {formatDate(modesUpdated)} against:{' '}
+    {used.map((source, index) => <>{index > 0 ? ', ' : ''}<a class="link" href={source.url} rel="noopener">{source.name}</a></>)}.
+    <a class="link" href={href('/about/')}>Sources and method</a>
+  </p>
+
+  <nav class="mt-6 border-t border-line pt-4" aria-label="Other modes">
+    <p class="eyebrow mb-2">Other modes</p>
+    <ul class="flex flex-wrap gap-1.5">
+      {others.map((other) => <li><a class="chip" href={href(`/modes/${other.id}/`)}>{other.name}</a></li>)}
+    </ul>
+  </nav>
+</Base>

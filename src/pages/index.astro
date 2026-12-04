@@ -1,8 +1,281 @@
 ---
+/** Home: the shortest path to "who do I play, with whom, wearing what", plus what is live in the game right now. */
 import Base from '../layouts/Base.astro';
+import AwakenerTile from '../components/AwakenerTile.astro';
+import CompCard from '../components/CompCard.astro';
+import DtideSeason from '../components/DtideSeason.astro';
+import Icon from '../components/Icon.astro';
+import TeamRow from '../components/TeamRow.astro';
+import { bestTeamPerLead } from '../lib/best-teams';
+import { awakeners, meta, timeline, wheels } from '../lib/game';
+import { compViews } from '../lib/comp-data';
+import { TIERS, ratings } from '../lib/knowledge';
+import { badgeTier } from '../lib/tiers';
+import { formatDate, formatDateShort } from '../lib/labels';
+import { SITE } from '../site.config';
+import { asset, href } from '../lib/url';
+
+const now = Date.now();
+const live = (start?: string, end?: string) => (!start || Date.parse(start) <= now) && (!end || now < Date.parse(end));
+const soon = (start?: string) => !!start && Date.parse(start) > now && Date.parse(start) - now < 10 * 86400000;
+
+const awakenerByName = new Map(awakeners.flatMap((item) => [[item.displayName, item] as const, [item.name, item] as const]));
+const wheelByName = new Map(wheels.map((item) => [item.name, item]));
+const banners = timeline.banners.filter((banner) => banner.type === 'awaken' && (banner.featured?.length ?? 0) > 0 && live(banner.start, banner.end));
+const EVENT_KINDS: Record<string, string> = { 'gameplay-event': 'Event', raid: 'Raid', anniversary: 'Anniversary', 'wheel-event': 'Free wheel' };
+const events = timeline.events
+  .filter((event) => EVENT_KINDS[event.category] && (live(event.start, event.end) || soon(event.start)))
+  .sort((a, b) => Object.keys(EVENT_KINDS).indexOf(a.category) - Object.keys(EVENT_KINDS).indexOf(b.category) || Date.parse(a.end ?? '') - Date.parse(b.end ?? ''))
+  .slice(0, 7);
+const firstLine = (text?: string) => (text ?? '').split('\n')[0];
+
+/** Damage dealers worth building around, best D-Tide rating first. */
+const tierRank = (slug: string) => {
+  const rating = ratings[slug];
+  const endgame = rating?.endgame.carry ? TIERS.indexOf(rating.endgame.carry.tier) : 9;
+  const story = rating?.story.carry ? TIERS.indexOf(rating.story.carry.tier) : 9;
+  return Math.min(endgame, story) * 10 + endgame + story;
+};
+const leads = awakeners
+  .filter((item) => tierRank(item.slug) < 20)
+  .sort((a, b) => tierRank(a.slug) - tierRank(b.slug) || a.name.localeCompare(b.name))
+  .slice(0, 14);
+
+const newest = awakeners
+  .filter((item) => item.releaseDate)
+  .sort((a, b) => (b.releaseDate ?? '').localeCompare(a.releaseDate ?? ''))
+  .slice(0, 6);
+const topComps = [...compViews].sort((a, b) => b.primary.result.fit - a.primary.result.fit);
+const featuredComps = [
+  ...topComps.filter((view) => view.group === 'endgame').slice(0, 2),
+  ...topComps.filter((view) => view.group === 'story').slice(0, 1),
+  ...topComps.filter((view) => view.group === 'starter').slice(0, 1),
+].slice(0, 3);
+
+const dtideTeams = bestTeamPerLead('endgame').slice(0, 3);
+
+const SHORTCUTS = [
+  { title: 'Tier list', text: 'Who is strong in Story, in D-Tide and on auto-battle.', path: '/tier-list/', icon: 'tiers' },
+  { title: 'Meta comps', text: 'Teams to copy, with substitutes and steps.', path: '/comps/', icon: 'team' },
+  { title: 'Auto comps', text: 'Teams that work when the game plays the cards.', path: '/comps/auto/', icon: 'auto' },
+  { title: 'Line-up builder', text: 'Pick an Awakener, get partners and gear.', path: '/builder/', icon: 'builder' },
+  { title: 'Game modes', text: 'What each mode is for and what to bring.', path: '/modes/', icon: 'modes' },
+  { title: 'Wheels of Destiny', text: `All ${wheels.length} wheels and who uses them.`, path: '/wheels/', icon: 'wheel' },
+];
+const GUIDES = [
+  { title: 'Beginner guide', text: 'Your first week: what to do, what to skip, who to raise.', path: '/guides/beginner/' },
+  { title: 'Team building', text: 'One damage dealer, three supports, and the five things every team needs.', path: '/guides/team-building/' },
+  { title: 'Realms and rules', text: 'The four realms, pure teams, divine realms and the two rulesets.', path: '/guides/realms-and-rules/' },
+  { title: 'Auto-battle', text: 'What auto does well, what it does badly, and how to build for it.', path: '/guides/auto-battle/' },
+  { title: 'Glossary', text: 'Every keyword on every card, plus plain explanations of the core terms.', path: '/guides/glossary/' },
+];
 ---
 
 <Base>
-  <h1 class="page-title">Mori Guide</h1>
-  <p class="prose-guide mt-2">Home page under construction.</p>
+  <section class="card relative overflow-hidden p-5 sm:p-8">
+    <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(60rem_20rem_at_85%_-10%,rgb(220_187_110/0.14),transparent)]"></div>
+    <div class="relative max-w-3xl">
+      <p class="eyebrow">Unofficial {SITE.game} guide · game data {meta.gameDataVersion}</p>
+      <h1 class="page-title mt-2">Who to play, who to pair them with, and what to equip</h1>
+      <p class="mt-3 text-[1.02rem] text-muted">
+        {SITE.game} has a lot of cards to read. This site reads them for you: a tier list for each mode, team comps you can copy,
+        comps for auto-battle, and a line-up builder that finds the best partners and wheels for any Awakener.
+      </p>
+      <div class="mt-4 flex flex-wrap gap-2">
+        <a class="btn btn-primary" href={href('/builder/')}>
+          <Icon name="builder" size={16} />
+          Build a team
+        </a>
+        <a class="btn" href={href('/comps/')}>
+          <Icon name="team" size={16} />
+          Meta comps
+        </a>
+        <a class="btn" href={href('/guides/beginner/')}>
+          <Icon name="book" size={16} />
+          New player? Start here
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="mt-6" aria-labelledby="pick-title">
+    <h2 id="pick-title" class="section-title">Pick your damage dealer</h2>
+    <p class="mb-3 mt-1 text-[0.88rem] text-muted">
+      Tap one to see their best partners, wheels, Covenants and Posse. Supports work too: the <a class="link" href={href('/builder/')}>builder</a> takes any Awakener.
+    </p>
+    <ul class="grid grid-cols-4 gap-2 sm:grid-cols-7 lg:grid-cols-[repeat(14,minmax(0,1fr))]">
+      {
+        leads.map((item) => (
+          <li data-realm={item.realm}>
+            <a class="group flex flex-col items-center gap-1 text-center" href={href(`/builder/?a=${item.slug}`)} title={`Build a team around ${item.displayName}`}>
+              <span class="portrait w-full transition-transform group-hover:-translate-y-0.5">
+                {item.images.portrait && <img src={asset(item.images.portrait)} alt="" width="80" height="80" loading="lazy" decoding="async" />}
+                {badgeTier(item.slug, 'endgame') && (
+                  <span class="tier absolute bottom-0.5 right-0.5 !h-4 !min-w-4 !rounded !px-0.5 !text-[0.62rem]" data-tier={badgeTier(item.slug, 'endgame')}>
+                    {badgeTier(item.slug, 'endgame')}
+                  </span>
+                )}
+              </span>
+              <span class="w-full truncate text-[0.7rem] font-medium text-muted group-hover:text-accent-strong">{item.name}</span>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="mt-7" aria-labelledby="now-title">
+    <h2 id="now-title" class="section-title mb-3">In the game right now</h2>
+    <div class="grid gap-3 lg:grid-cols-2">
+      <div class="grid content-start gap-3">
+        <DtideSeason />
+        <div class="card p-3.5">
+          <div class="mb-2.5 flex flex-wrap items-baseline justify-between gap-2">
+            <h3 class="text-[0.95rem] font-bold">Strongest D-Tide teams</h3>
+            <a class="link text-[0.8rem]" href={href('/modes/d-tide/')}>D-Tide guide</a>
+          </div>
+          <div class="grid gap-2">
+            {dtideTeams.map((team) => <TeamRow team={team} mode="endgame" />)}
+          </div>
+        </div>
+      </div>
+      <div class="card p-4">
+        {
+          banners.length > 0 && (
+            <>
+              <p class="eyebrow mb-2">Rate-up banners</p>
+              <ul class="mb-4 grid gap-2">
+                {banners.map((banner) => (
+                  <li class="flex flex-wrap items-center gap-x-3 gap-y-1" data-until={banner.end}>
+                    <span class="flex -space-x-2">
+                      {(banner.featured ?? []).map((item) => {
+                        const awakener = item.kind === 'awakener' ? awakenerByName.get(item.name) : undefined;
+                        const wheel = item.kind === 'wheel' ? wheelByName.get(item.name) : undefined;
+                        const image = awakener?.images.portrait ?? wheel?.images.mini;
+                        return image ? <img src={asset(image)} alt="" width="36" height="36" loading="lazy" class="h-9 w-9 rounded-md border border-line bg-panel-3 object-cover" /> : null;
+                      })}
+                    </span>
+                    <span class="min-w-0 flex-1 text-[0.88rem]">
+                      {(banner.featured ?? []).map((item, index) => {
+                        const awakener = item.kind === 'awakener' ? awakenerByName.get(item.name) : undefined;
+                        const wheel = item.kind === 'wheel' ? wheelByName.get(item.name) : undefined;
+                        const link = awakener ? `/awakeners/${awakener.slug}/` : wheel ? `/wheels/${wheel.slug}/` : undefined;
+                        return <>{index > 0 ? ' and ' : ''}{link ? <a class="link font-semibold" href={href(link)}>{item.name}</a> : <span class="font-semibold">{item.name}</span>}</>;
+                      })}
+                      <span class="block text-[0.76rem] text-faint">Until {formatDateShort(banner.end)}</span>
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </>
+          )
+        }
+        <p class="eyebrow mb-2">Events</p>
+        {
+          events.length > 0 ? (
+            <ul class="grid gap-2">
+              {events.map((event) => (
+                <li class="flex gap-2.5 text-[0.86rem]" data-until={event.end}>
+                  <span class="chip h-fit flex-none">{EVENT_KINDS[event.category]}</span>
+                  <span class="min-w-0">
+                    <span class="font-semibold">{event.title}</span>
+                    <span class="text-faint">
+                      {' '}
+                      · {live(event.start, event.end) ? `until ${formatDateShort(event.end)}` : `starts ${formatDateShort(event.start)}`}
+                    </span>
+                    <span class="block text-[0.78rem] text-muted">{firstLine(event.description)}</span>
+                  </span>
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p class="text-[0.86rem] text-muted">No event is listed in the synced data right now.</p>
+          )
+        }
+        <p class="mt-3 text-[0.76rem] text-faint">
+          From open game data, built {formatDate(meta.upstream.generatedAt)}. <a class="link" href={href('/modes/events/')}>How events work</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="mt-7" aria-labelledby="explore-title">
+    <h2 id="explore-title" class="section-title mb-3">Find your answer</h2>
+    <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      {
+        SHORTCUTS.map((item) => (
+          <a class="card card-hover group flex items-start gap-3 p-4" href={href(item.path)}>
+            <span class="flex h-10 w-10 flex-none items-center justify-center rounded-lg bg-panel-3 text-accent">
+              <Icon name={item.icon} size={20} />
+            </span>
+            <span>
+              <span class="block text-[1rem] font-bold group-hover:text-accent-strong">{item.title}</span>
+              <span class="block text-[0.86rem] text-muted">{item.text}</span>
+            </span>
+          </a>
+        ))
+      }
+    </div>
+  </section>
+
+  {
+    featuredComps.length > 0 && (
+      <section class="mt-7" aria-labelledby="comps-title">
+        <div class="mb-3 flex flex-wrap items-baseline justify-between gap-2">
+          <h2 id="comps-title" class="section-title">Teams to copy</h2>
+          <a class="link text-sm" href={href('/comps/')}>All {compViews.length} meta comps</a>
+        </div>
+        <div class="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
+          {featuredComps.map((view) => (
+            <CompCard view={view} />
+          ))}
+        </div>
+      </section>
+    )
+  }
+
+  <section class="mt-7" aria-labelledby="new-title">
+    <div class="mb-3 flex flex-wrap items-baseline justify-between gap-2">
+      <h2 id="new-title" class="section-title">Newest Awakeners</h2>
+      <a class="link text-sm" href={href('/awakeners/')}>All {awakeners.length} Awakeners</a>
+    </div>
+    <div class="grid grid-cols-3 gap-2.5 sm:grid-cols-6">
+      {newest.map((item) => <AwakenerTile awakener={item} tiers={{ Story: badgeTier(item.slug, 'story'), 'D-Tide': badgeTier(item.slug, 'endgame') }} />)}
+    </div>
+  </section>
+
+  <section class="mt-7" aria-labelledby="guides-title">
+    <h2 id="guides-title" class="section-title mb-3">Guides</h2>
+    <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+      {
+        GUIDES.map((guide) => (
+          <a class="card card-hover group p-4" href={href(guide.path)}>
+            <span class="block text-[1rem] font-bold group-hover:text-accent-strong">{guide.title}</span>
+            <span class="mt-0.5 block text-[0.86rem] text-muted">{guide.text}</span>
+          </a>
+        ))
+      }
+    </div>
+  </section>
+
+  <section class="mt-7" aria-labelledby="trust-title">
+    <h2 id="trust-title" class="section-title mb-3">Why you can trust it</h2>
+    <div class="grid gap-3 md:grid-cols-3">
+      <div class="card p-4">
+        <p class="eyebrow">Facts update daily</p>
+        <p class="mt-2 text-[0.9rem] text-muted">Kits, wheels, banners and D-Tide seasons come from open game data and refresh every day without anyone editing the site.</p>
+      </div>
+      <div class="card p-4">
+        <p class="eyebrow">Ratings are blended</p>
+        <p class="mt-2 text-[0.9rem] text-muted">Tiers combine the community's lists with our own review of each kit, and say when the sources disagree.</p>
+      </div>
+      <div class="card p-4">
+        <p class="eyebrow">Teams are calculated</p>
+        <p class="mt-2 text-[0.9rem] text-muted">The builder scores every legal team of four and shows why it picked each member and each wheel.</p>
+      </div>
+    </div>
+    <p class="mt-3 text-[0.86rem] text-muted">
+      Free, no ads, no tracking. <a class="link" href={href('/about/')}>Sources and method</a>
+    </p>
+  </section>
 </Base>

@@ -51,12 +51,7 @@ const posse = gear.posse ? posseById.get(gear.posse.id) : undefined;
                 <span class="font-semibold text-faint">Easier to get:</span>{' '}
                 {member.budget.map((pick, index) => {
                   const wheel = wheelById.get(pick.id);
-                  return wheel ? (
-                    <>
-                      {index > 0 && ', '}
-                      <a class="link" href={href(`/wheels/${wheel.slug}/`)}>{wheel.name}</a>
-                    </>
-                  ) : null;
+                  return wheel ? <>{index > 0 ? ', ' : ''}<a class="link" href={href(`/wheels/${wheel.slug}/`)}>{wheel.name}</a></> : null;
                 })}
               </p>
             )}
@@ -102,12 +97,7 @@ const posse = gear.posse ? posseById.get(gear.posse.id) : undefined;
             <span class="font-semibold text-faint">Also good:</span>{' '}
             {gear.posseAlts.map((pick, index) => {
               const alt = posseById.get(pick.id);
-              return alt ? (
-                <>
-                  {index > 0 && ', '}
-                  <a class="link" href={href(`/posses/#${alt.slug}`)}>{alt.name}</a>
-                </>
-              ) : null;
+              return alt ? <>{index > 0 ? ', ' : ''}<a class="link" href={href(`/posses/#${alt.slug}`)}>{alt.name}</a></> : null;
             })}
           </p>
         )

@@ -1,0 +1,98 @@
+---
+/** Game modes hub: the two rulesets side by side, then every mode with what it is for. */
+import Base from '../../layouts/Base.astro';
+import Icon from '../../components/Icon.astro';
+import { AVAILABILITY_TONE, AVAILABILITY_WORD, MODE_GROUPS, RULESET_SHORT, gameModes, rulesets } from '../../lib/modes';
+import { href } from '../../lib/url';
+---
+
+<Base
+  title="Game modes"
+  description={`Every Morimens game mode explained: ${gameModes.map((mode) => mode.name).join(', ')}. What each one is for, which rules it uses, team advice and whether you can auto or sweep it.`}
+>
+  <header class="mb-5">
+    <p class="eyebrow">Guides</p>
+    <h1 class="page-title mt-1">Game modes</h1>
+    <p class="prose-guide mt-2">
+      What each mode is for, what it costs, which team to bring and whether you can auto or sweep it. Start with the two rulesets:
+      every stage in the game uses one of them, and they change how you build a team.
+    </p>
+  </header>
+
+  <section id="rulesets" class="scroll-mt-20" aria-labelledby="rulesets-title">
+    <h2 id="rulesets-title" class="section-title mb-3">The two rulesets</h2>
+    <div class="grid gap-3 lg:grid-cols-2">
+      {
+        rulesets.map((ruleset) => (
+          <article id={ruleset.id} class="card scroll-mt-20 p-4">
+            <h3 class="text-[1.05rem] font-bold">{ruleset.name}</h3>
+            <p class="mt-1 text-[0.92rem] text-muted">{ruleset.summary}</p>
+            <p class="eyebrow mt-3">Used in</p>
+            <ul class="mt-1.5 flex flex-wrap gap-1.5">
+              {ruleset.appliesTo.map((item) => <li class="chip">{item}</li>)}
+            </ul>
+            <p class="eyebrow mt-3">What it changes</p>
+            <ul class="mt-1.5 grid gap-1.5 text-[0.88rem] text-muted">
+              {ruleset.points.map((point) => (
+                <li class="flex gap-2">
+                  <Icon name="chevron" size={14} class="mt-1 flex-none text-accent" />
+                  <span>{point}</span>
+                </li>
+              ))}
+            </ul>
+          </article>
+        ))
+      }
+    </div>
+    <p class="mt-2 text-[0.84rem] text-muted">
+      The line-up builder picks the right ruleset when you choose a mode, and you can switch it by hand.
+      <a class="link" href={href('/guides/realms-and-rules/')}>More on realms and rules</a>
+    </p>
+  </section>
+
+  {
+    MODE_GROUPS.map((group) => {
+      const list = gameModes.filter((mode) => mode.group === group.id);
+      if (list.length === 0) return null;
+      return (
+        <section class="mt-8" aria-labelledby={`group-${group.id}`}>
+          <h2 id={`group-${group.id}`} class="section-title">{group.label}</h2>
+          <p class="mb-3 mt-1 text-[0.88rem] text-muted">{group.hint}</p>
+          <div class="grid gap-3 md:grid-cols-2">
+            {list.map((mode) => (
+              <article class="card card-hover flex flex-col gap-2.5 p-4">
+                <h3 class="text-[1.05rem] font-bold leading-tight">
+                  <a class="hover:text-accent-strong" href={href(`/modes/${mode.id}/`)}>{mode.name}</a>
+                  {mode.officialName && <span class="ml-2 text-[0.78rem] font-medium text-faint">{mode.officialName} in game</span>}
+                </h3>
+                <p class="text-[0.9rem] text-muted">{mode.summary}</p>
+                <ul class="flex flex-wrap gap-1.5">
+                  <li class="chip">{RULESET_SHORT[mode.ruleset]}</li>
+                  {mode.cost && <li class="chip">{mode.cost.replace(/\.$/, '')}</li>}
+                </ul>
+                <dl class="mt-auto grid grid-cols-2 gap-x-4 border-t border-line pt-2.5 text-[0.8rem]">
+                  <div>
+                    <dt class="text-faint">Auto Battle</dt>
+                    <dd class:list={['font-semibold', AVAILABILITY_TONE[mode.auto.battle]]}>{AVAILABILITY_WORD[mode.auto.battle]}</dd>
+                  </div>
+                  <div>
+                    <dt class="text-faint">Sweep (Reenact)</dt>
+                    <dd class:list={['font-semibold', AVAILABILITY_TONE[mode.auto.sweep]]}>{AVAILABILITY_WORD[mode.auto.sweep]}</dd>
+                  </div>
+                </dl>
+                <a class="link text-sm" href={href(`/modes/${mode.id}/`)}>
+                  Read the {mode.name} guide
+                </a>
+              </article>
+            ))}
+          </div>
+        </section>
+      );
+    })
+  }
+
+  <p class="callout mt-8">
+    <strong>About "Not confirmed".</strong> We only say yes or no when official notes or the game data say so. Where they are silent we
+    say so, and each mode page lists what we could not confirm.
+  </p>
+</Base>

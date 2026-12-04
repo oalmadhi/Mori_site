@@ -1,0 +1,544 @@
+{
+  "updated": "2026-12-04",
+  "rulesets": [
+    {
+      "id": "faded",
+      "name": "Faded Legacy rules",
+      "summary": "The original ruleset. The first story arc, the Interlude dungeons and first-year events use it. R wheels keep their special effects here. You Rouse Awakeners during a run, not by paying Keyflare.",
+      "appliesTo": [
+        "Faded Legacy story chapters",
+        "Dungeons (Interlude stages)",
+        "Verboten Covenant",
+        "Lightless Realm",
+        "Awakener Trials",
+        "Phantasmal Dive, Faded Legacy variant",
+        "Events from the game's first year"
+      ],
+      "points": [
+        "Give every support an R wheel. In this ruleset these low-rarity wheels outperform most rarer ones.",
+        "R wheel examples: Aged gives Keyflare after every battle. Whisper gives Aliemus to your lowest Awakener after every battle. Gluttony trades an Orison (a card upgrade) for more max HP.",
+        "Frenzy and Emerge improve the D-Mark store, where you buy relics. Hope gives all Awakeners a large crit boost after an Emergency Gnosis (a full team revive).",
+        "You Rouse Awakeners on the board, at Contact Points and in D-Mark stores. A Rouse gives that Awakener lasting boosts in battle.",
+        "Soulforge Aptitude does nothing here. It only works under Astral Reign rules.",
+        "The Astral Reign limits do not apply. Arithmetica is not capped at 12, Aliemus bonuses work in full, and Poison and Counter have no Astral Reign cap."
+      ]
+    },
+    {
+      "id": "astral",
+      "name": "Astral Reign rules",
+      "summary": "The newer ruleset. The second story arc, D-Tide (D-Effect Zone) and later events use it. It adds Keyflare Rouse and Soulforge Aptitude, replaces R wheel effects and limits several stats.",
+      "appliesTo": [
+        "Astral Reign story chapters",
+        "D-Tide",
+        "Hectic Skybound Rail",
+        "Phantasmal Dive, Astral Reign variant",
+        "Events released after the first year"
+      ],
+      "points": [
+        "Keyflare Rouse replaces Rousing on the board. Once per turn you can pay Keyflare to Rouse an Awakener in battle: 1,000 for the first use, then 1,000 more each time.",
+        "Every team needs a strong Keyflare source for that reason. Without Keyflare you cannot Rouse, and the team stays weak.",
+        "R wheels lose their special effects. Each only adds 100% to the chance that its holder's Dimensional Image relic appears, a relic worth 15 Aliemus per turn.",
+        "Soulforge Aptitude only works here. Each level adds 3% CON, ATK and DEF, and level 1 unlocks a talent. Get level 1 on every Awakener you use.",
+        "Arithmetica (card energy) caps at 12. Percentage bonuses to Aliemus gain work at half strength. Your starting Death Resistance (the chance to survive a fatal hit) drops to a quarter.",
+        "Poison caps at 150 times your max HP and permanent Counter at 75 times. Healing also gets weaker in long boss fights.",
+        "A normal enemy still alive after 6 turns starts to Gaze every turn. Each Gaze adds a permanent Symptom (a drawback card) to your deck. Kill normal enemies fast.",
+        "Each Posse (team skill) you own strengthens relics, Orisons and Posses: 1% each for the first 33, then 2% each, up to 99%. Spend Reality Verges on Posses."
+      ]
+    }
+  ],
+  "modes": [
+    {
+      "id": "investigation",
+      "name": "Investigation",
+      "group": "story",
+      "builder": "story",
+      "ruleset": "both",
+      "unlock": "Open from the start. The Astral Reign arc opens after you clear Faded Legacy 9-13.",
+      "cadence": null,
+      "cost": null,
+      "summary": "Investigation is the story mode. It has two arcs, Faded Legacy and Astral Reign, and each arc plays by its own ruleset. A chapter is a board of battles, events and stores that ends with a boss.",
+      "facts": [
+        { "label": "Faded Legacy arc", "value": "Prologue, 8 chapters and a Finale, also called Chapter 9" },
+        { "label": "Astral Reign arc", "value": "7 chapters" },
+        { "label": "Stage levels", "value": "Faded Legacy 1 to 60, Astral Reign 61 to 75" },
+        { "label": "Battles per chapter", "value": "8 to 12. Astral Reign Chapter 7 has 20." },
+        { "label": "Difficulties", "value": "Normal and Hard. Faded Legacy also lists Madness." },
+        { "label": "Emergency Gnosis", "value": "1 regenerates per day. You can store 5." }
+      ],
+      "howItWorks": [
+        "Each chapter is a board. You move through battles, elite fights and events until you reach the final boss.",
+        "Your four Awakeners share one HP pool, built from their CON stat.",
+        "After each battle you win, you can put one Orison (a card upgrade) on a command card.",
+        "D-Mark stores sell upgrades for Black Sigils, the run currency. A store usually offers one Orison, one Silver Relic and one Golden Relic.",
+        "Contact Points restore 50% of your lost HP. Under Faded Legacy rules you can Rouse one Awakener there instead, for lasting boosts in battle.",
+        "Illusion nodes add a Symptom, a drawback card, to your deck.",
+        "If your team falls, an Emergency Gnosis restores it in full. One regenerates per day and you can store 5.",
+        "Under Astral Reign rules, a normal enemy still alive after 6 turns Gazes every turn. Each Gaze adds a permanent Symptom."
+      ],
+      "teamAdvice": [
+        "Build one main damage dealer and three supports. The supports bring Keyflare, Vulnerable (the enemy takes 50% more damage) and Weakness (the enemy deals 25% less).",
+        "Keyflare pays for your Posse, the team skill. The usual source is one support wearing Life Drain, a Covenant gear set you can farm after Faded Legacy Chapter 7.",
+        "In Faded Legacy chapters, put R wheels on your supports. Their bonuses apply all through a run.",
+        "In Astral Reign chapters, get Soulforge Aptitude (an Astral Reign talent) to level 1 on everyone. Bring Keyflare Regen too, because you pay Keyflare to Rouse in battle.",
+        "Bring some shields or healing. The whole team shares one HP pool, and a Contact Point restores only half of the HP you have lost.",
+        "Stall teams (outlast the enemy) suit chapter-end bosses but must kill normal enemies before Gaze starts. Counter teams beat multi-hit enemies and struggle against big single hits."
+      ],
+      "auto": {
+        "battle": "unknown",
+        "sweep": "unknown",
+        "note": "Auto Battle has been in many stages since V2.4.0.0, but no source confirms it or Reenact for story stages. Manual play gives 3 times the Affinity of Auto Battle."
+      },
+      "tips": [
+        "Check the ruleset shown on a stage before you build. A team that works in one ruleset may fail in the other.",
+        "A stage's recommended level applies to your Keeper Level (account level) and to your average Awakener level.",
+        "A good baseline: everyone at level 60, command cards at level 3 and Soulforge Aptitude at level 1. Raise damage dealers and shielders first.",
+        "Any Awakeners clear Faded Legacy Chapters 1 to 5. From Chapter 6 on you need a real team.",
+        "The second half of the Astral Reign finale unlocks after server-wide clears in the End of the Astral Sea raid, which starts on 7 December 2026."
+      ],
+      "unverified": [
+        "Whether team HP carries over between fights. The heal node restores lost HP, which suggests it does, but no source says so.",
+        "What the Madness difficulty of Faded Legacy chapters is. It is listed but not explained.",
+        "How many turns pass before Gaze starts under Faded Legacy rules.",
+        "Whether story stages allow Auto Battle or Reenact."
+      ],
+      "sources": ["kaiden", "mythag", "fandom", "steam", "skeydb"]
+    },
+    {
+      "id": "d-tide",
+      "name": "D-Tide",
+      "officialName": "D-Effect Zone",
+      "group": "endgame",
+      "builder": "endgame",
+      "ruleset": "astral",
+      "unlock": "Clear Faded Legacy 4-3.",
+      "cadence": "A new season every 2 weeks, starting on a Monday.",
+      "cost": null,
+      "summary": "D-Tide (D-Effect Zone) is the endgame mode you replay every season. You clear up to 5 Zones, each with a different team. Clears give points, points give rewards, and missed season rewards are gone for good.",
+      "facts": [
+        { "label": "Season length", "value": "2 weeks, starting on a Monday" },
+        { "label": "Zones", "value": "5, one team each" },
+        { "label": "Threat Levels", "value": "7: C, B, A, S, SS, SSS and ▼" },
+        { "label": "Recommended level", "value": "38 to 50 at C, 96 to 100 at ▼" },
+        { "label": "Points per clear", "value": "60 to 110, by Zone and Threat Level" },
+        { "label": "Reward track", "value": "Up to 500 points" },
+        { "label": "Retries", "value": "Unlimited. Only your best result counts." },
+        { "label": "Emergency Gnosis", "value": "3 per attempt. Those wins stay off the leaderboard." }
+      ],
+      "howItWorks": [
+        "A season lasts 2 weeks and starts on a Monday. Retries are unlimited and only your best result counts. Speed and overkill earn nothing extra.",
+        "Each Zone has its own enemies, boss and starting relic. You pick a Threat Level for each, from easiest to hardest: C, B, A, S, SS, SSS, ▼.",
+        "Zone 1 is short. Zones 2 and 5 are long runs with many fights. Zone 3 is a single boss fight. Zone 4 is two elites, then a boss.",
+        "A clear pays 60 to 110 points in Season 74. Each Threat Level step adds 5 points, and so does each later Zone. The reward track ends at 500 points.",
+        "You cannot use the same Awakener, Posse or same-named wheel in two Zones. They stay locked until you reset that clear. You can reuse Covenant sets.",
+        "Every Zone starts with the season's Realm Ring. It adds 1 Relic Capacity, which is room for one more relic. The ring's Realm changes from season to season.",
+        "Each Awakener of that Realm gets their Dimensional Image relic and adds 1 more Relic Capacity. That relic gives its owner 15 Aliemus per turn plus its own bonus.",
+        "You can use Emergency Gnosis (a full team revive) 3 times per attempt, but those wins stay off the leaderboard. Time Reversal rewinds turns, with 5 free uses per day."
+      ],
+      "teamAdvice": [
+        "Five clears beat one high clear. Spread your best Awakeners and wheels across five teams instead of stacking them in one.",
+        "Five teams need 20 Awakeners. Plan for 19 of your own plus one borrowed support, and raise Awakeners in all four Realms.",
+        "Match the team to the boss. One HP bar suits damage based on the boss's max HP. Multi-hit attacks suit Counter. Summoned enemies suit area damage.",
+        "Long Zones (2 and 5) suit Awakeners that grow stronger during a run. At ▼, stall teams that outlast the boss help, and Poison is weak because of its cap.",
+        "Use Awakeners of the ring's Realm where you can. Their Dimensional Image relic gives 15 Aliemus every turn at no cost.",
+        "This is Astral Reign. Give every Awakener Soulforge Aptitude level 1 or more, give each team a Keyflare source, and bring shields or healing for long boss fights."
+      ],
+      "auto": {
+        "battle": "unknown",
+        "sweep": "unknown",
+        "note": "No source confirms Auto Battle or Reenact in D-Tide. Plan to play each Zone by hand. Retries are unlimited and only your best result counts."
+      },
+      "tips": [
+        "Start as soon as the mode unlocks. Rewards from a season you skip are gone.",
+        "Five clears at C reach 350 points. Up to there the track pays mostly Silver, plus a Gnosis Primer at 350. Gnosis Fragments and more sit between 355 and 500.",
+        "Check each Zone's starting relic, enemies and boss before you build. They decide which team fits.",
+        "The developers say they balance the core rewards so you can reach them without Over-Exalt or Absolute Axiom, which both need many extra copies, and without Emergency Gnosis.",
+        "Older guides say Waves for Zones. Their Alert 1 and 2 are roughly today's C, Alert 3 and 4 are B to A, and Alert 5 is S to SS."
+      ],
+      "unverified": [
+        "Extra clears of a Zone with another team came back on 28 September 2026. How many points they give and how many you may do is not confirmed.",
+        "Whether you can still borrow one support Awakener per season. That rule comes from older guides.",
+        "The Zone shapes come from an older guide. They match the Season 74 enemy lists, but nothing confirms the store counts.",
+        "Whether any D-Tide stage allows Auto Battle or Reenact."
+      ],
+      "sources": ["skeydb", "steam", "kaiden", "mythag", "fandom"]
+    },
+    {
+      "id": "dungeons",
+      "name": "Dungeons",
+      "officialName": "Interlude",
+      "group": "daily",
+      "builder": "farm",
+      "ruleset": "faded",
+      "unlock": "Level-up material stages open at Faded Legacy 1-13. Skill material stages open at Keeper Level 20.",
+      "cadence": null,
+      "cost": "20 Menophin (stamina) per run.",
+      "summary": "Dungeons are the Interlude stages you farm for upgrade materials: level-up materials, skill materials, Gnosis Elixirs and Rose Scrip. Every run costs Menophin (stamina), so farm only what you are missing.",
+      "facts": [
+        { "label": "Cost", "value": "20 Menophin per run" },
+        { "label": "Level-up materials", "value": "4 dungeons, 5 stages each, levels 10 to 50" },
+        { "label": "Skill materials", "value": "4 dungeons, 4 stages each, levels 25 to 55" },
+        { "label": "Gnosis Elixirs", "value": "Potion Tempering, 5 stages, levels 5 to 45" },
+        { "label": "Rose Scrip", "value": "Rose Scrip Hunting, 5 stages, levels 5 to 45" },
+        { "label": "Keeper EXP", "value": "1 for each Menophin spent" }
+      ],
+      "howItWorks": [
+        "Four Residue dungeons (Abyssal, Bloody, Chaotic and Cosmic) pay level-up materials. Each has 5 stages, from level 10 to level 50.",
+        "Four dungeons pay skill materials: Chaos Cluster, Ruins of Pohnpei, Schwarzschild Throat and Worm's Den. Each has 4 stages, from level 25 to level 55.",
+        "Potion Tempering pays Gnosis Elixirs. Rose Scrip Hunting pays Rose Scrip. Each has 5 stages, from level 5 to level 45.",
+        "Every run costs 20 Menophin. Each Menophin you spend here also gives 1 Keeper EXP.",
+        "Keeper Level, your account level, gates the stages.",
+        "Reenact gives you a stage's rewards at once, without the fight. Official notes confirm it after any clear for stages under the in-game name Dissolution Ruins.",
+        "Arcane Dominion, a related mode, opens at Faded Legacy 3-10 and pays rare Awakener materials. The wiki says its rewards are weekly. It also has Reenact."
+      ],
+      "teamAdvice": [
+        "These stages use Faded Legacy rules. R wheel effects are active and Soulforge Aptitude is not.",
+        "Stage levels stop at 45 to 55, so a team at level 60 out-levels every stage.",
+        "Where Reenact is open, one manual clear is enough. Build a team that wins the stage once. You do not need a fast farming team."
+      ],
+      "auto": {
+        "battle": "unknown",
+        "sweep": "some",
+        "note": "Official notes confirm Reenact for Dissolution Ruins stages after any clear, and for Arcane Dominion. A player report says every stage that costs Menophin can be swept after one manual clear, which is not confirmed. No source lists which dungeon stages allow Auto Battle."
+      },
+      "tips": [
+        "Spend Menophin on the running event first, then on Verboten Covenant. Farm dungeons only for a material you are missing.",
+        "Each Menophin spent is also 1 Keeper EXP, and Keeper Level is the most valuable stat on your account.",
+        "Plan your runs around Menophin. One player reports that it regenerates 288 per day, a figure that is not officially confirmed."
+      ],
+      "unverified": [
+        "Which material stages the game counts as Dissolution Ruins. Reenact is not confirmed for the skill material stages.",
+        "What a Reenact costs on these stages and whether you can run several at once.",
+        "How long these fights last and which of them allow Auto Battle.",
+        "Whether Arcane Dominion costs Menophin. Its unlock text mentions Menophin, but no source gives a price."
+      ],
+      "sources": ["kaiden", "steam", "mythag", "fandom"]
+    },
+    {
+      "id": "verboten-covenant",
+      "name": "Verboten Covenant",
+      "group": "daily",
+      "builder": "farm",
+      "ruleset": "faded",
+      "unlock": "Keeper Level 25. Each dungeon also opens with a story chapter.",
+      "cadence": null,
+      "cost": "20 Menophin (stamina) per run.",
+      "summary": "Verboten Covenant is a group of 8 Interlude dungeons that drop Covenant sets, the gear sets your Awakeners wear. Each dungeon drops one set. Event stages never drop Covenants, so you farm these sets here.",
+      "facts": [
+        { "label": "Dungeons", "value": "8, one Covenant set each" },
+        { "label": "Cost", "value": "20 Menophin per run" },
+        { "label": "Stage levels", "value": "25 to 45" },
+        { "label": "Opens at", "value": "Keeper Level 25, plus story progress per dungeon" },
+        { "label": "Reenact", "value": "Unlocks after any clear of a stage" },
+        { "label": "Full set", "value": "6 pieces" }
+      ],
+      "howItWorks": [
+        "Five dungeons have 3 stages, from level 25 to level 45. They drop Deus Ex Machina, Burial Ground's Sighs, Twisted Twins: White, Twisted Twins: Black and Unstained Chronicle.",
+        "Three dungeons have one stage at level 45. They drop April Tribute, Returnal Line and Life Drain.",
+        "The mode opens at Keeper Level 25. Each dungeon also unlocks with a story chapter, so the later sets need story progress.",
+        "Each run costs 20 Menophin. After any clear of a stage you can Reenact it for instant rewards. You no longer need three stars.",
+        "A set gives a stat bonus at 3 pieces and its main effect at 6. You can move sets freely between teams."
+      ],
+      "teamAdvice": [
+        "Life Drain is the usual way to make Keyflare, the resource that pays for your Posse (team skill).",
+        "Put Life Drain on one support and stack Keyflare Regen on them. The set pays Keyflare each turn based on that stat.",
+        "The Life Drain dungeon opens after Faded Legacy Chapter 7. In a Caro team the set gives Embryo Fusion instead of Keyflare, so use another Keyflare source there.",
+        "Aim for a full 6-piece set with the right main stats for each set you use. Leave substats and binding for later.",
+        "Faded Legacy rules apply here. R wheel effects are active and Soulforge Aptitude is not.",
+        "You only need one manual clear per stage. After that, Reenact does the farming."
+      ],
+      "auto": {
+        "battle": "unknown",
+        "sweep": "yes",
+        "note": "Official notes confirm Reenact after any clear of a Verboten Covenant stage, since V2.4.0.0. What a Reenact costs here is not confirmed. No source says whether these stages allow Auto Battle."
+      },
+      "tips": [
+        "Once you reach Keeper Level 25, this is the next place for your Menophin after the running event.",
+        "You can reuse Covenant sets across all your D-Tide (D-Effect Zone) teams, so a few good sets cover a lot."
+      ],
+      "unverified": [
+        "What a Reenact costs here and whether you can run several at once.",
+        "Whether these stages allow Auto Battle."
+      ],
+      "sources": ["kaiden", "skeydb", "steam", "mythag"]
+    },
+    {
+      "id": "lightless-realm",
+      "name": "Lightless Realm",
+      "group": "daily",
+      "builder": "story",
+      "ruleset": "faded",
+      "unlock": "Clear Faded Legacy 2-4.",
+      "cadence": null,
+      "cost": null,
+      "summary": "Lightless Realm is a set of stage tracks, two for each of the four Realms. Its stages require Awakeners of set Realms, so you need raised Awakeners in every Realm to finish it.",
+      "facts": [
+        { "label": "Tracks per Realm", "value": "2: Fissure and Rotation Gap" },
+        { "label": "Fissure", "value": "8 stages, levels 15 to 50" },
+        { "label": "Rotation Gap", "value": "16 stages, levels 55 to 70" },
+        { "label": "Realms", "value": "Aequor, Caro, Chaos and Ultra" },
+        { "label": "Menophin cost", "value": "None listed. Not confirmed as free." }
+      ],
+      "howItWorks": [
+        "Each of the four Realms has two tracks. Fissure has 8 stages, from level 15 to level 50. Rotation Gap has 16 stages, from level 55 to level 70.",
+        "Stages require set Realms. You need at least 2 Awakeners in each Realm to finish the mode.",
+        "It is part of the Interlude stages and uses Faded Legacy rules."
+      ],
+      "teamAdvice": [
+        "Keep at least two raised Awakeners in every Realm. Spread your standard pulls across all four Realms to get there.",
+        "Faded Legacy rules apply. R wheel effects are active and Soulforge Aptitude is not.",
+        "Rotation Gap runs from level 55 to level 70. Raise each Realm's damage dealer and shielder first."
+      ],
+      "auto": {
+        "battle": "unknown",
+        "sweep": "unknown",
+        "note": "No source says whether Lightless Realm stages allow Auto Battle or Reenact."
+      },
+      "tips": [
+        "Start with the Fissure tracks. Their stages begin at level 15."
+      ],
+      "unverified": [
+        "Whether entry is free. Our reference lists no Menophin cost for these stages.",
+        "What the stages pay and whether either track resets.",
+        "The exact Realm rule for a team. Sources only say that stages require set Realms."
+      ],
+      "sources": ["kaiden", "mythag", "fandom"]
+    },
+    {
+      "id": "phantasmal-dive",
+      "name": "Phantasmal Dive",
+      "group": "endgame",
+      "builder": "story",
+      "ruleset": "both",
+      "unlock": "Clear Faded Legacy 2-12.",
+      "cadence": "Relic and boosted Awakeners change every Monday. A ranked season lasts 28 days.",
+      "cost": null,
+      "summary": "Phantasmal Dive is a scored run on a random board that ends with a boss. A season ranks your best score. Fast clears with the week's boosted Awakeners and no revives score best.",
+      "facts": [
+        { "label": "Boards", "value": "24, entered at random, each with its own boss" },
+        { "label": "Weekly boost", "value": "8 frenzied Awakeners get CON, ATK and DEF +50%" },
+        { "label": "Difficulties", "value": "I to VII, then Madness and Difficulty 9" },
+        { "label": "Enemy levels", "value": "10 to 70, then 80 and 90" },
+        { "label": "Turns", "value": "50 to start, 20 points per turn left" },
+        { "label": "Frenzied bonus", "value": "250 points for one, 500 for two" },
+        { "label": "Emergency Gnosis", "value": "Each use cuts the score by 20%" },
+        { "label": "Daily first clear", "value": "500 extra points" }
+      ],
+      "howItWorks": [
+        "There is one variant for each ruleset: Faded Legacy and Astral Reign.",
+        "Each run enters one of 24 boards at random. Every board ends with its own boss.",
+        "Every Monday the opening relic changes. So do the 8 frenzied Awakeners, who get 50% more CON, ATK and DEF.",
+        "You start with 50 turns. Each turn left at the end is worth 20 points.",
+        "Fielding one frenzied Awakener adds 250 points. Fielding two adds 500.",
+        "Each Emergency Gnosis (a full team revive) cuts your score by 20%. The first clear of the day adds 500 points.",
+        "Difficulties I to VII use enemy levels 10 to 70. Madness uses level 80 and Difficulty 9 uses level 90.",
+        "A season lasts 28 days and ranks your best score."
+      ],
+      "teamAdvice": [
+        "Build for speed. Every turn you save is 20 points, so a fast damage dealer scores more than a slow, safe team.",
+        "Field two of the week's frenzied Awakeners if you own them. They get 50% more CON, ATK and DEF and are worth 500 points.",
+        "Bring enough shields or healing to finish without Emergency Gnosis. Each revive costs 20% of your score.",
+        "Build for the variant you enter. The Faded Legacy variant keeps R wheel effects. The Astral Reign variant needs Soulforge Aptitude levels and Keyflare for Keyflare Rouse.",
+        "You do not need a maxed account. One guide author reports the Legendary rank with level 60 Awakeners holding R wheels."
+      ],
+      "auto": {
+        "battle": "unknown",
+        "sweep": "unknown",
+        "note": "No source confirms Auto Battle or Reenact in Phantasmal Dive. V2.4.0.0 barred an older skip feature, Muscle Memory, from its rankings. Your score depends on turns left, so manual play is the safe choice."
+      },
+      "tips": [
+        "The day's first clear earns 500 extra points, so make your best attempt your first clear of the day.",
+        "Check the week's opening relic and frenzied Awakeners on Monday before you plan a team."
+      ],
+      "unverified": [
+        "Whether each ruleset variant has its own leaderboard.",
+        "What you need to open Difficulty 9.",
+        "Whether Auto Battle or Reenact work here, and whether Muscle Memory still exists."
+      ],
+      "sources": ["kaiden", "steam", "mythag"]
+    },
+    {
+      "id": "events",
+      "name": "Events",
+      "group": "events",
+      "builder": "boss",
+      "ruleset": "both",
+      "unlock": "No Keeper Level gate.",
+      "cadence": "Limited time. Stage events open new stages daily or every two days.",
+      "cost": "120 Menophin (stamina) per challenge in stage events.",
+      "summary": "Events are limited-time activities. Most are stage events, mission sets or login events. Stage events are the first place to spend Menophin (stamina), and you can borrow an Awakener to beat the hard stages.",
+      "facts": [
+        { "label": "Stage event size", "value": "5 to 9 stages" },
+        { "label": "Stage cost", "value": "120 Menophin per challenge" },
+        { "label": "Owner bonus", "value": "20 to 50% more drops, deployed or not" },
+        { "label": "Borrowed support", "value": "Allowed, through Alumni Support" },
+        { "label": "Madness difficulty", "value": "First-clear rewards only, no Reenact" },
+        { "label": "Covenant drops", "value": "None" },
+        { "label": "Example event", "value": "To the Other Shore, 30 November 2026 to 4 January 2027" }
+      ],
+      "howItWorks": [
+        "A stage event is usually built around a featured Awakener. It has 5 to 9 stages that open daily or every two days.",
+        "Each challenge costs 120 Menophin. After one clear you can Reenact the stage: same cost, instant rewards, no fight and no Affinity.",
+        "You may bring a borrowed Awakener through Alumni Support.",
+        "Owning the featured Awakener or its wheels raises drops by 20 to 50%. They do not have to be in your team.",
+        "Madness difficulty pays first-clear rewards only. You cannot Reenact it.",
+        "Events have no Keeper Level gate. Each stage shows its ruleset. First-year events use Faded Legacy rules and later events use Astral Reign rules.",
+        "Example: To the Other Shore runs from 30 November 2026 to 4 January 2027. Its five stages open two days apart."
+      ],
+      "teamAdvice": [
+        "If your own team is too weak, borrow a strong damage dealer. A borrowed level 90 Mouchette can beat the top difficulty.",
+        "Build for the ruleset shown on the stage. Astral Reign rules need Soulforge Aptitude levels and Keyflare Regen. Faded Legacy rules keep R wheel effects active.",
+        "Clear each stage once by hand, then use Reenact for repeat runs. Manual clears also give Affinity, which a Reenact does not."
+      ],
+      "auto": {
+        "battle": "unknown",
+        "sweep": "some",
+        "note": "One clear unlocks Reenact on event stages. Each Reenact costs the same 120 Menophin and gives no Affinity. You cannot Reenact Madness stages. No source confirms Auto Battle for ordinary event stages."
+      },
+      "tips": [
+        "Spend Menophin on the running event before anything else.",
+        "Events with a reward shop are better value than lottery events.",
+        "You get the owner bonus even when the featured Awakener or wheel sits unused."
+      ],
+      "unverified": [
+        "Whether ordinary event stages allow Auto Battle.",
+        "The exact drop bonus differs by event. Our sources give a range of 20 to 50%."
+      ],
+      "sources": ["kaiden", "mythag", "skeydb"]
+    },
+    {
+      "id": "raids",
+      "name": "Raids",
+      "group": "events",
+      "builder": "boss",
+      "ruleset": "astral",
+      "unlock": null,
+      "cadence": "Limited-time events. Five have run so far.",
+      "cost": null,
+      "summary": "Raids are limited-time boss events with 7 or 8 boss stages. The whole server shares the boss counts. Raids scale low accounts up, and recent ones make you bring a Support Awakener.",
+      "facts": [
+        { "label": "Boss stages", "value": "7 or 8 per raid" },
+        { "label": "Raids so far", "value": "5" },
+        { "label": "Latest raid", "value": "End of the Astral Sea, 7 December 2026 to 4 January 2027" },
+        { "label": "Reenact", "value": "Not available on raid bosses" },
+        { "label": "Support Awakener", "value": "Required in recent raids" },
+        { "label": "Level sync", "value": "End of the Astral Sea fixes levels at 70" }
+      ],
+      "howItWorks": [
+        "A raid has 7 or 8 boss stages. You cannot Reenact raid bosses, so every reward comes from a real fight.",
+        "The whole server shares the boss counts.",
+        "Raids scale low accounts up. End of the Astral Sea fixes Keeper and Awakener levels at 70, skills at 6 and Soulforge Aptitude at 10.",
+        "Recent raids require a Support Awakener, one borrowed from another player. Each mutual follow can help you once.",
+        "Rules differ between raids. Against the Doom: II let you use each Awakener, wheel and Posse only once per day.",
+        "End of the Astral Sea runs from 7 December 2026 to 4 January 2027. It has two fronts. The second front opens on 14 December.",
+        "In that raid a front's first three bosses each have 50,000 shared wins and its last has 100,000. A win pays Silver and one random drop while stock lasts."
+      ],
+      "teamAdvice": [
+        "Every stage is a boss fight. Build around your best boss damage dealer and keep Vulnerable and Weakness on the boss.",
+        "If a raid limits each Awakener, wheel and Posse to one use per day, you need several teams. Spread your strong pieces as you do in D-Tide (D-Effect Zone).",
+        "Add mutual follows before a raid that requires support. Each one can lend you a Support Awakener only once.",
+        "Check the level sync before you spend materials. When a raid fixes levels, as End of the Astral Sea does, raising levels does not help there.",
+        "Recent raids are later events, so expect Astral Reign rules. Check the ruleset shown on the stage and plan Keyflare for Keyflare Rouse."
+      ],
+      "auto": {
+        "battle": "some",
+        "sweep": "no",
+        "note": "You cannot Reenact raid bosses. Official notes confirm Auto Battle for one raid event, Meowch Obliged! (V2.5.1.0). No source says whether other raids have it."
+      },
+      "tips": [
+        "Fight early. In End of the Astral Sea a boss pays Silver and a drop only while its server-wide stock lasts.",
+        "End of the Astral Sea doubles Affinity gains.",
+        "Server-wide clears in End of the Astral Sea unlock the second half of the Astral Reign finale."
+      ],
+      "unverified": [
+        "Whether raids other than Meowch Obliged! allow Auto Battle.",
+        "The ruleset of each past raid. Later events use Astral Reign rules, and End of the Astral Sea fixes Soulforge Aptitude, an Astral Reign system.",
+        "Entry cost. Our sources give none."
+      ],
+      "sources": ["kaiden", "skeydb", "steam"]
+    },
+    {
+      "id": "traphase",
+      "name": "Traphase",
+      "group": "pvp",
+      "builder": null,
+      "ruleset": "own",
+      "unlock": "Clear Faded Legacy 3-2.",
+      "cadence": "Runs in ranked seasons. All Pick and Draft Pick rank separately.",
+      "cost": null,
+      "summary": "Traphase is the PvP mode: a card duel against another player, with matchmaking and its own rules. It has two ranked queues. The Steam store page says it needs no character building.",
+      "facts": [
+        { "label": "Queues", "value": "All Pick and Draft Pick, ranked separately" },
+        { "label": "Lineup", "value": "4 Awakeners, 4 wheels, 2 Posses" },
+        { "label": "Roles", "value": "Guardian, Warborn, Luminis, Malphas and Divinia" },
+        { "label": "Role rule", "value": "No two of your Awakeners share a role" },
+        { "label": "Cards", "value": "2 Strike and 3 Skill cards per Awakener" },
+        { "label": "Arithmetica", "value": "Starts at 3, grows to 10" },
+        { "label": "Exalt", "value": "At 100 Aliemus" },
+        { "label": "HP", "value": "Fixed Traphase HP, not CON" }
+      ],
+      "howItWorks": [
+        "You duel one other player with cards. Matchmaking picks your opponent.",
+        "All Pick uses a lineup you save in advance.",
+        "Draft Pick rolls a random relic. Then both players take turns drafting Awakeners, wheels and Posses from a limited pool.",
+        "A lineup has 4 Awakeners, 4 wheels and 2 Posses.",
+        "There are five roles: Guardian, Warborn, Luminis, Malphas and Divinia. No two of your Awakeners may share a role.",
+        "Each Awakener has a fixed Traphase HP value in place of CON.",
+        "Each Awakener brings 2 Strike cards and 3 Skill cards. Arithmetica (card energy) starts at 3 and grows to 10. An Awakener can Exalt (use their ultimate) at 100 Aliemus."
+      ],
+      "teamAdvice": [
+        "Your PvE builds do not carry over. Traphase uses fixed HP and its own card sets.",
+        "Pick four Awakeners with four different roles. There are five roles, so decide which one to leave out.",
+        "Arithmetica starts at 3, so keep cheap cards for the first turns and save costly ones for later."
+      ],
+      "auto": {
+        "battle": "unknown",
+        "sweep": "unknown",
+        "note": "Traphase is a duel against another player. No source mentions Auto Battle or Reenact here. V2.4.0.0 barred an older skip feature, Muscle Memory, from Traphase rankings."
+      },
+      "tips": [
+        "Treat it as a side mode. The game itself warns that Traphase mechanics may change from season to season."
+      ],
+      "unverified": [
+        "Whether you must own the Awakeners and wheels you use in All Pick."
+      ],
+      "sources": ["kaiden", "steam"]
+    },
+    {
+      "id": "skybound-rail",
+      "name": "Hectic Skybound Rail",
+      "group": "endgame",
+      "builder": "boss",
+      "ruleset": "astral",
+      "unlock": null,
+      "cadence": "Runs in seasons since V2.5.0.0.",
+      "cost": null,
+      "summary": "Hectic Skybound Rail is a ranked run of boss fights under Astral Reign rules. You score points, and the ranking puts points first and fewer turns second.",
+      "facts": [
+        { "label": "Ranking", "value": "Points first, then fewest turns" },
+        { "label": "Emergency Gnosis", "value": "Each use costs 20% of your points" },
+        { "label": "Seasonal since", "value": "V2.5.0.0" }
+      ],
+      "howItWorks": [
+        "You fight a gauntlet of bosses under Astral Reign rules.",
+        "The ranking sorts players by points. It sorts players with equal points by fewest turns.",
+        "Each Emergency Gnosis (a full team revive) you use takes 20% off your points.",
+        "It has run in seasons since V2.5.0.0."
+      ],
+      "teamAdvice": [
+        "Build for Astral Reign: Soulforge Aptitude level 1 or more on everyone, and a Keyflare source for Keyflare Rouse.",
+        "Bring your strongest boss team with enough shields or healing to finish without a revive. Fewer turns also break ties, so damage matters."
+      ],
+      "auto": {
+        "battle": "unknown",
+        "sweep": "unknown",
+        "note": "No source says whether Hectic Skybound Rail allows Auto Battle or Reenact. The ranking counts turns, so manual play is the safe choice."
+      },
+      "tips": [],
+      "unverified": [
+        "Unlock condition, entry cost and rewards. Our sources give none of them.",
+        "How long a season lasts and how many bosses a run has."
+      ],
+      "sources": ["kaiden", "steam", "mythag"]
+    }
+  ]
+}

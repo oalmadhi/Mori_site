@@ -1,0 +1,101 @@
+---
+/** The current D-Tide season: Realm Ring, dates, and (in full mode) every Zone's bosses with HP per Threat Level. */
+import { dzone } from '../lib/game';
+import { seasonAfter, seasonAt } from '../lib/season';
+import { REALM_LABEL, formatCompact, formatDateShort } from '../lib/labels';
+import { href } from '../lib/url';
+import Icon from './Icon.astro';
+
+interface Props {
+  /** Show the Zone and boss table. */
+  full?: boolean;
+}
+const { full = false } = Astro.props;
+const season = seasonAt(dzone.seasons);
+const next = season ? seasonAfter(season) : undefined;
+const detail = season && !season.inferred ? dzone.details.find((entry) => entry.id === `dzone-${String(season.period).padStart(4, '0')}`) : undefined;
+const daysLeft = season ? Math.max(0, Math.ceil((Date.parse(season.end) - Date.now()) / 86400000)) : 0;
+const threats = detail?.zones[0]?.threats ?? [];
+---
+
+{
+  season ? (
+    <div class="card overflow-hidden" data-realm={season.realm}>
+      <div class="flex flex-wrap items-center gap-x-5 gap-y-3 border-b border-line bg-gradient-to-r from-[color-mix(in_srgb,var(--realm)_16%,transparent)] to-transparent p-4">
+        <div class="min-w-0 flex-1 basis-[14rem]">
+          <p class="eyebrow">D-Tide season {season.period}{season.inferred ? ' (worked out from the rotation)' : ''}</p>
+          <p class="mt-1 text-[1.15rem] font-bold leading-tight">
+            {season.name ?? 'Current season'}
+            {season.realm && <span class="realm-text ml-2 text-[0.95rem]">{REALM_LABEL[season.realm]} Ring</span>}
+          </p>
+          <p class="mt-1 text-[0.84rem] text-muted">
+            {formatDateShort(season.start)} to {formatDateShort(season.end)} · {daysLeft === 0 ? 'ends today' : `${daysLeft} ${daysLeft === 1 ? 'day' : 'days'} left`}
+            {next?.realm && <span class="text-faint"> · Next: {REALM_LABEL[next.realm]} Ring from {formatDateShort(next.start)}</span>}
+          </p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <a class="btn btn-primary btn-sm" href={href('/builder/?m=endgame&tab=plan')}>
+            <Icon name="builder" size={14} />
+            Plan my five teams
+          </a>
+          {!full && <a class="btn btn-sm" href={href('/modes/d-tide/')}>Season bosses</a>}
+        </div>
+      </div>
+      {season.realm && (
+        <p class="px-4 py-2.5 text-[0.86rem] text-muted">
+          <span class="realm-text font-semibold">{REALM_LABEL[season.realm]} Awakeners</span> get their Dimensional Image relic this season,
+          so teams built around them are a little stronger. The builder and planner already count this.
+        </p>
+      )}
+      {full && detail && (
+        <div class="overflow-x-auto border-t border-line">
+          <table class="table min-w-[46rem]">
+            <thead>
+              <tr>
+                <th>Zone</th>
+                <th>Boss or elite</th>
+                {threats.map((threat) => <th class="text-right">{threat}</th>)}
+              </tr>
+            </thead>
+            <tbody>
+              {detail.zones.map((zone) =>
+                zone.bosses.map((boss, index) => (
+                  <tr>
+                    {index === 0 && (
+                      <td rowspan={zone.bosses.length} class="whitespace-nowrap align-top">
+                        <span class="font-semibold">{zone.name}</span>
+                        <span class="block text-[0.74rem] text-faint">{zone.enemyCount} {zone.enemyCount === 1 ? 'enemy' : 'enemies'}</span>
+                        <span class="block max-w-[11rem] whitespace-normal text-[0.74rem] text-faint">Starts with {zone.startingRelics.join(', ')}</span>
+                      </td>
+                    )}
+                    <td>
+                      <span class="font-semibold">{boss.name.replace(/^"|"$/g, '')}</span>
+                      <span class="ml-1.5 text-[0.7rem] font-semibold uppercase tracking-wide text-accent-strong">{boss.badge}</span>
+                      <span class="block text-[0.74rem] text-faint">{boss.traits.join(' · ')}</span>
+                    </td>
+                    {boss.hpByThreat.map((entry) => (
+                      <td class="whitespace-nowrap text-right tabular-nums">
+                        {entry ? (
+                          <>
+                            {formatCompact(entry.hp)}
+                            {entry.hpBars > 1 && <span class="text-faint"> ×{entry.hpBars}</span>}
+                            <span class="block text-[0.7rem] text-faint">Lv {entry.level}</span>
+                          </>
+                        ) : (
+                          <span class="text-faint">·</span>
+                        )}
+                      </td>
+                    ))}
+                  </tr>
+                )),
+              )}
+            </tbody>
+          </table>
+          <p class="border-t border-line px-4 py-2 text-[0.76rem] text-faint">HP per bar and enemy level at each Threat Level. ×2 means two HP bars. From open game data.</p>
+        </div>
+      )}
+    </div>
+  ) : (
+    <p class="callout">The current D-Tide season is not in the synced data yet. It will appear after the next daily update.</p>
+  )
+}
