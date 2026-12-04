@@ -188,6 +188,21 @@ describe('findTeams', () => {
     expect(reasons('high')).toMatch(/Vulnerable/);
   });
 
+  it('names both tiers when a fresh account counts a rating that needs dupes for less', () => {
+    const rated = fixture();
+    const fang = rated.units.find((item) => item.slug === 'fang') as EngineUnit;
+    fang.rating = { story: { carry: { tier: 'S', at: 'OE' } }, endgame: { carry: { tier: 'S', at: 'OE' } }, confidence: 'high' };
+    const team = ['fang', 'breaker', 'healer', 'filler'];
+    const lead = (invest: Context['invest']) => rateTeam(rated, team, { ...ctx, invest }, 'fang')?.breakdown.reasons.fang?.[0];
+    // The portrait badge shows the published S, so the reason has to say why it counts as A here.
+    expect(lead('low')).toBe('Main damage dealer (A tier for Story without dupes, S at Over-Exalt)');
+    expect(lead('high')).toBe('Main damage dealer (S tier for Story)');
+
+    // A dupe level that does not cost a whole tier keeps the short wording.
+    fang.rating = { story: { carry: { tier: 'S', at: 'E1' } }, endgame: { carry: { tier: 'S', at: 'E1' } }, confidence: 'high' };
+    expect(lead('low')).toBe('Main damage dealer (S tier for Story)');
+  });
+
   it('values a divine realm and auto-friendly units when asked to', () => {
     const plain = rateTeam(data, ['blade', 'hexer', 'battery', 'twin-a'], ctx);
     const divine = rateTeam(data, ['blade', 'hexer', 'battery', 'dawn'], ctx);

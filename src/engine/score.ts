@@ -198,6 +198,18 @@ function cellValue(cell: RatingCell | undefined, unit: EngineUnit, ctx: Context)
   return Math.max(0.5, value);
 }
 
+/**
+ * Tier wording for a reason line. A fresh account counts a rating that needs dupes for less, so the line names both
+ * tiers. Otherwise the badge on the portrait (the published tier) and the reason would disagree without a word why.
+ */
+function tierText(cell: RatingCell | undefined, value: number, ctx: Context, mode: string): string {
+  const counted = tierOf(value);
+  if (cell?.at && ctx.invest === 'low' && counted !== cell.tier) {
+    return `${counted} tier for ${mode} without dupes, ${cell.tier} at ${INVEST_NAME[cell.at]}`;
+  }
+  return `${counted} tier for ${mode}`;
+}
+
 /** A unit's value as main damage dealer in this context, or undefined when it is not one. */
 export function carryValue(unit: EngineUnit, ctx: Context, column: 'story' | 'endgame'): number | undefined {
   const other = column === 'story' ? 'endgame' : 'story';
@@ -674,7 +686,7 @@ export function explainTeam(P: Prepared, team: readonly number[], carry: number)
     const unit = P.units[i] as EngineUnit;
     const found: { text: string; weight: number }[] = [];
     if (i === carry) {
-      found.push({ text: `Main damage dealer (${tierOf(P.carryVal[i] as number)} tier for ${P.mode.short})`, weight: 100 });
+      found.push({ text: `Main damage dealer (${tierText(unit.rating?.[P.mode.column]?.carry, P.carryVal[i] as number, P.ctx, P.mode.short)})`, weight: 100 });
       const self = (['vulnerable', 'weakness', 'keyflare'] as Mechanic[]).filter((id) => brings(i, id) >= 2);
       if (self.length) found.push({ text: `Also ${self.map((id) => MECHANIC_VERB[id]).join(' and ')}`, weight: 5 });
     } else {
