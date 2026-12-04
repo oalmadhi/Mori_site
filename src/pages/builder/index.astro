@@ -1,0 +1,61 @@
+---
+/** Line-up builder: the interactive part runs in the browser, on the same engine the site uses at build time. */
+import Base from '../../layouts/Base.astro';
+import Builder from '../../components/builder/Builder.tsx';
+import { href } from '../../lib/url';
+
+const base = import.meta.env.BASE_URL;
+---
+
+<Base title="Line-up builder" description="Pick a Morimens Awakener and get the best partners, wheels, Covenants, Posse and Keyflare plan for the mode you play, on manual or auto-battle.">
+  <div class="grid gap-4">
+    <header>
+      <p class="eyebrow">Tools</p>
+      <h1 class="page-title mt-1">Line-up builder</h1>
+      <p class="mt-2 max-w-3xl text-[0.98rem] text-muted">
+        Pick an Awakener. The builder scores every legal team around them and shows the best partners, the wheels and Covenants each
+        member should wear, the Posse, and how the team makes Keyflare. Change the mode or switch on auto-battle and it adapts.
+      </p>
+    </header>
+
+    <Builder client:only="react" base={base}>
+      <div slot="fallback" class="card p-4" aria-busy="true">
+        <p class="text-sm text-muted">Loading the builder…</p>
+      </div>
+    </Builder>
+
+    <noscript>
+      <p class="callout" data-tone="warn">
+        The builder needs JavaScript. Without it you can still read the <a class="link" href={href('/comps/')}>meta comps</a> and the
+        <a class="link" href={href('/tier-list/')}>tier list</a>.
+      </p>
+    </noscript>
+
+    <section class="card p-4" aria-labelledby="builder-help">
+      <h2 id="builder-help" class="section-title mb-3">How to read the results</h2>
+      <div class="grid gap-4 text-[0.9rem] text-muted md:grid-cols-3">
+        <div>
+          <p class="font-semibold text-text">Team strength</p>
+          <p class="mt-1">
+            A number from 0 to 100. 100 is the best team anyone could field in that mode. Free rosters land lower and still clear story
+            content. Use it to compare options, not as a pass mark.
+          </p>
+        </div>
+        <div>
+          <p class="font-semibold text-text">What every team needs</p>
+          <p class="mt-1">
+            One main damage dealer, a source of Vulnerable and of Weakness, a Keyflare plan, enough shields or healing for the mode, and
+            card or energy flow. The checklist under each team shows what is covered.
+          </p>
+        </div>
+        <div>
+          <p class="font-semibold text-text">Auto-battle</p>
+          <p class="mt-1">
+            The auto estimate comes from reading the kits, not from logged runs. Treat it as a starting point.
+            <a class="link" href={href('/guides/auto-battle/')}>How auto-battle works</a>
+          </p>
+        </div>
+      </div>
+    </section>
+  </div>
+</Base>

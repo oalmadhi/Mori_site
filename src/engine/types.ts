@@ -16,6 +16,8 @@ import type {
   WheelTier,
 } from '../lib/types.ts';
 
+export type { Realm };
+
 export const MECHANICS = [
   'vulnerable',
   'weakness',

@@ -386,8 +386,12 @@ function core(P: Prepared, team: readonly number[], c: number, detail: Detail | 
     if (r === 0 ? pureChaos : otherPure) realmPts += TUNING.divinePure;
   }
   let keyflare = (totals[IDX.keyflare] as number) + TUNING.keyflareFromGear;
-  if (primordia) keyflare += 4;
-  else if (pureChaos) {
+  if (primordia) {
+    keyflare += 4;
+    // Primordia: Chaos fires the Posse for free on the first Rouse each turn. It is a realm effect, so it counts once.
+    totals[IDX.posse] += 2;
+    resources += 2 * (RESOURCE_WEIGHTS.posse ?? 0);
+  } else if (pureChaos) {
     keyflare += 2;
     resources += 1;
   }

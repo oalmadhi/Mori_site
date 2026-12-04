@@ -450,12 +450,12 @@
     },
     "provides": {
       "shield": 3,
-      "dmg-amp": 1,
       "max-hp": 2,
       "weakness": 2,
       "corrosion": 2,
       "aliemus": 1,
-      "str": 1
+      "str": 1,
+      "dmg-amp": 1
     },
     "wants": {
       "aliemus": 2,
@@ -1111,11 +1111,11 @@
     },
     "avoids": [],
     "auto": {
-      "score": 5,
+      "score": 4,
       "reasons": [
-        "Exalt needs no targets or setup",
         "Counter and STR Steal trigger on their own",
-        "Sprouting Bud may be used at full HP"
+        "Exalt needs no targets or setup",
+        "Weakness needs an Embryo kept for Devour"
       ]
     },
     "keyCards": [
@@ -1876,7 +1876,7 @@
   },
   {
     "slug": "lotan-cetarchon",
-    "summary": "Strike carry whose talent swaps Chaos for Primordia: Chaos. Long Blade: Perish hits all enemies with a 500% STR Bonus. Every third Short Blade: Devour lets her forge Great Blade: Whalefall, which unlocks Mundus Severance, an 800% ATK guaranteed crit.",
+    "summary": "Strike carry who brings Primordia: Chaos. Long Blade: Perish hits all enemies with a 500% STR Bonus. Every third Short Blade: Devour lets her forge Great Blade: Whalefall, which unlocks Mundus Severance, an 800% ATK guaranteed Critical Hit.",
     "playstyle": [
       "Play Primeval Return first, then open turns with Strikes to discount Long Blade: Perish.",
       "After the third Short Blade: Devour, play Long Blade: Perish the same turn to forge Great Blade: Whalefall.",
@@ -1888,10 +1888,10 @@
       "No Keyflare support needed in Primordia: Chaos"
     ],
     "weaknesses": [
-      "Whalefall makes enemies deal 25% more DMG",
+      "Great Blade: Whalefall raises enemy DMG by 25%",
       "Exalt costs 200 Aliemus, partly stolen from allies"
     ],
-    "teamNote": "Wants STR and Strike buffs, card draw to cycle Short Blade: Devour, and allies with spare Aliemus for Deadly Duel to steal. Bring sturdy sustain.",
+    "teamNote": "Wants STR, Strike buffs, card draw and spare Aliemus. Mundus Severance grows with enemy damage, so Weakness and STR down weaken it. Bring sturdy sustain.",
     "investment": "E2 changes most: once per turn basic Strike draws Short Blade: Devour and basic Defense draws Long Blade: Perish, so Great Blade: Whalefall comes much sooner.",
     "roles": [
       "carry"
@@ -1910,13 +1910,12 @@
       ]
     },
     "provides": {
-      "posse": 2,
       "str": 2
     },
     "wants": {
       "str": 3,
       "aliemus": 3,
-      "strike-buff": 3,
+      "strike-buff": 2,
       "vulnerable": 2,
       "draw": 2,
       "arithmetica": 2
@@ -1928,8 +1927,8 @@
     "auto": {
       "score": 2,
       "reasons": [
-        "Whalefall needs third Short Blade before Long Blade",
-        "Strike order decides Long Blade cost",
+        "Forging Great Blade: Whalefall needs exact card order",
+        "Strike order decides Long Blade: Perish cost",
         "Blade cards still deal solid damage unplanned"
       ]
     },
@@ -2201,7 +2200,7 @@
     ],
     "weaknesses": [
       "No Trespassing costs 3 Arithmetica",
-      "Counter scales with ATK, the lowest base stat"
+      "Counter scales with ATK, Nautila's lowest stat"
     ],
     "teamNote": "Fits Counter teams such as Pandia's and any team that needs a Shield anchor. Nautila's skills give no self Aliemus, so outside feeds help.",
     "investment": "OE changes most: Ready and Set triggers Counter at 500% and its Shield ignores the Shield Limit. E2 gives No Trespassing Prepare 1, easing its 3 cost.",
@@ -2365,7 +2364,7 @@
     ],
     "strengths": [
       "Shield, STR and STR down together",
-      "Spear scales hard with STR",
+      "Sin-Stained Spear scales hard with STR",
       "Brings Primordia: Chaos realm bonuses"
     ],
     "weaknesses": [
@@ -2390,8 +2389,7 @@
       "shield": 2,
       "str": 2,
       "str-down": 2,
-      "corrosion": 2,
-      "posse": 2
+      "corrosion": 2
     },
     "wants": {
       "str": 3,
@@ -2852,7 +2850,7 @@
       "Weakness and Vulnerable last only 1 turn",
       "Key cards cost 2 to 3 Arithmetica"
     ],
-    "teamNote": "Fits any team that needs to survive long fights. Extra Max HP raises the value of his Crimson Furnace.",
+    "teamNote": "Fits any team that needs to survive long fights. Arithmetica support pays for his costly cards. Extra Max HP raises his Crimson Furnace limit.",
     "investment": "Works at base as a defender. E2 is the main step. End of Suffering gains Prepare 1 and 25% Crit. Rate, and Furnace gains grow each turn.",
     "roles": [
       "sustain",
@@ -2870,12 +2868,13 @@
       "heal": 3,
       "shield": 2,
       "embryo": 2,
-      "weakness": 1,
+      "weakness": 2,
       "vulnerable": 1,
       "mitigation": 1,
       "str": 1
     },
     "wants": {
+      "arithmetica": 2,
       "aliemus": 2,
       "max-hp": 1
     },
@@ -2987,9 +2986,9 @@
       "card-copy": 3,
       "aliemus": 2,
       "shield": 2,
+      "embryo": 2,
       "discard": 2,
-      "draw": 2,
-      "embryo": 2
+      "draw": 2
     },
     "wants": {
       "aliemus": 2,
@@ -3436,9 +3435,9 @@
     "slug": "vivian",
     "summary": "Support who brings Primordia: Chaos. Whatever's at Hand gives an ally 30 Aliemus. The Sleeper of Heaths heals and grants large STR. Soup Rains from Above inflicts heavy Corrosion on all enemies. Potions add draw, Arithmetica or Aliemus.",
     "playstyle": [
-      "Play Parchment Scroll first. Naps then discard her other cards for 15% ATK STR each.",
+      "Play Parchment Scroll first. Quality Nap then discards her Command Cards for 15% ATK STR each.",
       "Take one Skill or the Exalt per turn. Quality Nap blocks the rest unless Boiling Anger is spent.",
-      "Concoct with Whatever's at Hand. Play Cauldron at 0 for a Potion and Boiling Anger."
+      "Concoct with Whatever's at Hand. Play Cauldron when its countdown hits 0 for a Potion and Boiling Anger."
     ],
     "strengths": [
       "Large permanent and Temporary STR",
@@ -3456,15 +3455,19 @@
       "battery"
     ],
     "damage": {
-      "source": "none",
-      "profile": []
+      "source": "passive",
+      "profile": [
+        "corrosion",
+        "aoe"
+      ]
     },
     "provides": {
       "str": 3,
       "aliemus": 3,
       "corrosion": 3,
       "heal": 2,
-      "posse": 2
+      "draw": 1,
+      "arithmetica": 1
     },
     "wants": {
       "aliemus": 2,

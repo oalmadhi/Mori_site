@@ -12,7 +12,6 @@ import {
   type EngineData,
   type EngineUnit,
   type Mechanic,
-  type PairEdge,
   type Rating,
   type Role,
   type Strengths,

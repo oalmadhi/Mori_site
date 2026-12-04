@@ -56,6 +56,12 @@
 }
 
 @layer base {
+  /* Grid and flex children default to min-width: auto, which lets one long unbroken line widen the whole page on phones. */
+  .grid > *,
+  .flex > * {
+    min-width: 0;
+  }
+
   html {
     color-scheme: dark;
     background: var(--color-bg);
