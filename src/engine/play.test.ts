@@ -5,7 +5,7 @@
 import { describe, expect, it } from 'vitest';
 import { awakenerDetails, engineSources } from '../../scripts/lib/load.mjs';
 import { buildEngineData } from './index.ts';
-import { buildPlayKit, planTeam, readCard, type PlayData } from './play.ts';
+import { buildPlayKit, planTeam, readCard, spareCards, type PlayData } from './play.ts';
 import type { EngineUnit } from './types.ts';
 
 describe('readCard', () => {
@@ -126,5 +126,22 @@ describe('planTeam', () => {
       expect(plan.tiles.length, lead.slug).toBeLessThanOrEqual(6);
       for (const tile of plan.tiles) expect(tile.text, `${lead.slug}: ${tile.text}`).not.toMatch(/[;–—]|undefined/);
     }
+  });
+
+  it('lists every other card of the team once, best first, for when the plan cards are not in hand', () => {
+    const input = { carry: 'doresain', members, units, play };
+    const plan = planTeam(input);
+    const spare = spareCards(input, plan);
+    const inPlan = new Set(plan.tiles.map((tile) => tile.link));
+    // Four kits of six cards. The eight plain Strike and Defense cards share one row.
+    const cards = spare.filter((card) => card.link);
+    expect(cards.length + inPlan.size).toBe(4 * 6 - 8);
+    expect(new Set(cards.map((card) => card.link)).size).toBe(cards.length);
+    for (const card of cards) expect(inPlan.has(card.link)).toBe(false);
+    expect(spare.filter((card) => !card.link)).toHaveLength(1);
+    const tiers = spare.map((card) => ['next', 'good', 'filler', 'read'].indexOf(card.tier));
+    expect(tiers).toEqual([...tiers].sort((a, b) => a - b));
+    for (const card of spare) expect(card.text).not.toMatch(/[;\u2013\u2014]|undefined/);
+    expect(spareCards(input, { tiles: [], curated: 0 })).toEqual([]);
   });
 });

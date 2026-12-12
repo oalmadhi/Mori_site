@@ -470,3 +470,106 @@ export function planTeam(input: PlanInput): TeamPlan {
   }
   return { tiles: tiles.length >= 3 ? tiles : [], curated };
 }
+
+/** How soon to play a card that is not part of the main plan. */
+export const SPARE_TIERS = ['next', 'good', 'filler', 'read'] as const;
+export type SpareTier = (typeof SPARE_TIERS)[number];
+
+export const SPARE_TIER_LABEL: Record<SpareTier, string> = {
+  next: 'Play these next',
+  good: 'Good when you can afford them',
+  filler: 'Filler for spare Arithmetica',
+  read: 'Depends on the fight',
+};
+
+export interface SpareCard {
+  tier: SpareTier;
+  /** Missing on the one row that stands for every plain Strike and Defense. */
+  slug?: string;
+  owner: string;
+  name: string;
+  kindLabel: string;
+  cost?: string;
+  costUnit?: 'Arithmetica' | 'Aliemus';
+  text: string;
+  /** Site-relative link to the full card text. */
+  link?: string;
+}
+
+/**
+ * Every card of the four Awakeners that the main plan does not show, in the order to reach for them when the
+ * plan cards are not in hand. Like the plan, it only says what a card's text states outright.
+ */
+export function spareCards(input: PlanInput, plan: TeamPlan): SpareCard[] {
+  const { carry, members, units, play } = input;
+  const lead = units.get(carry);
+  if (!lead || plan.tiles.length === 0) return [];
+  const shown = new Set(plan.tiles.map((tile) => tile.link));
+  const list: (SpareCard & { value: number })[] = [];
+  let basics = 0;
+  for (const slug of members) {
+    const owner = units.get(slug);
+    const kit = play.kits[slug];
+    if (!owner || !kit) continue;
+    for (const card of kit.cards) {
+      const link = `/awakeners/${owner.slug}/#${cardAnchor(card.id)}`;
+      if (shown.has(link)) continue;
+      // Plain Strike and Defense cards are the same for everyone. One row at the end covers them.
+      if (card.kind === 'strike' || card.kind === 'defense') {
+        basics += 1;
+        continue;
+      }
+      const job = jobOf(card, lead);
+      const facts = card.aoe ? ' It hits all enemies.' : card.hits ? ` It hits ${card.hits} times.` : '';
+      let tier: SpareTier;
+      let text: string;
+      let value = job?.value ?? 0;
+      if (card.kind === 'rouse') {
+        tier = 'next';
+        value += 6;
+        const what = job ? ` The Rouse ${listPhrases(job.effects)}.` : '';
+        text = `Rouse ${owner.name} once, when you can spare the Arithmetica. The boost lasts for the whole battle.${what}`;
+      } else if (job) {
+        tier = job.value >= 4.5 ? 'next' : 'good';
+        text = supportCaption(card, job, owner.name, lead.name);
+        if (card.dmg > 0) text += ' It also deals damage.';
+      } else if (card.dmg > 0) {
+        const mine = slug === carry;
+        tier = mine ? 'good' : 'filler';
+        value = (mine ? 3 : 0) + card.dmg / 200;
+        if (card.kind === 'exalt') text = mine ? `Exalt for damage when the finisher is not ready.${facts}` : `Exalt with ${owner.name} for extra damage when the Aliemus is full.${facts}`;
+        else text = mine ? `Play it for damage while you wait for the finisher.${facts}` : `Extra damage. Play it with Arithmetica you cannot use better.${facts}`;
+      } else {
+        tier = 'read';
+        text = card.kind === 'exalt' ? `Its effect is special to ${owner.name}. Read the card, then Exalt when it helps.` : `Its effect is special to ${owner.name}. Read the card before you spend on it.`;
+      }
+      list.push({
+        tier,
+        slug: owner.slug,
+        owner: owner.name,
+        name: card.name,
+        kindLabel: FLOW_KIND_LABEL[card.kind],
+        cost: card.cost,
+        costUnit: card.cost === undefined ? undefined : card.kind === 'exalt' ? 'Aliemus' : 'Arithmetica',
+        text,
+        link,
+        value,
+      });
+    }
+  }
+  if (basics > 0) {
+    list.push({
+      tier: 'filler',
+      owner: 'All four Awakeners',
+      name: 'Strike and Defense',
+      kindLabel: 'Basic cards',
+      cost: '1',
+      costUnit: 'Arithmetica',
+      text: 'Play these last. Strike deals a little damage and Defense gives a small Shield. Each one usually gives its owner 10 Aliemus, so pick the Awakener whose Exalt you want next.',
+      value: -1,
+    });
+  }
+  return list
+    .sort((a, b) => SPARE_TIERS.indexOf(a.tier) - SPARE_TIERS.indexOf(b.tier) || b.value - a.value)
+    .map(({ value: _value, ...card }) => card);
+}

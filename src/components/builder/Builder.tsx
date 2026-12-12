@@ -7,7 +7,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import type { Context, EngineUnit, ModeId, PartnerResult, Realm, Ruleset, TeamResult } from '../../engine/types.ts';
 import { MODES, MODE_LIST, fitLabel } from '../../engine/score.ts';
 import { defaultLead, findTeams, planTeams } from '../../engine/recommend.ts';
-import { planTeam, type TeamPlan } from '../../engine/play.ts';
+import { SPARE_TIERS, SPARE_TIER_LABEL, planTeam, spareCards, type SpareCard, type TeamPlan } from '../../engine/play.ts';
 import { assignGear, type TeamGear } from '../../engine/gear.ts';
 import { TIER_VALUE } from '../../engine/mechanics.ts';
 import { seasonAt, type SeasonNow } from '../../lib/season.ts';
@@ -24,6 +24,7 @@ import {
   Segmented,
   Select,
   Switch,
+  img,
   isFree,
   link,
   makeLib,
@@ -62,6 +63,7 @@ interface Result {
   gear?: TeamGear;
   /** How to play the team, once all four members are chosen. */
   plan?: TeamPlan;
+  spare?: SpareCard[];
   others: TeamResult[];
   partners: PartnerResult[];
   free?: TeamResult;
@@ -210,7 +212,9 @@ function Loaded({ lib, payload }: { lib: Lib; payload: BuilderPayload }) {
       return { problem: 'No full team can be built from this roster. Add more Awakeners to it, or switch the roster option to everyone.', others: [], partners: [], swaps: [], evaluated: 0, ms: 0 };
     }
     const gear = assignGear(lib.data, best, { ctx });
-    const plan = team.length === 4 ? planTeam({ carry: best.carry, members: best.members, units: lib.unit, play: payload.play, posse: gear.posse ? lib.posse.get(gear.posse.id) : undefined }) : undefined;
+    const planInput = { carry: best.carry, members: best.members, units: lib.unit, play: payload.play, posse: gear.posse ? lib.posse.get(gear.posse.id) : undefined };
+    const plan = team.length === 4 ? planTeam(planInput) : undefined;
+    const spare = plan ? spareCards(planInput, plan) : undefined;
     let free: TeamResult | undefined;
     const usesLimited = best.members.some((slug) => !team.includes(slug) && !isFree(lib.unit.get(slug) as EngineUnit));
     if (state.pool === 'all' && usesLimited) {
@@ -227,7 +231,7 @@ function Loaded({ lib, payload }: { lib: Lib; payload: BuilderPayload }) {
       }
       swaps.sort((a, b) => b.team.score - a.team.score);
     }
-    return { best, gear, plan, others: search.teams.slice(1), partners: search.partners, free, swaps, evaluated: search.evaluated, ms: performance.now() - started };
+    return { best, gear, plan, spare, others: search.teams.slice(1), partners: search.partners, free, swaps, evaluated: search.evaluated, ms: performance.now() - started };
   }, key);
 
   const blocked = (unit: EngineUnit): string | undefined => {
@@ -570,8 +574,54 @@ function Loaded({ lib, payload }: { lib: Lib; payload: BuilderPayload }) {
               )}
 
               {result.plan && result.plan.tiles.length > 0 && (
-                <Section title="How to play it" hint="The plan as cards, in the order you play them. Select a card to read its full text.">
+                <Section title="How to play it" hint="The plan as cards, in the order you play them. Below it, what to play when those cards are not in hand. Select a card to read its full text.">
                   <PlayFlow lib={lib} tiles={result.plan.tiles} />
+                  {result.spare && result.spare.length > 0 && (
+                    <div className="mt-5 border-t border-line pt-4">
+                      <h3 className="text-[0.98rem] font-bold">When a plan card is not in your hand</h3>
+                      <p className="mt-1 text-[0.86rem] text-muted">
+                        Work down this list and play the first card you hold and can pay for. It covers every other card of these four Awakeners. Go back to the plan as soon as its
+                        cards show up.
+                      </p>
+                      {SPARE_TIERS.map((tier, at) => {
+                        const cards = (result.spare ?? []).filter((card) => card.tier === tier);
+                        if (cards.length === 0) return null;
+                        return (
+                          <div key={tier} className="mt-4" data-spare={tier}>
+                            <p className="eyebrow">
+                              {at + 1}. {SPARE_TIER_LABEL[tier]}
+                            </p>
+                            <ul className="mt-2 grid gap-1.5 lg:grid-cols-2">
+                              {cards.map((card) => {
+                                const unit = card.slug ? lib.unit.get(card.slug) : undefined;
+                                return (
+                                  <li key={card.link ?? card.name} className="flex min-w-0 gap-2.5 rounded-lg border border-line bg-panel-2 p-2.5">
+                                    {unit && <img src={img(lib, unit.img)} alt="" width={36} height={36} loading="lazy" decoding="async" className="h-9 w-9 shrink-0 rounded-md object-cover" />}
+                                    <div className="min-w-0">
+                                      <p className="text-[0.86rem] leading-tight">
+                                        {card.link ? (
+                                          <a className="font-bold text-text hover:underline" href={link(lib, card.link)}>
+                                            {card.name}
+                                          </a>
+                                        ) : (
+                                          <strong className="text-text">{card.name}</strong>
+                                        )}{' '}
+                                        <span className="text-[0.76rem] text-faint">
+                                          {card.owner} · {card.kindLabel}
+                                          {card.cost !== undefined ? ` · ${card.cost} ${card.costUnit}` : ''}
+                                        </span>
+                                      </p>
+                                      <p className="mt-1 text-[0.82rem] text-muted">{card.text}</p>
+                                    </div>
+                                  </li>
+                                );
+                              })}
+                            </ul>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  )}
                   <p className="mt-4 border-t border-line pt-3 text-[0.78rem] text-faint">
                     Worked out from the card text of these four Awakeners{result.plan.curated > 0 ? ', with steps from our meta comp for this damage dealer where they fit' : ''}. It is a starting
                     plan, not a tested rotation. The number on a card is its cost. Cards show their Awakener's card art.{' '}
