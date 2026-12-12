@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "gameDataVersion": "2.7.0.3",
+    "upstreamGeneratedAt": "2026-12-04T12:50:31Z",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "type": "dzone",
+        "id": "dzone",
+        "name": "D-Tide seasons"
+      }
+    ]
+  }
+]
