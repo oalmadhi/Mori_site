@@ -67,6 +67,8 @@ export interface PlayCard {
   aoe?: boolean;
   /** The Aliemus goes to one teammate the player chooses. */
   chooses?: boolean;
+  /** Full card text as safe HTML. Added at build time for the builder. */
+  html?: string;
 }
 
 export interface PlayKit {
@@ -91,6 +93,8 @@ export interface PlayData {
   kits: Record<string, PlayKit>;
   /** Hand-written steps by damage dealer slug, in play order. */
   curated: Record<string, CuratedStep[]>;
+  /** Posse text as safe HTML, by Posse id. */
+  posses?: Record<string, string>;
 }
 
 const KIND_OF_SLOT: Record<string, FlowCardKind> = { Strike: 'strike', Defense: 'defense', Skill1: 'skill', Skill2: 'skill', Rouse: 'rouse', Exalt: 'exalt' };
@@ -447,6 +451,7 @@ export function planTeam(input: PlanInput): TeamPlan {
       artShape: kit.art ? 'tall' : 'icon',
       realm: owner.realm,
       link: `/awakeners/${owner.slug}/#${cardAnchor(step.card.id)}`,
+      html: step.card.html,
     };
   });
 
@@ -464,6 +469,7 @@ export function planTeam(input: PlanInput): TeamPlan {
       artShape: 'icon',
       realm: posse.realm,
       link: `/posses/#${posse.slug}`,
+      html: play.posses?.[posse.id],
     };
     const at = tiles.findIndex((item) => item.goal === 'burst');
     tiles.splice(at < 0 ? tiles.length : at, 0, tile);
@@ -494,6 +500,8 @@ export interface SpareCard {
   text: string;
   /** Site-relative link to the full card text. */
   link?: string;
+  /** Full card text as safe HTML. */
+  html?: string;
 }
 
 /**
@@ -553,6 +561,7 @@ export function spareCards(input: PlanInput, plan: TeamPlan): SpareCard[] {
         costUnit: card.cost === undefined ? undefined : card.kind === 'exalt' ? 'Aliemus' : 'Arithmetica',
         text,
         link,
+        html: card.html,
         value,
       });
     }

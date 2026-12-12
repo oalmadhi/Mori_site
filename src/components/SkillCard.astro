@@ -14,8 +14,10 @@ interface Props {
   maxLevel?: number;
   /** Id for links that point at this card, such as the card flow on a comp page. */
   anchor?: string;
+  /** Slug of the Awakener the card belongs to. */
+  owner?: string;
 }
-const { label, name, cost, costUnit = 'Arithmetica', keywords = [], desc, tone = 'default', maxLevel, anchor } = Astro.props;
+const { label, name, cost, costUnit = 'Arithmetica', keywords = [], desc, tone = 'default', maxLevel, anchor, owner } = Astro.props;
 const toneClass = {
   default: 'text-muted',
   exalt: 'text-accent-strong',
@@ -53,5 +55,5 @@ const pretty = (keyword: string) => keyword.replace(/_/g, ' ').replace(/\b\w/g, 
       </ul>
     )
   }
-  <Desc desc={desc} maxLevel={maxLevel} />
+  <Desc desc={desc} maxLevel={maxLevel} owner={owner} />
 </article>

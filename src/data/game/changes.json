@@ -6,6 +6,469 @@
     "removed": [],
     "changed": [
       {
+        "type": "awakener",
+        "id": "awakener-0003",
+        "name": "Aigis"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0010",
+        "name": "Clementine"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0014",
+        "name": "Doresain"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0020",
+        "name": "Ramona: Timeworn"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0022",
+        "name": "Hameln"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0027",
+        "name": "Kathigu-Ra"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0029",
+        "name": "Lily"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0032",
+        "name": "Miryam"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0035",
+        "name": "Murphy: Fauxborn"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0040",
+        "name": "Pickman"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0041",
+        "name": "Pollux"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0043",
+        "name": "Ryker"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0052",
+        "name": "Wanda"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0054",
+        "name": "Xu"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0055",
+        "name": "Vortice"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0056",
+        "name": "Arachne"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0057",
+        "name": "Saya"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0058",
+        "name": "Pontos"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0060",
+        "name": "Caraboo"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0061",
+        "name": "Ogier: Oathbound"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0062",
+        "name": "Vivian"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.abyss",
+        "name": "Abyss"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.aftershock",
+        "name": "Aftershock"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.alert",
+        "name": "Alert"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.ancient-embers",
+        "name": "Ancient Embers"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.arithmetica-harmony",
+        "name": "Arithmetica Harmony"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.barrier",
+        "name": "Barrier"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.blackened-flame",
+        "name": "Blackened Flame"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.bleed",
+        "name": "Bleed"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.blighten",
+        "name": "Blighten"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.burn",
+        "name": "Burn"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.corrosion",
+        "name": "Corrosion"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.counter",
+        "name": "Counter"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.crimson-frenzy",
+        "name": "Crimson Frenzy"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.death-resistance",
+        "name": "Death Resistance"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.delayed-sacrifice",
+        "name": "Delayed Sacrifice"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.destroy",
+        "name": "Destroy"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.devour",
+        "name": "Devour"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.dimension-shuttle",
+        "name": "Dimension Shuttle"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.discover",
+        "name": "Discover"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.echo",
+        "name": "Echo"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.pallid-egg-elation",
+        "name": "Elation (Pallid Egg)"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.embryo-fusion",
+        "name": "Embryo Fusion"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.exhaust",
+        "name": "Exhaust"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.fainted",
+        "name": "Fainted"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.final-rule",
+        "name": "Final Rule"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.fixed-dmg",
+        "name": "Fixed DMG"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.fleeting",
+        "name": "Fleeting"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.fortress",
+        "name": "Fortress"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.fragile",
+        "name": "Fragile"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.freeze",
+        "name": "Freeze"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.infinite-devour",
+        "name": "Infinite Devour"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.innate",
+        "name": "Innate"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.leap",
+        "name": "Leap"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.madness",
+        "name": "Madness"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.mental-interference",
+        "name": "Mental Interference"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.over-exalt",
+        "name": "Over-Exalt"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.paintover",
+        "name": "Paintover"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.perception-warp",
+        "name": "Perception Warp"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.pierce-dmg",
+        "name": "Pierce DMG"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.poison",
+        "name": "Poison"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.prepare",
+        "name": "Prepare"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.pure-dmg",
+        "name": "Pure DMG"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.quasar",
+        "name": "Quasar"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.resonance",
+        "name": "Resonance"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.retain",
+        "name": "Retain"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.rouse",
+        "name": "Rouse"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.sacrifice",
+        "name": "Sacrifice"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.sealed",
+        "name": "Sealed"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.argent-return-sealed",
+        "name": "Sealed (Argent Return)"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.singularity-beacon",
+        "name": "Singularity Beacon"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.singularity-prism",
+        "name": "Singularity Prism"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.stagnation",
+        "name": "Stagnation"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.steal",
+        "name": "Steal"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.stellar-protection",
+        "name": "Stellar Protection"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.str",
+        "name": "STR"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.strength",
+        "name": "STR▼"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.stun",
+        "name": "Stun"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.team-unique",
+        "name": "Team Unique"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.temporary-counter",
+        "name": "Temporary Counter"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.temporary-enhance",
+        "name": "Temporary Enhance"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.temporary-str",
+        "name": "Temporary STR"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.tentacle-dmg",
+        "name": "Tentacle DMG"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.tentacle-gathering",
+        "name": "Tentacle Gathering"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.transcendence",
+        "name": "Transcendence"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.turn-unique",
+        "name": "Turn Unique"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.usable-x-times",
+        "name": "Usable X times"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.void",
+        "name": "Void"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.vulnerable",
+        "name": "Vulnerable"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.warlust",
+        "name": "Warlust"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.weakness",
+        "name": "Weakness"
+      }
+    ]
+  },
+  {
+    "gameDataVersion": "2.7.0.3",
+    "upstreamGeneratedAt": "2026-12-04T12:50:31Z",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
         "type": "dzone",
         "id": "dzone",
         "name": "D-Tide seasons"

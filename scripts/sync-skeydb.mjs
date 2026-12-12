@@ -95,6 +95,12 @@ function sha1(input) {
 }
 
 /** Drop undefined/null/empty values so the output stays compact and diff-friendly. */
+/** The colour family the game prints a keyword in. Only names from this list pass. */
+const TEXT_COLORS = new Set(['shield', 'damage', 'heal', 'aliemus', 'affliction', 'misc', 'light']);
+function textColor(record) {
+  return typeof record.textColor === 'string' && TEXT_COLORS.has(record.textColor) ? record.textColor : undefined;
+}
+
 function clean(object) {
   const result = {};
   for (const [key, value] of Object.entries(object)) {
@@ -370,7 +376,7 @@ function buildAwakeners(source, images, toTagIds) {
           clean({ id: enlighten.id, name: enlighten.name, slot: enlighten.slot, desc: normalizeDescription(enlighten) }),
         ),
       overlays: (overlays.get(record.id) ?? []).map((overlay) =>
-        clean({ id: overlay.id, name: overlay.name, type: overlay.overlayType, desc: normalizeDescription(overlay) }),
+        clean({ id: overlay.id, name: overlay.name, type: overlay.overlayType, color: textColor(overlay), desc: normalizeDescription(overlay) }),
       ),
       builds: (buildRecord?.builds ?? []).map((build) =>
         clean({
@@ -462,7 +468,7 @@ function buildKeywords(source) {
     .records('overlays')
     .filter((record) => !record.ownerAwakenerId)
     .map((record) =>
-      clean({ id: safeId(record), name: record.name, type: record.overlayType, aliases: record.aliases, desc: normalizeDescription(record) }),
+      clean({ id: safeId(record), name: record.name, type: record.overlayType, color: textColor(record), aliases: record.aliases, desc: normalizeDescription(record) }),
     )
     .sort((a, b) => a.name.localeCompare(b.name));
 }

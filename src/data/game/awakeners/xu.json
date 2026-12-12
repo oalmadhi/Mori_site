@@ -507,6 +507,7 @@
       "id": "overlay.xu.betroth",
       "name": "Betroth",
       "type": "mechanic",
+      "color": "damage",
       "desc": {
         "template": "Inflict 2 stacks of {Spellbound} on all enemies."
       }
@@ -515,6 +516,7 @@
       "id": "overlay.xu.enthrall",
       "name": "Enthrall",
       "type": "mechanic",
+      "color": "damage",
       "desc": {
         "template": "Remove all enemies' {Spellbound}. For each stack removed, deal [DescArg1]% of the target's Max HP as {Pure DMG} and trigger 40% {Poison}.",
         "args": {
@@ -530,6 +532,7 @@
       "id": "overlay.xu.spellbound",
       "name": "Spellbound",
       "type": "mechanic",
+      "color": "damage",
       "desc": {
         "template": "For each stack, Fixed {Poison} taken +5%, DMG dealt -[DescArg1]%. Stacks up to [DescArg2].",
         "args": {

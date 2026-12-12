@@ -575,6 +575,7 @@
       "id": "overlay.wanda.dreamlure",
       "name": "Dreamlure",
       "type": "mechanic",
+      "color": "affliction",
       "desc": {
         "template": "When Wanda's skill triggers {Leap} with at least 5 {Dreamlure}, consume 5 stacks to grant the additional effect. {Dreamlure} carries over between battles. It caps at 10 stacks, or 15 with {Dimensional Image: Wanda}.",
         "args": {

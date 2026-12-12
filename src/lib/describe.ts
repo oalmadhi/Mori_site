@@ -180,7 +180,22 @@ function viewValue(node: Extract<DescNode, { t: 'val' }>, desc: Desc, level: Lev
   return { text: picked ?? '', values, suffix, stat, scales };
 }
 
+/** A word with its own description: where its tooltip text lives and the colour the game prints it in. */
+export interface Term {
+  /** Key into the tooltip data. Missing when there is no description to show. */
+  key?: string;
+  color?: string;
+}
+
+/** Looks a keyword or a referenced card up. Returns nothing for a word the data does not describe. */
+export type TermResolver = (kind: 'kw' | RefKind, name: string, id?: string) => Term | undefined;
+
 export interface RenderOptions {
+  /**
+   * Colours keywords the way the game does and points each at its own tooltip text. Without it every keyword
+   * points at the shared keyword list by name.
+   */
+  term?: TermResolver;
   /** Which level to show: an index into the value list, or the lowest/highest. Defaults to the highest. */
   level?: Level;
   /** Needed for values that grow linearly (talents): the number of levels. */
@@ -250,6 +265,11 @@ export function renderHtml(desc: Desc | undefined, options: RenderOptions = {}):
   if (!desc?.template) return '';
   const level = options.level ?? 'max';
   const text = (value: string) => escapeHtml(value).replace(/\n/g, '<br>');
+  const term = (found: Term | undefined, className: string, label: string) => {
+    const color = found?.color && /^[a-z]+$/.test(found.color) ? ` data-c="${found.color}"` : '';
+    const tip = found?.key ? ` data-kw="${escapeHtml(found.key)}" tabindex="0"` : '';
+    return `<span class="${className}"${tip}${color}>${text(label)}</span>`;
+  };
   const walk = (nodes: DescNode[]): string =>
     nodes
       .map((node) => {
@@ -268,10 +288,15 @@ export function renderHtml(desc: Desc | undefined, options: RenderOptions = {}):
             const marker = view.scales ? '<span class="dv-note" title="Base value. Scales further in Primordia realms.">*</span>' : '';
             return `<span class="dv${kind}"${levels}>${escapeHtml(view.text + view.suffix)}</span>${marker}${stat}`;
           }
-          case 'kw':
-            return `<span class="kw" data-kw="${escapeHtml(keywordId(node.name))}" tabindex="0">${text(node.name)}</span>`;
-          case 'ref':
+          case 'kw': {
+            if (!options.term) return `<span class="kw" data-kw="${escapeHtml(keywordId(node.name))}" tabindex="0">${text(node.name)}</span>`;
+            return term(options.term('kw', node.name), 'kw', node.name);
+          }
+          case 'ref': {
+            const found = options.term?.(node.kind, node.label, node.id);
+            if (found?.key) return term(found, 'kw ref', node.label);
             return `<span class="ref" data-ref="${escapeHtml(node.kind)}">${text(node.label)}</span>`;
+          }
           case 'plural': {
             const view = node.of?.t === 'val' ? viewValue(node.of, desc, level, options.maxLevel) : undefined;
             return text(view && Number(view.text) === 1 ? node.one : node.many);

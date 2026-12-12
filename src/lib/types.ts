@@ -114,6 +114,7 @@ export interface Overlay {
   id: string;
   name: string;
   type?: string;
+  color?: TextColor;
   desc?: Desc;
 }
 
@@ -190,9 +191,13 @@ export interface Posse {
   skeydbUrl: string;
 }
 
+/** The colour family the game prints a keyword in. */
+export type TextColor = 'shield' | 'damage' | 'heal' | 'aliemus' | 'affliction' | 'misc' | 'light';
+
 export interface Keyword {
   id: string;
   name: string;
+  color?: TextColor;
   type?: 'mechanic' | 'realm' | 'tag' | 'help';
   aliases?: string[];
   desc?: Desc;

@@ -495,6 +495,7 @@
       "id": "overlay.vivian.boiling-anger",
       "name": "Boiling Anger",
       "type": "mechanic",
+      "color": "misc",
       "desc": {
         "template": "When {Quality Nap} would trigger, consume 1 stack to prevent Vivian from falling asleep. The {STR} Gain, {Corrosion}, and Aliemus Gain from that action are increased by [DescArg1]%. All stacks are removed at turn end.",
         "args": {
@@ -510,6 +511,7 @@
       "id": "overlay.vivian.concoct",
       "name": "Concoct",
       "type": "tag",
+      "color": "misc",
       "desc": {
         "template": "Each {Concoct} increases the \"Cauldron\" countdown by 3.\nEach \"Cauldron\" can be Concocted up to [DescArg1] {plural:[DescArg1]|time|times}([DescArg2]/[DescArg1]).\nIf there is no Cauldron in hand: generate 1 Cauldron and select 1 type of Potion to make.\nIf a Cauldron is already in hand: instead, all of the Potion's effects are increased by 100%, and gain +1 {Boiling Anger} stack.",
         "args": {
@@ -528,6 +530,7 @@
       "id": "overlay.vivian.potions",
       "name": "Potions",
       "type": "tag",
+      "color": "misc",
       "desc": {
         "template": "Gain 1 stack of {overlay:Boiling Anger}.\nEffects differ based on the type of Potion concocted:\n{Creekwort Potion}: Draw 2 cards.\n{Beadlily Potion}: Gain 2 Arithmetica.\n{Howlberry Potion}: All Awakeners gain 10 Fixed Aliemus.\nA chosen ingredient is removed from Vivian's stock until all ingredients have been chosen, then the stock resets."
       }
@@ -536,6 +539,7 @@
       "id": "overlay.vivian.quality-nap",
       "name": "Quality Nap",
       "type": "tag",
+      "color": "misc",
       "desc": {
         "template": "After this effect resolves, the Awakener falls asleep and cannot act for the rest of this turn."
       }

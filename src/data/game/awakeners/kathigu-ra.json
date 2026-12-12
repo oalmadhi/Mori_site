@@ -478,6 +478,7 @@
       "id": "overlay.kathigu-ra.combust",
       "name": "Combust",
       "type": "mechanic",
+      "color": "damage",
       "desc": {
         "template": "When {Combust} reaches 10 stacks, gain 2 Arithmetica and upgrade all {Solarflare} to {Hyperflare}."
       }
@@ -486,6 +487,7 @@
       "id": "overlay.kathigu-ra.fiamma",
       "name": "Fiamma",
       "type": "mechanic",
+      "color": "damage",
       "desc": {
         "template": "Each stack of {Fiamma} makes the Final DMG, Shield, Aliemus, and {STR} granted by this card +30%, up to 3 stacks. Gains {Retain}. After playing, consume all {Fiamma} stacks, and transfer 1 stack of {Fiamma} to another Kathigu-Ra's Command Card in hand."
       }

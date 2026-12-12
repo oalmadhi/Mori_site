@@ -513,6 +513,7 @@
       "id": "overlay.arachne.final-verdict",
       "name": "Final Verdict",
       "type": "mechanic",
+      "color": "affliction",
       "desc": {
         "template": "If the target's HP is equal to or below the number of stacks, remove all {Final Verdict} and instantly kill them."
       }
@@ -521,6 +522,7 @@
       "id": "overlay.arachne.singularity-warp",
       "name": "Singularity Warp",
       "type": "mechanic",
+      "color": "affliction",
       "desc": {
         "template": "Annihilate a card from {Ultra Space} to enable the next {Singularity Warp} trigger this turn, modifying the effects of this Exalt when released. {Singularity Warp} effects will always trigger if released during an {Ultra Round}."
       }
@@ -529,6 +531,7 @@
       "id": "overlay.arachne.weaver",
       "name": "Weaver",
       "type": "mechanic",
+      "color": "affliction",
       "desc": {
         "template": "The Fate-{Weaver} draws her threads. Max [DescArg1] {plural:[DescArg1]|stack|stacks}. Persists between battles. If Arachne's Exalt triggers {Singularity Warp}, she can consume these to perform her {Pursuit}: {Infinite Threads}.",
         "args": {

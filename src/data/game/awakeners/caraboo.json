@@ -740,6 +740,7 @@
       "id": "overlay.caraboo.offering",
       "name": "Offering",
       "type": "mechanic",
+      "color": "light",
       "desc": {
         "template": "<Italic:You're a part of the Blessing~!> Can be consumed by Caraboo's Exalt for a buff, stacks up to 5. Persists across battles."
       }
@@ -748,6 +749,7 @@
       "id": "overlay.caraboo.satiety",
       "name": "Satiety",
       "type": "mechanic",
+      "color": "damage",
       "desc": {
         "template": "Each stack increases Max HP by 10% of Caraboo's CON (Max 50 stacks). At max stacks, excess stacks instead heal for 3× this HP value. Up to 10 stacks of {Satiety} can be gained per non-Boss battle. {Satiety} Persists between battles."
       }

@@ -574,7 +574,7 @@ function Loaded({ lib, payload }: { lib: Lib; payload: BuilderPayload }) {
               )}
 
               {result.plan && result.plan.tiles.length > 0 && (
-                <Section title="How to play it" hint="The plan as cards, in the order you play them. Below it, what to play when those cards are not in hand. Select a card to read its full text.">
+                <Section title="How to play it" hint="The plan as cards, in the order you play them. Below it, what to play when those cards are not in hand. Select a card to read its text on the card. Coloured words have their own explanation.">
                   <PlayFlow lib={lib} tiles={result.plan.tiles} />
                   {result.spare && result.spare.length > 0 && (
                     <div className="mt-5 border-t border-line pt-4">
@@ -599,19 +599,20 @@ function Loaded({ lib, payload }: { lib: Lib; payload: BuilderPayload }) {
                                     {unit && <img src={img(lib, unit.img)} alt="" width={36} height={36} loading="lazy" decoding="async" className="h-9 w-9 shrink-0 rounded-md object-cover" />}
                                     <div className="min-w-0">
                                       <p className="text-[0.86rem] leading-tight">
-                                        {card.link ? (
-                                          <a className="font-bold text-text hover:underline" href={link(lib, card.link)}>
-                                            {card.name}
-                                          </a>
-                                        ) : (
-                                          <strong className="text-text">{card.name}</strong>
-                                        )}{' '}
+                                        <strong className="text-text">{card.name}</strong>{' '}
                                         <span className="text-[0.76rem] text-faint">
                                           {card.owner} · {card.kindLabel}
                                           {card.cost !== undefined ? ` · ${card.cost} ${card.costUnit}` : ''}
                                         </span>
                                       </p>
                                       <p className="mt-1 text-[0.82rem] text-muted">{card.text}</p>
+                                      {card.html && (
+                                        <details className="spare-text">
+                                          <summary>Card text</summary>
+                                          {/* Built at build time by renderHtml, which escapes all game text. */}
+                                          <div className="desc" dangerouslySetInnerHTML={{ __html: card.html }} />
+                                        </details>
+                                      )}
                                     </div>
                                   </li>
                                 );

@@ -581,6 +581,7 @@
       "id": "overlay.clementine.phobic-fixation",
       "name": "Phobic Fixation",
       "type": "mechanic",
+      "color": "affliction",
       "desc": {
         "template": "<Italic:Under the erosion of the Hive, your fears are laid bare.> For each stack, enemies' Active and {Tentacle DMG} dealt this turn -3%, stacking up to 10 stacks."
       }
@@ -589,6 +590,7 @@
       "id": "overlay.clementine.psychic-trauma",
       "name": "Psychic Trauma",
       "type": "mechanic",
+      "color": "affliction",
       "desc": {
         "template": "<Italic:Under the erosion of the Hive, your fears are laid bare.> For each stack, enemies' Active and {Tentacle DMG} taken this turn +3%, stacking up to 10 stacks."
       }
@@ -597,6 +599,7 @@
       "id": "overlay.clementine.symbiosis",
       "name": "Symbiosis",
       "type": "mechanic",
+      "color": "affliction",
       "desc": {
         "template": "Her emotions, cognition, and everything else are eternally linked to the Hive Will. {Symbiosis} can be transformed into debuff effects by Clementine's Exalt {Lifeform Reconstruction}, stacking up to 10 stacks."
       }

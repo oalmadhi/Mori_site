@@ -482,6 +482,7 @@
       "id": "overlay.hameln.marvelous-debuff",
       "name": "Marvelous Debuff",
       "type": "mechanic",
+      "color": "misc",
       "desc": {
         "template": "Possible inflictions include: {Bleed} equal to 150% of DMG dealt; {Poison} equal to 75% of DMG dealt; 1 stack of {Vulnerable}; 1 stack of {Weakness}; or [DescArg1] Temp. {STR▼}.",
         "args": {
@@ -506,6 +507,7 @@
       "id": "overlay.hameln.rondino",
       "name": "Rondino",
       "type": "mechanic",
+      "color": "damage",
       "desc": {
         "template": "Upon playing, take effect +1 time and transform into {Crescendo}."
       }

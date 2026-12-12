@@ -586,6 +586,7 @@
       "id": "overlay.pontos.pack-hunt",
       "name": "Pack Hunt",
       "type": "mechanic",
+      "color": "shield",
       "desc": {
         "template": "Each {Gaunt} played consumes 1 stack of {Pack Hunt} for 1 extra trigger. Max 9 stacks. Stacks persist after battle."
       }

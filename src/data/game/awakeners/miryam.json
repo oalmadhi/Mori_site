@@ -811,6 +811,7 @@
       "id": "overlay.miryam.ritual",
       "name": "Ritual",
       "type": "mechanic",
+      "color": "misc",
       "desc": {
         "template": "Convert up to 3 {Sacrament} in hand into {Obsession}, gaining different additional effects based on the number of conversions."
       }

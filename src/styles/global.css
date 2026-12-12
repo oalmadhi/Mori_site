@@ -629,6 +629,56 @@
     font-weight: 600;
   }
 
+  /* Keywords and typed values in the colours the game prints them in. Red and purple are a shade lighter
+     than the game's, so they stay readable on our dark panels. */
+  .desc .kw[data-c],
+  .kw-tip strong[data-c] {
+    color: var(--kw);
+  }
+  .desc .kw[data-c] {
+    border-bottom-color: color-mix(in srgb, var(--kw) 65%, transparent);
+  }
+  .desc .kw[data-c]:hover,
+  .desc .kw[data-c]:focus-visible {
+    color: color-mix(in srgb, var(--kw) 74%, #fff);
+    border-bottom-color: var(--kw);
+  }
+  .desc .kw:not([data-kw]) {
+    border-bottom: 0;
+    cursor: inherit;
+  }
+  [data-c='shield'],
+  .desc .dv-block {
+    --kw: #76aac6;
+  }
+  [data-c='damage'],
+  .desc .dv-damage {
+    --kw: #cc7680;
+  }
+  [data-c='heal'],
+  .desc .dv-heal {
+    --kw: #71aa86;
+  }
+  [data-c='aliemus'],
+  .desc .dv-energy {
+    --kw: #b6ad65;
+  }
+  [data-c='affliction'] {
+    --kw: #bb78bb;
+  }
+  [data-c='misc'] {
+    --kw: #c38662;
+  }
+  [data-c='light'] {
+    --kw: #fefefd;
+  }
+  .desc .dv-block,
+  .desc .dv-damage,
+  .desc .dv-heal,
+  .desc .dv-energy {
+    color: var(--kw);
+  }
+
   .desc .clause {
     display: inline;
     padding: 0.05rem 0.3rem;
@@ -936,6 +986,143 @@
   .flow-card[data-kind='generated'] .flow-kind {
     color: var(--color-info);
   }
+  button.flow-card {
+    width: 100%;
+    padding: 0;
+    cursor: pointer;
+    text-align: left;
+    font: inherit;
+    color: inherit;
+  }
+  button.flow-card:hover {
+    border-color: var(--realm, var(--color-faint));
+    transform: translateY(-2px);
+  }
+  button.flow-card:hover .flow-plate-name {
+    color: var(--color-accent-strong);
+  }
+  /* Says the card can be opened. Only on the row layout: the phone thumbnail is too small for it. */
+  .flow-hint {
+    display: none;
+    position: absolute;
+    right: 0.4rem;
+    bottom: 0.45rem;
+    width: 1.3rem;
+    height: 1.3rem;
+    border-radius: 999px;
+    border: 1px solid var(--color-line-strong);
+    background: rgb(8 10 14 / 0.9);
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 0.82rem;
+    font-style: italic;
+    font-weight: 700;
+    line-height: 1.2rem;
+    text-align: center;
+    color: var(--color-muted);
+  }
+  .flow-hint::before {
+    content: 'i';
+  }
+  button.flow-card .flow-plate {
+    padding-right: 2rem;
+  }
+  button.flow-card:hover .flow-hint,
+  button.flow-card:focus-visible .flow-hint {
+    color: var(--color-accent-strong);
+    border-color: var(--color-accent);
+  }
+  /* The card's own text. On phones it opens under the step. In the row layout it covers the card. */
+  .flow-desc {
+    grid-column: 1 / -1;
+    grid-row: 2;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    max-height: 17rem;
+    margin-top: 0.7rem;
+    border-radius: 0.65rem;
+    border: 1px solid color-mix(in srgb, var(--realm, #555) 60%, var(--color-line));
+    background: #10131a;
+  }
+  .flow-desc[hidden] {
+    display: none;
+  }
+  .flow-desc-head {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.4rem;
+    padding: 0.5rem 0.45rem 0.45rem 0.65rem;
+    border-bottom: 1px solid var(--color-line);
+  }
+  .flow-desc-name {
+    flex: 1;
+    min-width: 0;
+    font-size: 0.86rem;
+    font-weight: 700;
+    line-height: 1.25;
+  }
+  .flow-desc-close {
+    flex: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 1.75rem;
+    height: 1.75rem;
+    border-radius: 0.4rem;
+    border: 1px solid var(--color-line-strong);
+    background: var(--color-panel-2);
+    color: var(--color-muted);
+    cursor: pointer;
+  }
+  .flow-desc-close:hover {
+    color: var(--color-text);
+    border-color: var(--color-faint);
+  }
+  .flow-desc-text {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 0.55rem 0.65rem;
+    font-size: 0.82rem;
+    line-height: 1.5;
+    scrollbar-width: thin;
+  }
+  .flow-desc-more {
+    padding: 0.4rem 0.65rem;
+    border-top: 1px solid var(--color-line);
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--color-muted);
+  }
+  .flow-desc-more:hover {
+    color: var(--color-accent-strong);
+  }
+  .spare-text {
+    margin-top: 0.35rem;
+    font-size: 0.8rem;
+  }
+  .spare-text summary {
+    width: fit-content;
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--color-muted);
+  }
+  .spare-text summary:hover,
+  .spare-text[open] summary {
+    color: var(--color-accent-strong);
+  }
+  .spare-text .desc {
+    margin-top: 0.35rem;
+    max-height: 14rem;
+    overflow-y: auto;
+    padding: 0.5rem 0.6rem;
+    border-radius: 0.5rem;
+    border: 1px solid var(--color-line);
+    background: #10131a;
+    font-size: 0.82rem;
+    line-height: 1.5;
+  }
   .flow-plate {
     display: none;
     position: absolute;
@@ -1062,6 +1249,47 @@
     }
     .flow-plate {
       display: block;
+    }
+    .flow-step {
+      position: relative;
+    }
+    .flow-hint {
+      display: block;
+    }
+    /* Same box as the card: full width of the step, same 5 by 7 shape. */
+    .flow-desc {
+      /* An absolutely placed grid child is measured from its grid area, so name the card's. */
+      grid-area: 1 / 1;
+      position: absolute;
+      z-index: 2;
+      top: 0;
+      left: 0;
+      right: 0;
+      aspect-ratio: 5 / 7;
+      min-height: 0;
+      max-height: none;
+      margin-top: 0;
+      overflow: hidden;
+    }
+    /* The card is small: keep the room for the text. Owner and cost are on the card and under it. */
+    .flow-desc .flow-sub,
+    .flow-desc-more {
+      display: none;
+    }
+    .flow-desc-head {
+      align-items: center;
+      padding: 0.35rem 0.35rem 0.35rem 0.6rem;
+    }
+    .flow-desc-name {
+      font-size: 0.8rem;
+    }
+    .flow-desc-close {
+      width: 1.5rem;
+      height: 1.5rem;
+    }
+    .flow-desc-text {
+      padding: 0.5rem 0.6rem;
+      font-size: 0.8rem;
     }
     .flow-name {
       display: none;

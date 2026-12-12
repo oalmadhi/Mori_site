@@ -495,6 +495,7 @@
       "id": "overlay.pickman.constructed-imagery",
       "name": "Constructed Imagery",
       "type": "mechanic",
+      "color": "misc",
       "desc": {
         "template": "All eight Imagery cards have {Exhaust}.\nSun: Gain 2 Arithmetica.\nStars: Draw 3 cards.\nSpring: All Awakeners gain 10 Aliemus.\nVerse: Gain 150 temporary Realm Mastery.\nButterfly: Add a Command Card of your choice from the Draw Pile to your hand and reduce its Arithmetica cost by 1.\nCloud: Gain 500 Keyflare.\nBouquet: Apply {Weakness} to all enemies for 2 turns.\nCat: Apply {Vulnerable} to all enemies for 2 turns."
       }
@@ -503,6 +504,7 @@
       "id": "overlay.pickman.creativity",
       "name": "Creativity",
       "type": "mechanic",
+      "color": "damage",
       "desc": {
         "template": "When Pickman has 10 stacks of {Creativity} and releases Exalt, he consumes all {Creativity} stacks to gain one stack of {Fantasia}, this also grants 15 Aliemus to all teammates. His {Creativity} can stack up to 10 and is preserved between battles."
       }
@@ -511,6 +513,7 @@
       "id": "overlay.pickman.fantasia",
       "name": "Fantasia",
       "type": "mechanic",
+      "color": "misc",
       "desc": {
         "template": "When Pickman triggers the {Discover} effect, provide the {Inspiration!} option: Consume 1 stack of {Fantasia}, choose all {Discover} effects, and gain 1 stack of {Creativity}."
       }
@@ -519,6 +522,7 @@
       "id": "overlay.pickman.painted-orisons",
       "name": "Painted Orisons",
       "type": "mechanic",
+      "color": "misc",
       "desc": {
         "template": "Includes the following {Orisons}: {orison:0002@v-0003|Computation}, {orison:0001@v-0001|Finesse}, {orison:0003@v-0005|Berserk}, {orison:0016@v-0031|Catalyst}, {orison:0014@v-0027|Might}, {orison:0006@v-0011|Bastion}, {orison:0018@v-0035|Drain}, {orison:0017@v-0033|Insight}."
       }
@@ -527,6 +531,7 @@
       "id": "overlay.pickman.painted-relics",
       "name": "Painted Relics",
       "type": "mechanic",
+      "color": "misc",
       "desc": {
         "template": "Includes the following \"{Astral Reign} Relics\": {relic:0207@v-0340|Malignant Child}, {relic:0255@v-0437|Rite of Spring}, {relic:0188@v-0301|Iron Lock}, {relic:0164@v-0238|Filigree Agate}, {relic:0078@v-0092|Blessed Blood}, {relic:0258@v-0446|Rusted Saw}, {relic:0174@v-0270|Gilded Reverie}, {relic:0079@v-0097|Bloody Pebble}."
       }

@@ -3,6 +3,7 @@
     "id": "overlay.global.abyss",
     "name": "Abyss",
     "type": "mechanic",
+    "color": "affliction",
     "desc": {
       "template": "Odd-numbered turns: Final DMG, {Fixed DMG}, Shield, and HP Recovery are all reduced by [DescArg1]%.\nEven-numbered turns: Aliemus dealt is reduced by [DescArg2]%.",
       "args": {
@@ -42,6 +43,7 @@
     "id": "overlay.global.aftershock",
     "name": "Aftershock",
     "type": "mechanic",
+    "color": "misc",
     "desc": {
       "template": "A card's {Aftershock} effects will trigger whenever it's discarded."
     }
@@ -50,6 +52,7 @@
     "id": "overlay.global.alert",
     "name": "Alert",
     "type": "mechanic",
+    "color": "shield",
     "desc": {
       "template": "Shield gained from sources with {Alert} is increased by 1 for each stack of {Alert}."
     }
@@ -58,6 +61,7 @@
     "id": "overlay.global.ancient-embers",
     "name": "Ancient Embers",
     "type": "mechanic",
+    "color": "affliction",
     "aliases": [
       "Old Embers"
     ],
@@ -77,6 +81,7 @@
     "id": "overlay.global.arithmetica-harmony",
     "name": "Arithmetica Harmony",
     "type": "mechanic",
+    "color": "misc",
     "desc": {
       "template": "After playing [DescArg1] {plural:[DescArg1]|Command Card|Command Cards}, enter the {Arithmetica Harmony} state.",
       "args": {
@@ -115,6 +120,7 @@
     "id": "overlay.global.barrier",
     "name": "Barrier",
     "type": "mechanic",
+    "color": "shield",
     "desc": {
       "template": "When taking Active or {Tentacle DMG}, Immune to DMG and remove 1 stack."
     }
@@ -201,6 +207,7 @@
     "id": "overlay.global.blackened-flame",
     "name": "Blackened Flame",
     "type": "mechanic",
+    "color": "misc",
     "desc": {
       "template": "Each stack increases all Awakener's Crit. Rate by [DescArg1]%.",
       "args": {
@@ -216,6 +223,7 @@
     "id": "overlay.global.bleed",
     "name": "Bleed",
     "type": "mechanic",
+    "color": "damage",
     "aliases": [
       "Bleeding"
     ],
@@ -233,6 +241,7 @@
     "id": "overlay.global.blighten",
     "name": "Blighten",
     "type": "mechanic",
+    "color": "damage",
     "desc": {
       "template": "HP recovery is reduced by 25%. Remove 1 stack at the end of each turn."
     }
@@ -241,6 +250,7 @@
     "id": "overlay.global.burn",
     "name": "Burn",
     "type": "mechanic",
+    "color": "damage",
     "aliases": [
       "Burned"
     ],
@@ -292,6 +302,7 @@
     "id": "overlay.global.corrosion",
     "name": "Corrosion",
     "type": "mechanic",
+    "color": "affliction",
     "desc": {
       "template": "When taking Active DMG or {Tentacle DMG}, remove an equivalent amount of {Corrosion} stacks and suffer HP loss equal to [DescArg1]% of the removed stacks. Other types of DMG removes {Corrosion} stacks at 50% effectiveness.",
       "args": {
@@ -307,6 +318,7 @@
     "id": "overlay.global.counter",
     "name": "Counter",
     "type": "mechanic",
+    "color": "shield",
     "desc": {
       "template": "When taking Active DMG, deal {Pure DMG} to the DMG Source equal to the number of stacks."
     }
@@ -315,6 +327,7 @@
     "id": "overlay.global.crimson-frenzy",
     "name": "Crimson Frenzy",
     "type": "mechanic",
+    "color": "damage",
     "aliases": [
       "Propagation Fiesta",
       "Propagation Frenzy",
@@ -362,6 +375,7 @@
     "id": "overlay.global.death-resistance",
     "name": "Death Resistance",
     "type": "mechanic",
+    "color": "heal",
     "desc": {
       "template": "When taking fatal DMG, there is a chance to trigger {Death Resistance} and survive at 1 HP. Each trigger halves your current {Death Resistance} as well as all subsequent {Death Resistance} gains during this investigation."
     }
@@ -370,6 +384,7 @@
     "id": "overlay.global.delayed-sacrifice",
     "name": "Delayed Sacrifice",
     "type": "mechanic",
+    "color": "shield",
     "desc": {
       "template": "This status also counts as {Sacrifice}, gaining [Layer] {plural:[Layer]|stack|stacks} of the {Sacrifice} state at the start of next turn.",
       "args": {
@@ -384,6 +399,7 @@
     "id": "overlay.global.destroy",
     "name": "Destroy",
     "type": "mechanic",
+    "color": "misc",
     "aliases": [
       "Destroyed"
     ],
@@ -395,6 +411,7 @@
     "id": "overlay.global.devour",
     "name": "Devour",
     "type": "mechanic",
+    "color": "misc",
     "aliases": [
       "Devouring",
       "Devoured"
@@ -449,6 +466,7 @@
     "id": "overlay.global.dimension-shuttle",
     "name": "Dimension Shuttle",
     "type": "mechanic",
+    "color": "affliction",
     "aliases": [
       "Singularity Shuttle"
     ],
@@ -460,6 +478,7 @@
     "id": "overlay.global.discover",
     "name": "Discover",
     "type": "mechanic",
+    "color": "misc",
     "aliases": [
       "Discovered",
       "Discovers"
@@ -472,6 +491,7 @@
     "id": "overlay.global.echo",
     "name": "Echo",
     "type": "mechanic",
+    "color": "damage",
     "desc": {
       "template": "After playing this card, it returns to your hand. The Orison is disabled until turn end."
     }
@@ -480,6 +500,7 @@
     "id": "overlay.global.pallid-egg-elation",
     "name": "Elation (Pallid Egg)",
     "type": "mechanic",
+    "color": "misc",
     "desc": {
       "template": "Each stack of Elation converts 10% of the Active DMG and {Tentacle DMG} dealt into {Bleed} stacks.\nThis adds Bleed; the original damage is still dealt."
     }
@@ -488,6 +509,7 @@
     "id": "overlay.global.embryo-fusion",
     "name": "Embryo Fusion",
     "type": "mechanic",
+    "color": "misc",
     "desc": {
       "template": "When {Embryo Fusion} reaches its limit, place an {Embryo} into hand."
     }
@@ -531,6 +553,7 @@
     "id": "overlay.global.exhaust",
     "name": "Exhaust",
     "type": "mechanic",
+    "color": "misc",
     "aliases": [
       "Exhausted"
     ],
@@ -542,6 +565,7 @@
     "id": "overlay.global.fainted",
     "name": "Fainted",
     "type": "mechanic",
+    "color": "misc",
     "desc": {
       "template": "Cannot perform any actions until turn end."
     }
@@ -561,6 +585,7 @@
     "id": "overlay.global.final-rule",
     "name": "Final Rule",
     "type": "mechanic",
+    "color": "misc",
     "aliases": [
       "Absolute Axiom"
     ],
@@ -572,6 +597,7 @@
     "id": "overlay.global.fixed-dmg",
     "name": "Fixed DMG",
     "type": "mechanic",
+    "color": "misc",
     "desc": {
       "template": "Cannot Critical Hit, not considered Base DMG, and not affected by Final DMG bonuses or similar effects."
     }
@@ -580,6 +606,7 @@
     "id": "overlay.global.fleeting",
     "name": "Fleeting",
     "type": "mechanic",
+    "color": "misc",
     "desc": {
       "template": "If kept in hand during discard phase, {Exhaust}. Won't reappear."
     }
@@ -620,6 +647,7 @@
     "id": "overlay.global.fortress",
     "name": "Fortress",
     "type": "mechanic",
+    "color": "shield",
     "desc": {
       "template": "Each stack reduces DMG taken by 1%."
     }
@@ -628,6 +656,7 @@
     "id": "overlay.global.fragile",
     "name": "Fragile",
     "type": "mechanic",
+    "color": "affliction",
     "desc": {
       "template": "All Shield gained is reduced by 25%. Remove 1 stack at the end of each turn."
     }
@@ -636,6 +665,7 @@
     "id": "overlay.global.freeze",
     "name": "Freeze",
     "type": "mechanic",
+    "color": "misc",
     "desc": {
       "template": "Unplayable. At turn end, if this card is in hand, keep it, grant its Awakener 5 Aliemus, and add 1 stack of Freeze. Thaw at 3 stacks or after its Awakener uses Exalt."
     }
@@ -680,6 +710,7 @@
     "id": "overlay.global.infinite-devour",
     "name": "Infinite Devour",
     "type": "mechanic",
+    "color": "misc",
     "desc": {
       "template": "{Infinite Devour} Exalts will consume all {Embryo} cards in hand and trigger the {Devour} effect once for each {Embryo} consumed."
     }
@@ -688,6 +719,7 @@
     "id": "overlay.global.innate",
     "name": "Innate",
     "type": "mechanic",
+    "color": "misc",
     "desc": {
       "template": "Always appears in the starting hand."
     }
@@ -704,6 +736,7 @@
     "id": "overlay.global.leap",
     "name": "Leap",
     "type": "mechanic",
+    "color": "misc",
     "desc": {
       "template": "A card's {Leap} effects will trigger when played during an {Ultra Round} or if it triggers {Dimension Shuttle}."
     }
@@ -725,6 +758,7 @@
     "id": "overlay.global.madness",
     "name": "Madness",
     "type": "mechanic",
+    "color": "heal",
     "desc": {
       "template": "Each stack increases instances of DMG dealt by 1."
     }
@@ -733,6 +767,7 @@
     "id": "overlay.global.mental-interference",
     "name": "Mental Interference",
     "type": "mechanic",
+    "color": "misc",
     "desc": {
       "template": "Unable to act. Remove 1 stack of {Mental Interference} at turn end. After all stacks are removed, the next time this Awakener releases an Exalt, it is treated as an {Over-Exalt}. If it is already an {Over-Exalt} when released, instead restore 100% Base Aliemus."
     }
@@ -757,6 +792,7 @@
     "id": "overlay.global.over-exalt",
     "name": "Over-Exalt",
     "type": "mechanic",
+    "color": "misc",
     "aliases": [
       "Over Exalt"
     ],
@@ -768,6 +804,7 @@
     "id": "overlay.global.paintover",
     "name": "Paintover",
     "type": "mechanic",
+    "color": "misc",
     "desc": {
       "template": "This card has a 10% chance of -2, 25% chance of -1, 30% chance of no change, 25% chance of +1, and 10% chance of +2 to its Arithmetica Cost. Removed when played or discarded"
     }
@@ -784,6 +821,7 @@
     "id": "overlay.global.perception-warp",
     "name": "Perception Warp",
     "type": "mechanic",
+    "color": "misc",
     "desc": {
       "template": "This card is displayed in Dissolution text and has a 10% chance of -2, 25% chance of -1, 30% chance of no change, 25% chance of +1, and 10% chance of +2 to its Arithmetica Cost. Removed when played or discarded."
     }
@@ -792,6 +830,7 @@
     "id": "overlay.global.pierce-dmg",
     "name": "Pierce DMG",
     "type": "mechanic",
+    "color": "misc",
     "desc": {
       "template": "DMG that reduces both Shield and HP. Cannot be Immuned, and ignores {Barrier}."
     }
@@ -808,6 +847,7 @@
     "id": "overlay.global.poison",
     "name": "Poison",
     "type": "mechanic",
+    "color": "affliction",
     "desc": {
       "template": "At turn end, take {Pure DMG} equal to the number of stacks."
     }
@@ -816,6 +856,7 @@
     "id": "overlay.global.prepare",
     "name": "Prepare",
     "type": "mechanic",
+    "color": "misc",
     "aliases": [
       "Prepare 1",
       "Prepare 2",
@@ -882,6 +923,7 @@
     "id": "overlay.global.pure-dmg",
     "name": "Pure DMG",
     "type": "mechanic",
+    "color": "misc",
     "desc": {
       "template": "Cannot Critical Hit, not considered as DMG dealt by the corresponding Awakener."
     }
@@ -906,6 +948,7 @@
     "id": "overlay.global.quasar",
     "name": "Quasar",
     "type": "mechanic",
+    "color": "misc",
     "desc": {
       "template": "A card's {Quasar} effects will trigger if it triggers {Dimension Shuttle} when played. This card's Arithmetica Cost reduces by 1 when it's pulled from {Ultra Space}."
     }
@@ -953,6 +996,7 @@
     "id": "overlay.global.resonance",
     "name": "Resonance",
     "type": "mechanic",
+    "color": "misc",
     "aliases": [
       "Resonance 1",
       "Resonance 2",
@@ -968,6 +1012,7 @@
     "id": "overlay.global.retain",
     "name": "Retain",
     "type": "mechanic",
+    "color": "misc",
     "aliases": [
       "Retained"
     ],
@@ -979,6 +1024,7 @@
     "id": "overlay.global.rouse",
     "name": "Rouse",
     "type": "mechanic",
+    "color": "misc",
     "desc": {
       "template": "Grants the Awakener permanent combat boosts. Repeated {Rouse} uses don't stack."
     }
@@ -995,6 +1041,7 @@
     "id": "overlay.global.sacrifice",
     "name": "Sacrifice",
     "type": "mechanic",
+    "color": "shield",
     "desc": {
       "template": "At turn end, take 1 DMG for each stack of {Sacrifice}, then remove 50% of {Sacrifice} stacks. Sacrifice persists between battles."
     }
@@ -1003,6 +1050,7 @@
     "id": "overlay.global.sealed",
     "name": "Sealed",
     "type": "mechanic",
+    "color": "misc",
     "aliases": [
       "Seal"
     ],
@@ -1014,6 +1062,7 @@
     "id": "overlay.global.argent-return-sealed",
     "name": "Sealed (Argent Return)",
     "type": "mechanic",
+    "color": "affliction",
     "desc": {
       "template": "Cannot play cards, cannot unleash Exalt."
     }
@@ -1038,6 +1087,7 @@
     "id": "overlay.global.singularity-beacon",
     "name": "Singularity Beacon",
     "type": "mechanic",
+    "color": "affliction",
     "desc": {
       "template": "Each stack increases this card's Final DMG, Fixed {STR} & {Tentacle DMG} gain, Fixed {Poison} & {Counter} by 2%, and its Final Fixed Shield, Fixed HP Recovery, and {STR▼} by 1% this card cannot trigger {Dimension Shuttle}."
     }
@@ -1046,6 +1096,7 @@
     "id": "overlay.global.singularity-prism",
     "name": "Singularity Prism",
     "type": "mechanic",
+    "color": "affliction",
     "desc": {
       "template": "Each stack increases this card's Final DMG, Fixed {STR} & {Tentacle DMG} gain, Fixed {Poison} & {Counter} by 2%, and its Final Fixed Shield, Fixed HP Recovery, and {STR▼} by 1%"
     }
@@ -1070,6 +1121,7 @@
     "id": "overlay.global.stagnation",
     "name": "Stagnation",
     "type": "mechanic",
+    "color": "affliction",
     "desc": {
       "template": "Increase a card's Arithmetica Cost."
     }
@@ -1078,6 +1130,7 @@
     "id": "overlay.global.steal",
     "name": "Steal",
     "type": "mechanic",
+    "color": "affliction",
     "aliases": [
       "Stealing"
     ],
@@ -1089,6 +1142,7 @@
     "id": "overlay.global.stellar-protection",
     "name": "Stellar Protection",
     "type": "mechanic",
+    "color": "shield",
     "desc": {
       "template": "When using {Arouse}, gain [Layer] Arithmetica. If the current Realm is {Aequor}, an additional [Layer] {plural:[Layer]|Tentacle|Tentacles} are generated temporarily.",
       "args": {
@@ -1103,6 +1157,7 @@
     "id": "overlay.global.str",
     "name": "STR",
     "type": "mechanic",
+    "color": "heal",
     "aliases": [
       "Strength"
     ],
@@ -1114,6 +1169,7 @@
     "id": "overlay.global.strength",
     "name": "STR▼",
     "type": "mechanic",
+    "color": "affliction",
     "aliases": [
       "STR⯆"
     ],
@@ -1125,6 +1181,7 @@
     "id": "overlay.global.stun",
     "name": "Stun",
     "type": "mechanic",
+    "color": "misc",
     "desc": {
       "template": "Stunned. Unable to act."
     }
@@ -1141,6 +1198,7 @@
     "id": "overlay.global.team-unique",
     "name": "Team Unique",
     "type": "tag",
+    "color": "misc",
     "desc": {
       "template": "This effect will only take effect on one Awakener in the team."
     }
@@ -1149,6 +1207,7 @@
     "id": "overlay.global.temporary-counter",
     "name": "Temporary Counter",
     "type": "mechanic",
+    "color": "shield",
     "desc": {
       "template": "Each time Active DMG is taken in this turn, deal [Layer] {Pure DMG} to the DMG Source.",
       "args": {
@@ -1163,6 +1222,7 @@
     "id": "overlay.global.temporary-enhance",
     "name": "Temporary Enhance",
     "type": "mechanic",
+    "color": "misc",
     "desc": {
       "template": "Each stack increases this card's Final DMG, Fixed {STR} & {Tentacle DMG} gain, Fixed {Poison} & {Counter} by 2%, and its Final Fixed Shield, Fixed HP Recovery, and {STR▼} by 1%. Clears when played or at end of turn."
     }
@@ -1171,6 +1231,7 @@
     "id": "overlay.global.temporary-str",
     "name": "Temporary STR",
     "type": "mechanic",
+    "color": "heal",
     "desc": {
       "template": "This turn, DMG dealt +[Layer].",
       "args": {
@@ -1185,6 +1246,7 @@
     "id": "overlay.global.tentacle-dmg",
     "name": "Tentacle DMG",
     "type": "mechanic",
+    "color": "misc",
     "desc": {
       "template": "Increases {Tentacle DMG}."
     }
@@ -1193,6 +1255,7 @@
     "id": "overlay.global.tentacle-gathering",
     "name": "Tentacle Gathering",
     "type": "mechanic",
+    "color": "misc",
     "desc": {
       "template": "At turn end, trigger [Layer] {plural:[Layer]|additional Tentacle attack|additional Tentacle attacks}.",
       "args": {
@@ -1225,6 +1288,7 @@
     "id": "overlay.global.transcendence",
     "name": "Transcendence",
     "type": "mechanic",
+    "color": "misc",
     "desc": {
       "template": "Odd-numbered turns: Final DMG, {Fixed DMG}, Shield, and HP Recovery are all increased by [DescArg1]%.\nEven-numbered turns: Aliemus dealt is increased by [DescArg2]%.\nUpon gaining {Transcendence}, removes the holder's {Abyss} and grants other Awakeners {Abyss}.",
       "args": {
@@ -1245,6 +1309,7 @@
     "id": "overlay.global.turn-unique",
     "name": "Turn Unique",
     "type": "tag",
+    "color": "misc",
     "desc": {
       "template": "This effect can trigger only once per turn."
     }
@@ -1308,6 +1373,7 @@
     "id": "overlay.global.usable-x-times",
     "name": "Usable X times",
     "type": "mechanic",
+    "color": "damage",
     "aliases": [
       "Usable 1 times",
       "Useable 1 times",
@@ -1353,6 +1419,7 @@
     "id": "overlay.global.void",
     "name": "Void",
     "type": "mechanic",
+    "color": "aliemus",
     "desc": {
       "template": "At turn end, all Awakeners lose Aliemus."
     }
@@ -1361,6 +1428,7 @@
     "id": "overlay.global.vulnerable",
     "name": "Vulnerable",
     "type": "mechanic",
+    "color": "damage",
     "aliases": [
       "Vulnerability"
     ],
@@ -1372,6 +1440,7 @@
     "id": "overlay.global.warlust",
     "name": "Warlust",
     "type": "mechanic",
+    "color": "misc",
     "desc": {
       "template": "Can be consumed by {derived:Bone of Blades} to gain a buff. This state can accumulate up to 15 stacks."
     }
@@ -1380,6 +1449,7 @@
     "id": "overlay.global.weakness",
     "name": "Weakness",
     "type": "mechanic",
+    "color": "affliction",
     "desc": {
       "template": "Active and {Tentacle DMG} dealt -25%, remove 1 stack at turn end."
     }

@@ -42,13 +42,19 @@ export type FlowStep = FlowCardStep | FlowPosseStep;
 export const isPosseStep = (step: FlowStep): step is FlowPosseStep => 'posse' in step;
 
 /** The parts of an Awakener's record the flow reads. */
+/** A description template from the game data. The flow only hands it to the renderer it is given. */
+export type FlowDesc = object;
+
+/** Turns a description into safe HTML. `owner` is the Awakener's slug, missing for a Posse. */
+export type FlowRender = (desc: FlowDesc, owner?: string) => string;
+
 export interface FlowKit {
   slug: string;
   name: string;
   realm: string;
   images: { card?: string; portrait?: string };
-  skills: { id: string; name: string; slot: string; cost?: number | string }[];
-  derivedSkills?: { id: string; name: string; cost?: number | string }[];
+  skills: { id: string; name: string; slot: string; cost?: number | string; desc?: FlowDesc }[];
+  derivedSkills?: { id: string; name: string; cost?: number | string; desc?: FlowDesc }[];
 }
 
 /** The parts of a Posse's record the flow reads. */
@@ -57,6 +63,7 @@ export interface FlowPosse {
   name: string;
   realm: string;
   images: { icon?: string };
+  desc?: FlowDesc;
 }
 
 export type FlowCardKind = 'strike' | 'defense' | 'skill' | 'rouse' | 'exalt' | 'generated' | 'posse' | 'unknown';
@@ -99,6 +106,7 @@ export interface FoundCard {
   cost?: string;
   /** Exalts are paid in Aliemus, every other card in Arithmetica. */
   costUnit: 'Arithmetica' | 'Aliemus';
+  desc?: FlowDesc;
 }
 
 /** Finds a card on an Awakener by its exact name: a card of the kit first, then the cards the kit generates. */
@@ -107,10 +115,10 @@ export function findCard(kit: FlowKit, name: string): FoundCard | undefined {
   const skill = kit.skills.find((item) => item.name === name);
   if (skill) {
     const kind = KIND_OF_SLOT[skill.slot] ?? 'skill';
-    return { id: skill.id, name: skill.name, kind, cost: cost(skill.cost), costUnit: kind === 'exalt' ? 'Aliemus' : 'Arithmetica' };
+    return { id: skill.id, name: skill.name, kind, cost: cost(skill.cost), costUnit: kind === 'exalt' ? 'Aliemus' : 'Arithmetica', desc: skill.desc };
   }
   const derived = kit.derivedSkills?.find((item) => item.name === name);
-  if (derived) return { id: derived.id, name: derived.name, kind: 'generated', cost: cost(derived.cost), costUnit: 'Arithmetica' };
+  if (derived) return { id: derived.id, name: derived.name, kind: 'generated', cost: cost(derived.cost), costUnit: 'Arithmetica', desc: derived.desc };
   return undefined;
 }
 
@@ -134,6 +142,8 @@ export interface FlowTile {
   realm?: string;
   /** Site-relative link to the full card text. */
   link?: string;
+  /** The card's full text as safe HTML, shown on the card when it is selected. */
+  html?: string;
 }
 
 /**
@@ -141,7 +151,8 @@ export interface FlowTile {
  * has (renamed upstream, say) still shows with the name we wrote, just without a cost or a type. The validator
  * reports it so a person can fix the name.
  */
-export function resolveFlow(steps: readonly FlowStep[], kitOf: (slug: string) => FlowKit | undefined, posse?: FlowPosse): FlowTile[] {
+export function resolveFlow(steps: readonly FlowStep[], kitOf: (slug: string) => FlowKit | undefined, posse?: FlowPosse, render?: FlowRender): FlowTile[] {
+  const html = (desc: FlowDesc | undefined, owner?: string) => (desc && render ? render(desc, owner) || undefined : undefined);
   return steps.map((step): FlowTile => {
     const base = { goal: step.goal, goalLabel: FLOW_GOAL_LABEL[step.goal] ?? step.goal, text: step.text };
     if (isPosseStep(step)) {
@@ -154,6 +165,7 @@ export function resolveFlow(steps: readonly FlowStep[], kitOf: (slug: string) =>
         artShape: 'icon',
         realm: posse?.realm,
         link: posse ? `/posses/#${posse.slug}` : '/posses/',
+        html: html(posse?.desc),
       };
     }
     const kit = kitOf(step.who);
@@ -171,6 +183,7 @@ export function resolveFlow(steps: readonly FlowStep[], kitOf: (slug: string) =>
       artShape: kit?.images.card ? 'tall' : 'icon',
       realm: kit?.realm,
       link: kit ? `/awakeners/${kit.slug}/${card ? `#${cardAnchor(card.id)}` : '#skills'}` : undefined,
+      html: html(card?.desc, kit?.slug),
     };
   });
 }

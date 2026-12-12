@@ -454,6 +454,7 @@
       "id": "overlay.saya.gynoecium",
       "name": "Gynoecium",
       "type": "mechanic",
+      "color": "light",
       "desc": {
         "template": "<Italic:Life, radiant and unbound, rises in a triumphant hymn to freedom.> Can be consumed by Saya's Exalt to enhance its effect. Stacks up to 4, persists between battles."
       }

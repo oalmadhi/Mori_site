@@ -503,6 +503,7 @@
       "id": "overlay.pollux.sin-mark",
       "name": "Sin Mark",
       "type": "mechanic",
+      "color": "affliction",
       "desc": {
         "template": "Each stack grants Pollux's damage a 1% {Bleed} effect."
       }

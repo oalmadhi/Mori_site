@@ -518,6 +518,7 @@
       "id": "overlay.lily.endure",
       "name": "Endure",
       "type": "mechanic",
+      "color": "misc",
       "desc": {
         "template": "For every 1 point of HP lost, gain 1 stack of {Endure}, up to 100% of Max HP. {Endure} will carry over to the next battle."
       }

@@ -173,11 +173,15 @@ document.addEventListener('keydown', (event) => {
 interface KeywordEntry {
   n: string;
   d: string;
+  /** Colour family, as the game prints the word. */
+  c?: string;
 }
 let keywordData: Record<string, KeywordEntry> | undefined;
 let keywordLoad: Promise<Record<string, KeywordEntry>> | undefined;
 let tip: HTMLDivElement | undefined;
 let tipOwner: HTMLElement | undefined;
+/** When the current tooltip was asked for. A tap fires hover, focus and click in a row: only the first counts. */
+let tipAskedAt = 0;
 
 function loadKeywords(): Promise<Record<string, KeywordEntry>> {
   keywordLoad ??= fetch(`${base}/data/keywords.json`)
@@ -196,6 +200,7 @@ async function showTip(element: HTMLElement) {
   const id = element.dataset.kw;
   if (!id) return;
   tipOwner = element;
+  tipAskedAt = performance.now();
   const data = keywordData ?? (await loadKeywords());
   if (tipOwner !== element) return;
   const entry = data[id];
@@ -206,6 +211,7 @@ async function showTip(element: HTMLElement) {
   tip.setAttribute('role', 'tooltip');
   const title = document.createElement('strong');
   title.textContent = entry.n;
+  if (entry.c && /^[a-z]+$/.test(entry.c)) title.dataset.c = entry.c;
   tip.append(title, document.createTextNode(entry.d));
   document.body.append(tip);
   const rect = element.getBoundingClientRect();
@@ -224,13 +230,24 @@ function keywordTarget(event: Event): HTMLElement | null {
   return target instanceof Element ? target.closest<HTMLElement>('.kw[data-kw]') : null;
 }
 
+// On a touch screen a tap also fires made-up mouse events. Taps are handled by the click handler alone,
+// so a tooltip opened by a tap stays until the next tap.
+let touchedAt = -Infinity;
+document.addEventListener(
+  'pointerdown',
+  (event) => {
+    if (event.pointerType !== 'mouse') touchedAt = performance.now();
+  },
+  true,
+);
+const afterTouch = () => performance.now() - touchedAt < 1000;
 document.addEventListener('mouseover', (event) => {
   const element = keywordTarget(event);
-  if (element && element !== tipOwner) void showTip(element);
+  if (element && element !== tipOwner && !afterTouch()) void showTip(element);
 });
 document.addEventListener('mouseout', (event) => {
   const element = keywordTarget(event);
-  if (element && element === tipOwner) hideTip();
+  if (element && element === tipOwner && !afterTouch()) hideTip();
 });
 document.addEventListener('focusin', (event) => {
   const element = keywordTarget(event);
@@ -242,14 +259,54 @@ document.addEventListener('focusout', (event) => {
 document.addEventListener('click', (event) => {
   const element = keywordTarget(event);
   if (element) {
+    if (tipOwner === element && performance.now() - tipAskedAt < 600) return;
     if (tipOwner === element && tip) hideTip();
     else void showTip(element);
-  } else if (tip && !(event.target instanceof Element && event.target.closest('.kw-tip'))) {
+  } else if (tip) {
+    // Anywhere else closes it, the tooltip itself included: on a phone it can cover the next word.
     hideTip();
   }
 });
 document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape') hideTip();
+});
+// A tooltip is placed once. When the text under it scrolls, it would point at the wrong word.
+document.addEventListener(
+  'scroll',
+  (event) => {
+    // Only a scrolling box around the word counts. The page itself scrolls the tooltip along.
+    if (tip && tipOwner && event.target instanceof Element && event.target.contains(tipOwner)) hideTip();
+  },
+  { capture: true, passive: true },
+);
+
+/* ---------- Card flow: show a card's text on the card ----------
+ * <li data-flow-step> <button data-flow-open aria-controls> ... <div class="flow-desc" hidden> <button data-flow-close>
+ * The builder draws the same markup from React and keeps its own state, without these attributes.
+ */
+function setFlowOpen(step: HTMLElement, open: boolean) {
+  const card = step.querySelector<HTMLElement>('[data-flow-open]');
+  const panel = step.querySelector<HTMLElement>('.flow-desc');
+  if (!card || !panel) return;
+  step.toggleAttribute('data-open', open);
+  panel.hidden = !open;
+  card.setAttribute('aria-expanded', String(open));
+}
+document.addEventListener('click', (event) => {
+  const target = event.target instanceof Element ? event.target : null;
+  const opener = target?.closest<HTMLElement>('[data-flow-open]');
+  const closer = target?.closest<HTMLElement>('[data-flow-close]');
+  const step = (opener ?? closer)?.closest<HTMLElement>('[data-flow-step]');
+  if (!step) return;
+  setFlowOpen(step, opener ? !step.hasAttribute('data-open') : false);
+  if (closer) step.querySelector<HTMLElement>('[data-flow-open]')?.focus();
+});
+document.addEventListener('keydown', (event) => {
+  if (event.key !== 'Escape' || !(event.target instanceof Element)) return;
+  const step = event.target.closest<HTMLElement>('[data-flow-step][data-open]');
+  if (!step) return;
+  setFlowOpen(step, false);
+  step.querySelector<HTMLElement>('[data-flow-open]')?.focus();
 });
 
 /* ---------- Level pickers ----------

@@ -1,16 +1,19 @@
 ---
 /** Renders a game description template as safe HTML. */
 import { renderHtml, type Level } from '../lib/describe';
+import { termResolver } from '../lib/terms.ts';
 import type { Desc } from '../lib/types';
 
 interface Props {
   desc?: Desc;
   level?: Level;
   maxLevel?: number;
+  /** Slug of the Awakener whose text this is, so their own mechanics and generated cards get tooltips. */
+  owner?: string;
   class?: string;
 }
-const { desc, level = 'max', maxLevel, class: className } = Astro.props;
-const html = renderHtml(desc, { level, maxLevel });
+const { desc, level = 'max', maxLevel, owner, class: className } = Astro.props;
+const html = renderHtml(desc, { level, maxLevel, term: termResolver(owner) });
 ---
 
 {html ? <div class:list={['desc', className]} set:html={html} /> : <p class:list={['desc italic', className]}>No description.</p>}

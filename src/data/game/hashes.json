@@ -12,7 +12,7 @@
   "awakener-0003": {
     "type": "awakener",
     "name": "Aigis",
-    "hash": "bdd10d321a36"
+    "hash": "f19bc2a5746c"
   },
   "awakener-0004": {
     "type": "awakener",
@@ -47,7 +47,7 @@
   "awakener-0010": {
     "type": "awakener",
     "name": "Clementine",
-    "hash": "13a809aee466"
+    "hash": "225f01f010d1"
   },
   "awakener-0011": {
     "type": "awakener",
@@ -67,7 +67,7 @@
   "awakener-0014": {
     "type": "awakener",
     "name": "Doresain",
-    "hash": "55d3221904d2"
+    "hash": "3d56f7bc12af"
   },
   "awakener-0015": {
     "type": "awakener",
@@ -97,7 +97,7 @@
   "awakener-0020": {
     "type": "awakener",
     "name": "Ramona: Timeworn",
-    "hash": "a1ccc81a2b12"
+    "hash": "5eac9b9c2524"
   },
   "awakener-0021": {
     "type": "awakener",
@@ -107,7 +107,7 @@
   "awakener-0022": {
     "type": "awakener",
     "name": "Hameln",
-    "hash": "09a2f9c6539b"
+    "hash": "585fb29fe6fe"
   },
   "awakener-0023": {
     "type": "awakener",
@@ -132,7 +132,7 @@
   "awakener-0027": {
     "type": "awakener",
     "name": "Kathigu-Ra",
-    "hash": "4447f0dc3fea"
+    "hash": "3f732bc92f3a"
   },
   "awakener-0028": {
     "type": "awakener",
@@ -142,7 +142,7 @@
   "awakener-0029": {
     "type": "awakener",
     "name": "Lily",
-    "hash": "56d9425e4b18"
+    "hash": "fa6734390c3b"
   },
   "awakener-0030": {
     "type": "awakener",
@@ -157,7 +157,7 @@
   "awakener-0032": {
     "type": "awakener",
     "name": "Miryam",
-    "hash": "f03a14413865"
+    "hash": "2de96802f932"
   },
   "awakener-0033": {
     "type": "awakener",
@@ -172,7 +172,7 @@
   "awakener-0035": {
     "type": "awakener",
     "name": "Murphy: Fauxborn",
-    "hash": "d765355aefad"
+    "hash": "419aebe50444"
   },
   "awakener-0036": {
     "type": "awakener",
@@ -197,12 +197,12 @@
   "awakener-0040": {
     "type": "awakener",
     "name": "Pickman",
-    "hash": "f48665343b0d"
+    "hash": "ee4ba1d87982"
   },
   "awakener-0041": {
     "type": "awakener",
     "name": "Pollux",
-    "hash": "e2839334ce03"
+    "hash": "d55f90593121"
   },
   "awakener-0042": {
     "type": "awakener",
@@ -212,7 +212,7 @@
   "awakener-0043": {
     "type": "awakener",
     "name": "Ryker",
-    "hash": "29abb080285e"
+    "hash": "700748b41dab"
   },
   "awakener-0044": {
     "type": "awakener",
@@ -257,7 +257,7 @@
   "awakener-0052": {
     "type": "awakener",
     "name": "Wanda",
-    "hash": "8034534c3619"
+    "hash": "33335f0ca0e8"
   },
   "awakener-0053": {
     "type": "awakener",
@@ -267,27 +267,27 @@
   "awakener-0054": {
     "type": "awakener",
     "name": "Xu",
-    "hash": "27cfdd289266"
+    "hash": "7f640d5d6a1c"
   },
   "awakener-0055": {
     "type": "awakener",
     "name": "Vortice",
-    "hash": "d93910acb8d0"
+    "hash": "447103839863"
   },
   "awakener-0056": {
     "type": "awakener",
     "name": "Arachne",
-    "hash": "784d7c0d70b6"
+    "hash": "5f787c166197"
   },
   "awakener-0057": {
     "type": "awakener",
     "name": "Saya",
-    "hash": "5e9100bf19a6"
+    "hash": "43f2933eca46"
   },
   "awakener-0058": {
     "type": "awakener",
     "name": "Pontos",
-    "hash": "562191539d23"
+    "hash": "1681ab98369b"
   },
   "awakener-0059": {
     "type": "awakener",
@@ -297,17 +297,17 @@
   "awakener-0060": {
     "type": "awakener",
     "name": "Caraboo",
-    "hash": "da6a905433e2"
+    "hash": "cae2d82f75b1"
   },
   "awakener-0061": {
     "type": "awakener",
     "name": "Ogier: Oathbound",
-    "hash": "1fabeec70f5a"
+    "hash": "89c27de546d8"
   },
   "awakener-0062": {
     "type": "awakener",
     "name": "Vivian",
-    "hash": "3db884b8733d"
+    "hash": "d90e85748c1d"
   },
   "awakener-0063": {
     "type": "awakener",
@@ -1527,7 +1527,7 @@
   "overlay.global.abyss": {
     "type": "keyword",
     "name": "Abyss",
-    "hash": "f133c25b8f20"
+    "hash": "54b153dc8011"
   },
   "overlay.global.abyssal-energy": {
     "type": "keyword",
@@ -1542,17 +1542,17 @@
   "overlay.global.aftershock": {
     "type": "keyword",
     "name": "Aftershock",
-    "hash": "c55a947c854d"
+    "hash": "a8abb3331426"
   },
   "overlay.global.alert": {
     "type": "keyword",
     "name": "Alert",
-    "hash": "41f0b89c4429"
+    "hash": "9968195c8d74"
   },
   "overlay.global.ancient-embers": {
     "type": "keyword",
     "name": "Ancient Embers",
-    "hash": "0d11a346cbb1"
+    "hash": "eef8daf36a68"
   },
   "overlay.global.annihilation": {
     "type": "keyword",
@@ -1562,7 +1562,7 @@
   "overlay.global.arithmetica-harmony": {
     "type": "keyword",
     "name": "Arithmetica Harmony",
-    "hash": "c5199c80fad3"
+    "hash": "6a43461d111a"
   },
   "overlay.global.ascension": {
     "type": "keyword",
@@ -1582,7 +1582,7 @@
   "overlay.global.barrier": {
     "type": "keyword",
     "name": "Barrier",
-    "hash": "a0b05ede2388"
+    "hash": "43a662d93b62"
   },
   "overlay.global.divine-realm-aequor": {
     "type": "keyword",
@@ -1617,22 +1617,22 @@
   "overlay.global.blackened-flame": {
     "type": "keyword",
     "name": "Blackened Flame",
-    "hash": "0a588dce88f1"
+    "hash": "8e7b1267c798"
   },
   "overlay.global.bleed": {
     "type": "keyword",
     "name": "Bleed",
-    "hash": "06e3ca1ab6c2"
+    "hash": "121dde292d08"
   },
   "overlay.global.blighten": {
     "type": "keyword",
     "name": "Blighten",
-    "hash": "50b2a5e53167"
+    "hash": "39e02b38317f"
   },
   "overlay.global.burn": {
     "type": "keyword",
     "name": "Burn",
-    "hash": "7e216d5231cf"
+    "hash": "1c53ed913e2f"
   },
   "overlay.global.caro": {
     "type": "keyword",
@@ -1662,17 +1662,17 @@
   "overlay.global.corrosion": {
     "type": "keyword",
     "name": "Corrosion",
-    "hash": "c9399cd939a3"
+    "hash": "aab47cacba9b"
   },
   "overlay.global.counter": {
     "type": "keyword",
     "name": "Counter",
-    "hash": "d5953f6b6f1f"
+    "hash": "f9299fccd92a"
   },
   "overlay.global.crimson-frenzy": {
     "type": "keyword",
     "name": "Crimson Frenzy",
-    "hash": "334926131149"
+    "hash": "e22c6a087f05"
   },
   "overlay.global.crimson-furnace": {
     "type": "keyword",
@@ -1687,22 +1687,22 @@
   "overlay.global.death-resistance": {
     "type": "keyword",
     "name": "Death Resistance",
-    "hash": "b72c681e04ec"
+    "hash": "e855279448f6"
   },
   "overlay.global.delayed-sacrifice": {
     "type": "keyword",
     "name": "Delayed Sacrifice",
-    "hash": "61d80fd9bf82"
+    "hash": "6314a48d862b"
   },
   "overlay.global.destroy": {
     "type": "keyword",
     "name": "Destroy",
-    "hash": "bfb4395c9328"
+    "hash": "bcda0fb69df2"
   },
   "overlay.global.devour": {
     "type": "keyword",
     "name": "Devour",
-    "hash": "d2beed607685"
+    "hash": "807b609aa2df"
   },
   "overlay.global.diagnosis": {
     "type": "keyword",
@@ -1717,27 +1717,27 @@
   "overlay.global.dimension-shuttle": {
     "type": "keyword",
     "name": "Dimension Shuttle",
-    "hash": "33c2262c712f"
+    "hash": "bcf538b58239"
   },
   "overlay.global.discover": {
     "type": "keyword",
     "name": "Discover",
-    "hash": "38ee3bd13f2a"
+    "hash": "dfec2e794b73"
   },
   "overlay.global.echo": {
     "type": "keyword",
     "name": "Echo",
-    "hash": "1b00afb4bde8"
+    "hash": "b6c4bd0e6c89"
   },
   "overlay.global.pallid-egg-elation": {
     "type": "keyword",
     "name": "Elation (Pallid Egg)",
-    "hash": "857e823c5a6f"
+    "hash": "66b9fb471a9b"
   },
   "overlay.global.embryo-fusion": {
     "type": "keyword",
     "name": "Embryo Fusion",
-    "hash": "13129a894e29"
+    "hash": "6fa28eb9f2ad"
   },
   "overlay.global.embryo-fusion-double": {
     "type": "keyword",
@@ -1757,12 +1757,12 @@
   "overlay.global.exhaust": {
     "type": "keyword",
     "name": "Exhaust",
-    "hash": "3f1cd6f3e5d8"
+    "hash": "5d17e816ae86"
   },
   "overlay.global.fainted": {
     "type": "keyword",
     "name": "Fainted",
-    "hash": "b49e66f357d3"
+    "hash": "d5410f5c7662"
   },
   "overlay.global.fateful-cage": {
     "type": "keyword",
@@ -1772,17 +1772,17 @@
   "overlay.global.final-rule": {
     "type": "keyword",
     "name": "Final Rule",
-    "hash": "26a112bebf1e"
+    "hash": "a119121d757c"
   },
   "overlay.global.fixed-dmg": {
     "type": "keyword",
     "name": "Fixed DMG",
-    "hash": "bc2de10b1e3e"
+    "hash": "655eee6f021c"
   },
   "overlay.global.fleeting": {
     "type": "keyword",
     "name": "Fleeting",
-    "hash": "fbc11a2da468"
+    "hash": "29a656c3a783"
   },
   "overlay.global.forbidden-lore": {
     "type": "keyword",
@@ -1792,17 +1792,17 @@
   "overlay.global.fortress": {
     "type": "keyword",
     "name": "Fortress",
-    "hash": "437893422c89"
+    "hash": "e6536e59d996"
   },
   "overlay.global.fragile": {
     "type": "keyword",
     "name": "Fragile",
-    "hash": "c5b597c93400"
+    "hash": "af1e22fe9785"
   },
   "overlay.global.freeze": {
     "type": "keyword",
     "name": "Freeze",
-    "hash": "f9090d8f3929"
+    "hash": "3bc7fb5add60"
   },
   "overlay.global.fullness": {
     "type": "keyword",
@@ -1822,12 +1822,12 @@
   "overlay.global.infinite-devour": {
     "type": "keyword",
     "name": "Infinite Devour",
-    "hash": "5b59b0d75ecb"
+    "hash": "e50a8b0ed2e9"
   },
   "overlay.global.innate": {
     "type": "keyword",
     "name": "Innate",
-    "hash": "0eb2c3d68b62"
+    "hash": "497614e4d710"
   },
   "overlay.global.keyflare-rouse": {
     "type": "keyword",
@@ -1837,7 +1837,7 @@
   "overlay.global.leap": {
     "type": "keyword",
     "name": "Leap",
-    "hash": "ea0ba010d9f8"
+    "hash": "c7aeaab53bdd"
   },
   "overlay.global.lemurian": {
     "type": "keyword",
@@ -1852,12 +1852,12 @@
   "overlay.global.madness": {
     "type": "keyword",
     "name": "Madness",
-    "hash": "154513747277"
+    "hash": "c57436472834"
   },
   "overlay.global.mental-interference": {
     "type": "keyword",
     "name": "Mental Interference",
-    "hash": "3fe059e36c67"
+    "hash": "805fd879108e"
   },
   "overlay.global.psyche-analysis-mind-barrier": {
     "type": "keyword",
@@ -1872,12 +1872,12 @@
   "overlay.global.over-exalt": {
     "type": "keyword",
     "name": "Over-Exalt",
-    "hash": "4812513c6509"
+    "hash": "52e9800b4e9b"
   },
   "overlay.global.paintover": {
     "type": "keyword",
     "name": "Paintover",
-    "hash": "2b719429c64c"
+    "hash": "2ffeef113b19"
   },
   "overlay.global.perception": {
     "type": "keyword",
@@ -1887,12 +1887,12 @@
   "overlay.global.perception-warp": {
     "type": "keyword",
     "name": "Perception Warp",
-    "hash": "23d9d714fbad"
+    "hash": "5807ea9f39a4"
   },
   "overlay.global.pierce-dmg": {
     "type": "keyword",
     "name": "Pierce DMG",
-    "hash": "0a0e9e5b0193"
+    "hash": "65317603be44"
   },
   "overlay.global.pistoles-de-marie": {
     "type": "keyword",
@@ -1902,12 +1902,12 @@
   "overlay.global.poison": {
     "type": "keyword",
     "name": "Poison",
-    "hash": "edb2743b08fd"
+    "hash": "4fa03d3e7b20"
   },
   "overlay.global.prepare": {
     "type": "keyword",
     "name": "Prepare",
-    "hash": "b8b9d7a5f3ba"
+    "hash": "d8f42e0b74c1"
   },
   "overlay.global.primordia-mastery-scaling": {
     "type": "keyword",
@@ -1932,7 +1932,7 @@
   "overlay.global.pure-dmg": {
     "type": "keyword",
     "name": "Pure DMG",
-    "hash": "7d09350cfa5a"
+    "hash": "3ae0360b5a4f"
   },
   "overlay.global.pure-ultra": {
     "type": "keyword",
@@ -1947,7 +1947,7 @@
   "overlay.global.quasar": {
     "type": "keyword",
     "name": "Quasar",
-    "hash": "cde0d22c5c9a"
+    "hash": "3d4c64216df4"
   },
   "overlay.global.raging-waves": {
     "type": "keyword",
@@ -1962,17 +1962,17 @@
   "overlay.global.resonance": {
     "type": "keyword",
     "name": "Resonance",
-    "hash": "c1fac5b87d14"
+    "hash": "bed1a5ad3bba"
   },
   "overlay.global.retain": {
     "type": "keyword",
     "name": "Retain",
-    "hash": "093f0f46c28d"
+    "hash": "31a9b3662a03"
   },
   "overlay.global.rouse": {
     "type": "keyword",
     "name": "Rouse",
-    "hash": "a67406392b0b"
+    "hash": "56d54d397cc9"
   },
   "overlay.global.rush-headlong": {
     "type": "keyword",
@@ -1982,17 +1982,17 @@
   "overlay.global.sacrifice": {
     "type": "keyword",
     "name": "Sacrifice",
-    "hash": "8efb49f260b1"
+    "hash": "f426bda528e2"
   },
   "overlay.global.sealed": {
     "type": "keyword",
     "name": "Sealed",
-    "hash": "7792bfc4e50c"
+    "hash": "8b0b812548cc"
   },
   "overlay.global.argent-return-sealed": {
     "type": "keyword",
     "name": "Sealed (Argent Return)",
-    "hash": "6e21c7eff6ae"
+    "hash": "a8009d920402"
   },
   "overlay.global.set-sail": {
     "type": "keyword",
@@ -2007,12 +2007,12 @@
   "overlay.global.singularity-beacon": {
     "type": "keyword",
     "name": "Singularity Beacon",
-    "hash": "4c1558c9cdcc"
+    "hash": "b39298547f5d"
   },
   "overlay.global.singularity-prism": {
     "type": "keyword",
     "name": "Singularity Prism",
-    "hash": "44a43787445a"
+    "hash": "a1ce3864f726"
   },
   "overlay.global.singularity-ultra": {
     "type": "keyword",
@@ -2027,32 +2027,32 @@
   "overlay.global.stagnation": {
     "type": "keyword",
     "name": "Stagnation",
-    "hash": "f59e14f042aa"
+    "hash": "366d70559157"
   },
   "overlay.global.steal": {
     "type": "keyword",
     "name": "Steal",
-    "hash": "7216d689cc5c"
+    "hash": "dd76607b13af"
   },
   "overlay.global.stellar-protection": {
     "type": "keyword",
     "name": "Stellar Protection",
-    "hash": "2962bed5730c"
+    "hash": "19e5906cfe55"
   },
   "overlay.global.str": {
     "type": "keyword",
     "name": "STR",
-    "hash": "4df597356d99"
+    "hash": "d202c0aca26e"
   },
   "overlay.global.strength": {
     "type": "keyword",
     "name": "STR▼",
-    "hash": "05296f20a4d6"
+    "hash": "29e3d5779dbc"
   },
   "overlay.global.stun": {
     "type": "keyword",
     "name": "Stun",
-    "hash": "8b6553806f0f"
+    "hash": "18aeda2cf679"
   },
   "overlay.global.surging-tides": {
     "type": "keyword",
@@ -2062,32 +2062,32 @@
   "overlay.global.team-unique": {
     "type": "keyword",
     "name": "Team Unique",
-    "hash": "87025c4e91b5"
+    "hash": "20a1b4fb5b51"
   },
   "overlay.global.temporary-counter": {
     "type": "keyword",
     "name": "Temporary Counter",
-    "hash": "8f1b303b888f"
+    "hash": "6491084f47b6"
   },
   "overlay.global.temporary-enhance": {
     "type": "keyword",
     "name": "Temporary Enhance",
-    "hash": "f27e44b7cbf6"
+    "hash": "05e1a47974e4"
   },
   "overlay.global.temporary-str": {
     "type": "keyword",
     "name": "Temporary STR",
-    "hash": "10adf2e1e836"
+    "hash": "088fa41c8380"
   },
   "overlay.global.tentacle-dmg": {
     "type": "keyword",
     "name": "Tentacle DMG",
-    "hash": "78cd73364a06"
+    "hash": "eaa5e9405a8d"
   },
   "overlay.global.tentacle-gathering": {
     "type": "keyword",
     "name": "Tentacle Gathering",
-    "hash": "514b7fddb52c"
+    "hash": "9cac1779ea11"
   },
   "overlay.global.tranquil-sea": {
     "type": "keyword",
@@ -2097,12 +2097,12 @@
   "overlay.global.transcendence": {
     "type": "keyword",
     "name": "Transcendence",
-    "hash": "d10230650589"
+    "hash": "b3aa8c7fa0eb"
   },
   "overlay.global.turn-unique": {
     "type": "keyword",
     "name": "Turn Unique",
-    "hash": "b71084f29df0"
+    "hash": "cd2817c6f0a7"
   },
   "overlay.global.ultra": {
     "type": "keyword",
@@ -2132,7 +2132,7 @@
   "overlay.global.usable-x-times": {
     "type": "keyword",
     "name": "Usable X times",
-    "hash": "0cf124783b45"
+    "hash": "c301a02a65c0"
   },
   "overlay.global.vision": {
     "type": "keyword",
@@ -2142,22 +2142,22 @@
   "overlay.global.void": {
     "type": "keyword",
     "name": "Void",
-    "hash": "f48a0490da13"
+    "hash": "925c8866acf3"
   },
   "overlay.global.vulnerable": {
     "type": "keyword",
     "name": "Vulnerable",
-    "hash": "4296bd8729c4"
+    "hash": "5fd497968d2d"
   },
   "overlay.global.warlust": {
     "type": "keyword",
     "name": "Warlust",
-    "hash": "7913ec2c013f"
+    "hash": "6445735dfc17"
   },
   "overlay.global.weakness": {
     "type": "keyword",
     "name": "Weakness",
-    "hash": "b1266c65399b"
+    "hash": "b97751058793"
   },
   "dzone": {
     "type": "dzone",

@@ -551,6 +551,7 @@
       "id": "overlay.murphy-fauxborn.birth-ritual",
       "name": "Birth Ritual",
       "type": "mechanic",
+      "color": "shield",
       "desc": {
         "template": "Each stack inflicts {Sacrifice} stacks equal to 1% of Active or {Tentacle DMG} taken. Stacks up to 75. Removed at turn end."
       }
@@ -559,6 +560,7 @@
       "id": "overlay.murphy-fauxborn.life-seal",
       "name": "Life Seal",
       "type": "mechanic",
+      "color": "misc",
       "desc": {
         "template": "Each stack grants the next {Princess of Delusions} +20% {Birth Ritual}, up to 5 stacks, at which point the next {Princess of Delusions} DMG count doubles."
       }

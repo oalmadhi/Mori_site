@@ -550,6 +550,7 @@
       "id": "overlay.doresain.corpse",
       "name": "Corpse",
       "type": "mechanic",
+      "color": "misc",
       "desc": {
         "template": "Up to 3 Corpses can be stored. When all 3 are present, the next {Necrotic Gala} consumes them for an enhanced effect. Corpses persist between battles."
       }

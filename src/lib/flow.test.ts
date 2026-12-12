@@ -101,3 +101,29 @@ describe('cardAnchor', () => {
     expect(cardAnchor('Skill.Odd Id!"<>')).toBe('card-odd-id');
   });
 });
+
+describe('card text on the tiles', () => {
+  it('hands each found card and the Posse to the renderer, with the owner', () => {
+    const kit = { slug: 'ann', name: 'Ann', realm: 'CHAOS', images: {}, skills: [{ id: 'skill.ann.jab', name: 'Jab', slot: 'Skill1', cost: 1, desc: { template: 'Deal damage.' } }] };
+    const posse = { slug: 'crew', name: 'Crew', realm: 'CHAOS', images: {}, desc: { template: 'Draw.' } };
+    const seen: (string | undefined)[] = [];
+    const render = (desc: object, owner?: string) => {
+      seen.push(owner);
+      return `<p>${(desc as { template: string }).template}</p>`;
+    };
+    const tiles = resolveFlow(
+      [
+        { who: 'ann', card: 'Jab', goal: 'burst', text: 'Hit.' },
+        { who: 'ann', card: 'Gone', goal: 'buff', text: 'Old.' },
+        { posse: true, goal: 'buff', text: 'Use it.' },
+      ],
+      () => kit,
+      posse,
+      render,
+    );
+    expect(tiles.map((tile) => tile.html)).toEqual(['<p>Deal damage.</p>', undefined, '<p>Draw.</p>']);
+    expect(seen).toEqual(['ann', undefined]);
+    // Without a renderer nothing changes.
+    expect(resolveFlow([{ who: 'ann', card: 'Jab', goal: 'burst', text: 'Hit.' }], () => kit)[0]?.html).toBeUndefined();
+  });
+});

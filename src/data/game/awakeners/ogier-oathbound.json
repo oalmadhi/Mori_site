@@ -443,6 +443,7 @@
       "id": "overlay.ogier-oathbound.guilt",
       "name": "Guilt",
       "type": "mechanic",
+      "color": "shield",
       "desc": {
         "template": "When a \"Skill\" of Ogier: Oathbound is played, consume 1 stack to draw 1 of his Defense Cards. The drawn card gains {Retain} until it is played. Max [DescArg1] {plural:[DescArg1]|stack|stacks}. {Guilt} persists between battles.",
         "args": {
@@ -457,6 +458,7 @@
       "id": "overlay.ogier-oathbound.undertow",
       "name": "Undertow",
       "type": "mechanic",
+      "color": "damage",
       "desc": {
         "template": "Each stack increases the Final DMG of Ogier: Oathbound's Command Cards by 33% and reduces turn-start draw by 1. Max [DescArg1] {plural:[DescArg1]|stack|stacks}. {Undertow} persists between battles.",
         "args": {

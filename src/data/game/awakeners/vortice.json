@@ -504,6 +504,7 @@
       "id": "overlay.vortice.vortex-reload",
       "name": "Vortex Reload",
       "type": "mechanic",
+      "color": "shield",
       "desc": {
         "template": "After other Awakeners unleash Exalt, consume 1 stack, and Vortice unleashes {Vortex! Shell!} as a {Pursuit}."
       }

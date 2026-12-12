@@ -446,6 +446,7 @@
       "id": "overlay.aigis.petrify",
       "name": "Petrify",
       "type": "mechanic",
+      "color": "misc",
       "desc": {
         "template": "Cannot act for 1 turn. Previously Petrified enemies can't be Petrified again."
       }
