@@ -6,11 +6,13 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
 import type { Context, EngineUnit, ModeId, PartnerResult, Realm, Ruleset, TeamResult } from '../../engine/types.ts';
 import { MODES, MODE_LIST, fitLabel } from '../../engine/score.ts';
-import { defaultLead, findTeams } from '../../engine/recommend.ts';
+import { defaultLead, findTeams, planTeams } from '../../engine/recommend.ts';
+import { planTeam, type TeamPlan } from '../../engine/play.ts';
 import { assignGear, type TeamGear } from '../../engine/gear.ts';
 import { TIER_VALUE } from '../../engine/mechanics.ts';
 import { seasonAt, type SeasonNow } from '../../lib/season.ts';
 import Picker from './Picker.tsx';
+import PlayFlow from './PlayFlow.tsx';
 import Planner from './Planner.tsx';
 import { GearPanel, TeamCard } from './TeamView.tsx';
 import {
@@ -44,6 +46,8 @@ interface State {
   pool: PoolMode;
   ring: boolean;
   tab: Tab;
+  /** Realms the recommendations are limited to. Empty means all four. */
+  realms: Realm[];
 }
 
 interface Swap {
@@ -56,6 +60,8 @@ interface Result {
   problem?: string;
   best?: TeamResult;
   gear?: TeamGear;
+  /** How to play the team, once all four members are chosen. */
+  plan?: TeamPlan;
   others: TeamResult[];
   partners: PartnerResult[];
   free?: TeamResult;
@@ -66,6 +72,7 @@ interface Result {
 
 const ROSTER_KEY = 'mori:roster:v1';
 const MODE_IDS = MODE_LIST.map((mode) => mode.id);
+const REALM_IDS: Realm[] = ['CHAOS', 'AEQUOR', 'CARO', 'ULTRA'];
 const defaultRules = (mode: ModeId): Ruleset => (mode === 'endgame' || mode === 'boss' ? 'astral' : 'faded');
 
 function readUrl(lib: Lib): State {
@@ -75,6 +82,7 @@ function readUrl(lib: Lib): State {
   const rules = query.get('r') === 'faded' || query.get('r') === 'astral' ? (query.get('r') as Ruleset) : 'default';
   const pool = query.get('p') === 'free' || query.get('p') === 'mine' ? (query.get('p') as PoolMode) : 'all';
   const lead = query.get('c') ?? '';
+  const realms = [...new Set((query.get('f') ?? '').split(',').filter((id): id is Realm => REALM_IDS.includes(id as Realm)))].slice(0, 2);
   return {
     team,
     lead: team.includes(lead) ? lead : 'auto',
@@ -85,6 +93,7 @@ function readUrl(lib: Lib): State {
     pool,
     ring: query.get('ring') !== '0',
     tab: query.get('tab') === 'plan' ? 'plan' : 'team',
+    realms,
   };
 }
 
@@ -99,6 +108,7 @@ function writeUrl(state: State) {
   if (state.lead !== 'auto' && state.team.includes(state.lead)) query.set('c', state.lead);
   if (!state.ring) query.set('ring', '0');
   if (state.tab === 'plan') query.set('tab', 'plan');
+  if (state.realms.length) query.set('f', state.realms.join(','));
   const text = query.toString().replace(/%2C/g, ',');
   window.history.replaceState(null, '', `${window.location.pathname}${text ? `?${text}` : ''}`);
 }
@@ -174,12 +184,19 @@ function Loaded({ lib, payload }: { lib: Lib; payload: BuilderPayload }) {
   const { team, mode } = state;
   const ring: Realm | undefined = mode === 'endgame' && state.ring ? season?.realm : undefined;
   const ctx: Context = { mode, auto: state.auto, ruleset: state.rules === 'default' ? defaultRules(mode) : state.rules, invest: state.invest, ring };
+  const realms = state.realms;
   const poolSlugs = useMemo(() => {
-    if (state.pool === 'free') return [...new Set([...lib.free, ...team])];
-    if (state.pool === 'mine') return [...new Set([...roster, ...team])];
-    return undefined;
-  }, [state.pool, lib, roster, team]);
-  const poolLabel = state.pool === 'free' ? 'free and permanent Awakeners' : state.pool === 'mine' ? `your roster (${roster.size})` : 'every Awakener';
+    const base = state.pool === 'free' ? lib.free : state.pool === 'mine' ? [...roster] : undefined;
+    if (!base && realms.length === 0) return undefined;
+    // Awakeners you picked yourself always stay, whatever the filters say.
+    const allowed = (base ?? lib.data.units.map((unit) => unit.slug)).filter((slug) => realms.length === 0 || realms.includes(lib.unit.get(slug)?.realm as Realm));
+    return [...new Set([...allowed, ...team])];
+  }, [state.pool, lib, roster, team, realms]);
+  const realmLabel = realms.map((id) => REALM_LABEL[id]).join(' and ');
+  const poolLabel =
+    (state.pool === 'free' ? 'free and permanent Awakeners' : state.pool === 'mine' ? `your roster (${roster.size})` : realms.length ? 'Awakeners' : 'every Awakener') +
+    (realms.length ? ` of ${realmLabel}` : '');
+  const toggleRealm = (id: Realm) => patch({ realms: realms.includes(id) ? realms.filter((item) => item !== id) : [...realms, id].slice(-2) });
 
   const key = JSON.stringify([team, state.lead, ctx, poolSlugs]);
   const { value: result, pending } = useComputed<Result | null>(() => {
@@ -193,10 +210,11 @@ function Loaded({ lib, payload }: { lib: Lib; payload: BuilderPayload }) {
       return { problem: 'No full team can be built from this roster. Add more Awakeners to it, or switch the roster option to everyone.', others: [], partners: [], swaps: [], evaluated: 0, ms: 0 };
     }
     const gear = assignGear(lib.data, best, { ctx });
+    const plan = team.length === 4 ? planTeam({ carry: best.carry, members: best.members, units: lib.unit, play: payload.play, posse: gear.posse ? lib.posse.get(gear.posse.id) : undefined }) : undefined;
     let free: TeamResult | undefined;
     const usesLimited = best.members.some((slug) => !team.includes(slug) && !isFree(lib.unit.get(slug) as EngineUnit));
     if (state.pool === 'all' && usesLimited) {
-      free = findTeams(lib.data, { locked: team, ctx, carry: lead, pool: [...new Set([...lib.free, ...team])], limit: 1 }).teams[0];
+      free = findTeams(lib.data, { locked: team, ctx, carry: lead, pool: [...new Set([...[...lib.free].filter((slug) => realms.length === 0 || realms.includes(lib.unit.get(slug)?.realm as Realm)), ...team])], limit: 1 }).teams[0];
     }
     const swaps: Swap[] = [];
     if (team.length === 4) {
@@ -209,7 +227,7 @@ function Loaded({ lib, payload }: { lib: Lib; payload: BuilderPayload }) {
       }
       swaps.sort((a, b) => b.team.score - a.team.score);
     }
-    return { best, gear, others: search.teams.slice(1), partners: search.partners, free, swaps, evaluated: search.evaluated, ms: performance.now() - started };
+    return { best, gear, plan, others: search.teams.slice(1), partners: search.partners, free, swaps, evaluated: search.evaluated, ms: performance.now() - started };
   }, key);
 
   const blocked = (unit: EngineUnit): string | undefined => {
@@ -241,10 +259,26 @@ function Loaded({ lib, payload }: { lib: Lib; payload: BuilderPayload }) {
   const quickPicks = useMemo(() => {
     const column = MODES[mode].column;
     return lib.data.units
+      .filter((unit) => realms.length === 0 || realms.includes(unit.realm))
       .filter((unit) => unit.rating?.[column]?.carry && (unit.roles.includes('carry') || unit.roles.includes('subdps')))
       .sort((a, b) => TIER_VALUE[b.rating?.[column]?.carry?.tier ?? 'D'] - TIER_VALUE[a.rating?.[column]?.carry?.tier ?? 'D'] || (isFree(b) ? 1 : 0) - (isFree(a) ? 1 : 0))
       .slice(0, 12);
-  }, [lib, mode]);
+  }, [lib, mode, realms]);
+  const realmSupports = useMemo(() => {
+    if (realms.length === 0) return [];
+    const column = MODES[mode].column;
+    return lib.data.units
+      .filter((unit) => realms.includes(unit.realm) && unit.rating?.[column]?.support)
+      .sort((a, b) => TIER_VALUE[b.rating?.[column]?.support?.tier ?? 'D'] - TIER_VALUE[a.rating?.[column]?.support?.tier ?? 'D'] || (isFree(b) ? 1 : 0) - (isFree(a) ? 1 : 0))
+      .slice(0, 12);
+  }, [lib, mode, realms]);
+
+  // With a Realm chosen and nobody picked yet: the strongest teams those Realms can field, sharing no Awakener.
+  const realmKey = JSON.stringify([team.length === 0 && state.tab === 'team' ? realms : [], ctx, state.pool, state.pool === 'mine' ? [...roster] : 0]);
+  const { value: realmTeams } = useComputed<TeamResult[]>(() => {
+    if (team.length > 0 || realms.length === 0 || state.tab !== 'team') return [];
+    return planTeams(lib.data, { pool: poolSlugs, teams: 3, ctx });
+  }, realmKey);
 
   const best = result?.best;
   const shownPartners = (result?.partners ?? []).slice(0, morePartners ? 30 : 10);
@@ -329,6 +363,28 @@ function Loaded({ lib, payload }: { lib: Lib; payload: BuilderPayload }) {
           ) : null}
         </div>
 
+        <div className="grid gap-1 text-[0.7rem] font-semibold uppercase tracking-wide text-faint">
+          Realms to recommend from
+          <div className="flex flex-wrap items-center gap-1.5 normal-case tracking-normal" role="group" aria-label="Realms to recommend from">
+            {REALM_IDS.map((id) => (
+              <button
+                key={id}
+                type="button"
+                aria-pressed={realms.includes(id)}
+                onClick={() => toggleRealm(id)}
+                data-realm={id}
+                className={`rounded-lg border px-2.5 py-1.5 text-[0.8rem] font-semibold transition-colors ${realms.includes(id) ? 'border-[var(--realm)] bg-panel-3 text-text' : 'border-line bg-panel-2 text-muted hover:text-text'}`}
+              >
+                <span className="mr-1.5 inline-block h-2 w-2 rounded-full bg-[var(--realm)]" />
+                {REALM_LABEL[id]}
+              </button>
+            ))}
+            <span className="text-[0.74rem] font-normal text-faint">
+              {realms.length === 0 ? 'All four. Pick one or two to see only their Awakeners.' : `Only ${realmLabel}. A team can hold two Realms at most.`}
+            </span>
+          </div>
+        </div>
+
         <div className="grid grid-cols-2 gap-2.5 sm:grid-cols-4">
           <Select<PoolMode>
             label="Roster"
@@ -399,7 +455,10 @@ function Loaded({ lib, payload }: { lib: Lib; payload: BuilderPayload }) {
       {state.tab === 'plan' && <Planner lib={lib} pool={poolSlugs} invest={state.invest} auto={state.auto} ring={state.ring ? season?.realm : undefined} poolLabel={poolLabel} />}
 
       {state.tab === 'team' && team.length === 0 && (
-        <Section title="Who do you want to build around?" hint={`Popular damage dealers for ${MODES[mode].short}. Or pick anyone with the button above.`}>
+        <Section
+          title={realms.length ? `Best ${realmLabel} damage dealers` : 'Who do you want to build around?'}
+          hint={`${realms.length ? 'Top rated' : 'Popular'} damage dealers for ${MODES[mode].short}. Pick one to build around, or pick anyone with the button above.`}
+        >
           <ul className="grid grid-cols-4 gap-2 sm:grid-cols-6 lg:grid-cols-12">
             {quickPicks.map((unit) => (
               <li key={unit.slug}>
@@ -410,6 +469,22 @@ function Loaded({ lib, payload }: { lib: Lib; payload: BuilderPayload }) {
               </li>
             ))}
           </ul>
+          {quickPicks.length === 0 && <p className="text-[0.84rem] text-muted">No rated damage dealer in {realmLabel} for this mode.</p>}
+          {realmSupports.length > 0 && (
+            <>
+              <h3 className="mb-2 mt-4 text-[0.92rem] font-bold">Best {realmLabel} supports</h3>
+              <ul className="grid grid-cols-4 gap-2 sm:grid-cols-6 lg:grid-cols-12">
+                {realmSupports.map((unit) => (
+                  <li key={unit.slug}>
+                    <button type="button" onClick={() => add(unit.slug)} className="group flex w-full flex-col items-center gap-1 rounded-lg border border-line bg-panel-2 p-1.5 hover:border-line-strong hover:bg-panel-3" title={unit.name}>
+                      <Portrait lib={lib} unit={unit} size={56} tier={unit.rating?.[MODES[mode].column]?.support?.tier} />
+                      <span className="w-full truncate text-[0.7rem] font-semibold leading-tight">{unit.name}</span>
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
           <p className="mt-3 text-[0.82rem] text-muted">
             In a hurry? Copy a ready-made team from the{' '}
             <a className="link" href={link(lib, '/comps/')}>
@@ -417,6 +492,28 @@ function Loaded({ lib, payload }: { lib: Lib; payload: BuilderPayload }) {
             </a>
             .
           </p>
+        </Section>
+      )}
+
+      {state.tab === 'team' && team.length === 0 && realms.length > 0 && (realmTeams?.length ?? 0) > 0 && (
+        <Section title={`Best ${realmLabel} teams`} hint={`The strongest teams from ${poolLabel} for ${MODES[mode].short}. No Awakener is used twice.`}>
+          <ul className="grid gap-2.5 lg:grid-cols-2">
+            {(realmTeams ?? []).map((item) => (
+              <li key={item.members.join('-')}>
+                <TeamCard
+                  lib={lib}
+                  team={item}
+                  ctx={ctx}
+                  compact
+                  actions={
+                    <button type="button" className="btn btn-sm" onClick={() => patch({ team: [...item.members], lead: item.carry })}>
+                      Use this team
+                    </button>
+                  }
+                />
+              </li>
+            ))}
+          </ul>
         </Section>
       )}
 
@@ -469,6 +566,19 @@ function Loaded({ lib, payload }: { lib: Lib; payload: BuilderPayload }) {
                       );
                     })}
                   </ul>
+                </Section>
+              )}
+
+              {result.plan && result.plan.tiles.length > 0 && (
+                <Section title="How to play it" hint="The plan as cards, in the order you play them. Select a card to read its full text.">
+                  <PlayFlow lib={lib} tiles={result.plan.tiles} />
+                  <p className="mt-4 border-t border-line pt-3 text-[0.78rem] text-faint">
+                    Worked out from the card text of these four Awakeners{result.plan.curated > 0 ? ', with steps from our meta comp for this damage dealer where they fit' : ''}. It is a starting
+                    plan, not a tested rotation. The number on a card is its cost. Cards show their Awakener's card art.{' '}
+                    <a className="link" href={link(lib, '/about/#builder')}>
+                      How it is made
+                    </a>
+                  </p>
                 </Section>
               )}
 

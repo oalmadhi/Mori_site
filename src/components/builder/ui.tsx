@@ -2,10 +2,12 @@
 import { useEffect, useState, type ReactNode } from 'react';
 import type { EngineCovenant, EngineData, EnginePosse, EngineUnit, EngineWheel, ModeId, Tier } from '../../engine/types.ts';
 import { TIER_VALUE } from '../../engine/mechanics.ts';
+import type { PlayData } from '../../engine/play.ts';
 import type { SeasonLite } from '../../lib/season.ts';
 
 export interface BuilderPayload {
   engine: EngineData;
+  play: PlayData;
   seasons: SeasonLite[];
   version: string;
 }
@@ -89,6 +91,8 @@ const ICONS: Record<string, string> = {
   down: 'm6 9 6 6 6-6',
   search: 'M17.5 11a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0zM16 16l4.5 4.5',
   reset: 'M4 12a8 8 0 1 0 2.5-5.8M4 4v4.5h4.5',
+  arrow: 'M5 12h14M13 6l6 6-6 6',
+  turn: 'M5 4.5v8a3 3 0 0 0 3 3h11M14.5 11l4.5 4.5-4.5 4.5',
   info: 'M12 11v5.5M12 7.8v.2M20.5 12a8.5 8.5 0 1 1-17 0 8.5 8.5 0 0 1 17 0z',
   user: 'M15.5 8a3.5 3.5 0 1 1-7 0 3.5 3.5 0 0 1 7 0zM5 20c.8-3.8 3.5-5.7 7-5.7s6.2 1.9 7 5.7',
 };

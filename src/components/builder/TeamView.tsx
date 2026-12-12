@@ -90,8 +90,8 @@ export function TeamCard({
         <div className="min-w-0 flex-1">
           {title && <p className="text-[0.9rem] font-bold leading-tight">{title}</p>}
           <p className="flex flex-wrap items-center gap-1.5 text-[0.75rem] text-muted">
-            <span className="chip">{team.breakdown.realm.label}</span>
-            <span className="chip" title="How well this team plays itself on auto-battle. An estimate from the kits.">
+            <span className="chip max-w-full whitespace-normal">{team.breakdown.realm.label}</span>
+            <span className="chip max-w-full whitespace-normal" title="How well this team plays itself on auto-battle. An estimate from the kits.">
               Auto {team.breakdown.auto.toFixed(1)}/5 · {AUTO_LABEL[Math.max(1, Math.min(5, Math.round(team.breakdown.auto)))]}
             </span>
             {compact && <span className="text-faint">{label}</span>}

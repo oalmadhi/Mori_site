@@ -18,7 +18,7 @@ equip, and how to play the team, for every mode, and stay current without anyone
 | Tier list | `/tier-list/` | Story and D-Tide tiers by job (damage, support, sustain), plus an auto-battle estimate |
 | Meta comps | `/comps/` | Curated teams to copy: who, why, how to play (a row of cards in play order, then full steps), substitutes, exact gear, budget version |
 | Auto comps | `/comps/auto/` | The best teams for auto-battle in farming, story, D-Tide and raids |
-| Line-up builder | `/builder/` | Pick any Awakeners and get the best partners, wheels, Covenants and Posse, with the reasons. Also plans five D-Tide teams with no shared units or gear |
+| Line-up builder | `/builder/` | Pick any Awakeners and get the best partners, wheels, Covenants and Posse, with the reasons. A full team gets a generated card plan ("How to play it"). A Realm filter recommends Awakeners and teams from one or two Realms. Also plans five D-Tide teams with no shared units or gear |
 | Game modes | `/modes/` | What each mode is, which rules apply, which team to bring, what is and is not confirmed |
 | Guides | `/guides/` | Beginner guide, team building, Realms and rules, auto-battle, glossary |
 | Sources and method | `/about/` | Where every number comes from and how ratings and recommendations are made |
