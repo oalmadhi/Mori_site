@@ -84,7 +84,7 @@
       ],
       "cost": "1",
       "desc": {
-        "template": "Deals [Damage:Arg1] DMG. Murphy obtains [Energy:Arg2] Aliemus.",
+        "template": "Deal [Damage:Arg1] DMG. Murphy obtains [Energy:Arg2] Aliemus.",
         "args": {
           "Arg1": {
             "kind": "scaling",

@@ -349,7 +349,7 @@
       ],
       "cost": "0",
       "desc": {
-        "template": "Gain 5 Temporary stacks of {Singularity Prism}, and inflict [FateCut:Arg2] {Final Verdict} on the enemy with lowest HP.",
+        "template": "Gain 5 Temporary stacks of {Singularity Prism} and inflict [FateCut:Arg2] {Final Verdict} on the enemy with lowest HP.",
         "args": {
           "Arg2": {
             "kind": "scaling",

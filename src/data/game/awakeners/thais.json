@@ -161,7 +161,7 @@
       ],
       "cost": "2",
       "desc": {
-        "template": "Choose 1 other Awakeners to grant both this Awakener and {The Chosen One} [Energy:Arg1] Aliemus. Obtain [Power:Arg2] {STR}.",
+        "template": "Choose 1 other Awakener to grant both this Awakener and {The Chosen One} [Energy:Arg1] Aliemus. Obtain [Power:Arg2] {STR}.",
         "args": {
           "Arg1": {
             "kind": "scaling",
@@ -256,7 +256,7 @@
       ],
       "cost": "100",
       "desc": {
-        "template": "[{Devour}: Make other Awakeners gain [Energy:Arg1] Aliemus.] Deal [Damage:Arg2] DMG to all enemies, deal [Arg3]% DMG as {Bleed}, apply [Arg4]% DMG as {Poison} and gain [Arg5]% DMG as {Counter}. Choose 1 Non-Derived Command Card in your hand and place [Arg7] {plural:[Arg7]|Basic Copy|Basic Copies} of it with {Consume} and {Fleeting} added into your hand; the copied cards' Arithmetica Cost -[Arg6], and for every 10 stacks of {Crimson Frenzy} they gain 1 stack of {Temporary Enhance}.",
+        "template": "[{Devour}: Make other Awakeners gain [Energy:Arg1] Aliemus.] Deal [Damage:Arg2] DMG to all enemies, deal [Arg3]% DMG as {Bleed}, apply [Arg4]% DMG as {Poison} and gain [Arg5]% DMG as {Counter}. Choose 1 Non-Derived Command Card in your hand and place [Arg7] {plural:[Arg7]|Basic Copy|Basic Copies} of it with {Exhaust} and {Fleeting} added into your hand; the copied cards' Arithmetica Cost -[Arg6], and for every 10 stacks of {Crimson Frenzy} they gain 1 stack of {Temporary Enhance}.",
         "args": {
           "Arg1": {
             "kind": "scaling",

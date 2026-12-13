@@ -19,7 +19,6 @@
     "pierce-dmg",
     "prepare",
     "arithmetica",
-    "draw",
     "heal",
     "lemurian",
     "tentacles"
@@ -287,7 +286,7 @@
       ],
       "cost": "3",
       "desc": {
-        "template": "Choose 1 other Awakeners to Gain [Energy:Arg2] Aliemus. {Ritual}: Gain [Arg4]/[Arg5]/[Arg6] Aliemus.",
+        "template": "Choose 1 other Awakener to Gain [Energy:Arg2] Aliemus. {Ritual}: Gain [Arg4]/[Arg5]/[Arg6] Aliemus.",
         "args": {
           "Arg2": {
             "kind": "scaling",

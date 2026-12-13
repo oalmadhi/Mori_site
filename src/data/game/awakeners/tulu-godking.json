@@ -12,10 +12,7 @@
   "tags": [
     "weakness",
     "vulnerable",
-    "str-down",
     "tentacle-dmg",
-    "stun",
-    "fixed-dmg",
     "prepare",
     "divine-realm",
     "self-harm",
@@ -515,7 +512,7 @@
       "name": "By These Stars, I Kindle",
       "slot": "E2",
       "desc": {
-        "template": "When Tulu: Godking triggers {Resonance}, the Command multiplier of the next {Great Old Decree} +15%, stacking up to 5 times.\n{Turn Unique}: After playing 2 {Asterisms}, the next Rune played this turn costs -2 Etched Memory stacks."
+        "template": "When Tulu: Godking triggers {Resonance}, the Command multiplier of the next {Great Old Decree} +15%, stacking up to 5 times.\n{Turn Unique}: After playing 2 {Asterisms}, the next Rune played this turn costs -2 {Etched Memory} stacks."
       }
     },
     {
@@ -539,7 +536,7 @@
       "name": "All Ye Stars, Bow Down",
       "slot": "AbsoluteAxiom",
       "desc": {
-        "template": "{Rouse} {Axis Mundis} is enhanced:\nTulu: Godking gains an additional 50% of his Base Aliemus.\n{Turn Unique}: When Tulu: Godking triggers {Resonance}, gain 1 stack of Etched Memory."
+        "template": "{Rouse} {Axis Mundis} is enhanced:\nTulu: Godking gains an additional 50% of his Base Aliemus.\n{Turn Unique}: When Tulu: Godking triggers {Resonance}, gain 1 stack of {Etched Memory}."
       }
     }
   ],

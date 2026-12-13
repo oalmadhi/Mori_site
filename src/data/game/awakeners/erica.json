@@ -158,7 +158,7 @@
       ],
       "cost": "0",
       "desc": {
-        "template": "Obtain [Power:Arg1] Temporary {STR}. Obtain Keyflare equal to Erica's Keyflare Regen. Dispel self {Weakness} state. Whenever 1 card enters {overlay:Ultra Space}, transform to {derived:Retract: Mecha}.",
+        "template": "Obtain [Power:Arg1] Temporary {STR}. Obtain Keyflare equal to Erica's Keyflare Regen. Dispel self {Weakness} state. Whenever a card enters {overlay:Ultra Space}, transform into {derived:Retract: Mecha}.",
         "args": {
           "Arg1": {
             "kind": "scaling",
@@ -186,7 +186,7 @@
       ],
       "cost": "X",
       "desc": {
-        "template": "If the consumed Arithmetica is even, deal [Damage:Arg2] DMG X+2 times. Otherwise, Gain [Block:Arg3] Shield X+1 times.",
+        "template": "If the consumed Arithmetica is even, deal [Damage:Arg2] DMG X+2 times. Otherwise, gain [Block:Arg3] Shield X+1 times.",
         "args": {
           "Arg2": {
             "kind": "scaling",
@@ -347,7 +347,7 @@
       ],
       "cost": "0",
       "desc": {
-        "template": "Gain [Arg1] Temporary {Alert}. Obtain Keyflare equal to Erica's Keyflare Regen. Dispel self {Fragile} state. Whenever a card enters {overlay:Ultra Space}, transform into {Unleash: Mecha}.",
+        "template": "Gain [Arg1] Temporary {Alert}. Obtain Keyflare equal to Erica's Keyflare Regen. Dispel self {Fragile} State. Whenever a card enters {overlay:Ultra Space}, transform into {Unleash: Mecha}.",
         "args": {
           "Arg1": {
             "kind": "scaling",

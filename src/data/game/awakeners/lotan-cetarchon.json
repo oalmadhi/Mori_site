@@ -12,7 +12,8 @@
   "tags": [
     "str-up",
     "pursuit",
-    "divine-realm"
+    "divine-realm",
+    "draw"
   ],
   "isDivine": true,
   "lineupToken": "xp",
@@ -250,7 +251,7 @@
         "prepare"
       ],
       "desc": {
-        "template": "Lotan: Cetarchon gains [Arg2]% Base Aliemus. {Rouse}: Lotan: Cetarchon's Command Cards deal +1 instance of DMG.\nAt turn start, if {derived:Great Blade: Whalefall} is in hand:\nThe first {derived:Deadly Duel} played that turn empowers your next {Mundus Severance}—for each 1 Aliemus it steals,{Mundus Severance} deals +1% Final DMG (max 90%).",
+        "template": "Lotan: Cetarchon gains an additional [Arg2]% Base Aliemus. {Rouse}: Lotan: Cetarchon's Command Cards deal +1 instance of DMG.\nIf {derived:Great Blade: Whalefall} is in Lotan: Cetarchon's hand at turn start:\nThe first {derived:Deadly Duel} played that turn empowers Lotan: Cetarchon’s next {Mundus Severance}. For each point of Aliemus the card steals, {Mundus Severance} deals +1% Final DMG (max 90%).",
         "args": {
           "Arg2": {
             "kind": "scaling",

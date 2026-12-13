@@ -1,18 +1,18 @@
 {
-  "gameDataVersion": "2.7.0.3",
+  "gameDataVersion": "2.7.0.9",
   "upstream": {
     "name": "SKeyDB",
     "url": "https://github.com/dansa/SKeyDB",
-    "buildId": "public-v3-sha256-500ac4d2934e59ef",
-    "generatedAt": "2026-12-04T12:50:31Z",
-    "commit": "b96ceb938045010ee4f96696706c7842ac02cae0",
-    "commitDate": "2026-12-07T01:58:54+01:00"
+    "buildId": "public-v3-sha256-982f989e0394fa66",
+    "generatedAt": "2026-12-13T22:14:50Z",
+    "commit": "a2a8289fda1cd11a47236cfa023ff96e49480872",
+    "commitDate": "2026-12-13T23:23:08+01:00"
   },
   "counts": {
     "awakeners": 63,
     "wheels": 153,
     "covenants": 24,
     "posses": 65,
-    "keywords": 127
+    "keywords": 138
   }
 }

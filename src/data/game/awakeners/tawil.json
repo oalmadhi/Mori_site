@@ -12,9 +12,12 @@
   "tags": [
     "barrier",
     "str-up",
+    "steal-str",
     "pierce-dmg",
     "prepare",
+    "discover",
     "arithmetica",
+    "death-resistance",
     "discard",
     "draw",
     "keyflare",
@@ -222,7 +225,7 @@
         "prepare"
       ],
       "desc": {
-        "template": "Tawil obtains [Energy:Arg1] Aliemus. Place 1 {derived:Silver Key Dawn} into hand. Gain +50% Keyflare for every point of Arithmetica consumed by Tawil.",
+        "template": "Tawil gains [Energy:Arg1] Aliemus. Place 1 {derived:Silver Key Dawn} into hand. Gain +50% Keyflare for every point of Arithmetica consumed by Tawil.",
         "args": {
           "Arg1": {
             "kind": "scaling",
@@ -248,7 +251,7 @@
       ],
       "cost": "100",
       "desc": {
-        "template": "Your own Command Cards' Final DMG is increased by 15% this turn. Gain [Arg1] Keyflare. {Discover} [Arg3] {plural:[Arg3]|Skill Card|Skill Cards} from the current Realm; choose up to 3 to place into hand and treat them as Tawil's cards; these cards gain {Exhaust} and {Retain}. The next Tawil Command Card played takes effect 1 additional time.",
+        "template": "self Command Cards' Final DMG is increased by 15% this turn. Gain [Arg1] Keyflare. {Discover} [Arg3] {plural:[Arg3]|Skill Card|Skill Cards} from the current Realm; choose up to 3 to place into hand and treat them as Tawil's cards; these cards gain {Exhaust} and {Retain}. The next Tawil Command Card played takes effect 1 additional time.",
         "args": {
           "Arg1": {
             "kind": "scaling",

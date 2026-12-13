@@ -1,5 +1,669 @@
 [
   {
+    "gameDataVersion": "2.7.0.9",
+    "upstreamGeneratedAt": "2026-12-13T22:14:50Z",
+    "added": [
+      {
+        "type": "keyword",
+        "id": "overlay.global.cradle",
+        "name": "Cradle"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.d-mark",
+        "name": "D-Mark"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.emergency-gnosis",
+        "name": "Emergency Gnosis"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.faded-bones",
+        "name": "Faded Bones"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.gaze",
+        "name": "Gaze"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.horla-ink",
+        "name": "Horla's Ink"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.icefields",
+        "name": "Icefields"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.orison",
+        "name": "Orison"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.snow-stacks",
+        "name": "Snow Stacks"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.symptom-card-type",
+        "name": "Symptom Card Type"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.undying-reign",
+        "name": "Undying Reign"
+      }
+    ],
+    "removed": [],
+    "changed": [
+      {
+        "type": "awakener",
+        "id": "awakener-0001",
+        "name": "24"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0002",
+        "name": "Agrippa"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0003",
+        "name": "Aigis"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0004",
+        "name": "Alva"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0005",
+        "name": "Aurita"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0006",
+        "name": "Caecus"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0008",
+        "name": "Castor"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0010",
+        "name": "Clementine"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0011",
+        "name": "Corposant"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0012",
+        "name": "Daffodil"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0013",
+        "name": "Doll"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0014",
+        "name": "Doresain"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0015",
+        "name": "Erica"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0016",
+        "name": "Faint"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0017",
+        "name": "Faros"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0018",
+        "name": "Doll: Inferno"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0019",
+        "name": "Helot: Catena"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0020",
+        "name": "Ramona: Timeworn"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0022",
+        "name": "Hameln"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0023",
+        "name": "Helot"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0024",
+        "name": "Horla"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0026",
+        "name": "Karen"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0027",
+        "name": "Kathigu-Ra"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0028",
+        "name": "Leigh"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0029",
+        "name": "Lily"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0031",
+        "name": "Lotan"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0032",
+        "name": "Miryam"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0034",
+        "name": "Murphy"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0036",
+        "name": "Nautila"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0038",
+        "name": "Ogier"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0040",
+        "name": "Pickman"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0041",
+        "name": "Pollux"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0042",
+        "name": "Ramona"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0043",
+        "name": "Ryker"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0046",
+        "name": "Sorel"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0047",
+        "name": "Tawil"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0048",
+        "name": "Thais"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0049",
+        "name": "Tinct"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0050",
+        "name": "Tulu"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0053",
+        "name": "Winkle"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0055",
+        "name": "Vortice"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0056",
+        "name": "Arachne"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0057",
+        "name": "Saya"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0058",
+        "name": "Pontos"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0059",
+        "name": "Lotan: Cetarchon"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0060",
+        "name": "Caraboo"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0061",
+        "name": "Ogier: Oathbound"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0062",
+        "name": "Vivian"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0063",
+        "name": "Tulu: Godking"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0006",
+        "name": "Drowning in Crimson"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0010",
+        "name": "Lullaby Devoured"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0020",
+        "name": "Aberrant Devour"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0021",
+        "name": "Memory Spiral"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0027",
+        "name": "Wheel Unseen"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0036",
+        "name": "Path Forsaken"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0037",
+        "name": "Core Meltdown"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0043",
+        "name": "Special Training"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0044",
+        "name": "School Day"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0045",
+        "name": "Dear Papa Noel"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0046",
+        "name": "Countdown Moment"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0054",
+        "name": "Dream of the Sea"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0056",
+        "name": "Power of the Pious"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0058",
+        "name": "Sail of Providence"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0061",
+        "name": "Gluttony"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0062",
+        "name": "Frenzy"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0063",
+        "name": "Favor"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0064",
+        "name": "Emerge"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0065",
+        "name": "Delirium"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0067",
+        "name": "Hope"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0071",
+        "name": "Vitality"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0072",
+        "name": "Exile"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0084",
+        "name": "To My Dearest Friend"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0085",
+        "name": "Memory Syndrome"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0087",
+        "name": "Critical Point"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0095",
+        "name": "Man in the Mirror"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0096",
+        "name": "Silver Cod's Determination"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0097",
+        "name": "Til the Snow Melts"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0098",
+        "name": "Deep Sea's Call"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0100",
+        "name": "Poetic Bygone Days"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0102",
+        "name": "Slumber Beneath the Glacier"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0103",
+        "name": "Fate Roulette"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0104",
+        "name": "Gateway of Truth"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0107",
+        "name": "Blue Stone Throne"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0117",
+        "name": "Light of Intellect"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0123",
+        "name": "Dusk and Dawn"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0124",
+        "name": "Heart of Silver"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0126",
+        "name": "We Will Meet Again"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0165",
+        "name": "Sakura Reveries"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0166",
+        "name": "To the Stars"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0167",
+        "name": "Fragrant Morphogenesis"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0169",
+        "name": "The Errant Compass"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0171",
+        "name": "Living Cage"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0172",
+        "name": "Cetus Occasus"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0174",
+        "name": "Falling Upward"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0177",
+        "name": "Soul Synchronization"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0180",
+        "name": "Darker than Darkness"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0181",
+        "name": "The Seer's Riddle"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0182",
+        "name": "She and Her Tree Hole"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0183",
+        "name": "Imago's Clinic"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0184",
+        "name": "Next Time It Rains"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0185",
+        "name": "A Sleepless Wish"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0187",
+        "name": "A Shore Unreached"
+      },
+      {
+        "type": "posse",
+        "id": "posse-0016",
+        "name": "Gateway of Retrospection"
+      },
+      {
+        "type": "posse",
+        "id": "posse-0042",
+        "name": "Void Hues"
+      },
+      {
+        "type": "posse",
+        "id": "posse-0045",
+        "name": "Reunion's Wish"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.abyss",
+        "name": "Abyss"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.aequor",
+        "name": "Aequor"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.ashen-ruins",
+        "name": "Ashen Ruins"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.astral-reign",
+        "name": "Astral Reign"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.caro",
+        "name": "Caro"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.chaos",
+        "name": "Chaos"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.delayed-sacrifice",
+        "name": "Delayed Sacrifice"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.diagnosis",
+        "name": "Diagnosis"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.echo",
+        "name": "Echo"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.pierce-dmg",
+        "name": "Pierce DMG"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.tranquil-sea",
+        "name": "Tranquil Sea"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.transcendence",
+        "name": "Transcendence"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.ultra",
+        "name": "Ultra"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.usable-x-times",
+        "name": "Usable X times"
+      },
+      {
+        "type": "timeline",
+        "id": "timeline",
+        "name": "Banners and events"
+      }
+    ]
+  },
+  {
     "gameDataVersion": "2.7.0.3",
     "upstreamGeneratedAt": "2026-12-04T12:50:31Z",
     "added": [],

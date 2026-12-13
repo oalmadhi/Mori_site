@@ -269,7 +269,7 @@
       ],
       "cost": "100",
       "desc": {
-        "template": "Dispel self {Vulnerable} state. Restore [Heal:Arg1] HP, and other Awakeners Gain [Energy:Arg2] Aliemus.",
+        "template": "Dispel self {Vulnerable} state. Restore [Heal:Arg1] HP, and other Awakeners gain [Energy:Arg2] Aliemus.",
         "args": {
           "Arg1": {
             "kind": "scaling",

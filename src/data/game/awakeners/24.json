@@ -20,8 +20,10 @@
     "tentacle-dmg",
     "pierce-dmg",
     "arithmetica",
+    "draw",
     "hand-limit",
-    "keyflare"
+    "keyflare",
+    "tentacles"
   ],
   "lineupToken": "S",
   "ingameId": "C06",
@@ -537,11 +539,51 @@
   ],
   "overlays": [
     {
+      "id": "overlay.24.cat-persona",
+      "name": "Cat Persona",
+      "type": "mechanic",
+      "desc": {
+        "template": "After dealing Active DMG, the wielder gains [StateArg1]% Crit. DMG this turn. Their Exalt switches them back to {Silver Cod Persona}. The two personas share 5 triggers per turn.",
+        "args": {
+          "StateArg1": {
+            "kind": "scaling",
+            "values": [
+              "1",
+              "2",
+              "3",
+              "4"
+            ],
+            "suffix": "%"
+          }
+        }
+      }
+    },
+    {
       "id": "overlay.24.depressed-persona",
       "name": "Depressed Persona",
       "type": "mechanic",
       "desc": {
         "template": "24 starts exploration in this persona. {skill:skill.24.twisted-carrion-revel|Twisted Carrion Revel} switches her to Manic Persona. {Realm and Persona} covers the Exalt's realm-specific effects."
+      }
+    },
+    {
+      "id": "overlay.24.jester-persona",
+      "name": "Jester Persona",
+      "type": "mechanic",
+      "desc": {
+        "template": "At turn end, the wielder gains [StateArg1]% Crit. Rate and Crit. DMG for the rest of the battle. Their Exalt switches them back to {Scholar Persona}.",
+        "args": {
+          "StateArg1": {
+            "kind": "scaling",
+            "values": [
+              "4",
+              "5",
+              "6",
+              "7"
+            ],
+            "suffix": "%"
+          }
+        }
       }
     },
     {
@@ -683,6 +725,44 @@
             ],
             "suffix": "%",
             "stat": "ATK"
+          }
+        }
+      }
+    },
+    {
+      "id": "overlay.24.scholar-persona",
+      "name": "Scholar Persona",
+      "type": "mechanic",
+      "desc": {
+        "template": "The wielder starts the exploration in this persona and gains [StateArg1] Aliemus at turn end. Their Exalt switches them to {Jester Persona}.",
+        "args": {
+          "StateArg1": {
+            "kind": "scaling",
+            "values": [
+              "11",
+              "14",
+              "17",
+              "20"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "overlay.24.silver-cod-persona",
+      "name": "Silver Cod Persona",
+      "type": "mechanic",
+      "desc": {
+        "template": "The wielder starts the exploration in this persona. Their Active DMG grants [StateArg1] Keyflare. Their Exalt switches them to {Cat Persona}. The two personas share 5 triggers per turn.",
+        "args": {
+          "StateArg1": {
+            "kind": "scaling",
+            "values": [
+              "25",
+              "30",
+              "35",
+              "40"
+            ]
           }
         }
       }

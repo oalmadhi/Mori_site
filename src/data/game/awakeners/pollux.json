@@ -12,7 +12,6 @@
   "tags": [
     "bleed",
     "prepare",
-    "discard",
     "draw"
   ],
   "lineupToken": "2",
@@ -253,7 +252,7 @@
       ],
       "cost": "100",
       "desc": {
-        "template": "Deal [Damage:Arg1] DMG to all enemies. Your next Pollux Command Card this turn gains {Atonement by Pain}. Put 1 {derived:Sacred Heart} into hand.",
+        "template": "Deal [Damage:Arg1] DMG to all enemies. The next Pollux Command Card played this turn gains {Atonement by Pain}. Add 1 {derived:Sacred Heart} to hand.",
         "args": {
           "Arg1": {
             "kind": "scaling",
@@ -299,7 +298,7 @@
         "prepare"
       ],
       "desc": {
-        "template": "Deal [Damage:Arg1] DMG and gain 3 stacks of {Sin Mark}. After playing, shuffle this card to the top of the Draw Pile. On the {ordinal:3rd} play, {Exhaust} and allow the next Command Card to benefit from the {Atonement by Pain} effect.",
+        "template": "Deal [Damage:Arg1] DMG and gain 3 stacks of {Sin Mark}. After playing this card, place it on top of the Draw Pile. On the third play, {Exhaust} this card and grant the next Command Card played the {Atonement by Pain} effect.",
         "args": {
           "Arg1": {
             "kind": "fixed",

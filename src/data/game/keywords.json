@@ -5,7 +5,7 @@
     "type": "mechanic",
     "color": "affliction",
     "desc": {
-      "template": "Odd-numbered turns: Final DMG, {Fixed DMG}, Shield, and HP Recovery are all reduced by [DescArg1]%.\nEven-numbered turns: Aliemus dealt is reduced by [DescArg2]%.",
+      "template": "Odd-numbered turns: Final DMG, {Fixed DMG}, Shield, and HP Recovery are all reduced by [DescArg1]%.\nEven-numbered turns: Aliemus generated is reduced by [DescArg2]%.",
       "args": {
         "DescArg1": {
           "kind": "fixed",
@@ -36,7 +36,7 @@
       "Aequor Realm"
     ],
     "desc": {
-      "template": "·Tentacle Dominion: At battle start, generate 1 Tentacle. The Tentacle will automatically attack front-row enemies at the end of each turn.\nTentacle Stance is set to the default {Surging Tides} stance at turn start. You can switch the Tentacle Stance once per turn. Switching to {Tranquil Sea} immediately grants Shield equal to 8% of Max HP. Each time the Tentacle attacks, it gains Shield equal to 0.2% of Max HP, but the {Tentacle DMG} for this turn is reduced to 50%. Switching to {Raging Waves} increases the {Tentacle DMG} for this turn to 125%, and increases the DMG dealt by Tentacles' automatic attacks by 25% for this battle. After dealing Active DMG, 1 Tentacle will attack the target enemy, dealing 50% of the {Tentacle DMG}. At turn end, 1 Tentacle will be lost. If still in {Surging Tides} stance at turn end, generate 1 Tentacle at the start of the next turn.\n{Tentacle Gathering}: After using Exalt, the Awakener gains 1 stack of {Tentacle Gathering}. At the end of each turn, for each stack of {Tentacle Gathering}, 1 Tentacle will attack front-row enemies, then the {Tentacle Gathering} is cleared.\nTentacle Crit: Tentacles can score critical hits. The initial Crit. Rate and Crit. DMG are 50% of the total Crit. Rate and Crit. DMG of all Awakeners entering the stage. For each Awakener in the stage that gains 1% Crit. Rate and Crit. DMG, the Tentacle's Crit. Rate and Crit. DMG increase by 0.25%.\n{Aequor} Mastery: For each point of Realm Mastery in the team, after an Awakener uses Exalt, there is a 0.25% chance to gain an additional stack of {Tentacle Gathering} at turn end (chances exceeding 100% can result in multiple stacks). Switching to {Tranquil Sea} immediately grants Shield that +0.01% of Max HP, and the DMG from Tentacle attacks triggered by Active DMG in {Raging Waves} +0.02%.\nPure {Aequor}: If the team consists only of {Aequor} or {Chaos} Awakeners, the effects of {Aequor} Mastery are doubled, and Tentacle Limit +1 at battle start, generating 1 additional Tentacle.\nTentacle Overflow: When Permanent Tentacles exceed the limit, make 1 Tentacle attack 3 times. Increase the Tentacle Limit by 1. Each time this triggers, raising the limit requires one additional trigger."
+      "template": "Tentacle Dominion: At battle start, generate 1 Tentacle. The Tentacle will automatically attack front-row enemies at the end of each turn.\nTentacle Stance is set to the default {Surging Tides} stance at turn start. You can switch the Tentacle Stance once per turn. Switching to {Tranquil Sea} immediately grants Shield equal to 8% of Max HP. Each time the Tentacle attacks, it gains Shield equal to 0.2% of Max HP, but the {Tentacle DMG} for this turn is reduced to 50%. Switching to {Raging Waves} increases the {Tentacle DMG} for this turn to 125%, and increases the DMG dealt by Tentacles' automatic attacks by 25% for this battle. After dealing Active DMG, 1 Tentacle will attack the target enemy, dealing 50% of the {Tentacle DMG}. At turn end, 1 Tentacle will be lost. If still in {Surging Tides} stance at turn end, generate 1 Tentacle at the start of the next turn.\n{Tentacle Gathering}: After using Exalt, the Awakener gains 1 stack of {Tentacle Gathering}. At the end of each turn, for each stack of {Tentacle Gathering}, 1 Tentacle will attack front-row enemies, then the {Tentacle Gathering} is cleared.\nTentacle Crit: Tentacles can score critical hits. The initial Crit. Rate and Crit. DMG are 50% of the total Crit. Rate and Crit. DMG of all Awakeners entering the stage. For each Awakener in the stage that gains 1% Crit. Rate and Crit. DMG, the Tentacle's Crit. Rate and Crit. DMG increase by 0.25%.\n{Aequor} Mastery: For each point of Realm Mastery in the team, after an Awakener uses Exalt, there is a 0.25% chance to gain an additional stack of {Tentacle Gathering} at turn end (chances exceeding 100% can result in multiple stacks). Switching to {Tranquil Sea} immediately grants Shield that +0.01% of Max HP, and the DMG from Tentacle attacks triggered by Active DMG in {Raging Waves} +0.02%.\n{Pure Aequor}: If the team consists only of {Aequor} or {Chaos} Awakeners, the effects of {Aequor} Mastery are doubled, and Tentacle Limit +1 at battle start, generating 1 additional Tentacle.\nTentacle Overflow: When Permanent Tentacles exceed the limit, make 1 Tentacle attack 3 times. Increase the Tentacle Limit by 1. Each time this triggers, raising the limit requires one additional trigger."
     }
   },
   {
@@ -105,7 +105,7 @@
     "name": "Ashen Ruins",
     "type": "mechanic",
     "desc": {
-      "template": "Shop node found during exploration.\n\"The sunken ruins of Limoria, where the presence behind them desires to exchange mysterious powers for Black Sigils in your hands.\""
+      "template": "This {Astral Reign} shop usually offers three Relics for Black Sigils, sometimes at a discount. You can refresh the selection or use {Perception} to trade HP for Black Sigils.\nIn Faded Legacy, look for a {D-Mark} instead."
     }
   },
   {
@@ -113,7 +113,7 @@
     "name": "Astral Reign",
     "type": "mechanic",
     "desc": {
-      "template": "Radiant Silver Glow\n\n{Keyflare Rouse}: When Keyflare energy is full, you can additionally choose {Keyflare Rouse} to place the designated Awakener's {Rouse} card into your hand and grant it {Retain} for this battle. {Keyflare Rouse} can only trigger once per turn and has an independent cooldown from \"Posse\".\nKeyflare Overload: When using {Keyflare Rouse}, for each unlocked {Rouse} Awakener, an additional 100% of the Keyflare energy limit is deducted, which may cause the Keyflare energy to become negative.\nArchive Mark: The first 33 owned Posses each increase {Esoteric Research} and {Occult Research} Depth by 1%. Each of the next 33 adds 2%, up to 99% total. All R Wheels of Destiny effects are changed to increase the chance for the wielder's Dimensional Image Relic to appear by 100%.\nDimensional {Gift}: Dimensional Image Relics can appear in shops for 100 Black Sigils. If at least one {Chaos} Awakener is on the team, their appearance chance doubles.\n\nHarmony of the Keyflare\n\n{Arithmetica Harmony}: For every Command Card played after the {ordinal:10th} in a turn, gain 1 {Arithmetica Harmony}. Each stack increases card cost by 1 Arithmetica, which is then converted into 100% of the Awakener's Keyflare Regen.\nArithmetica Overflow: Removes the turn's cost reduction effect upon playing a card. When current Arithmetica exceeds 12, each excess point is converted to 300% of the team's average Keyflare Regen.\nAliemus Harmony: Effect of increased Aliemus % is halved. Each Exalt raises the Base Aliemus by 10. Gain 200% of the team's average Keyflare Regen at turn end for each Awakener who did not Exalt.\n\nTime Distortion\n\nExistence Paradox: At the start of exploration, 75% of {Death Resistance} is converted into Max HP Bonus, up to a maximum of 300% {Death Resistance}, increasing Max HP by up to 10%. Each time {Death Resistance} is triggered, place 1 {Silver Key Gleam} into hand.\nBottomless Scar: In Boss Battle, every time the HP recovered by your team reaches 100% of Max HP, subsequent healing effects are reduced by 25%. This also multiplies the total amount of current {Death Resistance} by 1.25. Only actual healing counts, not overhealing. This triggers up to twice, reducing healing to a minimum of 50%.\nPrismatic Lens: These thresholds use your team's starting Max HP. At turn start, if {Counter} exceeds 2,500% of Max HP, the excess stacks are halved, and Permanent {Counter} can stack up to 7,500% of Max HP; if an enemy's {Poison} exceeds 5,000% of Max HP, the excess stacks are halved, and {Poison} can stack up to 15,000% of Max HP. The DMG increase Awakeners gain from {Counter} is reduced by 50%, but all {Poison} and {Counter} effects dealt increase by 10%. Each time an Awakener is roused: at the end of the turn, gain Temporary {Counter} equal to 25% of the current Permanent {Counter}, and at the end of the enemy's turn, trigger an additional 25% {Poison} on all enemies.\nLight Cone of Fate: The number of turns for normal monsters to unleash \"Gaze\" is changed to 6 turns. At the start of the {ordinal:15th} turn, place 1 {Light Cone Boundary} into hand: gain Keyflare equal to the Keyflare Limit, and all Awakeners gain Aliemus equal to their Aliemus Limit."
+      "template": "Radiant Silver Glow\n\n{Keyflare Rouse}: When Keyflare energy is full, you can additionally choose {Keyflare Rouse} to place the designated Awakener's {Rouse} card into your hand and grant it {Retain} for this battle. {Keyflare Rouse} can only trigger once per turn and has an independent cooldown from \"Posse\".\nKeyflare Overload: When using {Keyflare Rouse}, for each unlocked {Rouse} Awakener, an additional 100% of the Keyflare energy limit is deducted, which may cause the Keyflare energy to become negative.\nArchive Mark: The first 33 owned Posses each increase {Esoteric Research} and {Occult Research} Depth by 1%. Each of the next 33 adds 2%, up to 99% total. All R Wheels of Destiny effects are changed to increase the chance for the wielder's Dimensional Image Relic to appear by 100%.\nDimensional Gift: Dimensional Image Relics can appear in shops for 100 Black Sigils. If at least one {Chaos} Awakener is on the team, their appearance chance doubles.\n\nHarmony of the Keyflare\n\n{Arithmetica Harmony}: For every Command Card played after the {ordinal:10th} in a turn, gain 1 {Arithmetica Harmony}. Each stack increases card cost by 1 Arithmetica, which is then converted into 100% of the Awakener's Keyflare Regen.\nArithmetica Overflow: Removes the turn's cost reduction effect upon playing a card. When current Arithmetica exceeds 12, each excess point is converted to 300% of the team's average Keyflare Regen.\nAliemus Harmony: Effect of increased Aliemus % is halved. Each Exalt raises the Base Aliemus by 10. Gain 200% of the team's average Keyflare Regen at turn end for each Awakener who did not Exalt.\n\nTime Distortion\n\nExistence Paradox: At the start of exploration, 75% of {Death Resistance} is converted into Max HP Bonus, up to a maximum of 300% {Death Resistance}, increasing Max HP by up to 10%. Each time {Death Resistance} is triggered, place 1 {Silver Key Gleam} into hand.\nBottomless Scar: In Boss Battle, every time the HP recovered by your team reaches 100% of Max HP, subsequent healing effects are reduced by 25%. This also multiplies the total amount of current {Death Resistance} by 1.25. Only actual healing counts, not overhealing. This triggers up to twice, reducing healing to a minimum of 50%.\nPrismatic Lens: These thresholds use your team's starting Max HP. At turn start, if {Counter} exceeds 2,500% of Max HP, the excess stacks are halved, and Permanent {Counter} can stack up to 7,500% of Max HP; if an enemy's {Poison} exceeds 5,000% of Max HP, the excess stacks are halved, and {Poison} can stack up to 15,000% of Max HP. The DMG increase Awakeners gain from {Counter} is reduced by 50%, but all {Poison} and {Counter} effects dealt increase by 10%. Each time an Awakener is roused: at the end of the turn, gain Temporary {Counter} equal to 25% of the current Permanent {Counter}, and at the end of the enemy's turn, trigger an additional 25% {Poison} on all enemies.\nLight Cone of Fate: The number of turns for normal monsters to unleash {Gaze} is changed to 6 turns. At the start of the {ordinal:15th} turn, place 1 {Light Cone Boundary} into hand: gain Keyflare equal to the Keyflare Limit, and all Awakeners gain Aliemus equal to their Aliemus Limit."
     }
   },
   {
@@ -263,7 +263,7 @@
     "name": "Caro",
     "type": "realm",
     "desc": {
-      "template": "·{Embryo Fusion}: At turn start, {Embryo Fusion} +30. The lower the HP, the higher the effect, up to a maximum increase of 100. Upon reaching 100, place 1 {Embryo} into hand. When a {Caro} Awakener unleashes Exalt, it can consume the {Embryo} to trigger its {Devour} Effect. When used directly, choose 1 Awakener to gain 30 Aliemus and 10 stacks of {Crimson Frenzy}, and temporarily increase the Crit. Rate of all Awakeners by 10%.\n{Crimson Furnace}: At turn start, accumulate {Crimson Furnace} equal to 3% Max HP. After combat ends, accumulate {Crimson Furnace} equal to 5% Max HP. {Crimson Furnace} can be used for HP Recovery, up to 25% Max HP. At the end of combat, for each remaining {Embryo} in hand, accumulate {Crimson Furnace} equal to 5% Max HP.\n{Embryo} {Devour}: The Exalt of {Caro} Awakeners has the {Devour} Effect. When used, it will attempt to consume an {Embryo}. If the consumption is successful, the {Devour} Effect is triggered. The first time {Devour} is triggered each turn, the team gains Shield equal to 4% Max HP and Temporary {STR} equal to 2% Max HP. The lower the HP, the higher the effect, up to a maximum increase of 100%.\n{Caro} Mastery: For every 1 point of Realm Mastery the team has, after the first {Devour} trigger, additionally gain Shield equal to 0.01% Max HP and Temporary {STR} equal to 0.005% Max HP. The lower the HP, the higher the effect, up to a maximum increase of 100%.\nPure {Caro}: If the team consists solely of {Caro} or {Chaos} Awakeners, the {Caro} Mastery effect is doubled, and the accumulated {Crimson Furnace} is doubled."
+      "template": "{Embryo Fusion}: At turn start, {Embryo Fusion} +30. The lower the HP, the higher the effect, up to a maximum increase of 100. Upon reaching 100, place 1 {Embryo} into hand. When a {Caro} Awakener unleashes Exalt, it can consume the {Embryo} to trigger its {Devour} effect. When used directly, choose 1 Awakener to gain 30 Aliemus and 10 stacks of {Crimson Frenzy}, and temporarily increase the Crit. Rate of all Awakeners by 10%.\n{Crimson Furnace}: At turn start, accumulate {Crimson Furnace} equal to 3% Max HP. After combat ends, accumulate {Crimson Furnace} equal to 5% Max HP. {Crimson Furnace} can be used for HP Recovery, up to 25% Max HP. At the end of combat, for each remaining {Embryo} in hand, accumulate {Crimson Furnace} equal to 5% Max HP.\n{Embryo} {Devour}: The Exalt of {Caro} Awakeners has the {Devour} effect. When used, it will attempt to consume an {Embryo}. If the consumption is successful, the {Devour} effect is triggered. The first time {Devour} is triggered each turn, the team gains Shield equal to 4% Max HP and Temporary {STR} equal to 2% Max HP. The lower the HP, the higher the effect, up to a maximum increase of 100%.\n{Caro} Mastery: For every 1 point of Realm Mastery the team has, after the first {Devour} trigger, additionally gain Shield equal to 0.01% Max HP and Temporary {STR} equal to 0.005% Max HP. The lower the HP, the higher the effect, up to a maximum increase of 100%.\nPure {Caro}: If the team consists solely of {Caro} or {Chaos} Awakeners, the {Caro} Mastery effect is doubled, and the accumulated {Crimson Furnace} is doubled."
     }
   },
   {
@@ -271,7 +271,7 @@
     "name": "Chaos",
     "type": "realm",
     "desc": {
-      "template": "·Silver Key Resonance: At turn end, gain 250 Keyflare. After using a Posse, all Awakeners gain 5 Aliemus. When unleashing the second Posse, instead unleash \"Unforgotten Twilight\": Choose 1 unlocked Posse to unleash and activate it 2 times. Each unlocked Posse can only be chosen once per exploration, and the initially carried Posse cannot be selected.\nOmniscient Relics: If the Keeper's Level reaches 45, {Discover} 1 Silver Relic at the start of exploration.\n{Chaos} Mastery: For every 1 point of Realm Mastery the team has, after using a Posse, all Awakeners gain an additional 0.05 Aliemus.\nDeath Defiance: In any team, if a {Chaos} Awakener is present, {Death Resistance} +100%.\n{Chaos} Symbiosis: When mixed with other Realms, \"Silver Key Resonance\" \"Omniscient Relics\" and {Chaos} Mastery no longer take effect. The Pure Talent effects of other Realms are always triggered, and different Realm Symbiosis effects are gained depending on the Realm.\n{Aequor} Symbiosis: For every 1 {Chaos} Awakener in the team, base {Tentacle DMG} increases by 1% of Max HP. After a {Chaos} Awakener releases Exalt, gain 1 additional stack of {Tentacle Gathering} and all {Aequor} Awakeners gain 10 Aliemus.\n{Caro} Symbiosis: After a {Chaos} Awakener uses Exalt, {Embryo Fusion} +35.\n{Ultra} Symbiosis: At battle start, for every 1 {Chaos} Awakener in the team, permanently increase {STR} by 1% of Max HP and reduce all enemies' {STR} by 0.5% of their own Max HP, while increasing all {Ultra} Awakeners' Crit. DMG by 10%."
+      "template": "Silver Key Resonance: At turn end, gain 250 Keyflare. After using a Posse, all Awakeners gain 5 Aliemus. When unleashing the second Posse, instead unleash \"Unforgotten Twilight\": Choose 1 unlocked Posse to unleash and activate it 2 times. Each unlocked Posse can only be chosen once per exploration, and the initially carried Posse cannot be selected.\nOmniscient Relics: If the Keeper's Level reaches 45, {Discover} 1 Silver Relic at the start of exploration.\n{Chaos} Mastery: For every 1 point of Realm Mastery the team has, after using a Posse, all Awakeners gain an additional 0.05 Aliemus.\nDeath Defiance: In any team, if a {Chaos} Awakener is present, {Death Resistance} +100%.\n{Chaos} Symbiosis: When mixed with other Realms, \"Silver Key Resonance\" \"Omniscient Relics\" and {Chaos} Mastery no longer take effect. The Pure Talent effects of other Realms are always triggered, and different Realm Symbiosis effects are gained depending on the Realm.\n{Aequor} Symbiosis: For every 1 {Chaos} Awakener in the team, base {Tentacle DMG} increases by 1% of Max HP. After a {Chaos} Awakener releases Exalt, gain 1 additional stack of {Tentacle Gathering} and all {Aequor} Awakeners gain 10 Aliemus.\n{Caro} Symbiosis: After a {Chaos} Awakener uses Exalt, {Embryo Fusion} +35.\n{Ultra} Symbiosis: At battle start, for every 1 {Chaos} Awakener in the team, permanently increase {STR} by 1% of Max HP and reduce all enemies' {STR} by 0.5% of their own Max HP, while increasing all {Ultra} Awakeners' Crit. DMG by 10%."
     }
   },
   {
@@ -324,6 +324,26 @@
     }
   },
   {
+    "id": "overlay.global.cradle",
+    "name": "Cradle",
+    "type": "mechanic",
+    "desc": {
+      "template": "Shield gained and HP Recovered by all Awakeners +[StateArg1]%. Remove 1 stack at the end of each turn.",
+      "args": {
+        "StateArg1": {
+          "kind": "scaling",
+          "values": [
+            "15",
+            "20",
+            "25",
+            "30"
+          ],
+          "suffix": "%"
+        }
+      }
+    }
+  },
+  {
     "id": "overlay.global.crimson-frenzy",
     "name": "Crimson Frenzy",
     "type": "mechanic",
@@ -372,6 +392,14 @@
     }
   },
   {
+    "id": "overlay.global.d-mark",
+    "name": "D-Mark",
+    "type": "mechanic",
+    "desc": {
+      "template": "In Faded Legacy, spend Black Sigils at this shop. It usually stocks one {Orison}, one Silver Relic and one Golden Relic. You can also buy {Rouse} Cards or refresh the stock.\nIn {Astral Reign}, look for {Ashen Ruins} instead."
+    }
+  },
+  {
     "id": "overlay.global.death-resistance",
     "name": "Death Resistance",
     "type": "mechanic",
@@ -386,7 +414,7 @@
     "type": "mechanic",
     "color": "shield",
     "desc": {
-      "template": "This status also counts as {Sacrifice}, gaining [Layer] {plural:[Layer]|stack|stacks} of the {Sacrifice} state at the start of next turn.",
+      "template": "This status also counts as {Sacrifice}, gaining [Layer] {plural:[Layer]|stack|stacks} of the {Sacrifice} state at the start of the next turn.",
       "args": {
         "Layer": {
           "kind": "fixed",
@@ -425,7 +453,7 @@
     "name": "Diagnosis",
     "type": "mechanic",
     "desc": {
-      "template": "This turn, each time the wielder takes Active or {Tentacle DMG}, they gain 1 stack of {Diagnostic Records} at the start of next turn. Each stack makes their \"Command Cards\" count as having [DescArg1] {plural:[DescArg1]|stack|stacks} of {Enhance}, stacking up to 5 times. Removed at turn end.",
+      "template": "This turn, each time the wielder takes Active or {Tentacle DMG}, they gain 1 stack of {Diagnostic Records} at the start of the next turn. Each stack makes their \"Command Cards\" count as having [DescArg1] {plural:[DescArg1]|stack|stacks} of {Enhance}, stacking up to 5 times. Removed at turn end.",
       "args": {
         "DescArg1": {
           "kind": "scaling",
@@ -493,7 +521,7 @@
     "type": "mechanic",
     "color": "damage",
     "desc": {
-      "template": "After playing this card, it returns to your hand. The Orison is disabled until turn end."
+      "template": "After playing this card, it returns to your hand. The {Orison} is disabled until turn end."
     }
   },
   {
@@ -520,6 +548,14 @@
     "type": "mechanic",
     "desc": {
       "template": "This effect increases {Embryo Fusion} by at most +100 and is not affected by {Embryo Fusion} enhancement bonuses."
+    }
+  },
+  {
+    "id": "overlay.global.emergency-gnosis",
+    "name": "Emergency Gnosis",
+    "type": "mechanic",
+    "desc": {
+      "template": "When HP reaches 0, use this to fully restore your team. You recover 1 use per day, up to 5.\nWhen prompted to revive, you can buy missing uses for 20 Radix Sediment each, up to 3 per week."
     }
   },
   {
@@ -559,6 +595,14 @@
     ],
     "desc": {
       "template": "After playing, this card is removed from deck instead of discarded."
+    }
+  },
+  {
+    "id": "overlay.global.faded-bones",
+    "name": "Faded Bones",
+    "type": "mechanic",
+    "desc": {
+      "template": "Burial is labeled Bury at this node. It lets you remove up to 1 Command Card and restores 50% of your missing HP. With Transit Fatigue, it restores 25% of your Max HP instead."
     }
   },
   {
@@ -679,11 +723,27 @@
     }
   },
   {
+    "id": "overlay.global.gaze",
+    "name": "Gaze",
+    "type": "mechanic",
+    "desc": {
+      "template": "A normal monster deals damage and permanently adds 1 random {derived:derived.global.symptoms|Symptom} card to your deck."
+    }
+  },
+  {
     "id": "overlay.global.gnosis-rouse",
     "name": "Gnosis Rouse",
     "type": "mechanic",
     "desc": {
       "template": "Play an Awakener's {Rouse} card for its Arithmetica cost."
+    }
+  },
+  {
+    "id": "overlay.global.horla-ink",
+    "name": "Horla's Ink",
+    "type": "mechanic",
+    "desc": {
+      "template": "If you have at least 2 stacks after battle, consume 2 to add 1 {derived:derived.global.horlas-imagery|Imagery} card to your deck."
     }
   },
   {
@@ -704,6 +764,14 @@
           "suffix": "%"
         }
       }
+    }
+  },
+  {
+    "id": "overlay.global.icefields",
+    "name": "Icefields",
+    "type": "mechanic",
+    "desc": {
+      "template": "A terrain condition that enables additional effects on certain abilities. {Crystal Globe} establishes this terrain."
     }
   },
   {
@@ -789,6 +857,17 @@
     }
   },
   {
+    "id": "overlay.global.orison",
+    "name": "Orison",
+    "type": "mechanic",
+    "aliases": [
+      "Orisons"
+    ],
+    "desc": {
+      "template": "An Orison adds an effect to a Command Card. Each card can be inscribed once.\nIn Faded Legacy, you can usually choose one of three Orisons after a normal battle or buy one at a {D-Mark}.\nIn {Astral Reign}, normal battles don’t offer Orisons. Pickman’s Exalt can still give you an inscribed card."
+    }
+  },
+  {
     "id": "overlay.global.over-exalt",
     "name": "Over-Exalt",
     "type": "mechanic",
@@ -832,7 +911,7 @@
     "type": "mechanic",
     "color": "misc",
     "desc": {
-      "template": "DMG that reduces both Shield and HP. Cannot be Immuned, and ignores {Barrier}."
+      "template": "Deals DMG to both Shield and HP, bypassing immunity."
     }
   },
   {
@@ -1110,6 +1189,26 @@
     }
   },
   {
+    "id": "overlay.global.snow-stacks",
+    "name": "Snow Stacks",
+    "type": "mechanic",
+    "desc": {
+      "template": "The wielder starts battle with 25 stacks. Each card they play removes 1 stack and grants 2 Aliemus. When the last stack is removed, the wielder gains [StateArg1]% Crit. Rate for the rest of the battle.",
+      "args": {
+        "StateArg1": {
+          "kind": "scaling",
+          "values": [
+            "11",
+            "14",
+            "17",
+            "20"
+          ],
+          "suffix": "%"
+        }
+      }
+    }
+  },
+  {
     "id": "overlay.global.sprint",
     "name": "Sprint",
     "type": "mechanic",
@@ -1195,6 +1294,14 @@
     }
   },
   {
+    "id": "overlay.global.symptom-card-type",
+    "name": "Symptom Card Type",
+    "type": "mechanic",
+    "desc": {
+      "template": "These cards can cost HP when played, weaken your team if held at turn end or add copies to the Discard Pile. {Gaze} permanently adds one of {derived:derived.global.symptoms|these eight Symptoms} to your deck."
+    }
+  },
+  {
     "id": "overlay.global.team-unique",
     "name": "Team Unique",
     "type": "tag",
@@ -1271,7 +1378,7 @@
     "name": "Tranquil Sea",
     "type": "mechanic",
     "desc": {
-      "template": "This turn, {Tentacle DMG} -50%, gain [Block:Arg1] Shield. Further gain [Block:Arg2] Shield every time Tentacle attacks.",
+      "template": "This turn, {Tentacle DMG} -50%. Gain [Block:Arg1] Shield. Further gain [Block:Arg2] Shield every time Tentacle attacks.",
       "args": {
         "Arg1": {
           "kind": "fixed",
@@ -1290,7 +1397,7 @@
     "type": "mechanic",
     "color": "misc",
     "desc": {
-      "template": "Odd-numbered turns: Final DMG, {Fixed DMG}, Shield, and HP Recovery are all increased by [DescArg1]%.\nEven-numbered turns: Aliemus dealt is increased by [DescArg2]%.\nUpon gaining {Transcendence}, removes the holder's {Abyss} and grants other Awakeners {Abyss}.",
+      "template": "Odd-numbered turns: Final DMG, {Fixed DMG}, Shield, and HP Recovery are all increased by [DescArg1]%.\nEven-numbered turns: Aliemus generated is increased by [DescArg2]%.\nUpon gaining {Transcendence}, removes the holder's {Abyss} and grants other Awakeners {Abyss}.",
       "args": {
         "DescArg1": {
           "kind": "fixed",
@@ -1319,7 +1426,7 @@
     "name": "Ultra",
     "type": "realm",
     "desc": {
-      "template": "·{Dimension Shuttle}: After playing the first Command Card each turn, a Temporary Basic Copy of it will be put into {Ultra Space}. This cannot trigger during {Ultra} Turns.\n{Ultra} Turn: Upon entering an {Ultra} Turn, place all cards in {Ultra Space} into hand instead of drawing.\n{Annihilation}: Once per turn, remove the leftmost card in {Ultra Space} and place 1 {derived:Insight} into hand.\n{Ultra Mastery}: For each 1 point of Realm Mastery the team has, there is a 0.125% chance at turn start to gain 1 {derived:Insight}. If the chance exceeds 100%, multiple {derived:Insight} may be gained.\n{Pure Ultra}: If the team consists only of {Ultra} or {Chaos} Awakeners, the {Ultra Mastery} effect is doubled, and you gain 1 stack of {Dimension Shuttle} at the start of each battle."
+      "template": "{Dimension Shuttle}: After playing the first Command Card each turn, a Temporary Basic Copy of it will be put into {Ultra Space}. This cannot trigger during {Ultra} Turns.\n{Ultra} Turn: Upon entering an {Ultra} Turn, place all cards in {Ultra Space} into hand instead of drawing.\n{Annihilation}: Once per turn, remove the leftmost card in {Ultra Space} and place 1 {derived:Insight} into hand.\n{Ultra Mastery}: For each 1 point of Realm Mastery the team has, there is a 0.125% chance at turn start to gain 1 {derived:Insight}. If the chance exceeds 100%, multiple {derived:Insight} may be gained.\n{Pure Ultra}: If the team consists only of {Ultra} or {Chaos} Awakeners, the {Ultra Mastery} effect is doubled, and you gain 1 stack of {Dimension Shuttle} at the start of each battle."
     }
   },
   {
@@ -1362,6 +1469,26 @@
     }
   },
   {
+    "id": "overlay.global.undying-reign",
+    "name": "Undying Reign",
+    "type": "mechanic",
+    "desc": {
+      "template": "This card has {Retain}. Playing it removes this effect and grants all Awakeners [StateArg1]% Crit. Rate until turn end. If the current Realm is {Aequor}, also gain 1 Arithmetica.",
+      "args": {
+        "StateArg1": {
+          "kind": "scaling",
+          "values": [
+            "4",
+            "6",
+            "8",
+            "10"
+          ],
+          "suffix": "%"
+        }
+      }
+    }
+  },
+  {
     "id": "overlay.global.unyielding-heart",
     "name": "Unyielding Heart",
     "type": "mechanic",
@@ -1398,7 +1525,7 @@
       "Useable X times"
     ],
     "desc": {
-      "template": "Only enters the Discard Pile and resets the count after being used [Layer] {plural:[Layer]|time|times}, but \"Orison\" only takes effect the first time it is used.",
+      "template": "Only enters the Discard Pile and resets the count after being used [Layer] {plural:[Layer]|time|times}, but {Orison} only takes effect the first time it is used.",
       "args": {
         "Layer": {
           "kind": "fixed",

@@ -12,7 +12,6 @@
   "tags": [
     "vulnerable",
     "stun",
-    "draw",
     "keyflare"
   ],
   "lineupToken": "I",
@@ -196,7 +195,7 @@
       ],
       "cost": "3",
       "desc": {
-        "template": "Deal [Damage:Arg1] DMG, which enjoys a 2× {STR} bonus. If the target is {Vulnerable}, refund the Arithmetica Cost of the card and draw 1 card.",
+        "template": "Deal [Damage:Arg1] DMG, enjoys a 2× {STR} bonus. If the target is {Vulnerable}, refund the Arithmetica Cost of the card and draw 1 card.",
         "args": {
           "Arg1": {
             "kind": "scaling",

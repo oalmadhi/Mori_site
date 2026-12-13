@@ -13,7 +13,6 @@
     "bleed",
     "str-up",
     "prepare",
-    "draw",
     "hand-limit",
     "heal",
     "self-harm",
@@ -161,7 +160,7 @@
       ],
       "cost": "1",
       "desc": {
-        "template": "Deal [Damage:Arg1] DMG to, and inflict an equal amount of {Bleed} on all enemies. Gain [Power:Arg2] {STR}.",
+        "template": "Deal [Damage:Arg1] DMG to and inflict an equal amount of {Bleed} on all enemies. Gain [Power:Arg2] {STR}.",
         "args": {
           "Arg1": {
             "kind": "scaling",

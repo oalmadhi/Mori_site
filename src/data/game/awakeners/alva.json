@@ -258,7 +258,7 @@
       ],
       "cost": "100",
       "desc": {
-        "template": "Gain [Block:Arg1] Shield. Discard all Symptom Cards and State Cards from hand, and draw a number of cards equal to the quantity discarded. {Vulnerable} All enemies for 1 turn.",
+        "template": "Gain [Block:Arg1] Shield. Discard all Symptom Cards and State Cards from hand and draw a number of cards equal to the quantity discarded. {Vulnerable} All enemies for 1 turn.",
         "args": {
           "Arg1": {
             "kind": "scaling",

@@ -14,7 +14,7 @@
     "str-up",
     "str-down",
     "prepare",
-    "dispel",
+    "heal",
     "keyflare"
   ],
   "lineupToken": "8",
@@ -601,7 +601,7 @@
       "type": "mechanic",
       "color": "affliction",
       "desc": {
-        "template": "Her emotions, cognition, and everything else are eternally linked to the Hive Will. {Symbiosis} can be transformed into debuff effects by Clementine's Exalt {Lifeform Reconstruction}, stacking up to 10 stacks."
+        "template": "<Italic:Her emotions, cognition, and everything else are eternally linked to the Hive Will.> {Symbiosis} can be transformed into debuff effects by Clementine's Exalt {Lifeform Reconstruction}, stacking up to 10 stacks."
       }
     }
   ],

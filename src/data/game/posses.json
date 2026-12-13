@@ -440,7 +440,7 @@
       "icon": "assets/game/posses/posse-0016.webp"
     },
     "desc": {
-      "template": "Search your Draw Pile for [Arg1] {plural:[Arg1]|card|cards} to put into hand, and reduce their Arithmetica Cost by [Arg2]. Ramona: Timeworn: Gain 1 stack of {Negentropy}.",
+      "template": "Search the Draw Pile for [Arg1] {plural:[Arg1]|card|cards} to add to hand and reduce their Arithmetica Cost by [Arg2]. Ramona: Timeworn: Gain 1 stack of {Negentropy}.",
       "args": {
         "Arg1": {
           "kind": "fixed",
@@ -1144,7 +1144,7 @@
       "icon": "assets/game/posses/posse-0042.webp"
     },
     "desc": {
-      "template": "Grant a chosen Awakener [Energy:Arg1] Aliemus, and shuffle 1 {derived:Insight} into the Draw Pile. Pickman: {Discover} 1 {overlay:Constructed Imagery} and shuffle it into the Draw Pile.\nScaling guide: {Primordia Mastery Scaling}",
+      "template": "Grant a chosen Awakener [Energy:Arg1] Aliemus, and shuffle 1 {derived:Insight} into the Draw Pile. Pickman: {Discover} 1 {overlay:Created Imagery} and shuffle it into the Draw Pile.\nScaling guide: {Primordia Mastery Scaling}",
       "args": {
         "Arg1": {
           "kind": "computed",
@@ -1201,7 +1201,7 @@
     "id": "posse-0045",
     "slug": "reunion-wish",
     "name": "Reunion's Wish",
-    "realm": "OTHER",
+    "realm": "CHAOS",
     "ownerAwakenerId": "awakener-0042",
     "source": "Clear Special Ops: Celestial Aria",
     "lineupToken": "Y",

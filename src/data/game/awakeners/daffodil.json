@@ -15,6 +15,7 @@
     "poison",
     "counter",
     "str-up",
+    "str-down",
     "pierce-dmg",
     "arithmetica",
     "draw",
@@ -320,7 +321,7 @@
     },
     {
       "id": "derived.daffodil.thousand-mirage-counter",
-      "name": "Thousand Mirage – Mirror",
+      "name": "Mirror: Thousand Mirage",
       "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
       "family": "command",
       "types": [
@@ -361,7 +362,7 @@
     },
     {
       "id": "derived.daffodil.thousand-mirage-damage",
-      "name": "Thousand Mirage – Scythe",
+      "name": "Scythe: Thousand Mirage",
       "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
       "family": "command",
       "types": [
@@ -909,7 +910,7 @@
     },
     {
       "id": "derived.daffodil.thousand-mirage-poison",
-      "name": "Thousand Mirage – Miasma",
+      "name": "Miasma: Thousand Mirage",
       "fromSkillId": "skill.daffodil.sea-of-primordial-essence",
       "family": "command",
       "types": [

@@ -11,8 +11,12 @@
   "faction": "The Fools",
   "tags": [
     "str-up",
+    "dispel",
+    "arithmetica",
     "corrosion",
-    "divine-realm"
+    "divine-realm",
+    "draw",
+    "heal"
   ],
   "isDivine": true,
   "lineupToken": "xs",
@@ -513,7 +517,7 @@
       "type": "tag",
       "color": "misc",
       "desc": {
-        "template": "Each {Concoct} increases the \"Cauldron\" countdown by 3.\nEach \"Cauldron\" can be Concocted up to [DescArg1] {plural:[DescArg1]|time|times}([DescArg2]/[DescArg1]).\nIf there is no Cauldron in hand: generate 1 Cauldron and select 1 type of Potion to make.\nIf a Cauldron is already in hand: instead, all of the Potion's effects are increased by 100%, and gain +1 {Boiling Anger} stack.",
+        "template": "Each {Concoct} increases the {derived:derived.vivian.cauldron|Cauldron} countdown by 3.\nEach {derived:derived.vivian.cauldron|Cauldron} can be Concocted up to [DescArg1] {plural:[DescArg1]|time|times}([DescArg2]/[DescArg1]).\nIf there is no {derived:derived.vivian.cauldron|Cauldron} in hand: generate 1 {derived:derived.vivian.cauldron|Cauldron} and select 1 type of Potion to make.\nIf a {derived:derived.vivian.cauldron|Cauldron} is already in hand: instead, all of the Potion's effects are increased by 100%, and gain +1 {Boiling Anger} stack.",
         "args": {
           "DescArg1": {
             "kind": "fixed",
@@ -532,7 +536,7 @@
       "type": "tag",
       "color": "misc",
       "desc": {
-        "template": "Gain 1 stack of {overlay:Boiling Anger}.\nEffects differ based on the type of Potion concocted:\n{Creekwort Potion}: Draw 2 cards.\n{Beadlily Potion}: Gain 2 Arithmetica.\n{Howlberry Potion}: All Awakeners gain 10 Fixed Aliemus.\nA chosen ingredient is removed from Vivian's stock until all ingredients have been chosen, then the stock resets."
+        "template": "Gain 1 stack of {overlay:Boiling Anger}.\nEffects differ based on the type of Potion concocted:\n<Bold:Creekwort Potion:> Draw 2 cards.\n<Bold:Beadlily Potion:> Gain 2 Arithmetica.\n<Bold:Howlberry Potion:> All Awakeners gain 10 Fixed Aliemus.\nA chosen ingredient is removed from Vivian's stock until all ingredients have been chosen, then the stock resets."
       }
     },
     {

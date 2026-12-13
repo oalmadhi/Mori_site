@@ -13,7 +13,8 @@
     "str-up",
     "str-down",
     "corrosion",
-    "divine-realm"
+    "divine-realm",
+    "draw"
   ],
   "isDivine": true,
   "lineupToken": "xr",

@@ -246,7 +246,7 @@
         "prepare"
       ],
       "desc": {
-        "template": "Faint gains [Energy:Arg1] Aliemus. {Rouse}: Gain [Counterattack:Arg3] {plural:[Counterattack:Arg3]|stack|stacks} of {Counter}. The {Death Resistance} decay rate is reduced from 50% to 45% during this battle. When Faint plays a card, {Steal} [Arg2] {STR} from all enemies. At turn end, trigger 50% {Counter} against the front-row enemy.",
+        "template": "Faint gains [Energy:Arg1] Aliemus. {Rouse}: Gain [Counterattack:Arg3] {plural:[Counterattack:Arg3]|stack|stacks} of {Counter}. The {Death Resistance} decay rate for this battle is reduced from 50% to 45%. When Faint plays a card, {steal} [Arg2] {STR} from all enemies. At turn end, trigger 50% {Counter} against the front-row enemy.",
         "args": {
           "Arg1": {
             "kind": "scaling",
@@ -298,7 +298,7 @@
       ],
       "cost": "100",
       "desc": {
-        "template": "[{Devour}: Place 1 {Sprouting Bud} with 0 Arithmetica Cost into Hand and add {Exhaust}. {Weakness} all enemies for 2 turns.] Gain [Counterattack:Arg1] {plural:[Counterattack:Arg1]|stack|stacks} of {Counter}. If {Death Resistance} is below [Arg2]%, +[Arg3]%, with an additional +1% for each stack of {Crimson Frenzy}. Dispel your own {Fragile}.",
+        "template": "[{Devour}: Place 1 {Sprouting Bud} with 0 Arithmetica Cost into hand and add {Exhaust}. {Weakness} all enemies for 2 turns.] Gain [Counterattack:Arg1] {plural:[Counterattack:Arg1]|stack|stacks} of {Counter}. If {Death Resistance} is below [Arg2]%, +[Arg3]%, with an additional +1% for each stack of {Crimson Frenzy}. Dispel self {Fragile}.",
         "args": {
           "Arg1": {
             "kind": "scaling",

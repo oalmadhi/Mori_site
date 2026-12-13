@@ -21,8 +21,10 @@
       "tentacle-dmg",
       "pierce-dmg",
       "arithmetica",
+      "draw",
       "hand-limit",
-      "keyflare"
+      "keyflare",
+      "tentacles"
     ],
     "lineupToken": "S",
     "ingameId": "C06",
@@ -53,7 +55,6 @@
       "poison",
       "alert",
       "str-up",
-      "draw",
       "spider"
     ],
     "lineupToken": "R",
@@ -83,7 +84,6 @@
     "tags": [
       "vulnerable",
       "stun",
-      "draw",
       "keyflare"
     ],
     "lineupToken": "I",
@@ -292,7 +292,7 @@
       "str-up",
       "str-down",
       "prepare",
-      "dispel",
+      "heal",
       "keyflare"
     ],
     "lineupToken": "8",
@@ -363,6 +363,7 @@
       "poison",
       "counter",
       "str-up",
+      "str-down",
       "pierce-dmg",
       "arithmetica",
       "draw",
@@ -424,6 +425,7 @@
       "vulnerable",
       "str-up",
       "pierce-dmg",
+      "heal",
       "self-harm"
     ],
     "lineupToken": "xf",
@@ -549,6 +551,7 @@
       "weakness",
       "vulnerable",
       "poison",
+      "str-down",
       "arithmetica",
       "draw",
       "heal",
@@ -584,7 +587,6 @@
       "bleed",
       "str-up",
       "prepare",
-      "draw",
       "hand-limit",
       "heal",
       "self-harm",
@@ -619,7 +621,6 @@
       "str-up",
       "str-down",
       "arithmetica",
-      "draw",
       "keyflare"
     ],
     "lineupToken": "i",
@@ -684,7 +685,8 @@
       "steal-str",
       "pierce-dmg",
       "prepare",
-      "arithmetica"
+      "arithmetica",
+      "draw"
     ],
     "lineupToken": "X",
     "ingameId": "D12",
@@ -712,6 +714,7 @@
     "releaseDate": "2023-11-29",
     "faction": "The Fools",
     "tags": [
+      "bleed",
       "dispel",
       "discard",
       "draw",
@@ -805,7 +808,6 @@
       "prepare",
       "dispel",
       "arithmetica",
-      "draw",
       "heal",
       "keyflare"
     ],
@@ -834,8 +836,7 @@
       "str-up",
       "pierce-dmg",
       "dispel",
-      "discard",
-      "draw"
+      "arithmetica"
     ],
     "lineupToken": "Z",
     "ingameId": "C16",
@@ -991,7 +992,6 @@
       "pierce-dmg",
       "prepare",
       "arithmetica",
-      "draw",
       "heal",
       "lemurian",
       "tentacles"
@@ -1183,7 +1183,8 @@
       "vulnerable",
       "str-up",
       "pierce-dmg",
-      "dispel"
+      "dispel",
+      "death-resistance"
     ],
     "lineupToken": "C",
     "ingameId": "C03",
@@ -1243,6 +1244,7 @@
       "str-up",
       "steal-str",
       "discover",
+      "dispel",
       "arithmetica",
       "draw"
     ],
@@ -1274,7 +1276,6 @@
     "tags": [
       "bleed",
       "prepare",
-      "discard",
       "draw"
     ],
     "lineupToken": "2",
@@ -1307,9 +1308,8 @@
       "vulnerable",
       "str-up",
       "str-down",
+      "aftershock",
       "arithmetica",
-      "discard",
-      "draw",
       "keyflare"
     ],
     "lineupToken": "M",
@@ -1468,9 +1468,12 @@
     "tags": [
       "barrier",
       "str-up",
+      "steal-str",
       "pierce-dmg",
       "prepare",
+      "discover",
       "arithmetica",
+      "death-resistance",
       "discard",
       "draw",
       "keyflare",
@@ -1541,7 +1544,6 @@
       "steal-str",
       "dispel",
       "arithmetica",
-      "draw",
       "strike"
     ],
     "lineupToken": "o",
@@ -1572,6 +1574,7 @@
       "pierce-dmg",
       "aftershock",
       "dispel",
+      "discard",
       "lemurian",
       "tentacles"
     ],
@@ -1658,6 +1661,7 @@
     "releaseDate": "2023-11-29",
     "faction": "Among the Stars",
     "tags": [
+      "weakness",
       "counter",
       "dispel",
       "discard",
@@ -1722,7 +1726,8 @@
       "fixed-dmg",
       "aftershock",
       "dispel",
-      "divine-realm"
+      "divine-realm",
+      "max-hp-dmg"
     ],
     "isDivine": true,
     "lineupToken": "xi",
@@ -1789,6 +1794,7 @@
       "discard",
       "corrosion",
       "divine-realm",
+      "draw",
       "self-harm"
     ],
     "isDivine": true,
@@ -1821,6 +1827,7 @@
       "str-down",
       "tentacle-dmg",
       "fixed-dmg",
+      "aftershock",
       "prepare",
       "dispel",
       "divine-realm"
@@ -1854,7 +1861,8 @@
     "tags": [
       "str-up",
       "pursuit",
-      "divine-realm"
+      "divine-realm",
+      "draw"
     ],
     "isDivine": true,
     "lineupToken": "xp",
@@ -1888,9 +1896,12 @@
       "str-down",
       "fixed-dmg",
       "prepare",
+      "discover",
       "dispel",
+      "arithmetica",
       "corrosion",
-      "divine-realm"
+      "divine-realm",
+      "keyflare"
     ],
     "isDivine": true,
     "lineupToken": "4",
@@ -1922,7 +1933,8 @@
       "str-up",
       "str-down",
       "corrosion",
-      "divine-realm"
+      "divine-realm",
+      "draw"
     ],
     "isDivine": true,
     "lineupToken": "xr",
@@ -1952,8 +1964,12 @@
     "faction": "The Fools",
     "tags": [
       "str-up",
+      "dispel",
+      "arithmetica",
       "corrosion",
-      "divine-realm"
+      "divine-realm",
+      "draw",
+      "heal"
     ],
     "isDivine": true,
     "lineupToken": "xs",
@@ -1984,10 +2000,7 @@
     "tags": [
       "weakness",
       "vulnerable",
-      "str-down",
       "tentacle-dmg",
-      "stun",
-      "fixed-dmg",
       "prepare",
       "divine-realm",
       "self-harm",

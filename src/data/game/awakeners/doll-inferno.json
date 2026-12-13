@@ -13,6 +13,7 @@
     "weakness",
     "vulnerable",
     "poison",
+    "str-down",
     "arithmetica",
     "draw",
     "heal",
@@ -217,7 +218,7 @@
         "prepare"
       ],
       "desc": {
-        "template": "Doll: Inferno gains [Energy:Arg1] Aliemus. {Rouse}: At turn end, recover [Heal:Arg2] HP and gain Aliemus equal to its own Aliemus Regen. {Finale Form}: No longer recover HP; instead, trigger [Arg3]% {Poison} on all enemies.",
+        "template": "Doll: Inferno gains [Energy:Arg1] Aliemus. {Rouse}: At turn end, recover [Heal:Arg2] HP and gain Aliemus equal to its own Aliemus Regen. {Finale Form}: No longer recover HP, instead trigger [Arg3]% {Poison} on all enemies.",
         "args": {
           "Arg1": {
             "kind": "scaling",

@@ -173,7 +173,7 @@
       ],
       "cost": "0",
       "desc": {
-        "template": "Choose 1 other Awakeners to gain [Energy:Arg1] Aliemus. {Leap}: Switch {Emotion} state to {Happiness}. For each stack of {Happiness} {Metaphor} consumed, increase the amount of Aliemus granted by [Energy:Arg2].",
+        "template": "Choose 1 other Awakener to gain [Energy:Arg1] Aliemus. {Leap}: Switch {Emotion} state to {Happiness}. For each stack of {Happiness} {Metaphor} consumed, increase the amount of Aliemus granted by [Energy:Arg2].",
         "args": {
           "Arg1": {
             "kind": "scaling",
@@ -203,7 +203,7 @@
       ],
       "cost": "2",
       "desc": {
-        "template": "Gain [Power:Arg1] {STR}. Temporarily reduce all enemies' {STR▼} by [Exhaustion:Arg2]. {Leap}: Switch {Emotion} state to {Fear}. For each stack of {Fear} {Metaphor} consumed, gain an additional [Power:Arg3] {STR}.",
+        "template": "Gain [Power:Arg1] {overlay:overlay.global.str|STR}. Temporarily reduce all enemies' {STR▼} by [Exhaustion:Arg2]. {Leap}: Switch {Emotion} state to {Fear}. For each stack of {Fear} {Metaphor} consumed, gain an additional [Power:Arg3] {overlay:overlay.global.str|STR}.",
         "args": {
           "Arg1": {
             "kind": "scaling",
@@ -473,7 +473,7 @@
       "name": "Chamber of Shadows",
       "slot": "E2",
       "desc": {
-        "template": "Horla's Psalms gain {Retain}."
+        "template": "{Horla's Psalms} gain {Retain}."
       }
     },
     {
@@ -481,7 +481,7 @@
       "name": "Blossoms and Verses",
       "slot": "E3",
       "desc": {
-        "template": "Each time the first \"Psalm\" is played in a turn, Horla gains 10 Aliemus.\nEnhance the bonus effect corresponding to the current {Emotion} state when using {Resplendent Chapters} from 150% to 250%."
+        "template": "Each time the first {overlay:overlay.horla.psalms|Psalm} is played in a turn, Horla gains 10 Aliemus.\nEnhance the bonus effect corresponding to the current {Emotion} state when using {Resplendent Chapters} from 150% to 250%."
       }
     },
     {
@@ -615,6 +615,14 @@
             "bucket": "utility"
           }
         }
+      }
+    },
+    {
+      "id": "overlay.horla.psalms",
+      "name": "Horla's Psalms",
+      "type": "mechanic",
+      "desc": {
+        "template": "Horla’s Strike ({skill:skill.horla.snarl-psalm|Snarl Psalm}), Defense ({skill:skill.horla.elegy-psalm|Elegy Psalm}) and two Skills ({skill:skill.horla.carol-psalm|Carol Psalm} and {skill:skill.horla.dirge-psalm|Dirge Psalm}) count as Psalms."
       }
     }
   ],

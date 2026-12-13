@@ -230,7 +230,7 @@
         "prepare"
       ],
       "desc": {
-        "template": "Lotan gains [Energy:Arg1] Aliemus. {Rouse}: Lotan's hit count +[Arg2] {plural:[Arg2]|time|times}.",
+        "template": "Lotan gains [Energy:Arg1] Aliemus. {Rouse}: Increase Lotan's number of hits by [Arg2].",
         "args": {
           "Arg1": {
             "kind": "scaling",
@@ -260,7 +260,7 @@
       ],
       "cost": "100",
       "desc": {
-        "template": "Dispel self {Weakness} state. Deal [Damage:Arg1] DMG to all enemies. For each \"Strike\" played in this battle, increase the DMG by [Arg2].",
+        "template": "Dispel self {Weakness} State. Deal [Damage:Arg1] DMG to all enemies. Each \"Strike\" played this battle increases DMG by [Arg2].",
         "args": {
           "Arg1": {
             "kind": "scaling",

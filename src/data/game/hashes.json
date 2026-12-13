@@ -2,32 +2,32 @@
   "awakener-0001": {
     "type": "awakener",
     "name": "24",
-    "hash": "d9796d1c1685"
+    "hash": "d827ce463a01"
   },
   "awakener-0002": {
     "type": "awakener",
     "name": "Agrippa",
-    "hash": "2cf794e04245"
+    "hash": "76f975e571e0"
   },
   "awakener-0003": {
     "type": "awakener",
     "name": "Aigis",
-    "hash": "f19bc2a5746c"
+    "hash": "792d18ccef77"
   },
   "awakener-0004": {
     "type": "awakener",
     "name": "Alva",
-    "hash": "7ce710ff88a2"
+    "hash": "d2ec621f46c5"
   },
   "awakener-0005": {
     "type": "awakener",
     "name": "Aurita",
-    "hash": "6c6955ed4fed"
+    "hash": "5b1b8b37655a"
   },
   "awakener-0006": {
     "type": "awakener",
     "name": "Caecus",
-    "hash": "6dd5dc4412d4"
+    "hash": "1511ef4fa073"
   },
   "awakener-0007": {
     "type": "awakener",
@@ -37,7 +37,7 @@
   "awakener-0008": {
     "type": "awakener",
     "name": "Castor",
-    "hash": "e7064e1e5ff2"
+    "hash": "447a40ba72eb"
   },
   "awakener-0009": {
     "type": "awakener",
@@ -47,57 +47,57 @@
   "awakener-0010": {
     "type": "awakener",
     "name": "Clementine",
-    "hash": "225f01f010d1"
+    "hash": "003924a753a7"
   },
   "awakener-0011": {
     "type": "awakener",
     "name": "Corposant",
-    "hash": "4012df921e7c"
+    "hash": "106d54f85a4f"
   },
   "awakener-0012": {
     "type": "awakener",
     "name": "Daffodil",
-    "hash": "f2b199b2bb47"
+    "hash": "d48dd0706c83"
   },
   "awakener-0013": {
     "type": "awakener",
     "name": "Doll",
-    "hash": "f2bec739bfba"
+    "hash": "0d39502ed7d5"
   },
   "awakener-0014": {
     "type": "awakener",
     "name": "Doresain",
-    "hash": "3d56f7bc12af"
+    "hash": "3ce497bc340d"
   },
   "awakener-0015": {
     "type": "awakener",
     "name": "Erica",
-    "hash": "8f6602275b0a"
+    "hash": "d1ede0c33621"
   },
   "awakener-0016": {
     "type": "awakener",
     "name": "Faint",
-    "hash": "f2bda0d45ed1"
+    "hash": "da4fb9240f67"
   },
   "awakener-0017": {
     "type": "awakener",
     "name": "Faros",
-    "hash": "9c5432a2b898"
+    "hash": "423c740d67a0"
   },
   "awakener-0018": {
     "type": "awakener",
     "name": "Doll: Inferno",
-    "hash": "dc691476f80a"
+    "hash": "25f3c722d900"
   },
   "awakener-0019": {
     "type": "awakener",
     "name": "Helot: Catena",
-    "hash": "2a82ab5ae5bf"
+    "hash": "d01561b00106"
   },
   "awakener-0020": {
     "type": "awakener",
     "name": "Ramona: Timeworn",
-    "hash": "5eac9b9c2524"
+    "hash": "d84ee6418c40"
   },
   "awakener-0021": {
     "type": "awakener",
@@ -107,17 +107,17 @@
   "awakener-0022": {
     "type": "awakener",
     "name": "Hameln",
-    "hash": "585fb29fe6fe"
+    "hash": "1932b9b124bd"
   },
   "awakener-0023": {
     "type": "awakener",
     "name": "Helot",
-    "hash": "ac9da3c28656"
+    "hash": "aaefa040cb8e"
   },
   "awakener-0024": {
     "type": "awakener",
     "name": "Horla",
-    "hash": "ac58073d896c"
+    "hash": "9d724f33efc9"
   },
   "awakener-0025": {
     "type": "awakener",
@@ -127,22 +127,22 @@
   "awakener-0026": {
     "type": "awakener",
     "name": "Karen",
-    "hash": "9efeb76828df"
+    "hash": "3849a421e2f1"
   },
   "awakener-0027": {
     "type": "awakener",
     "name": "Kathigu-Ra",
-    "hash": "3f732bc92f3a"
+    "hash": "12a3aea64a55"
   },
   "awakener-0028": {
     "type": "awakener",
     "name": "Leigh",
-    "hash": "a2a1eff24ac2"
+    "hash": "405e995e67d2"
   },
   "awakener-0029": {
     "type": "awakener",
     "name": "Lily",
-    "hash": "fa6734390c3b"
+    "hash": "27507f011253"
   },
   "awakener-0030": {
     "type": "awakener",
@@ -152,12 +152,12 @@
   "awakener-0031": {
     "type": "awakener",
     "name": "Lotan",
-    "hash": "342dca9af9c2"
+    "hash": "cff0edc3f9ee"
   },
   "awakener-0032": {
     "type": "awakener",
     "name": "Miryam",
-    "hash": "2de96802f932"
+    "hash": "a47954ea71ce"
   },
   "awakener-0033": {
     "type": "awakener",
@@ -167,7 +167,7 @@
   "awakener-0034": {
     "type": "awakener",
     "name": "Murphy",
-    "hash": "aaa90797450a"
+    "hash": "672c0272cc26"
   },
   "awakener-0035": {
     "type": "awakener",
@@ -177,7 +177,7 @@
   "awakener-0036": {
     "type": "awakener",
     "name": "Nautila",
-    "hash": "e10d248378a0"
+    "hash": "314dfeadb8e4"
   },
   "awakener-0037": {
     "type": "awakener",
@@ -187,7 +187,7 @@
   "awakener-0038": {
     "type": "awakener",
     "name": "Ogier",
-    "hash": "305f2079f56b"
+    "hash": "10b4e9f5f78b"
   },
   "awakener-0039": {
     "type": "awakener",
@@ -197,22 +197,22 @@
   "awakener-0040": {
     "type": "awakener",
     "name": "Pickman",
-    "hash": "ee4ba1d87982"
+    "hash": "83eaf4c05dbb"
   },
   "awakener-0041": {
     "type": "awakener",
     "name": "Pollux",
-    "hash": "d55f90593121"
+    "hash": "e633db461468"
   },
   "awakener-0042": {
     "type": "awakener",
     "name": "Ramona",
-    "hash": "ef7000121497"
+    "hash": "b44b6d39e4ff"
   },
   "awakener-0043": {
     "type": "awakener",
     "name": "Ryker",
-    "hash": "700748b41dab"
+    "hash": "64bed1c6422d"
   },
   "awakener-0044": {
     "type": "awakener",
@@ -227,27 +227,27 @@
   "awakener-0046": {
     "type": "awakener",
     "name": "Sorel",
-    "hash": "a71c09c1ee2d"
+    "hash": "4efd29e4edfc"
   },
   "awakener-0047": {
     "type": "awakener",
     "name": "Tawil",
-    "hash": "e3999862d180"
+    "hash": "96e2e5f4735f"
   },
   "awakener-0048": {
     "type": "awakener",
     "name": "Thais",
-    "hash": "42d83bfbf014"
+    "hash": "2d108b5dde22"
   },
   "awakener-0049": {
     "type": "awakener",
     "name": "Tinct",
-    "hash": "1444d03169f0"
+    "hash": "308f8cd0986e"
   },
   "awakener-0050": {
     "type": "awakener",
     "name": "Tulu",
-    "hash": "48f3c0c501ae"
+    "hash": "b2c35f6810d0"
   },
   "awakener-0051": {
     "type": "awakener",
@@ -262,7 +262,7 @@
   "awakener-0053": {
     "type": "awakener",
     "name": "Winkle",
-    "hash": "b6b99583bc30"
+    "hash": "f63e58f39de6"
   },
   "awakener-0054": {
     "type": "awakener",
@@ -272,47 +272,47 @@
   "awakener-0055": {
     "type": "awakener",
     "name": "Vortice",
-    "hash": "447103839863"
+    "hash": "2b378e7fb7fb"
   },
   "awakener-0056": {
     "type": "awakener",
     "name": "Arachne",
-    "hash": "5f787c166197"
+    "hash": "c4e32eac0bf8"
   },
   "awakener-0057": {
     "type": "awakener",
     "name": "Saya",
-    "hash": "43f2933eca46"
+    "hash": "2212448fb374"
   },
   "awakener-0058": {
     "type": "awakener",
     "name": "Pontos",
-    "hash": "1681ab98369b"
+    "hash": "33c2c2dc71e1"
   },
   "awakener-0059": {
     "type": "awakener",
     "name": "Lotan: Cetarchon",
-    "hash": "e34faa996dba"
+    "hash": "ca36fa675c1b"
   },
   "awakener-0060": {
     "type": "awakener",
     "name": "Caraboo",
-    "hash": "cae2d82f75b1"
+    "hash": "7e482ef80ec8"
   },
   "awakener-0061": {
     "type": "awakener",
     "name": "Ogier: Oathbound",
-    "hash": "89c27de546d8"
+    "hash": "6e8618614ee0"
   },
   "awakener-0062": {
     "type": "awakener",
     "name": "Vivian",
-    "hash": "d90e85748c1d"
+    "hash": "68c41bd420f4"
   },
   "awakener-0063": {
     "type": "awakener",
     "name": "Tulu: Godking",
-    "hash": "91b4d0125b6e"
+    "hash": "38f8e02adde3"
   },
   "wheel-0001": {
     "type": "wheel",
@@ -342,7 +342,7 @@
   "wheel-0006": {
     "type": "wheel",
     "name": "Drowning in Crimson",
-    "hash": "6213bb873e29"
+    "hash": "58315b6f4fac"
   },
   "wheel-0007": {
     "type": "wheel",
@@ -362,7 +362,7 @@
   "wheel-0010": {
     "type": "wheel",
     "name": "Lullaby Devoured",
-    "hash": "4e6c14e8ae97"
+    "hash": "f037fbf27930"
   },
   "wheel-0011": {
     "type": "wheel",
@@ -412,12 +412,12 @@
   "wheel-0020": {
     "type": "wheel",
     "name": "Aberrant Devour",
-    "hash": "fabd15a54d97"
+    "hash": "37b70262aa5b"
   },
   "wheel-0021": {
     "type": "wheel",
     "name": "Memory Spiral",
-    "hash": "d438d82a10fa"
+    "hash": "90383a233a94"
   },
   "wheel-0022": {
     "type": "wheel",
@@ -447,7 +447,7 @@
   "wheel-0027": {
     "type": "wheel",
     "name": "Wheel Unseen",
-    "hash": "d429fd249279"
+    "hash": "ae2458884a0e"
   },
   "wheel-0028": {
     "type": "wheel",
@@ -492,12 +492,12 @@
   "wheel-0036": {
     "type": "wheel",
     "name": "Path Forsaken",
-    "hash": "716b04a6aede"
+    "hash": "ddcb617c10f8"
   },
   "wheel-0037": {
     "type": "wheel",
     "name": "Core Meltdown",
-    "hash": "052c8e6c1c11"
+    "hash": "04a2f92d826a"
   },
   "wheel-0038": {
     "type": "wheel",
@@ -527,22 +527,22 @@
   "wheel-0043": {
     "type": "wheel",
     "name": "Special Training",
-    "hash": "64f8f52f5b08"
+    "hash": "a8558e7a43ed"
   },
   "wheel-0044": {
     "type": "wheel",
     "name": "School Day",
-    "hash": "0a2be839be7e"
+    "hash": "df2e33aa2bfd"
   },
   "wheel-0045": {
     "type": "wheel",
     "name": "Dear Papa Noel",
-    "hash": "5bcbad5690b5"
+    "hash": "6eef1c7b19b6"
   },
   "wheel-0046": {
     "type": "wheel",
     "name": "Countdown Moment",
-    "hash": "3b49bdd25960"
+    "hash": "1c88c66a7804"
   },
   "wheel-0047": {
     "type": "wheel",
@@ -582,7 +582,7 @@
   "wheel-0054": {
     "type": "wheel",
     "name": "Dream of the Sea",
-    "hash": "900639f15f14"
+    "hash": "0508427236cd"
   },
   "wheel-0055": {
     "type": "wheel",
@@ -592,7 +592,7 @@
   "wheel-0056": {
     "type": "wheel",
     "name": "Power of the Pious",
-    "hash": "97b54610090e"
+    "hash": "ed9e1d9b3a54"
   },
   "wheel-0057": {
     "type": "wheel",
@@ -602,7 +602,7 @@
   "wheel-0058": {
     "type": "wheel",
     "name": "Sail of Providence",
-    "hash": "63d7423df368"
+    "hash": "65f3b82f6417"
   },
   "wheel-0059": {
     "type": "wheel",
@@ -617,27 +617,27 @@
   "wheel-0061": {
     "type": "wheel",
     "name": "Gluttony",
-    "hash": "31064909825a"
+    "hash": "37ea2e7f0f52"
   },
   "wheel-0062": {
     "type": "wheel",
     "name": "Frenzy",
-    "hash": "c37ffeef591e"
+    "hash": "4bf61c50c13a"
   },
   "wheel-0063": {
     "type": "wheel",
     "name": "Favor",
-    "hash": "af37cb5e739e"
+    "hash": "b529638bbe68"
   },
   "wheel-0064": {
     "type": "wheel",
     "name": "Emerge",
-    "hash": "99d5ae38b060"
+    "hash": "413b019d741e"
   },
   "wheel-0065": {
     "type": "wheel",
     "name": "Delirium",
-    "hash": "6938b27eabcb"
+    "hash": "6882c8bb6dc9"
   },
   "wheel-0066": {
     "type": "wheel",
@@ -647,7 +647,7 @@
   "wheel-0067": {
     "type": "wheel",
     "name": "Hope",
-    "hash": "af9d8f2d92fe"
+    "hash": "8f8b7c9ce03a"
   },
   "wheel-0068": {
     "type": "wheel",
@@ -667,12 +667,12 @@
   "wheel-0071": {
     "type": "wheel",
     "name": "Vitality",
-    "hash": "09c5303db78d"
+    "hash": "466a60b2a004"
   },
   "wheel-0072": {
     "type": "wheel",
     "name": "Exile",
-    "hash": "12401a429ab0"
+    "hash": "ed68e4ceeb72"
   },
   "wheel-0073": {
     "type": "wheel",
@@ -727,12 +727,12 @@
   "wheel-0084": {
     "type": "wheel",
     "name": "To My Dearest Friend",
-    "hash": "6b1f5b7358da"
+    "hash": "6fccd6610b05"
   },
   "wheel-0085": {
     "type": "wheel",
     "name": "Memory Syndrome",
-    "hash": "23b5207f6c50"
+    "hash": "0d114d0338cc"
   },
   "wheel-0086": {
     "type": "wheel",
@@ -742,7 +742,7 @@
   "wheel-0087": {
     "type": "wheel",
     "name": "Critical Point",
-    "hash": "114b3e5e5c22"
+    "hash": "a889772d9d9f"
   },
   "wheel-0088": {
     "type": "wheel",
@@ -782,22 +782,22 @@
   "wheel-0095": {
     "type": "wheel",
     "name": "Man in the Mirror",
-    "hash": "193b1b792ba9"
+    "hash": "4101a5095657"
   },
   "wheel-0096": {
     "type": "wheel",
     "name": "Silver Cod's Determination",
-    "hash": "e27fc230ddf4"
+    "hash": "d1b25cc7039c"
   },
   "wheel-0097": {
     "type": "wheel",
     "name": "Til the Snow Melts",
-    "hash": "388329ba8a96"
+    "hash": "aeddb4fa55d7"
   },
   "wheel-0098": {
     "type": "wheel",
     "name": "Deep Sea's Call",
-    "hash": "de4a195c2224"
+    "hash": "5a694c287d54"
   },
   "wheel-0099": {
     "type": "wheel",
@@ -807,7 +807,7 @@
   "wheel-0100": {
     "type": "wheel",
     "name": "Poetic Bygone Days",
-    "hash": "d03f2d30ac28"
+    "hash": "899dbda072cb"
   },
   "wheel-0101": {
     "type": "wheel",
@@ -817,17 +817,17 @@
   "wheel-0102": {
     "type": "wheel",
     "name": "Slumber Beneath the Glacier",
-    "hash": "844016b3ba45"
+    "hash": "b02d841874aa"
   },
   "wheel-0103": {
     "type": "wheel",
     "name": "Fate Roulette",
-    "hash": "c901fabebfef"
+    "hash": "f18a95a21717"
   },
   "wheel-0104": {
     "type": "wheel",
     "name": "Gateway of Truth",
-    "hash": "2f40217ecea4"
+    "hash": "15a14ac51d9b"
   },
   "wheel-0105": {
     "type": "wheel",
@@ -842,7 +842,7 @@
   "wheel-0107": {
     "type": "wheel",
     "name": "Blue Stone Throne",
-    "hash": "233ab50491c8"
+    "hash": "814690ead8f7"
   },
   "wheel-0109": {
     "type": "wheel",
@@ -887,7 +887,7 @@
   "wheel-0117": {
     "type": "wheel",
     "name": "Light of Intellect",
-    "hash": "8080ccb5adb4"
+    "hash": "910cd0890419"
   },
   "wheel-0118": {
     "type": "wheel",
@@ -917,12 +917,12 @@
   "wheel-0123": {
     "type": "wheel",
     "name": "Dusk and Dawn",
-    "hash": "7e97ba9937f8"
+    "hash": "6861ea2eff38"
   },
   "wheel-0124": {
     "type": "wheel",
     "name": "Heart of Silver",
-    "hash": "20429789e382"
+    "hash": "55ba9e86bebf"
   },
   "wheel-0125": {
     "type": "wheel",
@@ -932,7 +932,7 @@
   "wheel-0126": {
     "type": "wheel",
     "name": "We Will Meet Again",
-    "hash": "3a65aca4f42c"
+    "hash": "30a864b9d9c2"
   },
   "wheel-0128": {
     "type": "wheel",
@@ -967,17 +967,17 @@
   "wheel-0165": {
     "type": "wheel",
     "name": "Sakura Reveries",
-    "hash": "4a8401c91c1c"
+    "hash": "9afd1584f4f8"
   },
   "wheel-0166": {
     "type": "wheel",
     "name": "To the Stars",
-    "hash": "f385b20281c4"
+    "hash": "dbab8799cbba"
   },
   "wheel-0167": {
     "type": "wheel",
     "name": "Fragrant Morphogenesis",
-    "hash": "2c8b2a155b7c"
+    "hash": "33c70b1369d6"
   },
   "wheel-0168": {
     "type": "wheel",
@@ -987,7 +987,7 @@
   "wheel-0169": {
     "type": "wheel",
     "name": "The Errant Compass",
-    "hash": "419af05b0e3c"
+    "hash": "bd8c94b90712"
   },
   "wheel-0170": {
     "type": "wheel",
@@ -997,12 +997,12 @@
   "wheel-0171": {
     "type": "wheel",
     "name": "Living Cage",
-    "hash": "e1aa04329bc4"
+    "hash": "386f204c46a2"
   },
   "wheel-0172": {
     "type": "wheel",
     "name": "Cetus Occasus",
-    "hash": "d58fe5a0279f"
+    "hash": "53d65f43bbea"
   },
   "wheel-0173": {
     "type": "wheel",
@@ -1012,7 +1012,7 @@
   "wheel-0174": {
     "type": "wheel",
     "name": "Falling Upward",
-    "hash": "5d0e424dad4d"
+    "hash": "4f7e85a1b831"
   },
   "wheel-0175": {
     "type": "wheel",
@@ -1027,7 +1027,7 @@
   "wheel-0177": {
     "type": "wheel",
     "name": "Soul Synchronization",
-    "hash": "6f7c041cf63f"
+    "hash": "598dcfffc635"
   },
   "wheel-0178": {
     "type": "wheel",
@@ -1042,32 +1042,32 @@
   "wheel-0180": {
     "type": "wheel",
     "name": "Darker than Darkness",
-    "hash": "c06cc61d5a4f"
+    "hash": "898cd0d2a448"
   },
   "wheel-0181": {
     "type": "wheel",
     "name": "The Seer's Riddle",
-    "hash": "e9c4cf3b4088"
+    "hash": "cee9304f0d80"
   },
   "wheel-0182": {
     "type": "wheel",
     "name": "She and Her Tree Hole",
-    "hash": "1fd3829537e0"
+    "hash": "6c298e34bc76"
   },
   "wheel-0183": {
     "type": "wheel",
     "name": "Imago's Clinic",
-    "hash": "55790ad49552"
+    "hash": "f26d1283cd52"
   },
   "wheel-0184": {
     "type": "wheel",
     "name": "Next Time It Rains",
-    "hash": "ac955bba29fc"
+    "hash": "d806269d00e8"
   },
   "wheel-0185": {
     "type": "wheel",
     "name": "A Sleepless Wish",
-    "hash": "84cff7965a8a"
+    "hash": "63cce3bf3f0a"
   },
   "wheel-0186": {
     "type": "wheel",
@@ -1077,7 +1077,7 @@
   "wheel-0187": {
     "type": "wheel",
     "name": "A Shore Unreached",
-    "hash": "37bf99ac830e"
+    "hash": "4d8a42b2a941"
   },
   "covenant-0001": {
     "type": "covenant",
@@ -1277,7 +1277,7 @@
   "posse-0016": {
     "type": "posse",
     "name": "Gateway of Retrospection",
-    "hash": "65b7303101b2"
+    "hash": "e25601771279"
   },
   "posse-0017": {
     "type": "posse",
@@ -1407,7 +1407,7 @@
   "posse-0042": {
     "type": "posse",
     "name": "Void Hues",
-    "hash": "65752f0bfabc"
+    "hash": "aca5f8130f86"
   },
   "posse-0043": {
     "type": "posse",
@@ -1422,7 +1422,7 @@
   "posse-0045": {
     "type": "posse",
     "name": "Reunion's Wish",
-    "hash": "f023bdb918b8"
+    "hash": "43549cbe21c9"
   },
   "posse-0046": {
     "type": "posse",
@@ -1527,7 +1527,7 @@
   "overlay.global.abyss": {
     "type": "keyword",
     "name": "Abyss",
-    "hash": "54b153dc8011"
+    "hash": "0c3219961cf2"
   },
   "overlay.global.abyssal-energy": {
     "type": "keyword",
@@ -1537,7 +1537,7 @@
   "overlay.global.aequor": {
     "type": "keyword",
     "name": "Aequor",
-    "hash": "b5e94ed37a21"
+    "hash": "0fc4b3091bad"
   },
   "overlay.global.aftershock": {
     "type": "keyword",
@@ -1572,12 +1572,12 @@
   "overlay.global.ashen-ruins": {
     "type": "keyword",
     "name": "Ashen Ruins",
-    "hash": "74ab5a090da3"
+    "hash": "7747146e5155"
   },
   "overlay.global.astral-reign": {
     "type": "keyword",
     "name": "Astral Reign",
-    "hash": "1d34a05401e1"
+    "hash": "6b05737997e6"
   },
   "overlay.global.barrier": {
     "type": "keyword",
@@ -1637,12 +1637,12 @@
   "overlay.global.caro": {
     "type": "keyword",
     "name": "Caro",
-    "hash": "e9e51cddbf27"
+    "hash": "ecfde1a28661"
   },
   "overlay.global.chaos": {
     "type": "keyword",
     "name": "Chaos",
-    "hash": "806dac4e3959"
+    "hash": "ddb821126c4d"
   },
   "overlay.global.charge-unto-glory": {
     "type": "keyword",
@@ -1669,6 +1669,11 @@
     "name": "Counter",
     "hash": "f9299fccd92a"
   },
+  "overlay.global.cradle": {
+    "type": "keyword",
+    "name": "Cradle",
+    "hash": "a298a4098424"
+  },
   "overlay.global.crimson-frenzy": {
     "type": "keyword",
     "name": "Crimson Frenzy",
@@ -1684,6 +1689,11 @@
     "name": "Crumble",
     "hash": "6685a4eeb125"
   },
+  "overlay.global.d-mark": {
+    "type": "keyword",
+    "name": "D-Mark",
+    "hash": "49b19b16b88e"
+  },
   "overlay.global.death-resistance": {
     "type": "keyword",
     "name": "Death Resistance",
@@ -1692,7 +1702,7 @@
   "overlay.global.delayed-sacrifice": {
     "type": "keyword",
     "name": "Delayed Sacrifice",
-    "hash": "6314a48d862b"
+    "hash": "26379f108ad0"
   },
   "overlay.global.destroy": {
     "type": "keyword",
@@ -1707,7 +1717,7 @@
   "overlay.global.diagnosis": {
     "type": "keyword",
     "name": "Diagnosis",
-    "hash": "81c203ca8ea9"
+    "hash": "0faccc2e164f"
   },
   "overlay.global.diagnostic-records": {
     "type": "keyword",
@@ -1727,7 +1737,7 @@
   "overlay.global.echo": {
     "type": "keyword",
     "name": "Echo",
-    "hash": "b6c4bd0e6c89"
+    "hash": "59e7b0396655"
   },
   "overlay.global.pallid-egg-elation": {
     "type": "keyword",
@@ -1744,6 +1754,11 @@
     "name": "Embryo Fusion Double",
     "hash": "33a300220f7f"
   },
+  "overlay.global.emergency-gnosis": {
+    "type": "keyword",
+    "name": "Emergency Gnosis",
+    "hash": "408e1b0a9f82"
+  },
   "overlay.global.enhance": {
     "type": "keyword",
     "name": "Enhance",
@@ -1758,6 +1773,11 @@
     "type": "keyword",
     "name": "Exhaust",
     "hash": "5d17e816ae86"
+  },
+  "overlay.global.faded-bones": {
+    "type": "keyword",
+    "name": "Faded Bones",
+    "hash": "b511ca4a6534"
   },
   "overlay.global.fainted": {
     "type": "keyword",
@@ -1809,15 +1829,30 @@
     "name": "Fullness",
     "hash": "5fb38057c81f"
   },
+  "overlay.global.gaze": {
+    "type": "keyword",
+    "name": "Gaze",
+    "hash": "310a8f292b02"
+  },
   "overlay.global.gnosis-rouse": {
     "type": "keyword",
     "name": "Gnosis Rouse",
     "hash": "fc796e2394c6"
   },
+  "overlay.global.horla-ink": {
+    "type": "keyword",
+    "name": "Horla's Ink",
+    "hash": "c7019d71bf5c"
+  },
   "overlay.global.gauntward-hunt": {
     "type": "keyword",
     "name": "Hunt",
     "hash": "0c44b5c6494a"
+  },
+  "overlay.global.icefields": {
+    "type": "keyword",
+    "name": "Icefields",
+    "hash": "f2d2a1d35cc2"
   },
   "overlay.global.infinite-devour": {
     "type": "keyword",
@@ -1869,6 +1904,11 @@
     "name": "Moored Off",
     "hash": "f782b66f22a8"
   },
+  "overlay.global.orison": {
+    "type": "keyword",
+    "name": "Orison",
+    "hash": "e51a349bdc5f"
+  },
   "overlay.global.over-exalt": {
     "type": "keyword",
     "name": "Over-Exalt",
@@ -1892,7 +1932,7 @@
   "overlay.global.pierce-dmg": {
     "type": "keyword",
     "name": "Pierce DMG",
-    "hash": "65317603be44"
+    "hash": "e713222da2e4"
   },
   "overlay.global.pistoles-de-marie": {
     "type": "keyword",
@@ -2019,6 +2059,11 @@
     "name": "Singularity: Ultra",
     "hash": "872352279868"
   },
+  "overlay.global.snow-stacks": {
+    "type": "keyword",
+    "name": "Snow Stacks",
+    "hash": "f7443d38fda4"
+  },
   "overlay.global.sprint": {
     "type": "keyword",
     "name": "Sprint",
@@ -2059,6 +2104,11 @@
     "name": "Surging Tides",
     "hash": "b469d2989abd"
   },
+  "overlay.global.symptom-card-type": {
+    "type": "keyword",
+    "name": "Symptom Card Type",
+    "hash": "d3f9187ce78f"
+  },
   "overlay.global.team-unique": {
     "type": "keyword",
     "name": "Team Unique",
@@ -2092,12 +2142,12 @@
   "overlay.global.tranquil-sea": {
     "type": "keyword",
     "name": "Tranquil Sea",
-    "hash": "7f5574affce6"
+    "hash": "e8c9d1d0b63f"
   },
   "overlay.global.transcendence": {
     "type": "keyword",
     "name": "Transcendence",
-    "hash": "b3aa8c7fa0eb"
+    "hash": "b86f0167b37a"
   },
   "overlay.global.turn-unique": {
     "type": "keyword",
@@ -2107,7 +2157,7 @@
   "overlay.global.ultra": {
     "type": "keyword",
     "name": "Ultra",
-    "hash": "2c11b1af4944"
+    "hash": "2356011f0910"
   },
   "overlay.global.ultra-mastery": {
     "type": "keyword",
@@ -2124,6 +2174,11 @@
     "name": "Ultra Space",
     "hash": "e140142d68a4"
   },
+  "overlay.global.undying-reign": {
+    "type": "keyword",
+    "name": "Undying Reign",
+    "hash": "999772c4dd88"
+  },
   "overlay.global.unyielding-heart": {
     "type": "keyword",
     "name": "Unyielding Heart",
@@ -2132,7 +2187,7 @@
   "overlay.global.usable-x-times": {
     "type": "keyword",
     "name": "Usable X times",
-    "hash": "c301a02a65c0"
+    "hash": "9d8a7b300fd6"
   },
   "overlay.global.vision": {
     "type": "keyword",
@@ -2167,6 +2222,6 @@
   "timeline": {
     "type": "timeline",
     "name": "Banners and events",
-    "hash": "92a615bc655e"
+    "hash": "f0628d44f59b"
   }
 }

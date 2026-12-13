@@ -300,7 +300,6 @@
     "availability": "LIMITED_FADED_LEGACY",
     "source": "Faded Legacy signature Wheel; featured in certain limited Wheel banners. Also included in the permanent Wheel summon pool.",
     "tags": [
-      "draw",
       "hand-limit",
       "crit-dmg"
     ],
@@ -501,7 +500,7 @@
       "mini": "assets/game/wheels/wheel-0010-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: At battle start, gain {Counter} equal to [StateArg1]% of the wielder's DEF. After triggering {Death Resistance}, gain up to 2 stacks of \"Cradle\" in total: Shield gained from and HP recovered by all allies +[StateArg2]%, remove 1 stack at turn end. If the current Realm is {Caro}, after triggering {Death Resistance}, {Embryo Fusion} +[Blood:StateArg3].",
+      "template": "{Team Unique}: At battle start, gain {Counter} equal to [StateArg1]% of the wielder's DEF. After triggering {Death Resistance}, gain up to 2 stacks of {Cradle} in total: Shield gained from and HP recovered by all allies +[StateArg2]%, remove 1 stack at turn end. If the current Realm is {Caro}, after triggering {Death Resistance}, {Embryo Fusion} +[Blood:StateArg3].",
       "args": {
         "StateArg1": {
           "kind": "scaling",
@@ -981,7 +980,7 @@
       "mini": "assets/game/wheels/wheel-0020-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: The Base DMG of the wielder's Exalt +[StateArg1]%.\nAt the start of investigation, the wielder gains \"Scholar Persona\". After the wielder Exalts, they switch between Scholar and Jester Personas.\nScholar: The wielder gains [StateArg2] Aliemus at the end of each turn.\nJester: The wielder's Crit. Rate & Crit. DMG +[StateArg3]% at the end of each turn.",
+      "template": "{Team Unique}: The Base DMG of the wielder's Exalt +[StateArg1]%.\nAt the start of investigation, the wielder gains {Scholar Persona}. After the wielder Exalts, they switch between Scholar and Jester Personas.\n{overlay:overlay.24.scholar-persona|Scholar}: The wielder gains [StateArg2] Aliemus at the end of each turn.\n{overlay:overlay.24.jester-persona|Jester}: The wielder's Crit. Rate & Crit. DMG +[StateArg3]% at the end of each turn.",
       "args": {
         "StateArg1": {
           "kind": "fixed",
@@ -1030,7 +1029,7 @@
       "mini": "assets/game/wheels/wheel-0021-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: The wielder's Shield Generation +[StateArg1]%. At turn start, {Retain} [StateArg2]% of unbroken Shield, up to [StateArg3]% of Max HP.",
+      "template": "{Team Unique}: The wielder's Shield Generation +[StateArg1]%. At turn start, retain [StateArg2]% of unbroken Shield, up to [StateArg3]% of Max HP.",
       "args": {
         "StateArg1": {
           "kind": "scaling",
@@ -1353,7 +1352,9 @@
       "shield",
       "hand-limit",
       "keyflare",
-      "aliemus"
+      "aliemus",
+      "crit-rate",
+      "crit-dmg"
     ],
     "ownerAwakenerId": "awakener-0047",
     "lineupToken": "xV",
@@ -1820,8 +1821,7 @@
     "availability": "PERMANENT",
     "source": "Included in the permanent Wheel summon pool.",
     "tags": [
-      "arithmetica",
-      "draw"
+      "arithmetica"
     ],
     "ownerAwakenerId": "awakener-0025",
     "lineupToken": "2",
@@ -1866,6 +1866,7 @@
     "availability": "WELFARE",
     "source": "Available from the D-Jewel exchange shop.",
     "tags": [
+      "alert",
       "str-up",
       "shield",
       "strike",
@@ -2201,7 +2202,7 @@
       "mini": "assets/game/wheels/wheel-0043-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: After unleashing a Posse, the wielder's Crit. Rate is temporarily+[StateArg1]%.",
+      "template": "{Team Unique}: After unleashing a Posse, the wielder's Crit. Rate is temporarily +[StateArg1]%.",
       "args": {
         "StateArg1": {
           "kind": "scaling",
@@ -2235,7 +2236,7 @@
       "mini": "assets/game/wheels/wheel-0044-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: After resetting stock at \"D-Mark\" and {Ashen Ruins}, the wielder gains [StateArg1] Aliemus.",
+      "template": "{Team Unique}: After resetting stock at {D-Mark} and {Ashen Ruins}, the wielder gains [StateArg1] Aliemus.",
       "args": {
         "StateArg1": {
           "kind": "scaling",
@@ -2265,7 +2266,7 @@
       "mini": "assets/game/wheels/wheel-0045-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: Your first purchase of an \"Orison\" in the \"D-Mark\" store or your first purchase of a discounted item in the {Ashen Ruins} has a [StateArg1]% chance to cost 0 Black Sigils. This can trigger only once per Exploration.",
+      "template": "{Team Unique}: Your first purchase of an {Orison} in the {D-Mark} store or your first purchase of a discounted item in the {Ashen Ruins} has a [StateArg1]% chance to cost 0 Black Sigils. This can trigger only once per Exploration.",
       "args": {
         "StateArg1": {
           "kind": "scaling",
@@ -2300,7 +2301,7 @@
       "mini": "assets/game/wheels/wheel-0046-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: At the start of exploration, add 1 card {5: Countdown} to the deck. {5: Countdown}: Draw 1 card after played, shuffle the next {Countdown} into the Discard Pile, {Destroy}. {0: Countdown}: Draw 3 cards, gain 3 Arithmetica, and have a [StateArg1]% chance to shuffle {5: Countdown} into the Discard Pile, {Retain}, {Destroy}.",
+      "template": "{Team Unique}: At the start of exploration, add 1 card {5: Countdown} to the deck. {5: Countdown}: Draw 1 card after this card is played, shuffle the next {Countdown} into the Discard Pile, {Destroy}. {0: Countdown}: Draw 3 cards, gain 3 Arithmetica, and have a [StateArg1]% chance to shuffle {5: Countdown} into the Discard Pile, {Retain}, {Destroy}.",
       "args": {
         "StateArg1": {
           "kind": "scaling",
@@ -2670,7 +2671,7 @@
       "mini": "assets/game/wheels/wheel-0054-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: After playing a card, the wielder gains 1 Aliemus. At turn start, gain {STR} equal to [StateArg1]% of the wielder's ATK. In the {Aequor Realm}, also gain the same amount of {Tentacle DMG}.",
+      "template": "{Team Unique}: Each time the wielder plays a card, they gain 1 Aliemus. At turn start, gain {STR} equal to [StateArg1]% of the wielder's ATK. In the {Aequor Realm}, also gain the same amount of {Tentacle DMG}.",
       "args": {
         "StateArg1": {
           "kind": "scaling",
@@ -2753,6 +2754,7 @@
     "tags": [
       "poison",
       "aliemus",
+      "tentacles",
       "crit-dmg"
     ],
     "ownerAwakenerId": "awakener-0032",
@@ -2762,7 +2764,7 @@
       "mini": "assets/game/wheels/wheel-0056-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: The wielder's Aliemus Generation +[StateArg1]%, and {Poison} Infliction +[StateArg2]%.\nAfter the wielder deals Active DMG, all Awakeners gain Temporary Crit. DMG equal to [StateArg3]% of the wielder's Base Crit. DMG， up to 1 time per turn.\nIf the Realm includes {Aequor}, Tentacle Limit +1, and spawn 1 Tentacle at battle start.",
+      "template": "{Team Unique}: The wielder's Aliemus Generation +[StateArg1]%, and {Poison} Infliction +[StateArg2]%.\nAfter the wielder deals Active DMG, all Awakeners gain Temporary Crit. DMG equal to [StateArg3]% of the wielder's Base Crit. DMG, up to 1 time per turn.\nIf the Realm includes {Aequor}, Tentacle Limit +1, and spawn 1 Tentacle at battle start.",
       "args": {
         "StateArg1": {
           "kind": "scaling",
@@ -2862,7 +2864,7 @@
       "mini": "assets/game/wheels/wheel-0058-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: The wielder's HP Recovery +[StateArg1]%.\nWhen the wielder Exalts, recover [StateArg2]% of missing HP at the start of next turn.",
+      "template": "{Team Unique}: The wielder's HP Recovery +[StateArg1]%.\nWhen the wielder Exalts, recover [StateArg2]% of missing HP at the start of the next turn.",
       "args": {
         "StateArg1": {
           "kind": "scaling",
@@ -3017,7 +3019,7 @@
       "mini": "assets/game/wheels/wheel-0061-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: After a normal battle, you can choose to forgo an Orison and increase Max HP by [StateArg1]%. Takes effect up to 2 times. In {Astral Reign}, this effect changes to \"Increases the chance for the wielder's Dimensional Image Relic to appear by 100%.\" In {Astral Reign}, also increase the Origin set count by 1.",
+      "template": "{Team Unique}: After a normal battle, you can choose to forgo an {Orison} and increase Max HP by [StateArg1]%. Takes effect up to 2 times. In {Astral Reign}, this effect changes to \"Increases the chance for the wielder's Dimensional Image Relic to appear by 100%.\" In {Astral Reign}, also increase the Origin set count by 1.",
       "args": {
         "StateArg1": {
           "kind": "scaling",
@@ -3051,7 +3053,7 @@
       "mini": "assets/game/wheels/wheel-0062-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: The number of Relic Slots becomes 3, with one being a Cursed Relic Slot. Purchasing a Cursed Relic grants [StateArg1] {plural:[StateArg1]|Black Sigil|Black Sigils}. In {Astral Reign}, this effect changes to \"Increases the chance for the wielder's Dimensional Image Relic to appear by 100%.\" In {Astral Reign}, also increase the Supremacy set count by 1.",
+      "template": "{Team Unique}: In the {D-Mark} store, the number of Relic choices becomes 3, with one being a Cursed Relic. Purchasing a Cursed Relic grants [StateArg1] {plural:[StateArg1]|Black Sigil|Black Sigils}. In {Astral Reign}, this effect changes to \"Increases the chance for the wielder's Dimensional Image Relic to appear by 100%.\"",
       "args": {
         "StateArg1": {
           "kind": "scaling",
@@ -3076,7 +3078,6 @@
     "availability": "PERMANENT",
     "source": "Included in the permanent Wheel summon pool.",
     "tags": [
-      "draw",
       "aliemus"
     ],
     "lineupToken": "xq",
@@ -3115,7 +3116,7 @@
       "mini": "assets/game/wheels/wheel-0064-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: D-Mark Store refresh attempts +1, refresh cost reduced by [StateArg1] {plural:[StateArg1]|Black Sigil|Black Sigils}. In {Astral Reign}, this effect changes to \"Increases the chance for the wielder's Dimensional Image Relic to appear by 100%.\" In {Astral Reign}, also increase the Dominion set count by 1.",
+      "template": "{Team Unique}: {D-Mark} Store refresh attempts +1, refresh cost reduced by [StateArg1] {plural:[StateArg1]|Black Sigil|Black Sigils}. In {Astral Reign}, this effect changes to \"Increases the chance for the wielder's Dimensional Image Relic to appear by 100%.\" In {Astral Reign}, also increase the Dominion set count by 1.",
       "args": {
         "StateArg1": {
           "kind": "scaling",
@@ -3145,7 +3146,7 @@
       "mini": "assets/game/wheels/wheel-0065-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: Reduce the cost of {Rouse} Cards in D-Mark Store by [StateArg1] {plural:[StateArg1]|Black Sigil|Black Sigils}. the wielder's {Rouse} Card gains {Innate}. In {Astral Reign}, this effect changes to \"Increases the chance for the wielder's Dimensional Image Relic to appear by 100%.\" In {Astral Reign}, also increase the Execution set count by 1.",
+      "template": "{Team Unique}: Reduce the cost of {Rouse} Cards in {D-Mark} Store by [StateArg1] {plural:[StateArg1]|Black Sigil|Black Sigils}. the wielder's {Rouse} Card gains {Innate}. In {Astral Reign}, this effect changes to \"Increases the chance for the wielder's Dimensional Image Relic to appear by 100%.\" In {Astral Reign}, also increase the Execution set count by 1.",
       "args": {
         "StateArg1": {
           "kind": "scaling",
@@ -3213,7 +3214,7 @@
       "mini": "assets/game/wheels/wheel-0067-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: Recover [StateArg1]% of lost HP after walking a new Tile. After using an Emergency Gnosis, increase all Awakeners' Crit. Rate and Crit. DMG by 100%. In {Astral Reign}, this effect changes to \"Increases the chance for the wielder's Dimensional Image Relic to appear by 100%.\" In {Astral Reign}, also increase the Discernment set count by 1.",
+      "template": "{Team Unique}: Recover [StateArg1]% of lost HP after walking a new Tile. After using an {Emergency Gnosis}, increase all Awakeners' Crit. Rate and Crit. DMG by 100%. In {Astral Reign}, this effect changes to \"Increases the chance for the wielder's Dimensional Image Relic to appear by 100%.\" In {Astral Reign}, also increase the Discernment set count by 1.",
       "args": {
         "StateArg1": {
           "kind": "scaling",
@@ -3346,7 +3347,7 @@
       "mini": "assets/game/wheels/wheel-0071-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: Rest Areas provide an additional option: {Destroy} up to 3 Symptom Cards, obtain [StateArg1] {plural:[StateArg1]|Black Sigil|Black Sigils}. In {Astral Reign}, this effect changes to \"Increases the chance for the wielder's Dimensional Image Relic to appear by 100%.\" In {Astral Reign}, also increase the Overflow set count by 1.",
+      "template": "{Team Unique}: Rest Areas provide an additional option: Destroy up to 3 {overlay:overlay.global.symptom-card-type|Symptom Cards}, obtain [StateArg1] {plural:[StateArg1]|Black Sigil|Black Sigils}. In {Astral Reign}, this effect changes to \"Increases the chance for the wielder's Dimensional Image Relic to appear by 100%.\" In {Astral Reign}, also increase the Overflow set count by 1.",
       "args": {
         "StateArg1": {
           "kind": "scaling",
@@ -3379,7 +3380,7 @@
       "mini": "assets/game/wheels/wheel-0072-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: Symptom Cards can be sold for [StateArg1] {plural:[StateArg1]|Black Sigil|Black Sigils}. In {Astral Reign}, this effect changes to \"Increases the chance for the wielder's Dimensional Image Relic to appear by 100%.\". In {Astral Reign}, also increase the Confluence set count by 1.",
+      "template": "{Team Unique}: {overlay:overlay.global.symptom-card-type|Symptom Cards} can be sold for [StateArg1] {plural:[StateArg1]|Black Sigil|Black Sigils}. In {Astral Reign}, this effect changes to \"Increases the chance for the wielder's Dimensional Image Relic to appear by 100%.\". In {Astral Reign}, also increase the Confluence set count by 1.",
       "args": {
         "StateArg1": {
           "kind": "scaling",
@@ -3785,7 +3786,7 @@
       "mini": "assets/game/wheels/wheel-0084-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: After the wielder releases Exalt, all allies' Crit. Rate + [StateArg1]% this turn.",
+      "template": "{Team Unique}: After the wielder releases Exalt, all allies' Crit. Rate +[StateArg1]% this turn.",
       "args": {
         "StateArg1": {
           "kind": "scaling",
@@ -3819,7 +3820,7 @@
       "mini": "assets/game/wheels/wheel-0085-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: After playing a Symptom Card, the wielder gains [StateArg1] Aliemus. This effect triggers up to 2 times per turn. After playing a Command Card, the wielder gains 1 Aliemus.",
+      "template": "{Team Unique}: After playing a {overlay:overlay.global.symptom-card-type|Symptom Card}, the wielder gains [StateArg1] Aliemus. This effect triggers up to 2 times per turn. Each time the wielder plays a Command Card, they gain 1 Aliemus.",
       "args": {
         "StateArg1": {
           "kind": "scaling",
@@ -3886,7 +3887,7 @@
       "mini": "assets/game/wheels/wheel-0087-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: After dealing Active DMG, the wielder's Crit. Rate + [StateArg1]%. After a critical hit, the Crit. Rate gained from this effect is reset.",
+      "template": "{Team Unique}: After dealing Active DMG, the wielder's Crit. Rate +[StateArg1]%. After a critical hit, the Crit. Rate gained from this effect is reset.",
       "args": {
         "StateArg1": {
           "kind": "scaling",
@@ -4230,7 +4231,7 @@
       "mini": "assets/game/wheels/wheel-0095-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: At turn end, the wielder gains [StateArg1] Aliemus. When taking Active and {Tentacle DMG}, gain Shield equal to [StateArg2]% of the DMG at the start of next turn. If the current Realm is {Caro}, gain {Crimson Furnace} equal to [StateArg2]% of the DMG instead. If equipped by Salvador, Affinity gained from successful investigations increases by [StateArg3]%. This Affinity bonus doubles during \"Soul Shepherd\".",
+      "template": "{Team Unique}: At turn end, the wielder gains [StateArg1] Aliemus. When taking Active and {Tentacle DMG}, gain Shield equal to [StateArg2]% of the DMG at the start of the next turn. If the current Realm is {Caro}, gain {Crimson Furnace} equal to [StateArg2]% of the DMG instead. If equipped by Salvador, Affinity gained from successful investigations increases by [StateArg3]%. This Affinity bonus doubles during \"Soul Shepherd\".",
       "args": {
         "StateArg1": {
           "kind": "fixed",
@@ -4280,7 +4281,7 @@
       "mini": "assets/game/wheels/wheel-0096-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: The wielder switches to the Silver Cod Persona after exploration begins. They will switch between the Silver Cod and Cat Personas after using Exalt.\nSilver Cod: Gain [StateArg1] Keyflare after dealing Active DMG. Cat: Gain a Temporary Crit. DMG increase of +[StateArg2]% after dealing Active DMG. These effects share a maximum of 5 triggers per turn. If equipped by 24, Affinity gained from successful investigations increases by [StateArg3]%. This Affinity bonus doubles during \"Manifold Healing\".",
+      "template": "{Team Unique}: The wielder switches to the {Silver Cod Persona} after exploration begins. They will switch between the Silver Cod and Cat Personas after using Exalt.\n{overlay:overlay.24.silver-cod-persona|Silver Cod}: Gain [StateArg1] Keyflare after dealing Active DMG. {overlay:overlay.24.cat-persona|Cat}: Gain a Temporary Crit. DMG increase of +[StateArg2]% after dealing Active DMG. These effects share a maximum of 5 triggers per turn. If equipped by 24, Affinity gained from successful investigations increases by [StateArg3]%. This Affinity bonus doubles during \"Manifold Healing\".",
       "args": {
         "StateArg1": {
           "kind": "scaling",
@@ -4335,7 +4336,7 @@
       "mini": "assets/game/wheels/wheel-0097-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: The wielder's Base DMG +[StateArg1]%. At battle start, the wielder gains 25 stacks of \"Snow\". Playing a card grants 2 Aliemus and removes 1 stack. Once all \"Snow\" stacks are removed, the wielder gains [StateArg2]% Crit. Rate. If equipped by Helot: Catena, Affinity gained from successful investigations increases by [StateArg3]%. This Affinity bonus doubles during {Til the Snow Melts}.",
+      "template": "{Team Unique}: The wielder's Base DMG +[StateArg1]%. At battle start, the wielder gains 25 stacks of {overlay:overlay.global.snow-stacks|Snow}. Each time the wielder plays a card, they gain 2 Aliemus and remove 1 stack. Once all stacks are removed, the wielder gains [StateArg2]% Crit. Rate for the rest of the battle. If equipped by Helot: Catena, Affinity gained from successful investigations increases by [StateArg3]%. This Affinity bonus doubles during \"Til the Snow Melts\".",
       "args": {
         "StateArg1": {
           "kind": "scaling",
@@ -4391,7 +4392,7 @@
       "mini": "assets/game/wheels/wheel-0098-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: After battle start, gain {STR} equal to [StateArg1]% of the wielder's ATK. If the current realm is {Aequor}, also increase {Tentacle DMG} by [StateArg2]% of the wielder's ATK. If equipped by Miryam, Affinity gained from successful investigations increases by [StateArg3]%. This Affinity bonus doubles during {Abyss} Sacrifice.",
+      "template": "{Team Unique}: After battle start, gain {STR} equal to [StateArg1]% of the wielder's ATK. If the current realm is {Aequor}, also increase {Tentacle DMG} by [StateArg2]% of the wielder's ATK. If equipped by Miryam, Affinity gained from successful investigations increases by [StateArg3]%. This Affinity bonus doubles during \"Abyss Sacrifice\".",
       "args": {
         "StateArg1": {
           "kind": "scaling",
@@ -4493,8 +4494,7 @@
     "source": "Event reward Wheel. Also available from the Lightless exchange shop.",
     "tags": [
       "arithmetica",
-      "death-resistance",
-      "draw"
+      "death-resistance"
     ],
     "ownerAwakenerId": "awakener-0024",
     "lineupToken": "xR",
@@ -4587,6 +4587,7 @@
     "tags": [
       "tentacle-dmg",
       "shield",
+      "sacrifice",
       "crit-rate",
       "crit-dmg"
     ],
@@ -4663,7 +4664,7 @@
       "mini": "assets/game/wheels/wheel-0103-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: Increases the wielder's Crit. Rate by [StateArg1]%. Gain [StateArg2] {plural:[StateArg2]|Black Sigil|Black Sigils} upon killing an enemy, up to 3 times during exploration. After 3 triggers, the wielder's Crit. Rate permanently +[StateArg3]% for the rest of the exploration. If equipped by Ryker, Affinity gained from successful investigations increases by [StateArg4]%. This Affinity bonus doubles during \"Detective Handbook\".",
+      "template": "{Team Unique}: Increases the wielder's Crit. Rate by [StateArg1]%. Gain [StateArg2] {plural:[StateArg2]|Black Sigil|Black Sigils} upon killing an enemy, up to 3 times during exploration. After 3 triggers, the wielder's Crit. Rate permanently +[StateArg3]% for the rest of the exploration.\n<Italic:If equipped by Ryker, Affinity gained from investigations increases by [StateArg4]%. This Affinity bonus doubles during the \"Detective Handbook\" event.>",
       "args": {
         "StateArg1": {
           "kind": "scaling",
@@ -4727,7 +4728,7 @@
       "mini": "assets/game/wheels/wheel-0104-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: After the battle begins, gain Keyflare equal to [StateArg1]% of the wielder's Keyflare Regen. After the first time you release a Posse in each battle, this effect triggers again. If equipped by Tawil, Affinity gained from successful investigations increases by [StateArg2]%. This Affinity bonus doubles during {Gateway of All Realms}.",
+      "template": "{Team Unique}: After the battle begins, gain Keyflare equal to [StateArg1]% of the wielder's Keyflare Regen. After the first time you release a Posse in each battle, this effect triggers again. If equipped by Tawil, Affinity gained from successful investigations increases by [StateArg2]%. This Affinity bonus doubles during \"Gateway of All Realms\".",
       "args": {
         "StateArg1": {
           "kind": "scaling",
@@ -4867,7 +4868,7 @@
       "mini": "assets/game/wheels/wheel-0107-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: At battle start, grant the \"Undying Reign\" effect to all Command Cards in the Draw Pile with Arithmetica consumption greater than or equal to 3. This card has the {Retain} effect. After being played, all Awakeners temporarily increase their Crit. Rate by [StateArg1]% and remove \"Undying Reign.\" If the current Realm is {Aequor}, gain 1 Arithmetica after \"Undying Reign\" is removed. If equipped by Tulu, Affinity gained from successful investigations increases by [StateArg2]%. This Affinity bonus doubles during \"The Sovereign's Return\".",
+      "template": "{Team Unique}: At battle start, grant the {Undying Reign} effect to the wielder's Command Cards in the Draw Pile with an original Arithmetica Cost of 3 or more. Those cards gain {Retain}. Playing one removes the effect from that card and grants all Awakeners [StateArg1]% Crit. Rate this turn. If the current Realm is {Aequor}, also gain 1 Arithmetica.\n<Italic:If equipped by Tulu, Affinity gained from investigations increases by [StateArg2]%. This Affinity bonus doubles during \"The Sovereign's Return\".>",
       "args": {
         "StateArg1": {
           "kind": "scaling",
@@ -5302,7 +5303,6 @@
     "availability": "EVENT",
     "source": "Event reward Wheel.",
     "tags": [
-      "draw",
       "strike"
     ],
     "ownerAwakenerId": "awakener-0033",
@@ -5596,7 +5596,7 @@
       "mini": "assets/game/wheels/wheel-0123-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: Gain [StateArg1] Keyflare at turn end. Gain [StateArg2] Keyflare after triggering {Death Resistance}. Using Emergency Gnosis increases Arithmetica Limit by 3 and allows you to draw 3 cards per turn.",
+      "template": "{Team Unique}: Gain [StateArg1] Keyflare at turn end. Gain [StateArg2] Keyflare after triggering {Death Resistance}. Using {Emergency Gnosis} increases Arithmetica Limit by 3 and allows you to draw 3 cards per turn.",
       "args": {
         "StateArg1": {
           "kind": "scaling",
@@ -5640,7 +5640,7 @@
       "mini": "assets/game/wheels/wheel-0124-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: Upon unleashing Posse, gain [StateArg1]% of the wielder's ATK as {STR} and Shield equal to [StateArg2]% of their DEF. Upon using an Emergency Gnosis, all Awakeners gain [StateArg3] Aliemus at turn end.",
+      "template": "{Team Unique}: Upon unleashing Posse, gain [StateArg1]% of the wielder's ATK as {STR} and Shield equal to [StateArg2]% of their DEF. Upon using an {Emergency Gnosis}, all Awakeners gain [StateArg3] Aliemus at turn end.",
       "args": {
         "StateArg1": {
           "kind": "scaling",
@@ -5739,9 +5739,6 @@
     "mainstat": "REALM_MASTERY",
     "availability": "EVENT",
     "source": "Event reward Wheel. Also available from the Sediment exchange shop.",
-    "tags": [
-      "draw"
-    ],
     "lineupToken": "yL",
     "images": {
       "art": "assets/game/wheels/wheel-0126.webp",
@@ -6073,7 +6070,7 @@
       "mini": "assets/game/wheels/wheel-0165-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: After the exploration starts, shuffle 1 {Vernal Message} into the deck: Arithmetica Cost 1, gain [StateArg1] Keyflare, permanently transforms into {Sakura Blossoms} after played: Arithmetica Cost 1, gain [StateArg2] Keyflare, after playing it permanently transforms into {Hanafubuki}: Arithmetica Cost 1, gain [StateArg3] Keyflare, permanently transforms into {Ichigo Ichie} after played: Arithmetica Cost 1, choose 1 from 3 random unlocked Posse to immediately unleash and trigger 2 times, permanently transforms into {Vernal Message} after played. All of these cards have {Retain}.",
+      "template": "{Team Unique}: After the exploration starts, shuffle 1 {Vernal Message} into the deck: Arithmetica Cost 1, gain [StateArg1] Keyflare, permanently transforms into {Sakura Blossoms} after this card is played: Arithmetica Cost 1, gain [StateArg2] Keyflare, after playing it permanently transforms into {Hanafubuki}: Arithmetica Cost 1, gain [StateArg3] Keyflare, permanently transforms into {Ichigo Ichie} after this card is played: Arithmetica Cost 1, choose 1 from 3 random unlocked Posse to immediately unleash and trigger 2 times, permanently transforms into {Vernal Message} after this card is played. All of these cards have {Retain}.",
       "args": {
         "StateArg1": {
           "kind": "scaling",
@@ -6116,7 +6113,6 @@
     "availability": "EVENT",
     "source": "Event reward Wheel. Also available from the Sediment exchange shop.",
     "tags": [
-      "arithmetica",
       "heal",
       "sigil-yield"
     ],
@@ -6153,6 +6149,7 @@
     "source": "Astral Reign signature Wheel; featured in certain limited Wheel banners.",
     "tags": [
       "arithmetica",
+      "corrosion",
       "embryo-fusion"
     ],
     "ownerAwakenerId": "awakener-0057",
@@ -6242,6 +6239,7 @@
     "availability": "EVENT",
     "source": "Event reward Wheel.",
     "tags": [
+      "str-down",
       "crit-dmg"
     ],
     "ownerAwakenerId": "awakener-0058",
@@ -6339,6 +6337,7 @@
     "availability": "LIMITED_ASTRAL_REIGN",
     "source": "Astral Reign signature Wheel; featured in certain limited Wheel banners.",
     "tags": [
+      "str-down",
       "aliemus",
       "crit-dmg"
     ],
@@ -6384,7 +6383,6 @@
     "availability": "LIMITED_ASTRAL_REIGN",
     "source": "Astral Reign signature Wheel; featured in certain limited Wheel banners.",
     "tags": [
-      "aliemus",
       "strike",
       "crit-dmg"
     ],
@@ -6476,6 +6474,10 @@
     "mainstat": "REALM_MASTERY",
     "availability": "EVENT",
     "source": "Event reward Wheel.",
+    "tags": [
+      "corrosion",
+      "aliemus"
+    ],
     "lineupToken": "y5",
     "images": {
       "art": "assets/game/wheels/wheel-0174.webp",
@@ -6619,7 +6621,8 @@
     "source": "Event reward Wheel.",
     "tags": [
       "arithmetica",
-      "heal"
+      "heal",
+      "aliemus"
     ],
     "lineupToken": "y0",
     "images": {
@@ -6627,7 +6630,7 @@
       "mini": "assets/game/wheels/wheel-0177-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: At the start of exploration, add 1 {Soul Synchronization} to your deck.\n{derived:Soul Synchronization} (0 Arithmetica Cost): Gain 1 Arithmetica when played.\n{Retain}: While in hand, this card accumulates Fixed HP Recovery (equal to [StateArg1]% of the wielder's CON) and [StateArg2] Fixed Aliemus per turn. If the wielder takes fatal damage, this card prevents their death, releases all stored HP and Aliemus to them, and is then {Destroyed}.",
+      "template": "{Team Unique}: At the start of exploration, add 1 {derived:Soul Synchronization} to your deck.\n{derived:Soul Synchronization} (0 Arithmetica Cost): Gain 1 Arithmetica when played.\n{Retain}: While in hand, this card accumulates Fixed HP Recovery (equal to [StateArg1]% of the wielder's CON) and [StateArg2] Fixed Aliemus per turn. If the wielder takes fatal damage, this card prevents their death, releases all stored HP and Aliemus to them, and is then {Destroyed}.",
       "args": {
         "StateArg1": {
           "kind": "scaling",
@@ -6774,7 +6777,6 @@
     "availability": "EVENT",
     "source": "Event reward Wheel.",
     "tags": [
-      "draw",
       "aliemus",
       "strike"
     ],
@@ -6819,6 +6821,7 @@
     "source": "Astral Reign signature Wheel; featured in certain limited Wheel banners.",
     "tags": [
       "str-up",
+      "corrosion",
       "heal"
     ],
     "ownerAwakenerId": "awakener-0062",
@@ -6874,6 +6877,7 @@
     "availability": "EVENT",
     "source": "Event reward Wheel.",
     "tags": [
+      "corrosion",
       "heal"
     ],
     "ownerAwakenerId": "awakener-0062",
@@ -6928,6 +6932,9 @@
     "mainstat": "CRIT_RATE",
     "availability": "EVENT",
     "source": "Event reward Wheel.",
+    "tags": [
+      "discover"
+    ],
     "lineupToken": "zf",
     "images": {
       "art": "assets/game/wheels/wheel-0183.webp",
@@ -6968,7 +6975,6 @@
     "availability": "EVENT",
     "source": "Event reward Wheel.",
     "tags": [
-      "draw",
       "sigil-gain"
     ],
     "lineupToken": "zk",
@@ -7002,6 +7008,7 @@
     "availability": "LIMITED_ASTRAL_REIGN",
     "source": "Astral Reign signature Wheel; featured in certain limited Wheel banners.",
     "tags": [
+      "fixed-dmg",
       "arithmetica"
     ],
     "ownerAwakenerId": "awakener-0063",
@@ -7109,6 +7116,7 @@
     "availability": "EVENT",
     "source": "Event reward Wheel.",
     "tags": [
+      "keyflare",
       "crit-dmg"
     ],
     "lineupToken": "zl",

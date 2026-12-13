@@ -15,7 +15,8 @@
     "fixed-dmg",
     "aftershock",
     "dispel",
-    "divine-realm"
+    "divine-realm",
+    "max-hp-dmg"
   ],
   "isDivine": true,
   "lineupToken": "xi",
@@ -265,7 +266,7 @@
       ],
       "cost": "200",
       "desc": {
-        "template": "Dispel {Burn} from all cards in hand. Deal DMG equal to [Arg7]% {Tentacle DMG} Bonus to all enemies, dealing 2× DMG to the enemy with the highest HP. Sacrifice up to 3 additional Permanent Tentacles, each increasing this Exalt's Crit. DMG by +50%.",
+        "template": "Dispel {Burn} from all cards in hand. Deal DMG equal to [Arg7]% {Tentacle DMG} Bonus to all enemies, dealing 2× DMG to the enemy with the highest HP. Sacrifice up to 3 additional Permanent Tentacles, each increasing this Exalt's Crit. DMG by 50%.",
         "args": {
           "Arg7": {
             "kind": "scaling",

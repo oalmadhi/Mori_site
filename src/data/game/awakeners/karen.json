@@ -16,7 +16,6 @@
     "prepare",
     "dispel",
     "arithmetica",
-    "draw",
     "heal",
     "keyflare"
   ],
@@ -255,7 +254,7 @@
         "prepare"
       ],
       "desc": {
-        "template": "Karen gains [Energy:Arg1] Aliemus. {Rouse}: After Karen plays a card, restore [Heal:Arg2] HP and Gain [Energy:Arg3] Aliemus. After playing {derived:Marvelous Cuisine}, inflict [{Poison}:Arg4] {plural:[{Poison}:Arg4]|stack|stacks} of {Poison} on all enemies.",
+        "template": "Karen gains [Energy:Arg1] Aliemus. {Rouse}: After Karen plays a card, restore [Heal:Arg2] HP and gain [Energy:Arg3] Aliemus. After playing {derived:Marvelous Cuisine}, inflict [{Poison}:Arg4] {plural:[{Poison}:Arg4]|stack|stacks} of {Poison} on all enemies.",
         "args": {
           "Arg1": {
             "kind": "scaling",

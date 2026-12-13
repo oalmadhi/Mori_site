@@ -14,7 +14,6 @@
     "steal-str",
     "dispel",
     "arithmetica",
-    "draw",
     "strike"
   ],
   "lineupToken": "o",
@@ -116,7 +115,7 @@
       ],
       "cost": "1",
       "desc": {
-        "template": "Gain [Block:Arg1] Shield. Tinct obtains [Energy:Arg2] Aliemus.",
+        "template": "Gain [Block:Arg1] Shield. Tinct gains [Energy:Arg2] Aliemus.",
         "args": {
           "Arg1": {
             "kind": "scaling",
@@ -282,7 +281,7 @@
       ],
       "cost": "100",
       "desc": {
-        "template": "Obtain [Power:Arg1] {STR}. Temporary Crit. Rate +[Arg2]%. For this battle, Tinct's Strike Base DMG +[Arg3]%. Randomly select 5 cards in hand and reduce their Arithmetica Cost by 1 until the turn ends.",
+        "template": "Obtain [Power:Arg1] {STR}. Temporary Crit. Rate +[Arg2]%. For this battle, Tinct's Strike Base DMG +[Arg3]%. Reduce the Arithmetica Cost of 5 random cards in hand by 1 until turn end.",
         "args": {
           "Arg1": {
             "kind": "scaling",

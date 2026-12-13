@@ -15,9 +15,12 @@
     "str-down",
     "fixed-dmg",
     "prepare",
+    "discover",
     "dispel",
+    "arithmetica",
     "corrosion",
-    "divine-realm"
+    "divine-realm",
+    "keyflare"
   ],
   "isDivine": true,
   "lineupToken": "4",
@@ -198,7 +201,7 @@
       ],
       "cost": "2",
       "desc": {
-        "template": "Deal [FixedDamage:Arg1] {Fixed DMG} to the highest-HP enemy. Inflict {Weakness} for [Arg2] {plural:[Arg2]|turn|turns}.",
+        "template": "Deal [FixedDamage:Arg1] {Fixed DMG} to the highest-HP enemy. Inflict {overlay:overlay.global.weakness|Weakness} for [Arg2] {plural:[Arg2]|turn|turns}.",
         "args": {
           "Arg1": {
             "kind": "scaling",
@@ -621,7 +624,7 @@
       "family": "soulforge_aptitude",
       "maxLevel": 10,
       "desc": {
-        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nCaraboo's Exalt Crit. Rate and Crit. DMG +[Arg3]%. The amount of Max HP bonus provided by {Satiety} stacks +[Arg5]%.\nIn the \"Icefields\" terrain: {Snowy Hex} Arithmetica Cost -1; DMG hit count +1; deal DMG to & inflict {Weakness} on all enemies.",
+        "template": "This talent is only effective in the {Astral Reign} stages.\nThis Awakener's CON, ATK, and DEF +[Arg1]%, and they gain [Arg2] Keyflare upon their first {Rouse}.\nCaraboo's Exalt Crit. Rate and Crit. DMG +[Arg3]%. The amount of Max HP bonus provided by {Satiety} stacks +[Arg5]%.\nIn the {Icefields} terrain: {Snowy Hex} Arithmetica Cost -1; DMG hit count +1; deal DMG to & inflict {overlay:overlay.global.weakness|Weakness} on all enemies.",
         "args": {
           "Arg1": {
             "kind": "linear",

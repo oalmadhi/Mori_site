@@ -13,7 +13,8 @@
     "vulnerable",
     "str-up",
     "pierce-dmg",
-    "dispel"
+    "dispel",
+    "death-resistance"
   ],
   "lineupToken": "C",
   "ingameId": "C03",
@@ -156,7 +157,7 @@
       ],
       "cost": "X",
       "desc": {
-        "template": "Gain [Block:Arg1] Shield X+1 times. For each 1 Arithmetica consumed, Gain [Energy:Arg2] Aliemus.",
+        "template": "Gain [Block:Arg1] Shield X+1 times. For each 1 Arithmetica consumed, gain [Energy:Arg2] Aliemus.",
         "args": {
           "Arg1": {
             "kind": "scaling",

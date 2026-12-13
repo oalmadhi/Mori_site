@@ -238,7 +238,7 @@
         "prepare"
       ],
       "desc": {
-        "template": "Ryker gains [Energy:Arg1] Aliemus. {Rouse}: Gain [Power:Arg2] {STR}. In this battle, Gain a selected {Chaotic Legacy} Relic, or upgrade an already owned {Chaotic Legacy}.",
+        "template": "Ryker gains [Energy:Arg1] Aliemus. {Rouse}: Gain [Power:Arg2] {STR}. In this battle, gain a selected {Chaotic Legacy} Relic, or upgrade an already owned {Chaotic Legacy}.",
         "args": {
           "Arg1": {
             "kind": "scaling",
@@ -277,7 +277,7 @@
       ],
       "cost": "100",
       "desc": {
-        "template": "Deal [Damage:Arg1] DMG to all enemies [Arg5] {plural:[Arg5]|time|times}. Draw [Arg4] ~ [Arg3] {plural:[Arg3]|card|cards} at random; gain [Power:Arg2] {STR} for each card drawn.\n{overlay:Winner Takes All}",
+        "template": "Deal [Damage:Arg1] DMG to all enemies [Arg5] {plural:[Arg5]|time|times}. Draw [Arg4] ~ [Arg3] {plural:[Arg3]|card|cards} at random; gain [Power:Arg2] {overlay:overlay.global.str|STR} for each card drawn.\n{overlay:Winner Takes All}",
         "args": {
           "Arg1": {
             "kind": "scaling",
@@ -375,7 +375,7 @@
         "retain"
       ],
       "desc": {
-        "template": "Roll a [Arg2]-sided die, gain Temporary {STR} equal to the die roll*[Arg1]. If the roll is 4 or higher, Inflict {Weakness} and {Vulnerable} on all enemies for 1 turn. If the roll is 6 or higher, double the gained Temporary {STR} and obtain 1 Arithmetica.",
+        "template": "Roll a [Arg2]-sided die, gain Temporary {STR} equal to the die roll*[Arg1]. If the roll is 4 or higher, inflict {Weakness} and {Vulnerable} on all enemies for 1 turn. If the roll is 6 or higher, double the gained Temporary {STR} and obtain 1 Arithmetica.",
         "args": {
           "Arg1": {
             "kind": "computed",
@@ -518,7 +518,7 @@
       "name": "Honest Return",
       "slot": "E2",
       "desc": {
-        "template": "Obtain 15 Black Sigils at the start of the exploration. For every 1% of Sigil Yield attribute Ryker has, the amount of Black Sigil obtained in this way +1%, and it will also increase the progress of \"Winner Takes All\"."
+        "template": "Obtain 15 Black Sigils at the start of the exploration. For every 1% of Sigil Yield attribute Ryker has, the amount of Black Sigil obtained in this way +1%, and it will also increase the progress of {overlay:overlay.ryker.winner-takes-all|Winner Takes All}."
       }
     },
     {
@@ -552,7 +552,7 @@
       "name": "Certain Gain",
       "type": "mechanic",
       "desc": {
-        "template": "For every 1 point of Black Sigil consumed during exploration, the Base DMG of \"All-In\" +0.5%."
+        "template": "For every 1 point of Black Sigil consumed during exploration, the Base DMG of {skill:skill.ryker.all-in|All-In} +0.5%."
       }
     },
     {

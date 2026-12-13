@@ -14,9 +14,8 @@
     "vulnerable",
     "str-up",
     "str-down",
+    "aftershock",
     "arithmetica",
-    "discard",
-    "draw",
     "keyflare"
   ],
   "lineupToken": "M",

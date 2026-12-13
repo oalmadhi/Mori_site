@@ -118,7 +118,7 @@
       ],
       "cost": "1",
       "desc": {
-        "template": "Gain [Block:Arg1] Shield. Sorel obtains [Energy:Arg3] Aliemus.",
+        "template": "Gain [Block:Arg1] Shield. Sorel gains [Energy:Arg3] Aliemus.",
         "args": {
           "Arg1": {
             "kind": "scaling",

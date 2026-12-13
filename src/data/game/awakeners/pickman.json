@@ -15,6 +15,7 @@
     "str-up",
     "steal-str",
     "discover",
+    "dispel",
     "arithmetica",
     "draw"
   ],
@@ -163,7 +164,7 @@
         "retain"
       ],
       "desc": {
-        "template": "Deal [Damage:Arg1] guaranteed Critical DMG to all enemies [Arg3] {plural:[Arg3]|time|times}, {Stealing} [Arg2] {STR} from the target each time. For each time the {Discover} effect is triggered this turn, this card's Base Arithmetica Cost -1. If {derived:Inspiration!} has been triggered, deal DMG 2 more times.",
+        "template": "Deal [Damage:Arg1] guaranteed Critical DMG to all enemies [Arg3] {plural:[Arg3]|time|times}, {Stealing} [Arg2] {STR} from the target each time. For each {Discover} triggered this turn, this card's Base Arithmetica Cost -1. If {derived:Inspiration!} has been triggered, deal DMG 2 more times.",
         "args": {
           "Arg1": {
             "kind": "scaling",
@@ -242,7 +243,7 @@
         "prepare"
       ],
       "desc": {
-        "template": "Pickman gains [Energy:Arg1] Aliemus. {Rouse}: Gain 1 stack of {Fantasia}. For each stack of {Creativity} Pickman gains, {Embryo Fusion}+ [Arg2].",
+        "template": "Pickman gains [Energy:Arg1] Aliemus. {Rouse}: Gain 1 stack of {Fantasia}. For each stack of {Creativity} Pickman gains, {Embryo Fusion} +[Arg2].",
         "args": {
           "Arg1": {
             "kind": "scaling",
@@ -332,6 +333,183 @@
       "cost": "0",
       "desc": {
         "template": "Consume 1 stack of {Fantasia}, choose all {Discover} effects. Gain 1 stack of {Creativity}."
+      }
+    },
+    {
+      "id": "derived.pickman.painted-bouquet",
+      "name": "Painted \"Bouquet\"",
+      "fromSkillId": "derived.pickman.pickmans-imagery",
+      "family": "imagery",
+      "types": [
+        "imagery"
+      ],
+      "cost": "0",
+      "keywords": [
+        "exhaust"
+      ],
+      "desc": {
+        "template": "Inflict {overlay:overlay.global.weakness|Weakness} on all enemies for [Arg1] {plural:[Arg1]|turn|turns}.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "2"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.pickman.painted-butterfly",
+      "name": "Painted \"Butterfly\"",
+      "fromSkillId": "derived.pickman.pickmans-imagery",
+      "family": "imagery",
+      "types": [
+        "imagery"
+      ],
+      "cost": "0",
+      "keywords": [
+        "exhaust"
+      ],
+      "desc": {
+        "template": "Choose 1 Command Card from the Draw Pile to add to your hand, reducing its Arithmetica Cost by 1."
+      }
+    },
+    {
+      "id": "derived.pickman.painted-cat",
+      "name": "Painted \"Cat\"",
+      "fromSkillId": "derived.pickman.pickmans-imagery",
+      "family": "imagery",
+      "types": [
+        "imagery"
+      ],
+      "cost": "0",
+      "keywords": [
+        "exhaust"
+      ],
+      "desc": {
+        "template": "Inflict [Arg1] {plural:[Arg1]|turn|turns} of {overlay:overlay.global.vulnerable|Vulnerable} on all enemies.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "2"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.pickman.painted-cloud",
+      "name": "Painted \"Cloud\"",
+      "fromSkillId": "derived.pickman.pickmans-imagery",
+      "family": "imagery",
+      "types": [
+        "imagery"
+      ],
+      "cost": "0",
+      "keywords": [
+        "exhaust"
+      ],
+      "desc": {
+        "template": "Gain [Arg1] Keyflare.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "500"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.pickman.painted-spring",
+      "name": "Painted \"Spring\"",
+      "fromSkillId": "derived.pickman.pickmans-imagery",
+      "family": "imagery",
+      "types": [
+        "imagery"
+      ],
+      "cost": "0",
+      "keywords": [
+        "exhaust"
+      ],
+      "desc": {
+        "template": "All Awakeners gain [Arg1] Aliemus.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "10"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.pickman.painted-stars",
+      "name": "Painted \"Stars\"",
+      "fromSkillId": "derived.pickman.pickmans-imagery",
+      "family": "imagery",
+      "types": [
+        "imagery"
+      ],
+      "cost": "0",
+      "keywords": [
+        "exhaust"
+      ],
+      "desc": {
+        "template": "Draw [Arg1] {plural:[Arg1]|card|cards}.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "3"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.pickman.painted-sun",
+      "name": "Painted \"Sun\"",
+      "fromSkillId": "derived.pickman.pickmans-imagery",
+      "family": "imagery",
+      "types": [
+        "imagery"
+      ],
+      "cost": "0",
+      "keywords": [
+        "exhaust"
+      ],
+      "desc": {
+        "template": "Gain [Arg1] Arithmetica.",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "2"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.pickman.painted-verse",
+      "name": "Painted \"Verse\"",
+      "fromSkillId": "derived.pickman.pickmans-imagery",
+      "family": "imagery",
+      "types": [
+        "imagery"
+      ],
+      "cost": "0",
+      "keywords": [
+        "exhaust"
+      ],
+      "desc": {
+        "template": "Temporary Realm Mastery +[Arg1].",
+        "args": {
+          "Arg1": {
+            "kind": "fixed",
+            "value": "150"
+          }
+        }
+      }
+    },
+    {
+      "id": "derived.pickman.pickmans-imagery",
+      "name": "Pickman's Imagery",
+      "desc": {
+        "template": "{Void Hues} offers 3 random cards when Pickman is on the team. Shuffle 1 into your Draw Pile, or spend 1 stack of {Fantasia} to shuffle in all 3."
       }
     }
   ],
@@ -442,7 +620,7 @@
       "name": "Centered Composition",
       "slot": "E2",
       "desc": {
-        "template": "The Painted {Orisons} are upgraded to {Advanced Orisons}, and the Painted {Silver Relics} are upgraded to {Golden Relics}."
+        "template": "The Painted {overlay:overlay.pickman.painted-orisons|Orisons} are upgraded to {overlay:overlay.pickman.painted-orisons|Advanced Orisons}, and the Painted {Silver Relics} are upgraded to {Golden Relics}."
       }
     },
     {
@@ -493,11 +671,11 @@
     },
     {
       "id": "overlay.pickman.constructed-imagery",
-      "name": "Constructed Imagery",
+      "name": "Created Imagery",
       "type": "mechanic",
       "color": "misc",
       "desc": {
-        "template": "All eight Imagery cards have {Exhaust}.\nSun: Gain 2 Arithmetica.\nStars: Draw 3 cards.\nSpring: All Awakeners gain 10 Aliemus.\nVerse: Gain 150 temporary Realm Mastery.\nButterfly: Add a Command Card of your choice from the Draw Pile to your hand and reduce its Arithmetica cost by 1.\nCloud: Gain 500 Keyflare.\nBouquet: Apply {Weakness} to all enemies for 2 turns.\nCat: Apply {Vulnerable} to all enemies for 2 turns."
+        "template": "All eight {derived:derived.pickman.pickmans-imagery|Imagery} cards have {Exhaust}.\nSun: Gain 2 Arithmetica.\nStars: Draw 3 cards.\nSpring: All Awakeners gain 10 Aliemus.\nVerse: Gain 150 temporary Realm Mastery.\nButterfly: Add a Command Card of your choice from the Draw Pile to your hand and reduce its Arithmetica cost by 1.\nCloud: Gain 500 Keyflare.\nBouquet: Apply {overlay:overlay.global.weakness|Weakness} to all enemies for 2 turns.\nCat: Apply {overlay:overlay.global.vulnerable|Vulnerable} to all enemies for 2 turns."
       }
     },
     {
