@@ -1,56 +1,6 @@
 {
   "banners": [
     {
-      "id": "triune-verdant-261005",
-      "title": "Triune Verdant",
-      "type": "rerun",
-      "description": "Three rerun banners featuring Castor, Miryam and Xu.",
-      "start": "2026-10-05T01:00:00.000Z",
-      "end": "2026-11-02T01:00:00.000Z",
-      "rateUps": [
-        {
-          "kind": "awakener",
-          "title": "Obsidian Wings",
-          "name": "Castor"
-        },
-        {
-          "kind": "awakener",
-          "title": "Abyssal Descent",
-          "name": "Miryam"
-        },
-        {
-          "kind": "awakener",
-          "title": "Nocturnal Rapture",
-          "name": "Xu"
-        }
-      ]
-    },
-    {
-      "id": "sylvan-omen-261005",
-      "title": "Sylvan Omen",
-      "type": "rerun",
-      "description": "Three rerun banners featuring the Wheels Unbearable Freedom, Power of the Pious and Vain Regrets.",
-      "start": "2026-10-05T01:00:00.000Z",
-      "end": "2026-11-02T01:00:00.000Z",
-      "rateUps": [
-        {
-          "kind": "wheel",
-          "title": "The Invictus",
-          "name": "Unbearable Freedom"
-        },
-        {
-          "kind": "wheel",
-          "title": "Celestial Decree",
-          "name": "Power of the Pious"
-        },
-        {
-          "kind": "wheel",
-          "title": "Gaze of Sedition",
-          "name": "Vain Regrets"
-        }
-      ]
-    },
-    {
       "id": "vivian-duo-261019",
       "title": "Indolent Sorceress / Putrefying Irrigation",
       "type": "awaken",
@@ -294,14 +244,6 @@
     }
   ],
   "events": [
-    {
-      "id": "mirrored-prisoner-261005",
-      "title": "Mirrored Prisoner",
-      "category": "gameplay-event",
-      "description": "SR Wheel copies and a limited Castor avatar.\nClear Skybound Spirit and complete achievements. Shop exchanges and achievement claims stay open until Nov 9.\nClear Beyond the Skies: Part I for the Derision of Destiny Posse.",
-      "start": "2026-10-05T01:00:00.000Z",
-      "end": "2026-11-02T01:00:00.000Z"
-    },
     {
       "id": "sneaky-witch-261012",
       "title": "Sneaky Witch O'Clock",
