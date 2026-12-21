@@ -642,519 +642,18 @@
       "end": "2026-12-21T00:59:58Z",
       "ruleset": "Astral Reign",
       "realm": "CHAOS"
+    },
+    {
+      "id": "dzone-0076",
+      "period": 76,
+      "name": "Dissoluted Abyss",
+      "start": "2026-12-21T01:00:00Z",
+      "end": "2027-01-04T00:59:58Z",
+      "ruleset": "Astral Reign",
+      "realm": "CARO"
     }
   ],
   "details": [
-    {
-      "id": "dzone-0073",
-      "zones": [
-        {
-          "name": "Zone 1",
-          "startingRelics": [
-            "Filigree Agate",
-            "Ultra Ring"
-          ],
-          "enemyCount": 8,
-          "threats": [
-            "C",
-            "B",
-            "A",
-            "S",
-            "SS",
-            "SSS",
-            "▼"
-          ],
-          "bosses": [
-            {
-              "name": "Immaculate Compassion",
-              "badge": "Boss",
-              "traits": [
-                "Dominion",
-                "Lightbearers"
-              ],
-              "hpByThreat": [
-                {
-                  "level": 41,
-                  "hp": 39370,
-                  "hpBars": 1
-                },
-                {
-                  "level": 55,
-                  "hp": 125183,
-                  "hpBars": 1
-                },
-                {
-                  "level": 65,
-                  "hp": 331394,
-                  "hpBars": 1
-                },
-                {
-                  "level": 75,
-                  "hp": 891233,
-                  "hpBars": 1
-                },
-                {
-                  "level": 85,
-                  "hp": 2179400,
-                  "hpBars": 1
-                },
-                {
-                  "level": 94,
-                  "hp": 5124055,
-                  "hpBars": 1
-                },
-                {
-                  "level": 99,
-                  "hp": 11595997,
-                  "hpBars": 1
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Zone 2",
-          "startingRelics": [
-            "Eerie Hook",
-            "Ultra Ring"
-          ],
-          "enemyCount": 13,
-          "threats": [
-            "C",
-            "B",
-            "A",
-            "S",
-            "SS",
-            "SSS",
-            "▼"
-          ],
-          "bosses": [
-            {
-              "name": "\"Blade of Utopia\"",
-              "badge": "Boss",
-              "traits": [
-                "Dominion",
-                "Awakener"
-              ],
-              "hpByThreat": [
-                {
-                  "level": 44,
-                  "hp": 27644,
-                  "hpBars": 2
-                },
-                {
-                  "level": 57,
-                  "hp": 77881,
-                  "hpBars": 2
-                },
-                {
-                  "level": 67,
-                  "hp": 195457,
-                  "hpBars": 2
-                },
-                {
-                  "level": 77,
-                  "hp": 502765,
-                  "hpBars": 2
-                },
-                {
-                  "level": 87,
-                  "hp": 1210779,
-                  "hpBars": 2
-                },
-                {
-                  "level": 95,
-                  "hp": 3066826,
-                  "hpBars": 2
-                },
-                {
-                  "level": 100,
-                  "hp": 7606530,
-                  "hpBars": 2
-                }
-              ]
-            },
-            {
-              "name": "\"Neferure\"",
-              "badge": "Elite",
-              "traits": [
-                "Kynde",
-                "Beast"
-              ],
-              "hpByThreat": [
-                {
-                  "level": 43,
-                  "hp": 7562,
-                  "hpBars": 2
-                },
-                {
-                  "level": 56,
-                  "hp": 20884,
-                  "hpBars": 2
-                },
-                {
-                  "level": 66,
-                  "hp": 50251,
-                  "hpBars": 2
-                },
-                {
-                  "level": 76,
-                  "hp": 127080,
-                  "hpBars": 2
-                },
-                {
-                  "level": 86,
-                  "hp": 310391,
-                  "hpBars": 2
-                },
-                {
-                  "level": 94,
-                  "hp": 735055,
-                  "hpBars": 2
-                },
-                {
-                  "level": 99,
-                  "hp": 1706808,
-                  "hpBars": 2
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Zone 3",
-          "startingRelics": [
-            "Ultra Ring",
-            "Doctor's Case"
-          ],
-          "enemyCount": 1,
-          "threats": [
-            "C",
-            "B",
-            "A",
-            "S",
-            "SS",
-            "SSS",
-            "▼"
-          ],
-          "bosses": [
-            {
-              "name": "\"Iron Pickaxe\" Lucen",
-              "badge": "Boss",
-              "traits": [
-                "Dominion",
-                "Humanoid"
-              ],
-              "hpByThreat": [
-                {
-                  "level": 47,
-                  "hp": 32131,
-                  "hpBars": 1
-                },
-                {
-                  "level": 59,
-                  "hp": 103855,
-                  "hpBars": 1
-                },
-                {
-                  "level": 69,
-                  "hp": 275142,
-                  "hpBars": 1
-                },
-                {
-                  "level": 79,
-                  "hp": 719039,
-                  "hpBars": 1
-                },
-                {
-                  "level": 89,
-                  "hp": 1785285,
-                  "hpBars": 1
-                },
-                {
-                  "level": 96,
-                  "hp": 4134445,
-                  "hpBars": 1
-                },
-                {
-                  "level": 101,
-                  "hp": 9367037,
-                  "hpBars": 1
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Zone 4",
-          "startingRelics": [
-            "Malignant Child",
-            "Ultra Ring"
-          ],
-          "enemyCount": 4,
-          "threats": [
-            "C",
-            "B",
-            "A",
-            "S",
-            "SS",
-            "SSS",
-            "▼"
-          ],
-          "bosses": [
-            {
-              "name": "\"Fatebound\"",
-              "badge": "Boss",
-              "traits": [
-                "Dominion",
-                "Ultra",
-                "Beast",
-                "Humanoid"
-              ],
-              "hpByThreat": [
-                {
-                  "level": 50,
-                  "hp": 64433,
-                  "hpBars": 2
-                },
-                {
-                  "level": 61,
-                  "hp": 182206,
-                  "hpBars": 2
-                },
-                {
-                  "level": 71,
-                  "hp": 489992,
-                  "hpBars": 2
-                },
-                {
-                  "level": 81,
-                  "hp": 1221705,
-                  "hpBars": 2
-                },
-                {
-                  "level": 91,
-                  "hp": 2870409,
-                  "hpBars": 2
-                },
-                {
-                  "level": 97,
-                  "hp": 6384014,
-                  "hpBars": 2
-                },
-                {
-                  "level": 102,
-                  "hp": 14426974,
-                  "hpBars": 2
-                }
-              ]
-            },
-            {
-              "name": "Claw of Swift Assault",
-              "badge": "Elite",
-              "traits": [
-                "Kynde",
-                "Beast",
-                "Unknown",
-                "Ultra"
-              ],
-              "hpByThreat": [
-                {
-                  "level": 49,
-                  "hp": 14615,
-                  "hpBars": 1
-                },
-                {
-                  "level": 60,
-                  "hp": 52538,
-                  "hpBars": 1
-                },
-                {
-                  "level": 70,
-                  "hp": 144551,
-                  "hpBars": 1
-                },
-                {
-                  "level": 80,
-                  "hp": 355773,
-                  "hpBars": 1
-                },
-                {
-                  "level": 90,
-                  "hp": 848404,
-                  "hpBars": 1
-                },
-                {
-                  "level": 96,
-                  "hp": 1881578,
-                  "hpBars": 1
-                },
-                {
-                  "level": 101,
-                  "hp": 4260862,
-                  "hpBars": 1
-                }
-              ]
-            },
-            {
-              "name": "Frenzied Wild Dog",
-              "badge": "Elite",
-              "traits": [
-                "Kynde",
-                "Beast"
-              ],
-              "hpByThreat": [
-                {
-                  "level": 49,
-                  "hp": 12968,
-                  "hpBars": 1
-                },
-                {
-                  "level": 60,
-                  "hp": 46616,
-                  "hpBars": 1
-                },
-                {
-                  "level": 70,
-                  "hp": 128259,
-                  "hpBars": 1
-                },
-                {
-                  "level": 80,
-                  "hp": 315675,
-                  "hpBars": 1
-                },
-                {
-                  "level": 90,
-                  "hp": 752784,
-                  "hpBars": 1
-                },
-                {
-                  "level": 96,
-                  "hp": 1680153,
-                  "hpBars": 1
-                },
-                {
-                  "level": 101,
-                  "hp": 3819447,
-                  "hpBars": 1
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "name": "Zone 5",
-          "startingRelics": [
-            "Ritual Dagger",
-            "Ultra Ring"
-          ],
-          "enemyCount": 13,
-          "threats": [
-            "C",
-            "B",
-            "A",
-            "S",
-            "SS",
-            "SSS",
-            "▼"
-          ],
-          "bosses": [
-            {
-              "name": "\"Mareel Glow\"",
-              "badge": "Boss",
-              "traits": [
-                "Dominion",
-                "Awakener",
-                "Aequor"
-              ],
-              "hpByThreat": [
-                {
-                  "level": 53,
-                  "hp": 33041,
-                  "hpBars": 2
-                },
-                {
-                  "level": 63,
-                  "hp": 93009,
-                  "hpBars": 2
-                },
-                {
-                  "level": 73,
-                  "hp": 235469,
-                  "hpBars": 2
-                },
-                {
-                  "level": 83,
-                  "hp": 555361,
-                  "hpBars": 2
-                },
-                {
-                  "level": 93,
-                  "hp": 1292446,
-                  "hpBars": 2
-                },
-                {
-                  "level": 98,
-                  "hp": 3162410,
-                  "hpBars": 2
-                },
-                {
-                  "level": 103,
-                  "hp": 7350006,
-                  "hpBars": 2
-                }
-              ]
-            },
-            {
-              "name": "Frenzied Wild Dog",
-              "badge": "Elite",
-              "traits": [
-                "Kynde",
-                "Beast"
-              ],
-              "hpByThreat": [
-                {
-                  "level": 52,
-                  "hp": 26179,
-                  "hpBars": 1
-                },
-                {
-                  "level": 62,
-                  "hp": 70566,
-                  "hpBars": 1
-                },
-                {
-                  "level": 72,
-                  "hp": 175861,
-                  "hpBars": 1
-                },
-                {
-                  "level": 82,
-                  "hp": 403667,
-                  "hpBars": 1
-                },
-                {
-                  "level": 92,
-                  "hp": 968569,
-                  "hpBars": 1
-                },
-                {
-                  "level": 97,
-                  "hp": 2237357,
-                  "hpBars": 1
-                },
-                {
-                  "level": 102,
-                  "hp": 5077277,
-                  "hpBars": 1
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
     {
       "id": "dzone-0074",
       "zones": [
@@ -2262,6 +1761,559 @@
                 {
                   "level": 102,
                   "hp": 934268,
+                  "hpBars": 1
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dzone-0076",
+      "zones": [
+        {
+          "name": "Zone 1",
+          "startingRelics": [
+            "Mute Jukebox",
+            "Caro Ring"
+          ],
+          "enemyCount": 10,
+          "threats": [
+            "C",
+            "B",
+            "A",
+            "S",
+            "SS",
+            "SSS",
+            "▼"
+          ],
+          "bosses": [
+            {
+              "name": "Twisted Painting",
+              "badge": "Boss",
+              "traits": [
+                "Dominion",
+                "Mutant"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 41,
+                  "hp": 38865,
+                  "hpBars": 1
+                },
+                {
+                  "level": 55,
+                  "hp": 117816,
+                  "hpBars": 1
+                },
+                {
+                  "level": 65,
+                  "hp": 297907,
+                  "hpBars": 1
+                },
+                {
+                  "level": 75,
+                  "hp": 729292,
+                  "hpBars": 1
+                },
+                {
+                  "level": 85,
+                  "hp": 1783583,
+                  "hpBars": 1
+                },
+                {
+                  "level": 94,
+                  "hp": 4223999,
+                  "hpBars": 1
+                },
+                {
+                  "level": 99,
+                  "hp": 9742721,
+                  "hpBars": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Zone 2",
+          "startingRelics": [
+            "Trickster's Hat",
+            "Caro Ring"
+          ],
+          "enemyCount": 11,
+          "threats": [
+            "C",
+            "B",
+            "A",
+            "S",
+            "SS",
+            "SSS",
+            "▼"
+          ],
+          "bosses": [
+            {
+              "name": "\"@2 Blesser\"",
+              "badge": "Boss",
+              "traits": [
+                "Dominion",
+                "Insectoid"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 44,
+                  "hp": 103529,
+                  "hpBars": 3
+                },
+                {
+                  "level": 57,
+                  "hp": 290879,
+                  "hpBars": 3
+                },
+                {
+                  "level": 67,
+                  "hp": 728883,
+                  "hpBars": 3
+                },
+                {
+                  "level": 77,
+                  "hp": 1873908,
+                  "hpBars": 3
+                },
+                {
+                  "level": 87,
+                  "hp": 4512135,
+                  "hpBars": 3
+                },
+                {
+                  "level": 95,
+                  "hp": 10509658,
+                  "hpBars": 3
+                },
+                {
+                  "level": 100,
+                  "hp": 23726697,
+                  "hpBars": 3
+                }
+              ]
+            },
+            {
+              "name": "Transcendent Gaze",
+              "badge": "Elite",
+              "traits": [
+                "Kynde",
+                "Sculptors",
+                "Beast"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 43,
+                  "hp": 17482,
+                  "hpBars": 1
+                },
+                {
+                  "level": 56,
+                  "hp": 48064,
+                  "hpBars": 1
+                },
+                {
+                  "level": 66,
+                  "hp": 115339,
+                  "hpBars": 1
+                },
+                {
+                  "level": 76,
+                  "hp": 291423,
+                  "hpBars": 1
+                },
+                {
+                  "level": 86,
+                  "hp": 711546,
+                  "hpBars": 1
+                },
+                {
+                  "level": 94,
+                  "hp": 1684984,
+                  "hpBars": 1
+                },
+                {
+                  "level": 99,
+                  "hp": 3913020,
+                  "hpBars": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Zone 3",
+          "startingRelics": [
+            "Eerie Hook",
+            "Caro Ring"
+          ],
+          "enemyCount": 3,
+          "threats": [
+            "C",
+            "B",
+            "A",
+            "S",
+            "SS",
+            "SSS",
+            "▼"
+          ],
+          "bosses": [
+            {
+              "name": "Elite Aram Guard",
+              "badge": "Boss",
+              "traits": [
+                "Empty Shell",
+                "Humanoid"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 44,
+                  "hp": 16286,
+                  "hpBars": 1
+                },
+                {
+                  "level": 56,
+                  "hp": 54898,
+                  "hpBars": 1
+                },
+                {
+                  "level": 66,
+                  "hp": 146754,
+                  "hpBars": 1
+                },
+                {
+                  "level": 76,
+                  "hp": 395371,
+                  "hpBars": 1
+                },
+                {
+                  "level": 86,
+                  "hp": 985200,
+                  "hpBars": 1
+                },
+                {
+                  "level": 93,
+                  "hp": 2297651,
+                  "hpBars": 1
+                },
+                {
+                  "level": 98,
+                  "hp": 5242284,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "name": "Aram Guard Captain",
+              "badge": "Boss",
+              "traits": [
+                "Dominion",
+                "Humanoid"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 47,
+                  "hp": 19392,
+                  "hpBars": 1
+                },
+                {
+                  "level": 59,
+                  "hp": 62679,
+                  "hpBars": 1
+                },
+                {
+                  "level": 69,
+                  "hp": 166054,
+                  "hpBars": 1
+                },
+                {
+                  "level": 79,
+                  "hp": 433955,
+                  "hpBars": 1
+                },
+                {
+                  "level": 89,
+                  "hp": 1077455,
+                  "hpBars": 1
+                },
+                {
+                  "level": 96,
+                  "hp": 2653309,
+                  "hpBars": 1
+                },
+                {
+                  "level": 101,
+                  "hp": 6278576,
+                  "hpBars": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Zone 4",
+          "startingRelics": [
+            "Blessed Blood",
+            "Caro Ring"
+          ],
+          "enemyCount": 3,
+          "threats": [
+            "C",
+            "B",
+            "A",
+            "S",
+            "SS",
+            "SSS",
+            "▼"
+          ],
+          "bosses": [
+            {
+              "name": "\"Maiden of the Gibbous Moon\"",
+              "badge": "Boss",
+              "traits": [
+                "Dominion",
+                "Awakener"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 50,
+                  "hp": 30320,
+                  "hpBars": 2
+                },
+                {
+                  "level": 61,
+                  "hp": 85738,
+                  "hpBars": 2
+                },
+                {
+                  "level": 71,
+                  "hp": 230569,
+                  "hpBars": 2
+                },
+                {
+                  "level": 81,
+                  "hp": 574880,
+                  "hpBars": 2
+                },
+                {
+                  "level": 91,
+                  "hp": 1350687,
+                  "hpBars": 2
+                },
+                {
+                  "level": 97,
+                  "hp": 3245521,
+                  "hpBars": 2
+                },
+                {
+                  "level": 102,
+                  "hp": 7667758,
+                  "hpBars": 2
+                }
+              ]
+            },
+            {
+              "name": "The All-Pitying One",
+              "badge": "Elite",
+              "traits": [
+                "Kynde",
+                "Lightbearers"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 49,
+                  "hp": 20753,
+                  "hpBars": 1
+                },
+                {
+                  "level": 60,
+                  "hp": 74603,
+                  "hpBars": 1
+                },
+                {
+                  "level": 70,
+                  "hp": 205262,
+                  "hpBars": 1
+                },
+                {
+                  "level": 80,
+                  "hp": 505197,
+                  "hpBars": 1
+                },
+                {
+                  "level": 90,
+                  "hp": 1204734,
+                  "hpBars": 1
+                },
+                {
+                  "level": 96,
+                  "hp": 2671841,
+                  "hpBars": 1
+                },
+                {
+                  "level": 101,
+                  "hp": 6050424,
+                  "hpBars": 1
+                }
+              ]
+            },
+            {
+              "name": "Mad Stonebreaker",
+              "badge": "Elite",
+              "traits": [
+                "Kynde",
+                "Humanoid"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 49,
+                  "hp": 14615,
+                  "hpBars": 1
+                },
+                {
+                  "level": 60,
+                  "hp": 52538,
+                  "hpBars": 1
+                },
+                {
+                  "level": 70,
+                  "hp": 144551,
+                  "hpBars": 1
+                },
+                {
+                  "level": 80,
+                  "hp": 355773,
+                  "hpBars": 1
+                },
+                {
+                  "level": 90,
+                  "hp": 848404,
+                  "hpBars": 1
+                },
+                {
+                  "level": 96,
+                  "hp": 1881578,
+                  "hpBars": 1
+                },
+                {
+                  "level": 101,
+                  "hp": 4260862,
+                  "hpBars": 1
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Zone 5",
+          "startingRelics": [
+            "Black Candle",
+            "Caro Ring"
+          ],
+          "enemyCount": 12,
+          "threats": [
+            "C",
+            "B",
+            "A",
+            "S",
+            "SS",
+            "SSS",
+            "▼"
+          ],
+          "bosses": [
+            {
+              "name": "\"Slumbering Sovereign\"",
+              "badge": "Boss",
+              "traits": [
+                "Dominion",
+                "Awakener",
+                "Aequor"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 53,
+                  "hp": 18618,
+                  "hpBars": 2
+                },
+                {
+                  "level": 63,
+                  "hp": 52441,
+                  "hpBars": 2
+                },
+                {
+                  "level": 73,
+                  "hp": 132669,
+                  "hpBars": 2
+                },
+                {
+                  "level": 83,
+                  "hp": 312843,
+                  "hpBars": 2
+                },
+                {
+                  "level": 93,
+                  "hp": 727184,
+                  "hpBars": 2
+                },
+                {
+                  "level": 98,
+                  "hp": 1670854,
+                  "hpBars": 2
+                },
+                {
+                  "level": 103,
+                  "hp": 3769151,
+                  "hpBars": 2
+                }
+              ]
+            },
+            {
+              "name": "Captain",
+              "badge": "Elite",
+              "traits": [
+                "Kynde",
+                "Humanoid",
+                "Committee"
+              ],
+              "hpByThreat": [
+                {
+                  "level": 52,
+                  "hp": 21427,
+                  "hpBars": 1
+                },
+                {
+                  "level": 62,
+                  "hp": 57711,
+                  "hpBars": 1
+                },
+                {
+                  "level": 72,
+                  "hp": 143667,
+                  "hpBars": 1
+                },
+                {
+                  "level": 82,
+                  "hp": 329709,
+                  "hpBars": 1
+                },
+                {
+                  "level": 92,
+                  "hp": 790037,
+                  "hpBars": 1
+                },
+                {
+                  "level": 97,
+                  "hp": 1810303,
+                  "hpBars": 1
+                },
+                {
+                  "level": 102,
+                  "hp": 4093943,
                   "hpBars": 1
                 }
               ]

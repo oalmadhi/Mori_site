@@ -1,5 +1,43 @@
 [
   {
+    "gameDataVersion": "2.7.0.12",
+    "upstreamGeneratedAt": "2026-12-20T21:18:39Z",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "type": "awakener",
+        "id": "awakener-0014",
+        "name": "Doresain"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0047",
+        "name": "Tawil"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0059",
+        "name": "Lotan: Cetarchon"
+      },
+      {
+        "type": "wheel",
+        "id": "wheel-0125",
+        "name": "Annihilated Rebirth"
+      },
+      {
+        "type": "dzone",
+        "id": "dzone",
+        "name": "D-Tide seasons"
+      },
+      {
+        "type": "timeline",
+        "id": "timeline",
+        "name": "Banners and events"
+      }
+    ]
+  },
+  {
     "gameDataVersion": "2.7.0.9",
     "upstreamGeneratedAt": "2026-12-13T22:14:50Z",
     "added": [],

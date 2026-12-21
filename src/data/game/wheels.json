@@ -5694,7 +5694,7 @@
       "mini": "assets/game/wheels/wheel-0125-mini.webp"
     },
     "desc": {
-      "template": "{Team Unique}: After the wielder releases Exalt, Exalt Base DMG +[StateArg1]%, Shield and HP Recovery +[StateArg2]%, stacking up to 5 times. The wielder’s Affinity gain from successful investigations increases by [StateArg3]%.",
+      "template": "{Team Unique}: After the wielder releases Exalt, Exalt Base DMG +[StateArg1]%, Shield and HP Recovery +[StateArg2]%, stacking up to 5 times. The wielder's Affinity gain from successful investigations increases by [StateArg3]%.",
       "args": {
         "StateArg1": {
           "kind": "scaling",

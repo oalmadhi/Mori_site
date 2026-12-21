@@ -312,7 +312,7 @@
       ],
       "cost": "0",
       "desc": {
-        "template": "Deal {Pure DMG} equal to [Arg1]% of the target's max HP to the enemy in the backmost row. This DMG cannot be less than 300% of self's Max HP.",
+        "template": "Deal {Pure DMG} equal to [Arg1]% of the target's max HP to the enemy in the backmost row. This DMG cannot be less than 300% of own Max HP.",
         "args": {
           "Arg1": {
             "kind": "fixed",

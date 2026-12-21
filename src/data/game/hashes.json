@@ -67,7 +67,7 @@
   "awakener-0014": {
     "type": "awakener",
     "name": "Doresain",
-    "hash": "3ce497bc340d"
+    "hash": "12b4fd078123"
   },
   "awakener-0015": {
     "type": "awakener",
@@ -232,7 +232,7 @@
   "awakener-0047": {
     "type": "awakener",
     "name": "Tawil",
-    "hash": "96e2e5f4735f"
+    "hash": "0684a894f2d2"
   },
   "awakener-0048": {
     "type": "awakener",
@@ -292,7 +292,7 @@
   "awakener-0059": {
     "type": "awakener",
     "name": "Lotan: Cetarchon",
-    "hash": "ca36fa675c1b"
+    "hash": "d5c241b35717"
   },
   "awakener-0060": {
     "type": "awakener",
@@ -927,7 +927,7 @@
   "wheel-0125": {
     "type": "wheel",
     "name": "Annihilated Rebirth",
-    "hash": "be9c8f55a575"
+    "hash": "cf7b1611cab0"
   },
   "wheel-0126": {
     "type": "wheel",
@@ -2217,11 +2217,11 @@
   "dzone": {
     "type": "dzone",
     "name": "D-Tide seasons",
-    "hash": "7a44b19a86c4"
+    "hash": "48f63ce116b3"
   },
   "timeline": {
     "type": "timeline",
     "name": "Banners and events",
-    "hash": "338b4b988af7"
+    "hash": "210d5e2f4bd1"
   }
 }

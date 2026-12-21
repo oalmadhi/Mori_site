@@ -427,6 +427,14 @@
       "description": "Once an Avatar opens, it stays playable until the event ends. Server goals unlock story stages and Final Battles early without cutting off your drops.\nEach Keeper can earn 50 Avatar Drops per boss with unlimited daily attempts. Both items now drop together. Missing items from earlier drops will arrive by mail within 48 hours of the Dec 11 update.\nEach non-support Awakener’s first daily Avatar win adds one kill and one drop, shared across both fronts. Count the base drop first, then bonuses from left to right. Unused bonuses remain available that day.\nBygone Avatars have reopened. Earlier drops count toward the cap. Any excess reduces Doomsday drops (1→5, 2→6, 3→7, 4→8). Taking 70 from boss 1 leaves 30 from boss 5.\nDoomsday opens Dec 14. Its fourth Avatar opens Dec 18 or sooner if the first three meet their goals. All Final Battles and story stages open by Dec 21. Kills count toward the leaderboard even after the goal or cap.\nAffinity is doubled. Support is required, once per mutual follower across both fronts. Fixed levels are 70 for Keepers and Awakeners, 6 for Skills, 12 for Madness Omen and 10 for Soulforge Aptitude.",
       "start": "2026-12-07T01:00:00.000Z",
       "end": "2027-01-04T01:00:00.000Z"
+    },
+    {
+      "id": "hectic-skybound-rail-261221",
+      "title": "Hectic Skybound Rail: ▼ Difficulty",
+      "category": "gameplay-event",
+      "description": "The new Rail season adds ▼ difficulty. Start with Little N's ▼ Camera and Blessed: Jade Imprint, then face Gateway of All Realms in a fourth stage exclusive to ▼.\nStage 3 can draw enemies and bosses from Astral Reign Chapters 5 and 6.",
+      "start": "2026-12-21T01:00:00.000Z",
+      "end": "2027-01-25T01:00:00.000Z"
     }
   ],
   "patches": [
