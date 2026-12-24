@@ -241,6 +241,14 @@
           "name": "A Sleepless Wish"
         }
       ]
+    },
+    {
+      "id": "one-in-a-million-261224",
+      "title": "One in a Million",
+      "type": "selector",
+      "description": "One free five-pull per Realm, for 20 free pulls total.\nPick one Awakener per Realm. Their recommended Wheel is selected automatically, and the pair is locked for the event.\nAn SSR is guaranteed within 30 pulls. Each SSR has a 33.33% combined chance to be the selected Awakener or Wheel, split equally. Off-rate SSRs can come from the standard pool or the unselected options in that Realm. After an off-rate SSR, the next SSR is guaranteed to be featured. After two consecutive featured rewards of the same type, the next featured reward is the other type.\nSSR pity and both guarantees are shared across all four Chronos Mandate pools. The free five-pulls are tracked separately.",
+      "start": "2026-12-24T01:00:00.000Z",
+      "end": "2027-01-18T01:00:00.000Z"
     }
   ],
   "events": [
@@ -435,6 +443,22 @@
       "description": "The new Rail season adds ▼ difficulty. Start with Little N's ▼ Camera and Blessed: Jade Imprint, then face Gateway of All Realms in a fourth stage exclusive to ▼.\nStage 3 can draw enemies and bosses from Astral Reign Chapters 5 and 6.",
       "start": "2026-12-21T01:00:00.000Z",
       "end": "2027-01-25T01:00:00.000Z"
+    },
+    {
+      "id": "solstice-passage-261224",
+      "title": "Solstice Passage",
+      "category": "bundle",
+      "description": "Two customizable shop packs with guaranteed items, a choice of materials, and a ticket for an unowned emote or avatar.",
+      "start": "2026-12-24T01:00:00.000Z",
+      "end": "2027-02-01T01:00:00.000Z"
+    },
+    {
+      "id": "day-of-obsequies-261224",
+      "title": "Day of Obsequies",
+      "category": "skin",
+      "description": "Ramona's 4☆ outfit.\nThe first draw is free. Sworn in Silver can drop starting on draw 5 (480 Silver Prime total). Prizes don't repeat; ten draws (1,980 Silver Prime total) guarantee every prize. Each Bouquet costs 60 Silver Prime.\nUnused Bouquets are refunded by mail at their purchase price.",
+      "start": "2026-12-24T01:00:00.000Z",
+      "end": "2027-02-01T01:00:00.000Z"
     }
   ],
   "patches": [

@@ -1,5 +1,48 @@
 [
   {
+    "gameDataVersion": "2.7.0.13",
+    "upstreamGeneratedAt": "2026-12-23T13:47:37Z",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
+        "type": "awakener",
+        "id": "awakener-0005",
+        "name": "Aurita"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0014",
+        "name": "Doresain"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0032",
+        "name": "Miryam"
+      },
+      {
+        "type": "awakener",
+        "id": "awakener-0048",
+        "name": "Thais"
+      },
+      {
+        "type": "covenant",
+        "id": "covenant-0017",
+        "name": "Dream of Medicine"
+      },
+      {
+        "type": "keyword",
+        "id": "overlay.global.str",
+        "name": "STR"
+      },
+      {
+        "type": "timeline",
+        "id": "timeline",
+        "name": "Banners and events"
+      }
+    ]
+  },
+  {
     "gameDataVersion": "2.7.0.12",
     "upstreamGeneratedAt": "2026-12-20T21:18:39Z",
     "added": [],

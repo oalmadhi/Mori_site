@@ -542,7 +542,7 @@
       "name": "Everlasting Cycle",
       "slot": "E3",
       "desc": {
-        "template": "In the {Caro} Realm, the {Embryo Fusion} obtained automatically each turn +50%. \"Basic Strike\" and \"Basic Defense\" gain {STR} equivalent to 1% of ATK."
+        "template": "In the {Caro} Realm, the {Embryo Fusion} obtained automatically each turn +50%. \"Basic Strike\" and \"Basic Defense\" gain {STR} equivalent to 3% of ATK."
       }
     },
     {

@@ -530,7 +530,7 @@
       {
         "pieces": 6,
         "desc": {
-          "template": "{Team Unique}: Lose 8 Black Sigils after the battle ends. At battle start, shuffle 1 Basic Copy of each of the wielder's Command Cards, except Strike and Defense, into the Draw Pile."
+          "template": "{Team Unique}: Gain 8 fewer Black Sigils after battle. At battle start, shuffle 1 Basic Copy of each of the wielder's Command Cards, except Strike and Defense, into the Draw Pile."
         }
       }
     ],

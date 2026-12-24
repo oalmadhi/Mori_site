@@ -1261,7 +1261,7 @@
       "Strength"
     ],
     "desc": {
-      "template": "Active DMG is increased by 1 for each stack of {STR}.\n({Tentacle DMG} benefits from 50% of {STR}.)"
+      "template": "Increases Active DMG dealt."
     }
   },
   {

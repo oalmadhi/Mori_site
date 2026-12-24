@@ -22,7 +22,7 @@
   "awakener-0005": {
     "type": "awakener",
     "name": "Aurita",
-    "hash": "5b1b8b37655a"
+    "hash": "20c6738529a2"
   },
   "awakener-0006": {
     "type": "awakener",
@@ -67,7 +67,7 @@
   "awakener-0014": {
     "type": "awakener",
     "name": "Doresain",
-    "hash": "12b4fd078123"
+    "hash": "79217d486fb6"
   },
   "awakener-0015": {
     "type": "awakener",
@@ -157,7 +157,7 @@
   "awakener-0032": {
     "type": "awakener",
     "name": "Miryam",
-    "hash": "a47954ea71ce"
+    "hash": "118fcb8b6116"
   },
   "awakener-0033": {
     "type": "awakener",
@@ -237,7 +237,7 @@
   "awakener-0048": {
     "type": "awakener",
     "name": "Thais",
-    "hash": "2d108b5dde22"
+    "hash": "41dc3b0e92fd"
   },
   "awakener-0049": {
     "type": "awakener",
@@ -1162,7 +1162,7 @@
   "covenant-0017": {
     "type": "covenant",
     "name": "Dream of Medicine",
-    "hash": "85ccc7128485"
+    "hash": "52e33be21ca3"
   },
   "covenant-0018": {
     "type": "covenant",
@@ -2087,7 +2087,7 @@
   "overlay.global.str": {
     "type": "keyword",
     "name": "STR",
-    "hash": "d202c0aca26e"
+    "hash": "edee7bc7a9e9"
   },
   "overlay.global.strength": {
     "type": "keyword",
@@ -2222,6 +2222,6 @@
   "timeline": {
     "type": "timeline",
     "name": "Banners and events",
-    "hash": "210d5e2f4bd1"
+    "hash": "c39211490160"
   }
 }
