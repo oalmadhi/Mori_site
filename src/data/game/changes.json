@@ -6,6 +6,19 @@
     "removed": [],
     "changed": [
       {
+        "type": "timeline",
+        "id": "timeline",
+        "name": "Banners and events"
+      }
+    ]
+  },
+  {
+    "gameDataVersion": "2.7.0.13",
+    "upstreamGeneratedAt": "2026-12-23T13:47:37Z",
+    "added": [],
+    "removed": [],
+    "changed": [
+      {
         "type": "awakener",
         "id": "awakener-0005",
         "name": "Aurita"

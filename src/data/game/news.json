@@ -1,5 +1,12 @@
 [
   {
+    "id": "1852363463780911",
+    "title": "V2.7.1 Radio Drama - A Billion Lonely Voices",
+    "date": "2026-12-31T07:00:42.000Z",
+    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463780911",
+    "kind": "news"
+  },
+  {
     "id": "1852363463773825",
     "title": "V2.7.1 Encore",
     "date": "2026-12-29T07:00:17.000Z",
@@ -75,12 +82,5 @@
     "date": "2026-11-29T07:00:40.000Z",
     "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852994940",
     "kind": "news"
-  },
-  {
-    "id": "1850460852984941",
-    "title": "V2.7.0 Version Outlook - Part Ⅲ",
-    "date": "2026-11-26T10:40:55.000Z",
-    "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852984941",
-    "kind": "update"
   }
 ]

@@ -1,36 +1,6 @@
 {
   "banners": [
     {
-      "id": "vivian-duo-261019",
-      "title": "Indolent Sorceress / Putrefying Irrigation",
-      "type": "awaken",
-      "description": "Separate rate-up Awakenings for Vivian and The Seer’s Riddle.",
-      "start": "2026-10-19T01:00:00.000Z",
-      "end": "2026-11-16T01:00:00.000Z",
-      "featured": [
-        {
-          "name": "Vivian",
-          "kind": "awakener"
-        },
-        {
-          "name": "The Seer's Riddle",
-          "kind": "wheel"
-        }
-      ],
-      "rateUps": [
-        {
-          "kind": "awakener",
-          "title": "Indolent Sorceress",
-          "name": "Vivian"
-        },
-        {
-          "kind": "wheel",
-          "title": "Putrefying Irrigation",
-          "name": "The Seer's Riddle"
-        }
-      ]
-    },
-    {
       "id": "triune-verdant-261102",
       "title": "Triune Verdant",
       "type": "rerun",
@@ -252,54 +222,6 @@
     }
   ],
   "events": [
-    {
-      "id": "sneaky-witch-261012",
-      "title": "Sneaky Witch O'Clock",
-      "category": "preorder",
-      "description": "100 Silver free. Preorder to unlock 2,000 Silver on purchase and six later claims.",
-      "start": "2026-10-12T01:00:00.000Z",
-      "end": "2026-11-16T01:00:00.000Z"
-    },
-    {
-      "id": "then-there-were-none-261019",
-      "title": "And Then There Were None",
-      "category": "gameplay-event",
-      "description": "SR Wheel copies and a limited Vivian avatar.\nClear event stages and complete achievements. Each cauldron draw gives five rewards for 750 matching Toad Tokens.\nShop exchanges and achievement claims stay open until Nov 23. Clear Princess Diary for the Nightborn Evil Posse.",
-      "start": "2026-10-19T01:00:00.000Z",
-      "end": "2026-11-16T01:00:00.000Z"
-    },
-    {
-      "id": "soul-anatomist-261019",
-      "title": "Soul Anatomist",
-      "category": "wheel-event",
-      "description": "Earn 4 free copies of Imago's Clinic.\nPremium Archives adds 12 more copies.",
-      "start": "2026-10-19T01:00:00.000Z",
-      "end": "2026-11-16T01:00:00.000Z"
-    },
-    {
-      "id": "mythag-gifts-261019",
-      "title": "Gifts from Mythag",
-      "category": "login",
-      "description": "10 Luminous Cores across the first seven logins.\nLogin days don't have to be consecutive.",
-      "start": "2026-10-19T01:00:00.000Z",
-      "end": "2026-11-16T01:00:00.000Z"
-    },
-    {
-      "id": "curriculum-261019",
-      "title": "Curriculum Honor: Term 39",
-      "category": "curriculum",
-      "description": "Seasonal battle pass.\nDaily and weekly tasks grant Topic EXP. Premium includes Advanced Topics and adds the term's exclusive rewards.",
-      "start": "2026-10-19T01:00:00.000Z",
-      "end": "2026-11-16T01:00:00.000Z"
-    },
-    {
-      "id": "no-candy-no-tricks-261019",
-      "title": "No Candy, No Tricks",
-      "category": "skin",
-      "description": "Murphy's 4☆ outfit rerun.\nThe first draw is free. Candy Snatcher can drop starting on draw 5 (480 Silver Prime total). Prizes don't repeat; ten draws (1,980 Silver Prime total) guarantee every prize. If you already own the outfit, its prize gives a Soul Rewind Core instead.\nUnused Spooky Pumpkin Candy is refunded by mail at its purchase price.",
-      "start": "2026-10-19T01:00:00.000Z",
-      "end": "2026-11-16T01:00:00.000Z"
-    },
     {
       "id": "pickman-canvas-261102",
       "title": "Dark Side of the Canvas",
